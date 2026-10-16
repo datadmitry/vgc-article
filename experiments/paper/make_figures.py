@@ -188,7 +188,9 @@ def letters_layout(fig, pad):
         spec = ax.get_subplotspec()
         key = (id(spec.get_gridspec()), spec.rowspan.start) if spec is not None else id(ax)
         e = ax.get_tightbbox(rend).transformed(fig.dpi_scale_trans.inverted())
-        rows.setdefault(key, []).append((ax._letter, ((e.x0 + e.x1) / 2 - X0) / (X1 - X0),
+        # у графика буква стоит по центру подписи оси x (центр поля графика), у схемы — по центру изображения
+        c = ax.get_window_extent(rend).transformed(fig.dpi_scale_trans.inverted()) if ax.get_xlabel() else e
+        rows.setdefault(key, []).append((ax._letter, ((c.x0 + c.x1) / 2 - X0) / (X1 - X0),
                                          (Y1 - e.y1) / (Y1 - Y0), (Y1 - e.y0) / (Y1 - Y0)))
     out = []
     for key in sorted(rows, key=lambda k: min(t[2] for t in rows[k])):
@@ -568,28 +570,27 @@ def mini(ax, pts, edges, names=None, lab=None, radii=None, deg=None):
 
 
 def fig5():
-    fig = plt.figure(figsize=(W, 2.25))
-    gs = fig.add_gridspec(1, 3, wspace=0.06)
+    fig = plt.figure(figsize=(5.0, 1.6))                  # компактный: вставляется в натуральную величину (~13 см)
+    gs = fig.add_gridspec(1, 3, wspace=0.02, left=0, right=1, bottom=0, top=1)
     ax = fig.add_subplot(gs[0, 0])
     Pa = {4: (0, 0.95), 8: (-0.9, -0.35), 5: (0.9, -0.35)}
     mini(ax, Pa, [(5, 8), (4, 5, 8)], lab={4: (0, 0.66), 8: (-0.58, 0), 5: (0.58, 0)},
          radii=[0.12, 0.32])
     arrow(ax, (0.82, -0.22), (-0.82, -0.22), rad=0.5, lw=1.3, ms=9)
     arrow(ax, (-0.82, -0.48), (0.82, -0.48), rad=0.5, lw=1.3, ms=9)
-    clean(ax, (-1.55, 1.55), (-1.55, 1.7))
+    clean(ax, (-1.45, 1.45), (-1.25, 1.55))
     sub(ax, "а) цикл Бержа", y=0.0)
     ax = fig.add_subplot(gs[0, 1])
     mini(ax, {1: (0, 1.0), 2: (-1.0, 0.1), 3: (1.0, 0.1), 4: (0, -0.8)}, [(1, 2, 3), (1, 2, 4), (1, 3, 4)],
          lab={1: (0, 0.6), 2: (-0.52, 0), 3: (0.52, 0), 4: (0.5, -0.22)}, radii=[0.14, 0.22, 0.22],
          deg={1: 3, 2: 2, 3: 2, 4: 2})
-    clean(ax, (-1.55, 1.55), (-1.45, 1.7))
+    clean(ax, (-1.45, 1.45), (-1.25, 1.55))
     sub(ax, "б) блокирующий гиперцикл", y=0.0)
     ax = fig.add_subplot(gs[0, 2])
     mini(ax, {1: (-0.8, 0.5), 2: (-0.8, -0.35), 3: (0.8, 0.5), 4: (0.8, -0.35)}, [(1, 2), (3, 4), (1, 2, 3, 4)],
          names={1: "А", 2: "Б", 3: "В", 4: "Г"}, lab={1: (-0.5, 0), 2: (-0.5, 0), 3: (0.5, 0), 4: (0.5, 0)},
          radii=[0.12, 0.12, 0.3], deg={1: 2, 2: 2, 3: 2, 4: 2})
-    _noop(0, -1.0, "{А,Б} ⊕ {В,Г} ⊕ {А,Б,В,Г} = ∅", ha="center", fontsize=7.5)
-    clean(ax, (-1.55, 1.55), (-1.45, 1.35))
+    clean(ax, (-1.45, 1.45), (-1.25, 1.55))
     sub(ax, "в) чётный гиперцикл", y=0.0)
     save(fig, "fig05_hypercycles")
 
@@ -630,24 +631,24 @@ def fig6():
 
 
 # ============================================================================ рис. 7
-FIG7_W = 6.3       # ширина рис. 7, дюймы (16 см); в статью вставляется в натуральную величину
+FIG7_W = 5.4       # ширина рис. 7, дюймы (13,7 см); вставляется в натуральную величину, шрифт 9 пт — как в таблицах
 
 
 def fig7():
     """Схема алгоритма ВГЦ по ГОСТ 19.701 (данные, процессы, решение); справа — классы результата.
-    Координаты — в дюймах, шрифт 8,5 пт, как на остальных рисунках."""
-    FS, h1, h2, gap = 9.5, 0.38, 0.58, 0.15
-    xm, wm = 0.03, 3.75                                  # основной столбец
-    xr, wr = 4.12, FIG7_W - 4.12 - 0.03                  # столбец результатов
+    Координаты — в дюймах; шрифт 9 пт, как в таблицах статьи (рисунок вставляется без масштабирования)."""
+    FS, h1, h2, gap = 9, 0.3, 0.48, 0.16
+    xm, wm = 0.02, 3.05                                  # основной столбец
+    xr, wr = 3.52, FIG7_W - 3.52 - 0.02                   # столбец результатов
     blocks = [("io", h2, "Гиперграф связей $H$ = ($X$, $R$),\nбазовая деталь $x_0$ (необязательно)"),
               ("proc", h1, "1. Связность $H$: обход графа Кёнига, $O(N)$"),
               ("proc", h1, "2. Баланс δ = |$X$| − |$R$| − 1"),
-              ("proc", h1, "3. Уровень 1: $\\mu_B$ и кратчайший цикл Бержа"),
+              ("proc", h1, "3. Уровень 1: $\\mu_B$, кратчайший цикл Бержа"),
               ("proc", h2, "4. Уровень 2: очистка, 2-ядро $C(H)$,\nдетали без баз ℓ; $O(N)$"),
-              ("dec", 0.7, "$C(H) = \\varnothing$ и δ = 0 ?"),
+              ("dec", 0.56, "$C(H) = \\varnothing$ и δ = 0 ?"),
               ("proc", h1, "5. Уровень 3: $\\mu_2$ (метод Гаусса над GF(2))"),
               ("proc", h2, "6. Проверка стягиваемости ядра\n(утверждение 4), локализация дефектов")]
-    H_ = sum(b[1] for b in blocks) + gap * (len(blocks) - 1) + 0.06
+    H_ = sum(b[1] for b in blocks) + gap * (len(blocks) - 1) + 0.04
     fig = plt.figure(figsize=(FIG7_W, H_))
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(0, FIG7_W)
@@ -655,48 +656,48 @@ def fig7():
     ax.axis("off")
 
     def box(x, y, w, h, text, kind="proc", fc="white"):
-        kw = dict(fill=True, fc=fc, ec="black", lw=0.9, zorder=2)
+        kw = dict(fill=True, fc=fc, ec="black", lw=0.8, zorder=2)
         if kind == "dec":
             ax.add_patch(Polygon([(x + w / 2, y + h), (x + w, y + h / 2), (x + w / 2, y), (x, y + h / 2)], closed=True, **kw))
         elif kind == "io":
-            sl = 0.14
+            sl = 0.12
             ax.add_patch(Polygon([(x + sl, y + h), (x + w, y + h), (x + w - sl, y), (x, y)], closed=True, **kw))
         elif kind == "res":
-            ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=0.07", **kw))
+            ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=0.06", **kw))
         else:
             ax.add_patch(Rectangle((x, y), w, h, **kw))
-        ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=FS, linespacing=1.25, zorder=3)
+        ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=FS, linespacing=1.15, zorder=3)
 
     def ar(a, b, t=None, dx=0.0, dy=0.0):
-        ax.annotate("", xy=b, xytext=a, arrowprops=dict(arrowstyle="-|>", lw=0.8, color="black", mutation_scale=8,
+        ax.annotate("", xy=b, xytext=a, arrowprops=dict(arrowstyle="-|>", lw=0.7, color="black", mutation_scale=7,
                                                        shrinkA=0, shrinkB=0), zorder=1)
         if t:
-            ax.text((a[0] + b[0]) / 2 + dx, (a[1] + b[1]) / 2 + dy, t, fontsize=FS - 0.5, ha="center", va="center")
+            ax.text((a[0] + b[0]) / 2 + dx, (a[1] + b[1]) / 2 + dy, t, fontsize=FS, ha="center", va="center")
 
     y = H_ - 0.03
     pos = []
     for kind, h, t in blocks:
         y -= h
         if kind == "dec":
-            box(xm + 0.5, y, wm - 1.0, h, t, "dec")
+            box(xm + 0.45, y, wm - 0.9, h, t, "dec")
         else:
             box(xm, y, wm, h, t, kind)
         pos.append((y, h))
         y -= gap
     mid = xm + wm / 2
     for i in range(len(pos) - 1):
-        ar((mid, pos[i][0]), (mid, pos[i + 1][0] + pos[i + 1][1]), "нет" if i == 5 else None, dx=0.17)
+        ar((mid, pos[i][0]), (mid, pos[i + 1][0] + pos[i + 1][1]), "нет" if i == 5 else None, dx=0.2)
     G = "0.92"
     res = [(1, h1, "D — модель несвязна", "$p$ > 1"),
-           (2, h2, "U — δ > 0: недоопределённость\nR — δ < 0: перебазирование", "δ ≠ 0"),
-           (5, 0.7, "L — линейная сборка;\nобоснование —\nпоследовательность сборки", "да"),
+           (2, h2, "U — δ > 0: баз не хватает\nR — δ < 0: лишние базы", "δ ≠ 0"),
+           (5, 0.56, "L — линейная сборка;\nобоснование —\nпоследовательность", "да"),
            (7, h2, "N — сборка через подсборки\nX — скрытый дефект", None)]
     for i, h, t, lab in res:
         yb, hb = pos[i]
         yc = yb + hb / 2
         box(xr, yc - h / 2, wr, h, t, "res", fc=G)
-        x0 = xm + wm - (0.5 if i == 5 else 0)
-        ar((x0, yc), (xr, yc), lab, dy=0.09)
+        x0 = xm + wm - (0.45 if i == 5 else 0)
+        ar((x0, yc), (xr, yc), lab, dy=0.085)
     save(fig, "fig07_algorithm")
 
 
@@ -745,7 +746,7 @@ def fig8():
     ax.set_ylim(-0.03, 1.03)
     hs = [Line2D([], [], color="black", ls=ls, lw=1.3, marker=mk, ms=4.2, mfc="white", mec="black")
           for _, ls, mk, _, _ in LV]
-    for x_, y_, t_, ha_ in [(0.29, 0.82, "цикл Бержа", "left"), (0.74, 0.5, "блокирующий\nгиперцикл", "right"),
+    for x_, y_, t_, ha_ in [(0.215, 0.72, "цикл Бержа", "left"), (0.74, 0.5, "блокирующий\nгиперцикл", "right"),
                             (0.975, 0.62, "чётный\nгиперцикл", "left")]:     # подписи прямо у кривых
         ax.text(x_, y_, t_, ha=ha_, va="center", fontsize=7, linespacing=1.1)
     ax.legend([Line2D([], [], color="black", lw=1.3), Line2D([], [], color=G2, lw=0.9)],
@@ -755,20 +756,22 @@ def fig8():
     # б) размер 2-ядра
     ax = axs[1]
     d = data[nb]
-    ax.plot([t[0] for t in th], [t[1] for t in th], color="black", ls="-", lw=1.2, zorder=2)
-    ax.plot([t[0] for t in th], [t[2] for t in th], color="black", ls=(0, (5, 2)), lw=1.2, zorder=2)
-    ax.plot([r["c"] for r in d], [r["core_vertex_frac"] for r in d], ls="none", marker="o", ms=4, mfc="white",
+    # при совпадении кривых обе остаются видны: широкая серая линия баз под тонкой чёрной линией деталей,
+    # крупный полый кружок деталей вокруг мелкого чёрного треугольника баз
+    ax.plot([t[0] for t in th], [t[2] for t in th], color="0.62", ls="-", lw=3.2, zorder=1, solid_capstyle="butt")
+    ax.plot([t[0] for t in th], [t[1] for t in th], color="black", ls="-", lw=0.9, zorder=2)
+    ax.plot([r["c"] for r in d], [r["core_vertex_frac"] for r in d], ls="none", marker="o", ms=6.2, mfc="none",
             mec="black", mew=0.9, zorder=3)
-    ax.plot([r["c"] for r in d], [r["core_edge_frac_per_n"] for r in d], ls="none", marker="^", ms=4.2,
-            mfc=G1, mec="black", mew=0.6, zorder=3)
+    ax.plot([r["c"] for r in d], [r["core_edge_frac_per_n"] for r in d], ls="none", marker="^", ms=3.4,
+            mfc="black", mec="black", mew=0.4, zorder=4)
     thresholds(ax, [(c_core, fmt(c_core), "right"), (c_xor, fmt(c_xor), "left")])
     ax.set_xlabel("Плотность модели ρ = |R| / |X|")
     ax.set_ylabel("Размер 2-ядра, отнесённый к n")
     ax.set_xlim(0.6, 1.22)
     ax.set_ylim(-0.03, 1.32)
-    hs = [Line2D([], [], color="black", lw=1.2), Line2D([], [], ls="none", marker="o", ms=4, mfc="white", mec="black"),
-          Line2D([], [], color="black", lw=1.2, ls=(0, (5, 2))),
-          Line2D([], [], ls="none", marker="^", ms=4.2, mfc=G1, mec="black")]
+    hs = [Line2D([], [], color="black", lw=0.9), Line2D([], [], ls="none", marker="o", ms=6.2, mfc="none", mec="black"),
+          Line2D([], [], color="0.62", lw=3.2, solid_capstyle="butt"),
+          Line2D([], [], ls="none", marker="^", ms=3.4, mfc="black", mec="black")]
     ax.legend(hs, ["детали |X$_C$|/n — теория", "детали |X$_C$|/n — эксперимент",
                    "базы |R$_C$|/n — теория", "базы |R$_C$|/n — эксперимент"],
               loc="upper left", frameon=True, framealpha=1, edgecolor="0.7", fontsize=6.6, handlelength=2.3,
