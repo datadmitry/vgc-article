@@ -175,38 +175,61 @@ def autolabel(ax, x, y, text, radii=(7, 9, 11, 13, 16), angles=None, **kw):
     return t
 
 
-def place_letters(fig, gap=3.0):
-    """Буквы частей: под самым нижним элементом своего ряда (ряд — части с общей нижней границей ячейки)."""
+def letters_layout(fig, pad):
+    """Ряды частей и центры частей в долях ширины сохранённого изображения (с учётом bbox_inches='tight')."""
     fig.canvas.draw()
     rend = fig.canvas.get_renderer()
-    letters = [t for ax in fig.axes for t in ax.texts if getattr(t, "_letter", False)]
-    for t in letters:
-        t.set_visible(False)
+    bb = fig.get_tightbbox(rend)                      # дюймы
+    X0, Y0, X1, Y1 = bb.x0 - pad, bb.y0 - pad, bb.x1 + pad, bb.y1 + pad
     rows = {}
-    for t in letters:
-        ax = t.axes
+    for ax in fig.axes:
+        if not hasattr(ax, "_letter"):
+            continue
         spec = ax.get_subplotspec()
-        key = (id(spec.get_gridspec()), spec.rowspan.stop) if spec is not None else id(ax)
-        rows.setdefault(key, []).append(t)
-    for key, ts in rows.items():
-        y0 = min(t.axes.get_tightbbox(rend).y0 for t in ts) - gap * fig.dpi / 72
-        for t in ts:
-            ax = t.axes
-            t.set_position((0.5, ax.transAxes.inverted().transform((0, y0))[1]))
-            t.set_visible(True)
+        key = (id(spec.get_gridspec()), spec.rowspan.start) if spec is not None else id(ax)
+        e = ax.get_tightbbox(rend).transformed(fig.dpi_scale_trans.inverted())
+        rows.setdefault(key, []).append((ax._letter, ((e.x0 + e.x1) / 2 - X0) / (X1 - X0),
+                                         (Y1 - e.y1) / (Y1 - Y0), (Y1 - e.y0) / (Y1 - Y0)))
+    out = []
+    for key in sorted(rows, key=lambda k: min(t[2] for t in rows[k])):
+        r = rows[key]
+        out.append({"top": min(t[2] for t in r), "bottom": max(t[3] for t in r),
+                    "letters": [[t[0], round(t[1], 4)] for t in sorted(r, key=lambda t: t[1])]})
+    return out
 
 
 def save(fig, name):
-    place_letters(fig)
+    """Сохранение в PNG/TIF/JPG (600 dpi) и PDF + файл <имя>.json с буквами частей; многорядный рисунок
+    дополнительно режется на ряды <имя>_r1.png, <имя>_r2.png … (для вставки в статью с буквами под рядами)."""
+    import json
+    from PIL import Image
+    pad = 0.03
     check(fig, name)
+    rows = letters_layout(fig, pad)
     for ext in ("png", "pdf", "jpg", "tif"):
-        kw = dict(dpi=600, bbox_inches="tight", pad_inches=0.03)
+        kw = dict(dpi=600, bbox_inches="tight", pad_inches=pad)
         if ext == "jpg":
             kw["pil_kwargs"] = {"quality": 95}
         if ext == "tif":
             kw["pil_kwargs"] = {"compression": "tiff_lzw"}
         fig.savefig(os.path.join(FIG, f"{name}.{ext}"), **kw)
     plt.close(fig)
+    for old in glob.glob(os.path.join(FIG, f"{name}_r*.png")):
+        os.remove(old)
+    meta = {"rows": []}
+    if len(rows) > 1:
+        Image.MAX_IMAGE_PIXELS = None
+        im = Image.open(os.path.join(FIG, f"{name}.png"))
+        h = im.height
+        cuts = [0] + [int(h * (rows[i]["bottom"] + rows[i + 1]["top"]) / 2) for i in range(len(rows) - 1)] + [h]
+        for i, r in enumerate(rows):
+            fn = f"{name}_r{i + 1}.png"
+            im.crop((0, cuts[i], im.width, cuts[i + 1])).save(os.path.join(FIG, fn), dpi=(600, 600))
+            meta["rows"].append({"img": fn, "letters": r["letters"]})
+    elif rows:
+        meta["rows"].append({"img": f"{name}.png", "letters": rows[0]["letters"]})
+    with open(os.path.join(FIG, f"{name}.json"), "w", encoding="utf-8") as f:
+        json.dump(meta, f, ensure_ascii=False, indent=1)
 
 
 def _noop(*a, **k):
@@ -214,12 +237,11 @@ def _noop(*a, **k):
     return None
 
 
-def sub(ax, text, y=-0.02):
-    """Обозначение части рисунка по ГОСТ 2.105 («а)», «б)» …) под изображением, по центру."""
-    t = ax.text(0.5, y, text.split(")")[0] + ")", transform=ax.transAxes, ha="center", va="top", fontsize=9.5,
-                clip_on=False)
-    t._letter = True                  # окончательное место задаёт place_letters() при сохранении
-    return t
+def sub(ax, text, y=None):
+    """Отмечает часть рисунка буквой («а)», «б)» …). На самом рисунке буква не рисуется: позиции частей
+    записываются в <имя>.json, и build_article.js печатает буквы текстом под рисунком (строкой под каждым рядом)."""
+    ax._letter = text.split(")")[0].strip()
+    return None
 
 
 def clean(ax, xl=None, yl=None):
@@ -608,81 +630,73 @@ def fig6():
 
 
 # ============================================================================ рис. 7
-def fig7():
-    """Схема алгоритма ВГЦ по ГОСТ 19.701: терминатор, данные, процессы, решение; справа — классы результата."""
-    fig, ax = plt.subplots(figsize=(W, 6.0))
-    ax.set_xlim(-0.05, 11.25)
-    ax.set_ylim(-0.25, 13.0)
-    ax.axis("off")
-    fig.subplots_adjust(left=0.01, right=0.99, top=0.99, bottom=0.01)
-    FS = 8.0
+FIG7_W = 5.6       # ширина рис. 7, дюймы (≈ 14,2 см); в статью вставляется в натуральную величину
 
-    def block(x, y, w, h, text, kind="proc", fs=FS, fc="white"):
-        kw = dict(fill=True, fc=fc, ec="black", lw=1.0, zorder=2)
+
+def fig7():
+    """Схема алгоритма ВГЦ по ГОСТ 19.701 (данные, процессы, решение); справа — классы результата.
+    Координаты — в дюймах, шрифт 8,5 пт, как на остальных рисунках."""
+    FS, h1, h2, gap = 8.5, 0.34, 0.5, 0.15
+    xm, wm = 0.03, 3.25                                  # основной столбец
+    xr, wr = 3.62, FIG7_W - 3.62 - 0.03                  # столбец результатов
+    blocks = [("io", h2, "Гиперграф связей $H$ = ($X$, $R$),\nбазовая деталь $x_0$ (необязательно)"),
+              ("proc", h1, "1. Связность $H$: обход графа Кёнига, $O(N)$"),
+              ("proc", h1, "2. Баланс δ = |$X$| − |$R$| − 1"),
+              ("proc", h1, "3. Уровень 1: $\\mu_B$ и кратчайший цикл Бержа"),
+              ("proc", h2, "4. Уровень 2: очистка, 2-ядро $C(H)$,\nдетали без баз ℓ; $O(N)$"),
+              ("dec", 0.62, "$C(H) = \\varnothing$ и δ = 0 ?"),
+              ("proc", h1, "5. Уровень 3: $\\mu_2$ (метод Гаусса над GF(2))"),
+              ("proc", h2, "6. Проверка стягиваемости ядра\n(утверждение 4), локализация дефектов")]
+    H_ = sum(b[1] for b in blocks) + gap * (len(blocks) - 1) + 0.06
+    fig = plt.figure(figsize=(FIG7_W, H_))
+    ax = fig.add_axes([0, 0, 1, 1])
+    ax.set_xlim(0, FIG7_W)
+    ax.set_ylim(0, H_)
+    ax.axis("off")
+
+    def box(x, y, w, h, text, kind="proc", fc="white"):
+        kw = dict(fill=True, fc=fc, ec="black", lw=0.9, zorder=2)
         if kind == "dec":
-            ax.add_patch(Polygon([(x + w / 2, y + h), (x + w, y + h / 2), (x + w / 2, y), (x, y + h / 2)],
-                                 closed=True, **kw))
-        elif kind == "term":
-            ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle=f"round,pad=0,rounding_size={h / 2}", **kw))
+            ax.add_patch(Polygon([(x + w / 2, y + h), (x + w, y + h / 2), (x + w / 2, y), (x, y + h / 2)], closed=True, **kw))
         elif kind == "io":
-            sl = 0.3
+            sl = 0.14
             ax.add_patch(Polygon([(x + sl, y + h), (x + w, y + h), (x + w - sl, y), (x, y)], closed=True, **kw))
         elif kind == "res":
-            ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=0.18", **kw))
+            ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=0.07", **kw))
         else:
             ax.add_patch(Rectangle((x, y), w, h, **kw))
-        ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=fs, linespacing=1.35, zorder=3)
+        ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=FS, linespacing=1.25, zorder=3)
 
-    def ar(a, b, t=None, tx=0.0, ty=0.0):
-        ax.annotate("", xy=b, xytext=a, arrowprops=dict(arrowstyle="-|>", lw=0.9, color="black", mutation_scale=9,
+    def ar(a, b, t=None, dx=0.0, dy=0.0):
+        ax.annotate("", xy=b, xytext=a, arrowprops=dict(arrowstyle="-|>", lw=0.8, color="black", mutation_scale=8,
                                                        shrinkA=0, shrinkB=0), zorder=1)
         if t:
-            ax.text((a[0] + b[0]) / 2 + tx, (a[1] + b[1]) / 2 + ty, t, fontsize=FS - 0.3, ha="center", va="center")
+            ax.text((a[0] + b[0]) / 2 + dx, (a[1] + b[1]) / 2 + dy, t, fontsize=FS - 0.5, ha="center", va="center")
 
-    cx, w, h, gap = 0.1, 6.2, 0.95, 0.5
-    mid = cx + w / 2
-    ys = {}
-    y = 12.1
-    block(cx + 1.9, y, w - 3.8, 0.75, "Начало", "term")
-    ys["start"] = y
-    y -= 0.75 + gap + 0.35
-    block(cx, y, w, 1.1, "Гиперграф связей H = (X, R) из гиперсети изделия [2];\nбазовая деталь x₀ (необязательно)", "io")
-    ys["in"] = y
-    steps = ["1. Связность H: обход графа Кёнига K(H), O(N)",
-             "2. Баланс δ = |X| − |R| − 1 (теорема 1 [2])",
-             "3. Уровень 1: $\\mu_B$ по (3), кратчайший цикл Бержа",
-             "4. Уровень 2: очистка, 2-ядро C(H),\nдетали без баз ℓ; O(N)"]
-    for i, t in enumerate(steps):
-        y -= h + gap if i else h + gap
-        block(cx, y, w, h, t)
-        ys[i + 1] = y
-    y -= 1.55 + gap
-    block(cx + 1.3, y, w - 2.6, 1.55, "C(H) = ∅\nи δ = 0 ?", "dec")
-    ys["dec"] = y
-    y -= h + gap + 0.15
-    block(cx, y, w, h, "5. Уровень 3: GF(2) по базам ядра, $\\mu_2$ по (4)")
-    ys[5] = y
-    y -= 1.15 + gap
-    block(cx, y, w, 1.15, "6. Точная проверка стягиваемости ядра\n(утверждение 4); локализация дефектов по (5)")
-    ys[6] = y
-    chain = [(ys["start"], ys["in"] + 1.1), (ys["in"], ys[1] + h), (ys[1], ys[2] + h), (ys[2], ys[3] + h),
-             (ys[3], ys[4] + h), (ys[4], ys["dec"] + 1.55), (ys[5], ys[6] + 1.15)]
-    for y1, y2 in chain:
-        ar((mid, y1), (mid, y2))
-    ar((mid, ys["dec"]), (mid, ys[5] + h), "нет", tx=0.35)
-    ox, ow = 7.05, 4.1
-    G = "0.93"
-    block(ox, ys[1], ow, h, "Класс D:\nмодель несвязна", "res", fc=G)
-    block(ox, ys[2] - 0.15, ow, h + 0.3, "Класс U (δ > 0): недоопределённость\nКласс R (δ < 0): перебазирование",
-          "res", fc=G)
-    block(ox, ys["dec"] + 0.775 - 0.7, ow, 1.4, "Класс L: линейная сборка;\nобоснование —\nпоследовательность сборки",
-          "res", fc=G)
-    block(ox, ys[6], ow, 1.15, "Класс N: сборка через подсборки\nКласс X: скрытый дефект", "res", fc=G)
-    ar((cx + w, ys[1] + h / 2), (ox, ys[1] + h / 2), "c > 1", ty=0.22)
-    ar((cx + w, ys[2] + h / 2), (ox, ys[2] + h / 2), "δ ≠ 0", ty=0.22)
-    ar((cx + w - 1.3, ys["dec"] + 0.775), (ox, ys["dec"] + 0.775), "да", ty=0.22)
-    ar((cx + w, ys[6] + 0.575), (ox, ys[6] + 0.575))
-    ax.set_ylim(ys[6] - 0.1, 12.95)
+    y = H_ - 0.03
+    pos = []
+    for kind, h, t in blocks:
+        y -= h
+        if kind == "dec":
+            box(xm + 0.45, y, wm - 0.9, h, t, "dec")
+        else:
+            box(xm, y, wm, h, t, kind)
+        pos.append((y, h))
+        y -= gap
+    mid = xm + wm / 2
+    for i in range(len(pos) - 1):
+        ar((mid, pos[i][0]), (mid, pos[i + 1][0] + pos[i + 1][1]), "нет" if i == 5 else None, dx=0.17)
+    G = "0.92"
+    res = [(1, h1, "D — модель несвязна", "$p$ > 1"),
+           (2, h2, "U — δ > 0: недоопределённость\nR — δ < 0: перебазирование", "δ ≠ 0"),
+           (5, 0.62, "L — линейная сборка;\nобоснование —\nпоследовательность сборки", "да"),
+           (7, h2, "N — сборка через подсборки\nX — скрытый дефект", None)]
+    for i, h, t, lab in res:
+        yb, hb = pos[i]
+        yc = yb + hb / 2
+        box(xr, yc - h / 2, wr, h, t, "res", fc=G)
+        x0 = xm + wm - (0.45 if i == 5 else 0)
+        ar((x0, yc), (xr, yc), lab, dy=0.09)
     save(fig, "fig07_algorithm")
 
 
@@ -700,8 +714,8 @@ def fig8():
     th = [(float(a), float(b), float(c)) for a, b, c in (l for l in lines[4:] if len(l) == 3)]
     data = {int(fn.split("_n")[-1][:-4]): read_csv(fn) for fn in glob.glob(os.path.join(RES, "exp1_thresholds_n*.csv"))}
     nb, ns = max(data), min(data)
-    fig, axs = plt.subplots(1, 2, figsize=(W, 3.3), gridspec_kw={"width_ratios": [1.25, 1]})
-    plt.subplots_adjust(wspace=0.28)
+    fig, axs = plt.subplots(1, 2, figsize=(W, 3.9), gridspec_kw={"width_ratios": [1.1, 1]})
+    plt.subplots_adjust(wspace=0.3)
     fmt = lambda v: f"{v:.3f}".replace(".", ",")
 
     def thresholds(ax, items):
@@ -712,9 +726,9 @@ def fig8():
 
     # а) вероятность наличия гиперцикла каждого уровня
     ax = axs[0]
-    LV = [("P_berge", "-", "o", "black", "цикл Бержа"),
-          ("P_core", (0, (5, 2)), "s", "black", "блокирующий"),
-          ("P_even", (0, (5, 1.5, 1, 1.5)), "^", "black", "чётный")]
+    LV = [("P_berge", "-", "o", "black", "цикл Бержа (уровень 1)"),
+          ("P_core", (0, (5, 2)), "s", "black", "блокирующий гиперцикл (уровень 2)"),
+          ("P_even", (0, (5, 1.5, 1, 1.5)), "^", "black", "чётный гиперцикл (уровень 3)")]
     for key, ls, mk, col, lab in LV:
         d = data[ns]
         ax.plot([r["c"] for r in d], [r[key] for r in d], color=G2, ls=ls, lw=0.9, zorder=2)
@@ -725,15 +739,15 @@ def fig8():
         ax.plot([cs[i] for i in tr], [ps[i] for i in tr], ls="none", marker=mk, ms=4.2, mfc="white", mec="black",
                 mew=0.9, zorder=4)
     thresholds(ax, [(c_b, "1/6", "center"), (c_core, fmt(c_core), "right"), (c_xor, fmt(c_xor), "left")])
-    ax.set_xlabel("Плотность модели c = |R| / |X|")
+    ax.set_xlabel("Плотность модели ρ = |R| / |X|")
     ax.set_ylabel("Вероятность наличия гиперцикла")
     ax.set_xlim(0, 1.22)
     ax.set_ylim(-0.03, 1.03)
     hs = [Line2D([], [], color="black", ls=ls, lw=1.3, marker=mk, ms=4.2, mfc="white", mec="black")
           for _, ls, mk, _, _ in LV]
     hs += [Line2D([], [], color="black", lw=1.3), Line2D([], [], color=G2, lw=0.9)]
-    ax.legend(hs, [l[4] for l in LV] + [f"n = {nb}", f"n = {ns}"], loc="center", bbox_to_anchor=(0.44, 0.5),
-              frameon=True, framealpha=1, edgecolor="0.6", fontsize=6.8, handlelength=2.4, borderpad=0.5)
+    ax.legend(hs, [l[4] for l in LV] + [f"чёрные линии: n = {nb} деталей", f"серые линии: n = {ns} деталей"],
+              loc="upper center", bbox_to_anchor=(0.5, -0.16), frameon=False, fontsize=7, handlelength=2.6)
     sub(ax, "а)")
     # б) размер 2-ядра
     ax = axs[1]
@@ -745,15 +759,16 @@ def fig8():
     ax.plot([r["c"] for r in d], [r["core_edge_frac_per_n"] for r in d], ls="none", marker="^", ms=4.2,
             mfc=G1, mec="black", mew=0.6, zorder=3)
     thresholds(ax, [(c_core, fmt(c_core), "right"), (c_xor, fmt(c_xor), "left")])
-    ax.set_xlabel("Плотность модели c = |R| / |X|")
-    ax.set_ylabel("Размер 2-ядра (на одну деталь модели)")
+    ax.set_xlabel("Плотность модели ρ = |R| / |X|")
+    ax.set_ylabel("Размер 2-ядра, отнесённый к n")
     ax.set_xlim(0.6, 1.22)
     ax.set_ylim(-0.03, 1.12)
     hs = [Line2D([], [], color="black", lw=1.2), Line2D([], [], ls="none", marker="o", ms=4, mfc="white", mec="black"),
           Line2D([], [], color="black", lw=1.2, ls=(0, (5, 2))),
           Line2D([], [], ls="none", marker="^", ms=4.2, mfc=G1, mec="black")]
-    ax.legend(hs, ["детали, теория", f"детали, опыт", "базы, теория", f"базы, опыт"],
-              loc="lower right", frameon=True, framealpha=1, edgecolor="0.6", fontsize=6.8, handlelength=2.4)
+    ax.legend(hs, ["детали ядра |X$_C$|/n: расчёт по теории [9]", f"детали ядра: эксперимент, n = {nb}",
+                   "базы ядра |R$_C$|/n: расчёт по теории [9]", f"базы ядра: эксперимент, n = {nb}"],
+              loc="upper center", bbox_to_anchor=(0.5, -0.16), frameon=False, fontsize=7, handlelength=2.6)
     sub(ax, "б)")
     for a in axs:
         a.xaxis.set_major_formatter(COMMA)
@@ -765,10 +780,10 @@ def fig8():
 def fig9():
     with open(os.path.join(RES, "exp5_summary.csv"), encoding="utf-8") as f:
         S = list(csv.DictReader(f))
-    names = ["циклы графа связей", "баланс (теорема 1 [2])", "α-ацикличность", "циклы Бержа", "2-ядро",
+    names = ["циклы графа связей", "баланс |X| = |R| + 1", "α-ацикличность", "циклы Бержа", "2-ядро",
              "полный ВГЦ"]
-    fig, axs = plt.subplots(1, 2, figsize=(W, 3.75), gridspec_kw={"width_ratios": [1.5, 1]})
-    plt.subplots_adjust(wspace=0.38, left=0.2)
+    fig, axs = plt.subplots(1, 2, figsize=(W, 4.0), gridspec_kw={"width_ratios": [1.3, 1]})
+    plt.subplots_adjust(wspace=0.45, left=0.2)
     ax = axs[0]
     y = np.arange(len(S))[::-1]
     h = 0.26
@@ -790,7 +805,7 @@ def fig9():
     ax.set_xticks([0, 0.2, 0.4, 0.6, 0.8, 1.0])
     ax.set_xlabel("Значение показателя (доля моделей)")
     ax.set_ylabel("Критерий проверки модели")
-    ax.legend(loc="upper center", bbox_to_anchor=(0.4, -0.15), ncol=1, frameon=False, fontsize=7,
+    ax.legend(loc="lower center", bbox_to_anchor=(0.4, 1.02), ncol=1, frameon=False, fontsize=7,
               handlelength=1.6)
     ax.xaxis.set_major_formatter(COMMA)
     sub(ax, "а)")
@@ -802,15 +817,21 @@ def fig9():
     S_ = np.array([np.mean([int(r["contractible"]) for r in rows if r["gen"] == g]) for g in gens])
     N, X = S_ - L, 1 - S_
     x = np.arange(len(gens))
-    ax.bar(x, L, 0.6, color="white", edgecolor="black", lw=0.6, label="L — линейная сборка")
-    ax.bar(x, N, 0.6, bottom=L, color=G2, edgecolor="black", lw=0.6, label="N — сборка через подсборки")
-    ax.bar(x, X, 0.6, bottom=L + N, color="black", edgecolor="black", lw=0.6, label="X — не стягивается")
+    for vals, bottom, fc, tc, lab in [(L, 0 * L, "white", "black", "L — собирается по одной детали"),
+                                      (N, L, G2, "black", "N — собирается только через подсборки"),
+                                      (X, L + N, "black", "white", "X — не собирается (скрытый дефект)")]:
+        ax.bar(x, vals, 0.62, bottom=bottom, color=fc, edgecolor="black", lw=0.6, label=lab)
+        for xi, v, b0 in zip(x, vals, bottom):
+            if v >= 0.07:                                # доля класса — прямо на столбце
+                ax.text(xi, b0 + v / 2, f"{v:.2f}".replace(".", ","), ha="center", va="center", fontsize=6.6,
+                        color=tc)
     ax.set_xticks(x)
-    ax.set_xticklabels(["Л", "И", "Д", "С"])
+    ax.set_xticklabels(["линейные", "иерархические", "с дефектом", "случайные"], fontsize=7, rotation=30,
+                       ha="right", rotation_mode="anchor")
     ax.set_ylim(0, 1.0)
-    ax.set_xlabel("Генератор моделей (n = 16)")
-    ax.set_ylabel("Доля моделей")
-    ax.legend(loc="upper center", bbox_to_anchor=(0.45, -0.15), ncol=1, frameon=False, fontsize=7,
+    ax.set_xlabel("Тип моделей (n = 16)")
+    ax.set_ylabel("Доля моделей класса")
+    ax.legend(loc="lower center", bbox_to_anchor=(0.45, 1.02), ncol=1, frameon=False, fontsize=7,
               handlelength=1.6)
     ax.yaxis.set_major_formatter(COMMA)
     sub(ax, "б)")
