@@ -664,9 +664,9 @@ def fig7():
               ("proc", h1, "3. Уровень 1: $\\mu_B$, кратчайший цикл Бержа"),
               ("proc", h2, "4. Уровень 2: последовательная разборка,\n2-ядро $C(H)$, детали без баз ℓ; $O(N)$"),
               ("dec", 0.56, "$C(H) = \\varnothing$ и δ = 0 ?"),
-              ("proc", h1, "5. Уровень 3: $\\mu_2$ (метод Гаусса над GF(2))"),
+              ("proc", h1, "5. Уровень 3: $\\mu_2$ для ядра (исключение Гаусса)"),
               ("proc", h2, "6. Проверка стягиваемости ядра\n(утверждение 4), локализация дефектов")]
-    H_ = sum(b[1] for b in blocks) + gap * (len(blocks) - 1) + 0.04
+    H_ = sum(b[1] for b in blocks) + gap * (len(blocks) - 1) + 0.12   # снизу запас под выходной блок N/X
     fig = plt.figure(figsize=(FIG7_W, H_))
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(0, FIG7_W)
@@ -708,8 +708,8 @@ def fig7():
     G = "0.92"
     res = [(1, h1, "D — модель несвязна", "$p$ > 1"),
            (2, h2, "U — δ > 0: баз не хватает\nR — δ < 0: лишние базы", "δ ≠ 0"),
-           (5, 0.56, "L — линейная сборка;\nобоснование —\nпоследовательность", "да"),
-           (7, h2, "N — сборка через подсборки\nX — скрытый дефект", None)]
+           (5, 0.56, "L — линейная сборка;\nобоснование —\nпорядок сборки", "да"),
+           (7, 0.62, "при δ = 0: N — ℓ = 0 и ядро\nстягиваемо (подсборки);\nX — иначе (скрытый дефект)", None)]
     for i, h, t, lab in res:
         yb, hb = pos[i]
         yc = yb + hb / 2
@@ -720,6 +720,12 @@ def fig7():
 
 
 # ============================================================================ рис. 8
+def r2(v):
+    """Доля с двумя знаками после запятой, округление половины вверх (0,225 → 0,23), запятая — десятичный знак."""
+    from decimal import Decimal, ROUND_HALF_UP
+    return str(Decimal(repr(round(float(v), 10))).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)).replace(".", ",")
+
+
 def read_csv(fn):
     with open(fn, encoding="utf-8") as f:
         return [{k: float(v) for k, v in r.items()} for r in csv.DictReader(f)]
@@ -757,7 +763,7 @@ def fig8():
         d = data[nb]
         cs, ps = [r["c"] for r in d], [r[key] for r in d]
         ax.plot(cs, ps, color="black", ls="-", lw=0.9, zorder=2)
-        tr = [i for i, pv in enumerate(ps) if 0.02 < pv < 0.98]          # маркеры — только на участке перехода
+        tr = []                                   # без маркеров: уровни подписаны прямо у кривых
         ax.plot([cs[i] for i in tr], [ps[i] for i in tr], ls="none", marker=mk, ms=ms, mfc=mfc, mec="black",
                 mew=0.9, zorder=4)
     thresholds(ax, [(c_b, "1/6", "center"), (c_core, fmt(c_core), "right"), (c_xor, fmt(c_xor), "left")])
@@ -813,7 +819,7 @@ def fig9():
     ax = axs[0]
     y = np.arange(len(S))[::-1]
     h = 0.26
-    for i, (key, fc, lab) in enumerate([("Se", "black", "чувствительность"), ("Sp", "white", "специфичность"),
+    for i, (key, fc, lab) in enumerate([("Se", "black", "чувствительность Se"), ("Sp", "white", "специфичность Sp"),
                                         ("Se_hidden", G2, "обнаружение скрытых дефектов")]):
         v = np.array([float(r[key]) for r in S])
         lo = np.array([float(r[key + "_lo"]) for r in S])
@@ -823,7 +829,7 @@ def fig9():
         ax.errorbar(v, yy, xerr=[v - lo, hi - v], fmt="none", ecolor=G1 if fc == "black" else "black",
                     elinewidth=0.6, capsize=1.5)
         for vv, hh, yv in zip(v, hi, yy):
-            ax.text(min(hh, 1.0) + 0.02, yv, f"{vv:.2f}".replace(".", ","), va="center", ha="left", fontsize=6.2)
+            ax.text(min(hh, 1.0) + 0.02, yv, r2(vv), va="center", ha="left", fontsize=6.2)
     ax.set_yticks(y)
     ax.set_yticklabels(names, fontsize=7.6)
     ax.set_ylim(-0.55, len(S) - 0.45)
@@ -849,7 +855,7 @@ def fig9():
         ax.bar(x, vals, 0.62, bottom=bottom, color=fc, edgecolor="black", lw=0.6, label=lab)
         for xi, v, b0 in zip(x, vals, bottom):
             if v >= 0.07:                                # доля класса — прямо на столбце
-                ax.text(xi, b0 + v / 2, f"{v:.2f}".replace(".", ","), ha="center", va="center", fontsize=6.6,
+                ax.text(xi, b0 + v / 2, r2(v), ha="center", va="center", fontsize=6.6,
                         color=tc)
     ax.set_xticks(x)
     ax.set_xticklabels(["линейные", "иерархические", "с дефектом", "случайные"], fontsize=7, rotation=30,
@@ -900,7 +906,9 @@ def fig10():
     ax.set_ylabel("Среднее время проверки, мс")
     ax.set_ylim(4e-3, 6e4)
     ax.legend(loc="upper left", frameon=True, framealpha=1, edgecolor="0.6", fontsize=6.8, handlelength=2.2)
-    ax.yaxis.set_major_formatter(COMMA)
+    # разряды — через пробел (10 000), десятичный знак — запятая
+    ax.yaxis.set_major_formatter(mticker.FuncFormatter(
+        lambda v, _: f"{v:,.0f}".replace(",", "\u2009") if v >= 1 else f"{v:g}".replace(".", ",")))
     sub(ax, "б)")
     save(fig, "fig10_runtime")
 
