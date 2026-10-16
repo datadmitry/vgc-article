@@ -1,0 +1,181 @@
+{
+ "assembly": "22028_776fbf0d",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component33:1/Body1",
+   "id": "8492a74c-0607-11ec-a40f-06214ff114d7:81243452-0607-11ec-b12a-06214ff114d7"
+  },
+  {
+   "no": 2,
+   "name": "Component48:1/Body1",
+   "id": "84aee1f6-0607-11ec-9121-06214ff114d7:813fabfe-0607-11ec-a6a2-06214ff114d7"
+  },
+  {
+   "no": 3,
+   "name": "Component48:1/Body2",
+   "id": "84aee1f6-0607-11ec-9121-06214ff114d7:813ffa10-0607-11ec-bc83-06214ff114d7"
+  },
+  {
+   "no": 4,
+   "name": "Component48:1/Body3",
+   "id": "84aee1f6-0607-11ec-9121-06214ff114d7:81404812-0607-11ec-be5e-06214ff114d7"
+  },
+  {
+   "no": 5,
+   "name": "Component48:1/Body4",
+   "id": "84aee1f6-0607-11ec-9121-06214ff114d7:8140bd0c-0607-11ec-bed4-06214ff114d7"
+  },
+  {
+   "no": 6,
+   "name": "Component48:1/Body5",
+   "id": "84aee1f6-0607-11ec-9121-06214ff114d7:81410b06-0607-11ec-be29-06214ff114d7"
+  },
+  {
+   "no": 7,
+   "name": "Component48:1/Body6",
+   "id": "84aee1f6-0607-11ec-9121-06214ff114d7:814180cc-0607-11ec-80e4-06214ff114d7"
+  },
+  {
+   "no": 8,
+   "name": "Component33:1/Body13",
+   "id": "8492a74c-0607-11ec-a40f-06214ff114d7:813b17fe-0607-11ec-94ce-06214ff114d7"
+  },
+  {
+   "no": 9,
+   "name": "Component33:1/Body12",
+   "id": "8492a74c-0607-11ec-a40f-06214ff114d7:813aca18-0607-11ec-812d-06214ff114d7"
+  },
+  {
+   "no": 10,
+   "name": "Component33:1/Body11",
+   "id": "8492a74c-0607-11ec-a40f-06214ff114d7:813a54c2-0607-11ec-ade4-06214ff114d7"
+  },
+  {
+   "no": 11,
+   "name": "Component33:1/Body10",
+   "id": "8492a74c-0607-11ec-a40f-06214ff114d7:813a06ae-0607-11ec-9e3e-06214ff114d7"
+  },
+  {
+   "no": 12,
+   "name": "Component33:1/Body9",
+   "id": "8492a74c-0607-11ec-a40f-06214ff114d7:8139b836-0607-11ec-9b28-06214ff114d7"
+  },
+  {
+   "no": 13,
+   "name": "Component55:1/Body1",
+   "id": "848deca6-0607-11ec-b577-06214ff114d7:8149214a-0607-11ec-a50e-06214ff114d7"
+  },
+  {
+   "no": 14,
+   "name": "Component50:1/Body1",
+   "id": "8477cbf6-0607-11ec-8197-06214ff114d7:81504dda-0607-11ec-99b8-06214ff114d7"
+  },
+  {
+   "no": 15,
+   "name": "Component54:1/Body1",
+   "id": "84897fdc-0607-11ec-8bfd-06214ff114d7:814ec750-0607-11ec-ad39-06214ff114d7"
+  },
+  {
+   "no": 16,
+   "name": "Component53:1/Body1",
+   "id": "8484eb92-0607-11ec-a31c-06214ff114d7:8148d32e-0607-11ec-8d00-06214ff114d7"
+  },
+  {
+   "no": 17,
+   "name": "Component52:1/Body1",
+   "id": "84807eae-0607-11ec-b10e-06214ff114d7:814f8ab4-0607-11ec-bf4b-06214ff114d7"
+  },
+  {
+   "no": 18,
+   "name": "Component51:1/Body1",
+   "id": "847beb50-0607-11ec-8156-06214ff114d7:814fd8d2-0607-11ec-b3e8-06214ff114d7"
+  },
+  {
+   "no": 19,
+   "name": "LCD_PCB:1/Body1",
+   "id": "82fb1776-0607-11ec-8e6b-06214ff114d7:80fd99d8-0607-11ec-a79a-06214ff114d7"
+  },
+  {
+   "no": 20,
+   "name": "Component35:1/Body1",
+   "id": "849cb988-0607-11ec-a137-06214ff114d7:813bdb64-0607-11ec-8566-06214ff114d7"
+  },
+  {
+   "no": 21,
+   "name": "Component36:1/Body1",
+   "id": "84a12688-0607-11ec-9181-06214ff114d7:810e627a-0607-11ec-b96c-06214ff114d7"
+  },
+  {
+   "no": 22,
+   "name": "Component37:1/Body1",
+   "id": "84a6cbc8-0607-11ec-9d6a-06214ff114d7:813e2552-0607-11ec-8646-06214ff114d7"
+  },
+  {
+   "no": 23,
+   "name": "Component38:1/Body1",
+   "id": "84ab1158-0607-11ec-be64-06214ff114d7:813f0fc6-0607-11ec-935b-06214ff114d7"
+  },
+  {
+   "no": 24,
+   "name": "tactileswitch-long:2/Body1",
+   "id": "8298fa4c-0607-11ec-ad46-06214ff114d7:80f5aa34-0607-11ec-9092-06214ff114d7"
+  },
+  {
+   "no": 25,
+   "name": "Raspberry Pi B+ Board:1/Body2",
+   "id": "8453c958-0607-11ec-bcf1-06214ff114d7:810b55a8-0607-11ec-ab53-06214ff114d7"
+  }
+ ],
+ "bases": [
+  [
+   13,
+   14
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   14,
+   17
+  ],
+  [
+   14,
+   18
+  ],
+  [
+   10,
+   19
+  ],
+  [
+   19,
+   20
+  ],
+  [
+   19,
+   21
+  ],
+  [
+   19,
+   22
+  ],
+  [
+   19,
+   23
+  ],
+  [
+   5,
+   24
+  ],
+  [
+   16,
+   25
+  ]
+ ]
+}

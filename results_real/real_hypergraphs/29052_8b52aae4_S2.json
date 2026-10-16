@@ -1,0 +1,80 @@
+{
+ "assembly": "29052_8b52aae4",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "knob",
+   "id": "root:be087734-0559-11ec-b747-0a34f52892d9"
+  },
+  {
+   "no": 2,
+   "name": "Body35",
+   "id": "root:be08c564-0559-11ec-89cd-0a34f52892d9"
+  },
+  {
+   "no": 3,
+   "name": "tube",
+   "id": "root:be04cdc8-0559-11ec-b028-0a34f52892d9"
+  },
+  {
+   "no": 4,
+   "name": "fort",
+   "id": "root:be0ae818-0559-11ec-9bf6-0a34f52892d9"
+  },
+  {
+   "no": 5,
+   "name": "box 2",
+   "id": "root:be040a4c-0559-11ec-87cd-0a34f52892d9"
+  },
+  {
+   "no": 6,
+   "name": "handle post",
+   "id": "root:be082900-0559-11ec-9302-0a34f52892d9"
+  },
+  {
+   "no": 7,
+   "name": "box 1",
+   "id": "root:be001352-0559-11ec-be5c-0a34f52892d9"
+  },
+  {
+   "no": 8,
+   "name": "axel",
+   "id": "root:bdffec5e-0559-11ec-9375-0a34f52892d9"
+  },
+  {
+   "no": 9,
+   "name": "handle",
+   "id": "root:bdfe8c08-0559-11ec-97ad-0a34f52892d9"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   9
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5,
+   7
+  ],
+  [
+   5,
+   6,
+   7
+  ],
+  [
+   4,
+   8
+  ]
+ ]
+}

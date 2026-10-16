@@ -1,0 +1,152 @@
+{
+ "assembly": "22776_facf9bcf",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Bloqueo v1:2/Body1",
+   "id": "d357aaf0-05a0-11ec-a888-0ae0e5d97f29:d34fe2ec-05a0-11ec-8bfe-0ae0e5d97f29"
+  },
+  {
+   "no": 2,
+   "name": "Arandela1 v2:1/Body1",
+   "id": "d359589e-05a0-11ec-995b-0ae0e5d97f29:d352a21c-05a0-11ec-9012-0ae0e5d97f29"
+  },
+  {
+   "no": 3,
+   "name": "Eje Bloqueo v2:1/Body1",
+   "id": "d3575cd0-05a0-11ec-8114-0ae0e5d97f29:d3507f5e-05a0-11ec-8c5f-0ae0e5d97f29"
+  },
+  {
+   "no": 4,
+   "name": "Muelle v1:1/Body1",
+   "id": "d356e79e-05a0-11ec-9304-0ae0e5d97f29:d350f44a-05a0-11ec-9872-0ae0e5d97f29"
+  },
+  {
+   "no": 5,
+   "name": "Rueda Dentada v2:1/Body1",
+   "id": "d3562454-05a0-11ec-946d-0ae0e5d97f29:d350311a-05a0-11ec-aa65-0ae0e5d97f29"
+  },
+  {
+   "no": 6,
+   "name": "Base v2 (1):2/Body1",
+   "id": "d355880c-05a0-11ec-9efa-0ae0e5d97f29:d34eaa4c-05a0-11ec-bf99-0ae0e5d97f29"
+  },
+  {
+   "no": 7,
+   "name": "M10 Nut v1:1/Body1",
+   "id": "d3586e40-05a0-11ec-8bf8-0ae0e5d97f29:d35253f4-05a0-11ec-a5b3-0ae0e5d97f29"
+  },
+  {
+   "no": 8,
+   "name": "Arandela2 v2:1/Body1",
+   "id": "d355d62e-05a0-11ec-b33d-0ae0e5d97f29:d3500a40-05a0-11ec-b97f-0ae0e5d97f29"
+  },
+  {
+   "no": 9,
+   "name": "Eje Carrete v2:1/Body1",
+   "id": "d35539ee-05a0-11ec-9a89-0ae0e5d97f29:d34f94f8-05a0-11ec-a810-0ae0e5d97f29"
+  },
+  {
+   "no": 10,
+   "name": "Tope v2:1/Body1",
+   "id": "d3569980-05a0-11ec-9db1-0ae0e5d97f29:d3522ce4-05a0-11ec-8bf2-0ae0e5d97f29"
+  },
+  {
+   "no": 11,
+   "name": "Carrete v1:1/Body1",
+   "id": "d354ebcc-05a0-11ec-a870-0ae0e5d97f29:d34de72e-05a0-11ec-91ef-0ae0e5d97f29"
+  },
+  {
+   "no": 12,
+   "name": "Base Gancho v2:1/Body1",
+   "id": "d3544f8c-05a0-11ec-8f5e-0ae0e5d97f29:d34ed188-05a0-11ec-959d-0ae0e5d97f29"
+  },
+  {
+   "no": 13,
+   "name": "M10 Nut v1 (1):2/Body1",
+   "id": "d358e36c-05a0-11ec-8a21-0ae0e5d97f29:d351dee2-05a0-11ec-a831-0ae0e5d97f29"
+  },
+  {
+   "no": 14,
+   "name": "Gancho v5:1/Body1",
+   "id": "d3549db4-05a0-11ec-be65-0ae0e5d97f29:d34f46d4-05a0-11ec-a060-0ae0e5d97f29"
+  },
+  {
+   "no": 15,
+   "name": "M12 Nut v1:1/Body1",
+   "id": "d357f90c-05a0-11ec-af1e-0ae0e5d97f29:d3519080-05a0-11ec-a138-0ae0e5d97f29"
+  },
+  {
+   "no": 16,
+   "name": "Base v2:1/Body1",
+   "id": "d354016e-05a0-11ec-a9ec-0ae0e5d97f29:d34f1f9c-05a0-11ec-8355-0ae0e5d97f29"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   6,
+   12
+  ],
+  [
+   12,
+   14
+  ],
+  [
+   12,
+   15
+  ],
+  [
+   9,
+   16
+  ],
+  [
+   12,
+   16
+  ],
+  [
+   13,
+   16
+  ]
+ ]
+}

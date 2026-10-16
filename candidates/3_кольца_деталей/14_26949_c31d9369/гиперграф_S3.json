@@ -1,0 +1,72 @@
+{
+ "parts": [
+  "Guide Bar:2/Body1",
+  "Guide Bar Nut:4/Body1",
+  "Vise Screw:1/Body1",
+  "Movable Jaw Plate:1/Body1",
+  "Elastic Stop Nut:1/Body1",
+  "Movable Jaw:1/Body1",
+  "Screw Block:1/Body1",
+  "Guide Bar Nut:3/Body1",
+  "Guide Bar Nut:1/Body1",
+  "Guide Bar:1/Body1",
+  "Guide Bar Nut:2/Body1",
+  "Stationary Jaw:1/Body1",
+  "Stationary Jaw Plate:1/Body1"
+ ],
+ "bases": [
+  [
+   1,
+   12
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   6,
+   7,
+   10,
+   12
+  ],
+  [
+   3,
+   6,
+   7
+  ],
+  [
+   3,
+   4,
+   6
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   7,
+   8,
+   10
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   3,
+   5
+  ]
+ ]
+}

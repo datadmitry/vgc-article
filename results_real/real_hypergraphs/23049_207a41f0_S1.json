@@ -1,0 +1,110 @@
+{
+ "assembly": "23049_207a41f0",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "P5-Flywheel:1/Body1",
+   "id": "8105ede2-05d8-11ec-9799-0618cdd26ed7:80e2124c-05d8-11ec-95c8-0618cdd26ed7"
+  },
+  {
+   "no": 2,
+   "name": "Bolt M10x60-91180A627:1/Body1",
+   "id": "81085ede-05d8-11ec-9e80-0618cdd26ed7:80e7909a-05d8-11ec-9ad8-0618cdd26ed7"
+  },
+  {
+   "no": 3,
+   "name": "P2-Lower Rotor:1/Body1",
+   "id": "8104b568-05d8-11ec-b21b-0618cdd26ed7:80e19d0c-05d8-11ec-bb7c-0618cdd26ed7"
+  },
+  {
+   "no": 4,
+   "name": "P3-Piston 3:1/Body1",
+   "id": "810578b6-05d8-11ec-b431-0618cdd26ed7:80e6a61a-05d8-11ec-a69b-0618cdd26ed7"
+  },
+  {
+   "no": 5,
+   "name": "P3-Piston 2:1/Body1",
+   "id": "81052a94-05d8-11ec-aca8-0618cdd26ed7:80e6cd5a-05d8-11ec-a7a8-0618cdd26ed7"
+  },
+  {
+   "no": 6,
+   "name": "P3-Piston 4:1/Body1",
+   "id": "8105c6d2-05d8-11ec-86de-0618cdd26ed7:80e74270-05d8-11ec-82c0-0618cdd26ed7"
+  },
+  {
+   "no": 7,
+   "name": "P3-Piston 1:1/Body1",
+   "id": "81050386-05d8-11ec-8159-0618cdd26ed7:80e1eb52-05d8-11ec-8b9e-0618cdd26ed7"
+  },
+  {
+   "no": 8,
+   "name": "Bolt M10x18:1/Body1",
+   "id": "81097052-05d8-11ec-b5cf-0618cdd26ed7:80e71b6e-05d8-11ec-99e4-0618cdd26ed7"
+  },
+  {
+   "no": 9,
+   "name": "P4-Base:1/Body1",
+   "id": "81048e58-05d8-11ec-8235-0618cdd26ed7:80dd0962-05d8-11ec-88af-0618cdd26ed7"
+  },
+  {
+   "no": 10,
+   "name": "P1-Upper Rotor:1/Body1",
+   "id": "81044030-05d8-11ec-ba68-0618cdd26ed7:80dc4674-05d8-11ec-852f-0618cdd26ed7"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   4,
+   10
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   6,
+   10
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   9,
+   10
+  ]
+ ]
+}

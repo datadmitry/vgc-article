@@ -1,0 +1,185 @@
+{
+ "assembly": "24230_636208ab",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "felgi_t (1):1/Body1",
+   "id": "b94277a4-05ee-11ec-957f-0aa144729c8d:b917bdb0-05ee-11ec-92fe-0aa144729c8d"
+  },
+  {
+   "no": 2,
+   "name": "opony_t (1):1/Body1",
+   "id": "b94313ca-05ee-11ec-bd22-0aa144729c8d:b915e8f4-05ee-11ec-96fc-0aa144729c8d"
+  },
+  {
+   "no": 3,
+   "name": "felgi_p (1):1/Body1",
+   "id": "b940f108-05ee-11ec-8eef-0aa144729c8d:b9180bcc-05ee-11ec-9a01-0aa144729c8d"
+  },
+  {
+   "no": 4,
+   "name": "opony_p (1):1/Body1",
+   "id": "b9420266-05ee-11ec-b0c6-0aa144729c8d:b9176fb6-05ee-11ec-9954-0aa144729c8d"
+  },
+  {
+   "no": 5,
+   "name": "os (1):1/Body1",
+   "id": "b940a2e4-05ee-11ec-8f56-0aa144729c8d:b938b3ac-05ee-11ec-96e9-0aa144729c8d"
+  },
+  {
+   "no": 6,
+   "name": "felgi_t:1/Body1",
+   "id": "b93d2074-05ee-11ec-b28e-0aa144729c8d:b9165e38-05ee-11ec-b265-0aa144729c8d"
+  },
+  {
+   "no": 7,
+   "name": "opony_t:1/Body1",
+   "id": "b93dbcb8-05ee-11ec-ab9d-0aa144729c8d:b918cf3a-05ee-11ec-9913-0aa144729c8d"
+  },
+  {
+   "no": 8,
+   "name": "felgi_p:1/Body1",
+   "id": "b93c5d26-05ee-11ec-8176-0aa144729c8d:b916ac82-05ee-11ec-8e24-0aa144729c8d"
+  },
+  {
+   "no": 9,
+   "name": "opony_p:1/Body1",
+   "id": "b93d6e7a-05ee-11ec-bf71-0aa144729c8d:b9191d4a-05ee-11ec-85be-0aa144729c8d"
+  },
+  {
+   "no": 10,
+   "name": "drzwi:1/Body1",
+   "id": "b93b4bb4-05ee-11ec-a6ee-0aa144729c8d:b91d89f0-05ee-11ec-955b-0aa144729c8d"
+  },
+  {
+   "no": 11,
+   "name": "otw_drzwi:1/Body1",
+   "id": "b93be7ec-05ee-11ec-9bab-0aa144729c8d:b92fd974-05ee-11ec-a0bd-0aa144729c8d"
+  },
+  {
+   "no": 12,
+   "name": "os:1/Body1",
+   "id": "b93afd98-05ee-11ec-9750-0aa144729c8d:b91d62e4-05ee-11ec-afbb-0aa144729c8d"
+  },
+  {
+   "no": 13,
+   "name": "podwozie:1/Body1",
+   "id": "b93aaf70-05ee-11ec-ac99-0aa144729c8d:b9309cde-05ee-11ec-8d3f-0aa144729c8d"
+  },
+  {
+   "no": 14,
+   "name": "wydech:1/Body1",
+   "id": "b93f6a62-05ee-11ec-a2b2-0aa144729c8d:b931d574-05ee-11ec-a427-0aa144729c8d"
+  },
+  {
+   "no": 15,
+   "name": "nadwozie:1/Body3",
+   "id": "b93a8866-05ee-11ec-84f6-0aa144729c8d:b9388c8a-05ee-11ec-998a-0aa144729c8d"
+  },
+  {
+   "no": 16,
+   "name": "nadwozie:1/Body1",
+   "id": "b93a8866-05ee-11ec-84f6-0aa144729c8d:b93271b4-05ee-11ec-a022-0aa144729c8d"
+  },
+  {
+   "no": 17,
+   "name": "szyba_p:1/Body1",
+   "id": "b93b24a4-05ee-11ec-a3d5-0aa144729c8d:b91a7cf4-05ee-11ec-bc31-0aa144729c8d"
+  },
+  {
+   "no": 18,
+   "name": "kierownica:1/Body1",
+   "id": "b93e7ffa-05ee-11ec-9603-0aa144729c8d:b919e0a6-05ee-11ec-8ea3-0aa144729c8d"
+  },
+  {
+   "no": 19,
+   "name": "fotel:1/Body1",
+   "id": "b93e0ad8-05ee-11ec-9731-0aa144729c8d:b9196b66-05ee-11ec-af6b-0aa144729c8d"
+  },
+  {
+   "no": 20,
+   "name": "lusterko:1/Body1",
+   "id": "b93ef51c-05ee-11ec-b997-0aa144729c8d:b91a2ebe-05ee-11ec-a28c-0aa144729c8d"
+  },
+  {
+   "no": 21,
+   "name": "spojler:1/Body1",
+   "id": "b93fdf88-05ee-11ec-b3ec-0aa144729c8d:b91acb0c-05ee-11ec-b0be-0aa144729c8d"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   3,
+   12
+  ],
+  [
+   8,
+   12
+  ],
+  [
+   5,
+   13
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   11,
+   15
+  ],
+  [
+   13,
+   16
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   16,
+   19
+  ],
+  [
+   16,
+   20
+  ],
+  [
+   16,
+   21
+  ]
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "assembly": "21805_2ba39d00",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Furca scurta v6 (1):1/Body1",
+   "id": "e7527822-05ed-11ec-b542-0a2ba9429539:e73be308-05ed-11ec-b8f9-0a2ba9429539"
+  },
+  {
+   "no": 2,
+   "name": "Ax canelat v1 (1):1/Body1",
+   "id": "e754c21e-05ed-11ec-ad7d-0a2ba9429539:e73ef024-05ed-11ec-b0af-0a2ba9429539"
+  },
+  {
+   "no": 3,
+   "name": "Furca scurta v6:1/Body1",
+   "id": "e74f1cc6-05ed-11ec-b6cf-0a2ba9429539:e744bc80-05ed-11ec-959f-0a2ba9429539"
+  },
+  {
+   "no": 4,
+   "name": "Ax canelat v1:1/Body1",
+   "id": "e7518dc8-05ed-11ec-95bb-0a2ba9429539:e73fdae8-05ed-11ec-98ea-0a2ba9429539"
+  },
+  {
+   "no": 5,
+   "name": "Cruce cardanica v3 (1):1/Body1",
+   "id": "e74e3268-05ed-11ec-a952-0a2ba9429539:e73b6dba-05ed-11ec-9526-0a2ba9429539"
+  },
+  {
+   "no": 6,
+   "name": "Cruce cardanica v3:1/Body1",
+   "id": "e74d6f12-05ed-11ec-8429-0a2ba9429539:e73a834c-05ed-11ec-83a2-0a2ba9429539"
+  },
+  {
+   "no": 7,
+   "name": "Furca lunga v5:1/Body2",
+   "id": "e74d4802-05ed-11ec-bbfe-0a2ba9429539:e747c9d4-05ed-11ec-bf6e-0a2ba9429539"
+  },
+  {
+   "no": 8,
+   "name": "Furca lunga v5:1/Body1",
+   "id": "e74d4802-05ed-11ec-bbfe-0a2ba9429539:e7477ba8-05ed-11ec-9ba6-0a2ba9429539"
+  },
+  {
+   "no": 9,
+   "name": "Furca medie v8:1/Body3",
+   "id": "e74ad700-05ed-11ec-8fa4-0a2ba9429539:e740c52e-05ed-11ec-ae6d-0a2ba9429539"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   8
+  ]
+ ]
+}

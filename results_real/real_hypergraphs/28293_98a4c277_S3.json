@@ -1,0 +1,94 @@
+{
+ "assembly": "28293_98a4c277",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "VIS:1/Body10",
+   "id": "d85d0330-05e8-11ec-8491-0aa144729c8d:d8549e6e-05e8-11ec-8bc7-0aa144729c8d"
+  },
+  {
+   "no": 2,
+   "name": "Borstvin:1/Body1",
+   "id": "d85d7862-05e8-11ec-9869-0aa144729c8d:d7ee89ae-05e8-11ec-8cbb-0aa144729c8d"
+  },
+  {
+   "no": 3,
+   "name": "VIS:1/Body9",
+   "id": "d85d0330-05e8-11ec-8491-0aa144729c8d:d84cfd42-05e8-11ec-97d5-0aa144729c8d"
+  },
+  {
+   "no": 4,
+   "name": "OOG:1/Body1",
+   "id": "d85d9f74-05e8-11ec-a3ec-0aa144729c8d:d85c1834-05e8-11ec-b277-0aa144729c8d"
+  },
+  {
+   "no": 5,
+   "name": "VIS:1/Body8",
+   "id": "d85d0330-05e8-11ec-8491-0aa144729c8d:d83d940a-05e8-11ec-a959-0aa144729c8d"
+  },
+  {
+   "no": 6,
+   "name": "VIS:1/Body7",
+   "id": "d85d0330-05e8-11ec-8491-0aa144729c8d:d83492f8-05e8-11ec-91e1-0aa144729c8d"
+  },
+  {
+   "no": 7,
+   "name": "VIS:1/Body5",
+   "id": "d85d0330-05e8-11ec-8491-0aa144729c8d:d827c190-05e8-11ec-bfab-0aa144729c8d"
+  },
+  {
+   "no": 8,
+   "name": "VIS:1/Body1",
+   "id": "d85d0330-05e8-11ec-8491-0aa144729c8d:d817e31e-05e8-11ec-b51b-0aa144729c8d"
+  },
+  {
+   "no": 9,
+   "name": "Zijlijn:1/Body1",
+   "id": "d85d514c-05e8-11ec-8724-0aa144729c8d:d815e73e-05e8-11ec-aca4-0aa144729c8d"
+  },
+  {
+   "no": 10,
+   "name": "LIP:1/Body1",
+   "id": "d85cdc1c-05e8-11ec-b045-0aa144729c8d:d8071a40-05e8-11ec-aeea-0aa144729c8d"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   3,
+   10
+  ]
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "assembly": "25383_bad9a1d4",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Motor Bracket:4/Body1",
+   "id": "b43b6a1c-052b-11ec-9e90-0a2b8709b52f:b3f623ec-052b-11ec-a0f3-0a2b8709b52f"
+  },
+  {
+   "no": 2,
+   "name": "Propeller:4/Body3",
+   "id": "b43c065c-052b-11ec-af9a-0a2b8709b52f:b3ff99ae-052b-11ec-8cb5-0a2b8709b52f"
+  },
+  {
+   "no": 3,
+   "name": "Arm to Motor:4/Body1",
+   "id": "b43acde4-052b-11ec-a169-0a2b8709b52f:b3f67274-052b-11ec-b6d6-0a2b8709b52f"
+  },
+  {
+   "no": 4,
+   "name": "Motor Bracket:3/Body1",
+   "id": "b438f91c-052b-11ec-aac8-0a2b8709b52f:b3f623ec-052b-11ec-a0f3-0a2b8709b52f"
+  },
+  {
+   "no": 5,
+   "name": "Propeller:3/Body3",
+   "id": "b439955c-052b-11ec-9d95-0a2b8709b52f:b3ff99ae-052b-11ec-8cb5-0a2b8709b52f"
+  },
+  {
+   "no": 6,
+   "name": "Arm to Motor:3/Body1",
+   "id": "b43883ec-052b-11ec-a679-0a2b8709b52f:b3f67274-052b-11ec-b6d6-0a2b8709b52f"
+  },
+  {
+   "no": 7,
+   "name": "Motor Bracket:2/Body1",
+   "id": "b436d63e-052b-11ec-8d16-0a2b8709b52f:b3f623ec-052b-11ec-a0f3-0a2b8709b52f"
+  },
+  {
+   "no": 8,
+   "name": "Propeller:2/Body3",
+   "id": "b4374b6e-052b-11ec-9b20-0a2b8709b52f:b3ff99ae-052b-11ec-8cb5-0a2b8709b52f"
+  },
+  {
+   "no": 9,
+   "name": "Arm to Motor:2/Body1",
+   "id": "b43639f8-052b-11ec-b0d5-0a2b8709b52f:b3f67274-052b-11ec-b6d6-0a2b8709b52f"
+  },
+  {
+   "no": 10,
+   "name": "Motor Bracket:1/Body1",
+   "id": "b4359db6-052b-11ec-abc8-0a2b8709b52f:b3f623ec-052b-11ec-a0f3-0a2b8709b52f"
+  },
+  {
+   "no": 11,
+   "name": "Propeller:1/Body3",
+   "id": "b435ebdc-052b-11ec-9fe7-0a2b8709b52f:b3ff99ae-052b-11ec-8cb5-0a2b8709b52f"
+  },
+  {
+   "no": 12,
+   "name": "Arm to Motor:1/Body1",
+   "id": "b4354f9e-052b-11ec-9f6e-0a2b8709b52f:b3f67274-052b-11ec-b6d6-0a2b8709b52f"
+  },
+  {
+   "no": 13,
+   "name": "Arm:4/Body1",
+   "id": "b435017e-052b-11ec-8ae8-0a2b8709b52f:b3f5ae92-052b-11ec-8824-0a2b8709b52f"
+  },
+  {
+   "no": 14,
+   "name": "Arm:3/Body1",
+   "id": "b434b35c-052b-11ec-9b96-0a2b8709b52f:b3f5ae92-052b-11ec-8824-0a2b8709b52f"
+  },
+  {
+   "no": 15,
+   "name": "Arm:2/Body1",
+   "id": "b434653e-052b-11ec-8128-0a2b8709b52f:b3f5ae92-052b-11ec-8824-0a2b8709b52f"
+  },
+  {
+   "no": 16,
+   "name": "Arm:1/Body1",
+   "id": "b434171c-052b-11ec-a7e7-0a2b8709b52f:b3f5ae92-052b-11ec-8824-0a2b8709b52f"
+  },
+  {
+   "no": 17,
+   "name": "Center_Frame:1/Body1",
+   "id": "b433f00c-052b-11ec-8416-0a2b8709b52f:b3f5d5c8-052b-11ec-bbc9-0a2b8709b52f"
+  },
+  {
+   "no": 18,
+   "name": "Exterior Shell:1/Body1",
+   "id": "b43109d8-052b-11ec-9566-0a2b8709b52f:b41607d2-052b-11ec-8ab4-0a2b8709b52f"
+  },
+  {
+   "no": 19,
+   "name": "5mm LED v1:1/Body1",
+   "id": "b432425e-052b-11ec-abe5-0a2b8709b52f:b3f6c062-052b-11ec-8674-0a2b8709b52f"
+  },
+  {
+   "no": 20,
+   "name": "Front LED Bracket:1/Body1",
+   "id": "b43094a8-052b-11ec-9d35-0a2b8709b52f:b42f0e0a-052b-11ec-a1d8-0a2b8709b52f"
+  },
+  {
+   "no": 21,
+   "name": "90910A680:1/Body1",
+   "id": "b43157fe-052b-11ec-9da8-0a2b8709b52f:b3e88f9e-052b-11ec-bb08-0a2b8709b52f"
+  }
+ ],
+ "bases": [
+  [
+   13,
+   18
+  ],
+  [
+   13,
+   17
+  ],
+  [
+   14,
+   18
+  ],
+  [
+   15,
+   18
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   12,
+   14
+  ],
+  [
+   10,
+   12
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   3,
+   15
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   6,
+   16
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   18,
+   20
+  ],
+  [
+   18,
+   19,
+   20
+  ],
+  [
+   20,
+   21
+  ]
+ ]
+}

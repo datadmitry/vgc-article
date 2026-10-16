@@ -1,0 +1,150 @@
+{
+ "assembly": "22832_731d3b9f",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "The Box:1/Body2",
+   "id": "c77290d2-052b-11ec-9402-0a17b33ae929:c75ee280-052b-11ec-866c-0a17b33ae929"
+  },
+  {
+   "no": 2,
+   "name": "The Box:1/Body3",
+   "id": "c77290d2-052b-11ec-9402-0a17b33ae929:c75f3018-052b-11ec-83a7-0a17b33ae929"
+  },
+  {
+   "no": 3,
+   "name": "The Box:1/Body1",
+   "id": "c77290d2-052b-11ec-9402-0a17b33ae929:c75e93ba-052b-11ec-b658-0a17b33ae929"
+  },
+  {
+   "no": 4,
+   "name": "Pendulum:1/Body1",
+   "id": "c771cdda-052b-11ec-8413-0a17b33ae929:c76ac8a4-052b-11ec-b7de-0a17b33ae929"
+  },
+  {
+   "no": 5,
+   "name": "Pendulum:1/Body8",
+   "id": "c771cdda-052b-11ec-8413-0a17b33ae929:c76c9d9a-052b-11ec-8ad4-0a17b33ae929"
+  },
+  {
+   "no": 6,
+   "name": "Grinder Holder:1/Body1",
+   "id": "c7713146-052b-11ec-b0a7-0a17b33ae929:c75ff3c6-052b-11ec-97bd-0a17b33ae929"
+  },
+  {
+   "no": 7,
+   "name": "Pendulum:1/Body6",
+   "id": "c771cdda-052b-11ec-8413-0a17b33ae929:c76c018a-052b-11ec-913d-0a17b33ae929"
+  },
+  {
+   "no": 8,
+   "name": "Body56",
+   "id": "root:c7691b86-052b-11ec-9d2f-0a17b33ae929"
+  },
+  {
+   "no": 9,
+   "name": "Component21:1/Body1",
+   "id": "c7717f82-052b-11ec-8f21-0a17b33ae929:c76d8826-052b-11ec-a4fb-0a17b33ae929"
+  },
+  {
+   "no": 10,
+   "name": "Body54",
+   "id": "root:c7676dfa-052b-11ec-a1ae-0a17b33ae929"
+  },
+  {
+   "no": 11,
+   "name": "Component21:1/Body2",
+   "id": "c7717f82-052b-11ec-8f21-0a17b33ae929:c76dfd08-052b-11ec-93bb-0a17b33ae929"
+  },
+  {
+   "no": 12,
+   "name": "Body9",
+   "id": "root:c7671fe4-052b-11ec-8e16-0a17b33ae929"
+  },
+  {
+   "no": 13,
+   "name": "Body5",
+   "id": "root:c766d1ba-052b-11ec-bc16-0a17b33ae929"
+  },
+  {
+   "no": 14,
+   "name": "Body4",
+   "id": "root:c7668394-052b-11ec-8cea-0a17b33ae929"
+  },
+  {
+   "no": 15,
+   "name": "Holder:1/Body1",
+   "id": "c76fd1cc-052b-11ec-94ac-0a17b33ae929:c761ef42-052b-11ec-8883-0a17b33ae929"
+  },
+  {
+   "no": 16,
+   "name": "Body3",
+   "id": "root:c7660e02-052b-11ec-ac7e-0a17b33ae929"
+  },
+  {
+   "no": 17,
+   "name": "Body2",
+   "id": "root:c76571d2-052b-11ec-bfd7-0a17b33ae929"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   17
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   6,
+   12
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   10,
+   16
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   8,
+   16
+  ]
+ ]
+}

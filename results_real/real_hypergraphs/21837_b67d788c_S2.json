@@ -1,0 +1,148 @@
+{
+ "assembly": "21837_b67d788c",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body23",
+   "id": "root:5d8038cc-0577-11ec-b96c-0a17b33ae929"
+  },
+  {
+   "no": 2,
+   "name": "DesignDream_Core_Case v1:1/Body1",
+   "id": "5d851acc-0577-11ec-ad2c-0a17b33ae929:5d81233e-0577-11ec-b01f-0a17b33ae929"
+  },
+  {
+   "no": 3,
+   "name": "Body22",
+   "id": "root:5d7f9ca2-0577-11ec-b5db-0a17b33ae929"
+  },
+  {
+   "no": 4,
+   "name": "Body21",
+   "id": "root:5d7ed976-0577-11ec-b0ae-0a17b33ae929"
+  },
+  {
+   "no": 5,
+   "name": "Body20",
+   "id": "root:5d7e6412-0577-11ec-8c2d-0a17b33ae929"
+  },
+  {
+   "no": 6,
+   "name": "Body12",
+   "id": "root:5d7da0c0-0577-11ec-8da5-0a17b33ae929"
+  },
+  {
+   "no": 7,
+   "name": "Body13",
+   "id": "root:5d7d047e-0577-11ec-b354-0a17b33ae929"
+  },
+  {
+   "no": 8,
+   "name": "Body14",
+   "id": "root:5d7c6848-0577-11ec-af2e-0a17b33ae929"
+  },
+  {
+   "no": 9,
+   "name": "Body15",
+   "id": "root:5d7bf314-0577-11ec-887e-0a17b33ae929"
+  },
+  {
+   "no": 10,
+   "name": "Body16",
+   "id": "root:5d7b2fd4-0577-11ec-b29a-0a17b33ae929"
+  },
+  {
+   "no": 11,
+   "name": "Body17",
+   "id": "root:5d7a93d8-0577-11ec-a8db-0a17b33ae929"
+  },
+  {
+   "no": 12,
+   "name": "Body18",
+   "id": "root:5d7a1e4c-0577-11ec-b158-0a17b33ae929"
+  },
+  {
+   "no": 13,
+   "name": "Body11",
+   "id": "root:5d795b06-0577-11ec-b735-0a17b33ae929"
+  },
+  {
+   "no": 14,
+   "name": "Body10",
+   "id": "root:5d78e5de-0577-11ec-a664-0a17b33ae929"
+  },
+  {
+   "no": 15,
+   "name": "Body9",
+   "id": "root:5d7849b0-0577-11ec-82ec-0a17b33ae929"
+  },
+  {
+   "no": 16,
+   "name": "Body8",
+   "id": "root:5d77d462-0577-11ec-8258-0a17b33ae929"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   6
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   2,
+   8
+  ],
+  [
+   2,
+   9
+  ],
+  [
+   2,
+   10
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   2,
+   12
+  ],
+  [
+   2,
+   13
+  ],
+  [
+   2,
+   14
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   2,
+   16
+  ]
+ ]
+}

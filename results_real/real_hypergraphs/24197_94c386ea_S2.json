@@ -1,0 +1,62 @@
+{
+ "assembly": "24197_94c386ea",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Cover :1/Body1",
+   "id": "f82cb49e-05f2-11ec-b376-0ad8e3c9254f:f67fc7c0-05f2-11ec-95b5-0ad8e3c9254f"
+  },
+  {
+   "no": 2,
+   "name": "Cover:1/Body15",
+   "id": "f8305e24-05f2-11ec-819c-0ad8e3c9254f:f6825fd2-05f2-11ec-b05f-0ad8e3c9254f"
+  },
+  {
+   "no": 3,
+   "name": "Ring v1:1/Body6",
+   "id": "f82fe8f8-05f2-11ec-bd36-0ad8e3c9254f:f6b333f0-05f2-11ec-9ce4-0ad8e3c9254f"
+  },
+  {
+   "no": 4,
+   "name": "Ring2:1/Body25",
+   "id": "f82a91be-05f2-11ec-98d3-0ad8e3c9254f:f813ae64-05f2-11ec-9e2d-0ad8e3c9254f"
+  },
+  {
+   "no": 5,
+   "name": "Cup Rim:1/Body24",
+   "id": "f829f580-05f2-11ec-899f-0ad8e3c9254f:f6a8d3a4-05f2-11ec-8523-0ad8e3c9254f"
+  },
+  {
+   "no": 6,
+   "name": "Body:1/Body23",
+   "id": "f828e412-05f2-11ec-b708-0ad8e3c9254f:f68dd180-05f2-11ec-9cb5-0ad8e3c9254f"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   5,
+   6
+  ]
+ ]
+}

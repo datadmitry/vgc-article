@@ -1,0 +1,125 @@
+{
+ "parts": [
+  "Component1:1/ReceiverTop",
+  "Component1:1/ReceiverBase",
+  "Component1:1/CaseTop",
+  "Component1:1/CaseBase",
+  "Component1:1/Button3",
+  "Component1:1/Button4",
+  "Component1:1/Button2",
+  "Component1:1/Button1",
+  "Component1:1/Screen",
+  "Grills:1/Mesh5 (2)",
+  "Grills:1/Mesh5 (1)",
+  "Grills:1/Mesh3 (2)",
+  "Grills:1/Mesh3 (1)",
+  "Grills:1/Mesh2 (2)",
+  "Grills:1/Mesh2 (1)",
+  "Grills:1/Mesh4 (2)",
+  "Grills:1/Mesh4 (1)",
+  "Grills:1/Mesh1 (2)",
+  "Grills:1/Mesh1 (1)",
+  "Grills:1/Mesh5",
+  "Grills:1/Mesh4",
+  "Grills:1/Mesh3",
+  "Grills:1/Mesh2",
+  "Grills:1/Mesh1"
+ ],
+ "bases": [
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   3,
+   8
+  ],
+  [
+   3,
+   7,
+   8
+  ],
+  [
+   3,
+   5,
+   6,
+   7
+  ],
+  [
+   3,
+   22
+  ],
+  [
+   3,
+   13
+  ],
+  [
+   3,
+   12
+  ],
+  [
+   3,
+   21
+  ],
+  [
+   3,
+   17
+  ],
+  [
+   3,
+   14
+  ],
+  [
+   3,
+   23
+  ],
+  [
+   3,
+   15
+  ],
+  [
+   3,
+   16
+  ],
+  [
+   3,
+   10
+  ],
+  [
+   3,
+   11
+  ],
+  [
+   3,
+   24
+  ],
+  [
+   3,
+   20
+  ],
+  [
+   3,
+   18
+  ],
+  [
+   3,
+   19
+  ]
+ ]
+}

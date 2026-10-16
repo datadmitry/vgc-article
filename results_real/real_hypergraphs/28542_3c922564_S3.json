@@ -1,0 +1,96 @@
+{
+ "assembly": "28542_3c922564",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body8",
+   "id": "root:60dae858-0567-11ec-995d-0ac33fac83b7"
+  },
+  {
+   "no": 2,
+   "name": "_HDC PE HE SCREW M4x7:1/Body3",
+   "id": "60dda746-0567-11ec-9708-0ac33fac83b7:60dbf9da-0567-11ec-8db4-0ac33fac83b7"
+  },
+  {
+   "no": 3,
+   "name": "Body7",
+   "id": "root:60da9a24-0567-11ec-9e72-0ac33fac83b7"
+  },
+  {
+   "no": 4,
+   "name": "_HDC PE HE SCREW M4x7:1/Body4",
+   "id": "60dda746-0567-11ec-9708-0ac33fac83b7:60dc6f00-0567-11ec-beef-0ac33fac83b7"
+  },
+  {
+   "no": 5,
+   "name": "Body4",
+   "id": "root:60da7310-0567-11ec-963e-0ac33fac83b7"
+  },
+  {
+   "no": 6,
+   "name": "_HDC PE HE SCREW M4x7:1/Body2",
+   "id": "60dda746-0567-11ec-9708-0ac33fac83b7:60db84dc-0567-11ec-a22d-0ac33fac83b7"
+  },
+  {
+   "no": 7,
+   "name": "Body3",
+   "id": "root:60da4c18-0567-11ec-a625-0ac33fac83b7"
+  },
+  {
+   "no": 8,
+   "name": "_HDC PE HE SCREW M4x7:1/Body1",
+   "id": "60dda746-0567-11ec-9708-0ac33fac83b7:60db0f58-0567-11ec-af70-0ac33fac83b7"
+  },
+  {
+   "no": 9,
+   "name": "Body2",
+   "id": "root:60d9aff4-0567-11ec-8405-0ac33fac83b7"
+  },
+  {
+   "no": 10,
+   "name": "Body1",
+   "id": "root:60d93a80-0567-11ec-ae87-0ac33fac83b7"
+  }
+ ],
+ "bases": [
+  [
+   9,
+   10
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   3,
+   4,
+   9
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   7,
+   8,
+   9
+  ]
+ ]
+}

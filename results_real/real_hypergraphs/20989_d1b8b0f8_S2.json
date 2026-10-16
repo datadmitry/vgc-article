@@ -1,0 +1,163 @@
+{
+ "assembly": "20989_d1b8b0f8",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "ver02:1/Top",
+   "id": "be2b536c-0578-11ec-936c-0a23aa40f633:be0973b0-0578-11ec-827d-0a23aa40f633"
+  },
+  {
+   "no": 2,
+   "name": "ver02:1/Bottom",
+   "id": "be2b536c-0578-11ec-936c-0a23aa40f633:be105166-0578-11ec-9922-0a23aa40f633"
+  },
+  {
+   "no": 3,
+   "name": "Body:1/Body1",
+   "id": "be29f3d4-0578-11ec-8d36-0a23aa40f633:be24c3ee-0578-11ec-b374-0a23aa40f633"
+  },
+  {
+   "no": 4,
+   "name": "Foot:1/Body6",
+   "id": "be2a41fa-0578-11ec-832a-0a23aa40f633:be26237e-0578-11ec-b32c-0a23aa40f633"
+  },
+  {
+   "no": 5,
+   "name": "Foot:1/Body3",
+   "id": "be2a41fa-0578-11ec-832a-0a23aa40f633:be256024-0578-11ec-bb0c-0a23aa40f633"
+  },
+  {
+   "no": 6,
+   "name": "Foot:1/Body2",
+   "id": "be2a41fa-0578-11ec-832a-0a23aa40f633:be2538f6-0578-11ec-933a-0a23aa40f633"
+  },
+  {
+   "no": 7,
+   "name": "Foot:1/Body1",
+   "id": "be2a41fa-0578-11ec-832a-0a23aa40f633:be24eada-0578-11ec-9d45-0a23aa40f633"
+  },
+  {
+   "no": 8,
+   "name": "BVMCN5102_PCB:1/Body1",
+   "id": "be28e26c-0578-11ec-be2a-0a23aa40f633:bdf04652-0578-11ec-8ffb-0a23aa40f633"
+  },
+  {
+   "no": 9,
+   "name": "Antenna:1/Body1",
+   "id": "be295790-0578-11ec-8d6f-0a23aa40f633:bdf09480-0578-11ec-b110-0a23aa40f633"
+  },
+  {
+   "no": 10,
+   "name": "Metal:1/Body1",
+   "id": "be29308c-0578-11ec-82ef-0a23aa40f633:bdf06d7e-0578-11ec-a7e6-0a23aa40f633"
+  },
+  {
+   "no": 11,
+   "name": "BatteryHolder:1/Body2",
+   "id": "be286d34-0578-11ec-a351-0a23aa40f633:be09259a-0578-11ec-9841-0a23aa40f633"
+  },
+  {
+   "no": 12,
+   "name": "Battery:1/Body1",
+   "id": "be2ade34-0578-11ec-aa01-0a23aa40f633:be247594-0578-11ec-bf4e-0a23aa40f633"
+  },
+  {
+   "no": 13,
+   "name": "BatteryHolder:1/Body1",
+   "id": "be286d34-0578-11ec-a351-0a23aa40f633:be08d75c-0578-11ec-8ec4-0a23aa40f633"
+  },
+  {
+   "no": 14,
+   "name": "Board:1/Body1",
+   "id": "be284626-0578-11ec-a79b-0a23aa40f633:bdefd102-0578-11ec-bb78-0a23aa40f633"
+  },
+  {
+   "no": 15,
+   "name": "Foot:1/Body5",
+   "id": "be2a41fa-0578-11ec-832a-0a23aa40f633:be25d52c-0578-11ec-95c8-0a23aa40f633"
+  },
+  {
+   "no": 16,
+   "name": "Foot:1/Body4",
+   "id": "be2a41fa-0578-11ec-832a-0a23aa40f633:be25ae28-0578-11ec-bcad-0a23aa40f633"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   11,
+   13
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   11,
+   12,
+   13
+  ],
+  [
+   1,
+   14
+  ],
+  [
+   4,
+   14
+  ],
+  [
+   5,
+   14
+  ],
+  [
+   6,
+   14
+  ],
+  [
+   7,
+   14
+  ],
+  [
+   8,
+   14
+  ],
+  [
+   11,
+   13,
+   14
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   14,
+   16
+  ]
+ ]
+}

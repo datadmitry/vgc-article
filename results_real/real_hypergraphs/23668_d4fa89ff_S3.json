@@ -1,0 +1,276 @@
+{
+ "assembly": "23668_d4fa89ff",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body49",
+   "id": "root:b9dd08ca-052f-11ec-8389-06cb0e3bb9e7"
+  },
+  {
+   "no": 2,
+   "name": "Body50",
+   "id": "root:b9dd7e06-052f-11ec-96f7-06cb0e3bb9e7"
+  },
+  {
+   "no": 3,
+   "name": "Body29",
+   "id": "root:b9db341a-052f-11ec-80c0-06cb0e3bb9e7"
+  },
+  {
+   "no": 4,
+   "name": "Body48",
+   "id": "root:b9dbf79e-052f-11ec-afe2-06cb0e3bb9e7"
+  },
+  {
+   "no": 5,
+   "name": "Body26",
+   "id": "root:b9d9fba6-052f-11ec-96e4-06cb0e3bb9e7"
+  },
+  {
+   "no": 6,
+   "name": "Body24",
+   "id": "root:b9d93862-052f-11ec-aaeb-06cb0e3bb9e7"
+  },
+  {
+   "no": 7,
+   "name": "Body9",
+   "id": "root:b9d5dd34-052f-11ec-8a42-06cb0e3bb9e7"
+  },
+  {
+   "no": 8,
+   "name": "Body8",
+   "id": "root:b9d5b5e4-052f-11ec-86c0-06cb0e3bb9e7"
+  },
+  {
+   "no": 9,
+   "name": "Body3",
+   "id": "root:b9d47e06-052f-11ec-993a-06cb0e3bb9e7"
+  },
+  {
+   "no": 10,
+   "name": "Body1",
+   "id": "root:b9d3e17e-052f-11ec-b042-06cb0e3bb9e7"
+  },
+  {
+   "no": 11,
+   "name": "Body53",
+   "id": "root:b9df04a2-052f-11ec-a789-06cb0e3bb9e7"
+  },
+  {
+   "no": 12,
+   "name": "Body27",
+   "id": "root:b9da49c0-052f-11ec-8718-06cb0e3bb9e7"
+  },
+  {
+   "no": 13,
+   "name": "Body25",
+   "id": "root:b9d9adb0-052f-11ec-926c-06cb0e3bb9e7"
+  },
+  {
+   "no": 14,
+   "name": "Body20",
+   "id": "root:b9d826e6-052f-11ec-858c-06cb0e3bb9e7"
+  },
+  {
+   "no": 15,
+   "name": "Body18",
+   "id": "root:b9d78ada-052f-11ec-8704-06cb0e3bb9e7"
+  },
+  {
+   "no": 16,
+   "name": "Body30",
+   "id": "root:b9db8248-052f-11ec-bdb2-06cb0e3bb9e7"
+  },
+  {
+   "no": 17,
+   "name": "Body23",
+   "id": "root:b9d8ea40-052f-11ec-9e72-06cb0e3bb9e7"
+  },
+  {
+   "no": 18,
+   "name": "Body28",
+   "id": "root:b9dabeec-052f-11ec-98d4-06cb0e3bb9e7"
+  },
+  {
+   "no": 19,
+   "name": "Body21",
+   "id": "root:b9d89c1a-052f-11ec-91f7-06cb0e3bb9e7"
+  },
+  {
+   "no": 20,
+   "name": "Body14",
+   "id": "root:b9d6ee58-052f-11ec-813c-06cb0e3bb9e7"
+  },
+  {
+   "no": 21,
+   "name": "Body7",
+   "id": "root:b9d567d8-052f-11ec-b2e2-06cb0e3bb9e7"
+  },
+  {
+   "no": 22,
+   "name": "Body52",
+   "id": "root:b9de8f82-052f-11ec-9124-06cb0e3bb9e7"
+  },
+  {
+   "no": 23,
+   "name": "Body51",
+   "id": "root:b9de1a64-052f-11ec-b9e2-06cb0e3bb9e7"
+  },
+  {
+   "no": 24,
+   "name": "Body54",
+   "id": "root:b9df79da-052f-11ec-be70-06cb0e3bb9e7"
+  },
+  {
+   "no": 25,
+   "name": "Body13",
+   "id": "root:b9d6a02e-052f-11ec-8669-06cb0e3bb9e7"
+  },
+  {
+   "no": 26,
+   "name": "Body11",
+   "id": "root:b9d62b38-052f-11ec-b4d4-06cb0e3bb9e7"
+  },
+  {
+   "no": 27,
+   "name": "Body5",
+   "id": "root:b9d4f2da-052f-11ec-b3a1-06cb0e3bb9e7"
+  },
+  {
+   "no": 28,
+   "name": "Body4",
+   "id": "root:b9d4cbd0-052f-11ec-8516-06cb0e3bb9e7"
+  },
+  {
+   "no": 29,
+   "name": "Body16",
+   "id": "root:b9d73cbe-052f-11ec-8278-06cb0e3bb9e7"
+  },
+  {
+   "no": 30,
+   "name": "Body6",
+   "id": "root:b9d540be-052f-11ec-966a-06cb0e3bb9e7"
+  }
+ ],
+ "bases": [
+  [
+   10,
+   22
+  ],
+  [
+   10,
+   23
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   10,
+   24
+  ],
+  [
+   4,
+   10
+  ],
+  [
+   2,
+   10
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   10,
+   29
+  ],
+  [
+   10,
+   17
+  ],
+  [
+   10,
+   16
+  ],
+  [
+   10,
+   30
+  ],
+  [
+   10,
+   20
+  ],
+  [
+   10,
+   19
+  ],
+  [
+   10,
+   18
+  ],
+  [
+   3,
+   4,
+   10
+  ],
+  [
+   10,
+   21
+  ],
+  [
+   4,
+   8,
+   10
+  ],
+  [
+   10,
+   25
+  ],
+  [
+   10,
+   14
+  ],
+  [
+   10,
+   12
+  ],
+  [
+   10,
+   27
+  ],
+  [
+   10,
+   26
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   10,
+   15
+  ],
+  [
+   10,
+   28
+  ]
+ ]
+}

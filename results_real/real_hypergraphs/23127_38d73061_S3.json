@@ -1,0 +1,79 @@
+{
+ "assembly": "23127_38d73061",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Back:1/Back",
+   "id": "cc7be7d4-05f0-11ec-862d-0ac51587b959:cc77c940-05f0-11ec-98be-0ac51587b959"
+  },
+  {
+   "no": 2,
+   "name": "Back cushion:1/Back cushion",
+   "id": "cc7cab26-05f0-11ec-b2de-0ac51587b959:cc78178a-05f0-11ec-8a14-0ac51587b959"
+  },
+  {
+   "no": 3,
+   "name": "Seat:1/Seat",
+   "id": "cc7bc0c2-05f0-11ec-b8ff-0ac51587b959:cc777b2e-05f0-11ec-9297-0ac51587b959"
+  },
+  {
+   "no": 4,
+   "name": "Seat cushion:1/Seat cushion",
+   "id": "cc7c8418-05f0-11ec-95a4-0ac51587b959:cc75a6ca-05f0-11ec-941e-0ac51587b959"
+  },
+  {
+   "no": 5,
+   "name": "Leg 2:1/Body1",
+   "id": "cc7b99b0-05f0-11ec-95c5-0ac51587b959:cc7a3a50-05f0-11ec-bd30-0ac51587b959"
+  },
+  {
+   "no": 6,
+   "name": "Support 2:1/Leg support 2",
+   "id": "cc7c5d06-05f0-11ec-9887-0ac51587b959:cc7531a6-05f0-11ec-beb4-0ac51587b959"
+  },
+  {
+   "no": 7,
+   "name": "Support 1:1/Leg support",
+   "id": "cc7c0ee4-05f0-11ec-8399-0ac51587b959:cc7a8886-05f0-11ec-b08f-0ac51587b959"
+  },
+  {
+   "no": 8,
+   "name": "Leg 1:1/Body1",
+   "id": "cc7b4b93-05f0-11ec-80cf-0ac51587b959:cc79ec0a-05f0-11ec-9a05-0ac51587b959"
+  }
+ ],
+ "bases": [
+  [
+   3,
+   8
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   1,
+   5,
+   8
+  ],
+  [
+   5,
+   7,
+   8
+  ],
+  [
+   5,
+   6,
+   8
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   2
+  ]
+ ]
+}

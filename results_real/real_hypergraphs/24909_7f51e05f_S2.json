@@ -1,0 +1,84 @@
+{
+ "assembly": "24909_7f51e05f",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component10:1/Body1",
+   "id": "362d8822-05cf-11ec-9b00-02af3d83c7bf:36268364-05cf-11ec-b000-02af3d83c7bf"
+  },
+  {
+   "no": 2,
+   "name": "Component11:1/Body1",
+   "id": "362dd63a-05cf-11ec-acfd-02af3d83c7bf:3626356c-05cf-11ec-bcee-02af3d83c7bf"
+  },
+  {
+   "no": 3,
+   "name": "Component6:1/Body1",
+   "id": "362b8c50-05cf-11ec-b4ea-02af3d83c7bf:36234f4c-05cf-11ec-8289-02af3d83c7bf"
+  },
+  {
+   "no": 4,
+   "name": "pinza 1:1/Body1",
+   "id": "362bda78-05cf-11ec-a939-02af3d83c7bf:362794cc-05cf-11ec-8972-02af3d83c7bf"
+  },
+  {
+   "no": 5,
+   "name": "Component4:1/Body1",
+   "id": "362af014-05cf-11ec-9844-02af3d83c7bf:362153ec-05cf-11ec-b482-02af3d83c7bf"
+  },
+  {
+   "no": 6,
+   "name": "pinza 2:1/Body1",
+   "id": "362ac8fa-05cf-11ec-9ae5-02af3d83c7bf:3621a162-05cf-11ec-82a2-02af3d83c7bf"
+  },
+  {
+   "no": 7,
+   "name": "Component12:1/Body1",
+   "id": "362e2464-05cf-11ec-a7dc-02af3d83c7bf:36276dcc-05cf-11ec-8adb-02af3d83c7bf"
+  },
+  {
+   "no": 8,
+   "name": "pieza movil:1/Body1",
+   "id": "362a7ade-05cf-11ec-a830-02af3d83c7bf:36254af4-05cf-11ec-bf62-02af3d83c7bf"
+  },
+  {
+   "no": 9,
+   "name": "Pieza fija:1/Body1",
+   "id": "362a2cbf-05cf-11ec-af1f-02af3d83c7bf:36241286-05cf-11ec-9eee-02af3d83c7bf"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   6
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   8
+  ],
+  [
+   4,
+   5,
+   9
+  ],
+  [
+   6,
+   7,
+   9
+  ],
+  [
+   8,
+   9
+  ]
+ ]
+}

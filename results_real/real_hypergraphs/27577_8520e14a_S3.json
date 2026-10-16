@@ -1,0 +1,176 @@
+{
+ "assembly": "27577_8520e14a",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Ladder Horizontal Wood:1/Body2",
+   "id": "d6e57b5c-05d0-11ec-8537-020a4e46e3ef:d6e1f8f4-05d0-11ec-87a9-020a4e46e3ef"
+  },
+  {
+   "no": 2,
+   "name": "Ladder Vertical Wood Thick:1/Body2",
+   "id": "d6e6179a-05d0-11ec-8837-020a4e46e3ef:d6d74aca-05d0-11ec-8d97-020a4e46e3ef"
+  },
+  {
+   "no": 3,
+   "name": "Ladder Vertical Wood Thin:1/Body2",
+   "id": "d6e5c97a-05d0-11ec-b01f-020a4e46e3ef:d6e183fa-05d0-11ec-b3fc-020a4e46e3ef"
+  },
+  {
+   "no": 4,
+   "name": "Ladder Horizontal Wood:1/Body1",
+   "id": "d6e57b5c-05d0-11ec-8537-020a4e46e3ef:d6e1aad2-05d0-11ec-9604-020a4e46e3ef"
+  },
+  {
+   "no": 5,
+   "name": "Ladder Vertical Wood Thin:1/Body1",
+   "id": "d6e5c97a-05d0-11ec-b01f-020a4e46e3ef:d6e15cba-05d0-11ec-bb6c-020a4e46e3ef"
+  },
+  {
+   "no": 6,
+   "name": "Thick Horizontal Pole:1/Body2",
+   "id": "d6e4b808-05d0-11ec-9d84-020a4e46e3ef:d6e10e9a-05d0-11ec-8fbd-020a4e46e3ef"
+  },
+  {
+   "no": 7,
+   "name": "Pole Endcap:1/Body4",
+   "id": "d6e8136e-05d0-11ec-babc-020a4e46e3ef:d6d43d5c-05d0-11ec-b0bb-020a4e46e3ef"
+  },
+  {
+   "no": 8,
+   "name": "Pole Midcap:1/Body3",
+   "id": "d6e88898-05d0-11ec-bceb-020a4e46e3ef:d6d48bba-05d0-11ec-9b10-020a4e46e3ef"
+  },
+  {
+   "no": 9,
+   "name": "Thick Horizontal Pole:1/Body1",
+   "id": "d6e4b808-05d0-11ec-9d84-020a4e46e3ef:d6e0e792-05d0-11ec-b28a-020a4e46e3ef"
+  },
+  {
+   "no": 10,
+   "name": "Pole Endcap:1/Body3",
+   "id": "d6e8136e-05d0-11ec-babc-020a4e46e3ef:d6d3ef34-05d0-11ec-86fd-020a4e46e3ef"
+  },
+  {
+   "no": 11,
+   "name": "Vertical Pole:1/Body3",
+   "id": "d6e469e6-05d0-11ec-bc4e-020a4e46e3ef:d6df39cc-05d0-11ec-89f7-020a4e46e3ef"
+  },
+  {
+   "no": 12,
+   "name": "Thin Horizontal Pole:1/Body2",
+   "id": "d6e4df1a-05d0-11ec-af6f-020a4e46e3ef:d6d9e2d4-05d0-11ec-bebe-020a4e46e3ef"
+  },
+  {
+   "no": 13,
+   "name": "Thin Horizontal Pole:1/Body1",
+   "id": "d6e4df1a-05d0-11ec-af6f-020a4e46e3ef:d6d9bb94-05d0-11ec-809b-020a4e46e3ef"
+  },
+  {
+   "no": 14,
+   "name": "Vertical Pole:1/Body2",
+   "id": "d6e469e6-05d0-11ec-bc4e-020a4e46e3ef:d6df12be-05d0-11ec-b9aa-020a4e46e3ef"
+  },
+  {
+   "no": 15,
+   "name": "Platform:1/Body1",
+   "id": "d6e3cda9-05d0-11ec-8747-020a4e46e3ef:d6e0c070-05d0-11ec-b429-020a4e46e3ef"
+  },
+  {
+   "no": 16,
+   "name": "Ladder Vertical Wood Thick:1/Body3",
+   "id": "d6e6179a-05d0-11ec-8837-020a4e46e3ef:d6d771e2-05d0-11ec-9b93-020a4e46e3ef"
+  },
+  {
+   "no": 17,
+   "name": "Ladder Vertical Wood Thick:1/Body1",
+   "id": "d6e6179a-05d0-11ec-8837-020a4e46e3ef:d6d72398-05d0-11ec-ae3e-020a4e46e3ef"
+  },
+  {
+   "no": 18,
+   "name": "Thin Horizontal Pole:1/Body4",
+   "id": "d6e4df1a-05d0-11ec-af6f-020a4e46e3ef:d6da57da-05d0-11ec-bbc6-020a4e46e3ef"
+  },
+  {
+   "no": 19,
+   "name": "Vertical Pole:1/Body1",
+   "id": "d6e469e6-05d0-11ec-bc4e-020a4e46e3ef:d6dec4b0-05d0-11ec-b604-020a4e46e3ef"
+  }
+ ],
+ "bases": [
+  [
+   15,
+   16
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   15,
+   18
+  ],
+  [
+   3,
+   15
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   5,
+   15
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   15,
+   19
+  ],
+  [
+   11,
+   15
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   11,
+   13,
+   14
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   8,
+   14
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   9,
+   10
+  ]
+ ]
+}

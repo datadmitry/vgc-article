@@ -1,0 +1,85 @@
+{
+ "assembly": "23164_659c91ef",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body - Back",
+   "id": "root:c44adab6-0606-11ec-8bc5-0621f375c677"
+  },
+  {
+   "no": 2,
+   "name": "Shelf",
+   "id": "root:c44b28d2-0606-11ec-9ecb-0621f375c677"
+  },
+  {
+   "no": 3,
+   "name": "Body - Top",
+   "id": "root:c44a8cc6-0606-11ec-943b-0621f375c677"
+  },
+  {
+   "no": 4,
+   "name": "Body - Right Panel",
+   "id": "root:c44a6592-0606-11ec-b4e0-0621f375c677"
+  },
+  {
+   "no": 5,
+   "name": "Body - Left Panel",
+   "id": "root:c44a1798-0606-11ec-afdb-0621f375c677"
+  },
+  {
+   "no": 6,
+   "name": "Screen",
+   "id": "root:c449f05e-0606-11ec-a16e-0621f375c677"
+  },
+  {
+   "no": 7,
+   "name": "Body - Bottom",
+   "id": "root:c4497bee-0606-11ec-85ee-0621f375c677"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   4,
+   7
+  ],
+  [
+   1,
+   2,
+   5,
+   7
+  ],
+  [
+   1,
+   3,
+   4
+  ],
+  [
+   1,
+   3,
+   5
+  ],
+  [
+   3,
+   4,
+   6
+  ],
+  [
+   3,
+   5,
+   6
+  ],
+  [
+   4,
+   6,
+   7
+  ],
+  [
+   5,
+   6,
+   7
+  ]
+ ]
+}

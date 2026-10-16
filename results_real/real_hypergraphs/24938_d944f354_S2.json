@@ -1,0 +1,123 @@
+{
+ "assembly": "24938_d944f354",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "kliną:1/Body1",
+   "id": "7d7314ac-05c3-11ec-a2ad-02760d6896bd:7cce7048-05c3-11ec-aac0-02760d6896bd"
+  },
+  {
+   "no": 2,
+   "name": "racyka:1/Body1",
+   "id": "7d7362ca-05c3-11ec-a955-02760d6896bd:7cce975a-05c3-11ec-8737-02760d6896bd"
+  },
+  {
+   "no": 3,
+   "name": "uchwyt:1/Body1",
+   "id": "7d6f6b2e-05c3-11ec-9e8f-02760d6896bd:7cc9dc94-05c3-11ec-ba29-02760d6896bd"
+  },
+  {
+   "no": 4,
+   "name": "rurka:1/Body1",
+   "id": "7d6f1d12-05c3-11ec-83f0-02760d6896bd:7cc9673e-05c3-11ec-b38b-02760d6896bd"
+  },
+  {
+   "no": 5,
+   "name": "Plastik_dol:1/Body1",
+   "id": "7d6ea7e4-05c3-11ec-b0b4-02760d6896bd:7d6447be-05c3-11ec-83fb-02760d6896bd"
+  },
+  {
+   "no": 6,
+   "name": "Gora_plastik_srodek:1/Body1",
+   "id": "7d6cfa2e-05c3-11ec-bc3c-02760d6896bd:7cc98e58-05c3-11ec-987a-02760d6896bd"
+  },
+  {
+   "no": 7,
+   "name": "Uszczelka2:1/Body1",
+   "id": "7d6d213a-05c3-11ec-b115-02760d6896bd:7d64208c-05c3-11ec-af0e-02760d6896bd"
+  },
+  {
+   "no": 8,
+   "name": "Gora_plastik_dolot:1/Body1",
+   "id": "7d6cac0c-05c3-11ec-9309-02760d6896bd:7d6a3b12-05c3-11ec-b19b-02760d6896bd"
+  },
+  {
+   "no": 9,
+   "name": "Wylot:1/Body1",
+   "id": "7d720346-05c3-11ec-a5e8-02760d6896bd:7d61134a-05c3-11ec-878a-02760d6896bd"
+  },
+  {
+   "no": 10,
+   "name": "Uszczelka:1/Body1",
+   "id": "7d6c5dec-05c3-11ec-ab10-02760d6896bd:7cc659f6-05c3-11ec-aa57-02760d6896bd"
+  },
+  {
+   "no": 11,
+   "name": "Rurka_dol:1/Body1",
+   "id": "7d6c0fd0-05c3-11ec-89e3-02760d6896bd:7cc807a4-05c3-11ec-996b-02760d6896bd"
+  },
+  {
+   "no": 12,
+   "name": "Plastik_dol2:1/Body1",
+   "id": "7d6d6f86-05c3-11ec-a710-02760d6896bd:7d653210-05c3-11ec-a3dc-02760d6896bd"
+  },
+  {
+   "no": 13,
+   "name": "Rurka_gora:1/Body1",
+   "id": "7d6b738d-05c3-11ec-a49d-02760d6896bd:7cc6a80c-05c3-11ec-afb6-02760d6896bd"
+  },
+  {
+   "no": 14,
+   "name": "tloczek:1/Body1",
+   "id": "7d71b51c-05c3-11ec-98a6-02760d6896bd:7d6a1410-05c3-11ec-abe5-02760d6896bd"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   11
+  ],
+  [
+   6,
+   11
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   8,
+   9,
+   13
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   12,
+   13
+  ]
+ ]
+}

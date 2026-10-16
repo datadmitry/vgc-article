@@ -1,0 +1,275 @@
+{
+ "assembly": "23683_72d2534f",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Ring:1/Body1",
+   "id": "0ebb335e-054b-11ec-9f2d-020dc2b44123:0ea64bd2-054b-11ec-abbe-020dc2b44123"
+  },
+  {
+   "no": 2,
+   "name": "24mm Screw:7/Body1",
+   "id": "0ec0b19e-054b-11ec-b96f-020dc2b44123:0ea4291c-054b-11ec-81b6-020dc2b44123"
+  },
+  {
+   "no": 3,
+   "name": "24mm Screw:6/Body1",
+   "id": "0ebfee52-054b-11ec-aada-020dc2b44123:0ea4291c-054b-11ec-81b6-020dc2b44123"
+  },
+  {
+   "no": 4,
+   "name": "24mm Screw:5/Body1",
+   "id": "0ebf5210-054b-11ec-9423-020dc2b44123:0ea4291c-054b-11ec-81b6-020dc2b44123"
+  },
+  {
+   "no": 5,
+   "name": "Backboard:1/Body1",
+   "id": "0ebabe30-054b-11ec-9f8b-020dc2b44123:0e9fe38a-054b-11ec-974f-020dc2b44123"
+  },
+  {
+   "no": 6,
+   "name": "Inner Backboard Frame:1/Body1",
+   "id": "0eba4900-054b-11ec-b04a-020dc2b44123:0ea4ec66-054b-11ec-be82-020dc2b44123"
+  },
+  {
+   "no": 7,
+   "name": "Inner Backboard:1/Body1",
+   "id": "0eb9fae8-054b-11ec-bd91-020dc2b44123:0eb3b974-054b-11ec-9b20-020dc2b44123"
+  },
+  {
+   "no": 8,
+   "name": "Backboard Lower frame:1/Body1",
+   "id": "0eb985ae-054b-11ec-8f08-020dc2b44123:0eb36b58-054b-11ec-8eb0-020dc2b44123"
+  },
+  {
+   "no": 9,
+   "name": "24mm Screw:2/Body1",
+   "id": "0ebd7d50-054b-11ec-8180-020dc2b44123:0ea4291c-054b-11ec-81b6-020dc2b44123"
+  },
+  {
+   "no": 10,
+   "name": "24mm Screw:1/Body1",
+   "id": "0ebce10c-054b-11ec-9a52-020dc2b44123:0ea4291c-054b-11ec-81b6-020dc2b44123"
+  },
+  {
+   "no": 11,
+   "name": "24mm Screw:4/Body1",
+   "id": "0ebeb5d8-054b-11ec-b270-020dc2b44123:0ea4291c-054b-11ec-81b6-020dc2b44123"
+  },
+  {
+   "no": 12,
+   "name": "24mm Screw:3/Body1",
+   "id": "0ebe1992-054b-11ec-ad1c-020dc2b44123:0ea4291c-054b-11ec-81b6-020dc2b44123"
+  },
+  {
+   "no": 13,
+   "name": "Backboard Frame:1/Body1",
+   "id": "0eb9107a-054b-11ec-8543-020dc2b44123:0ea51368-054b-11ec-81ff-020dc2b44123"
+  },
+  {
+   "no": 14,
+   "name": "Backboard Connector:1/Body1",
+   "id": "0eb8c262-054b-11ec-a992-020dc2b44123:0ea058a4-054b-11ec-a7f7-020dc2b44123"
+  },
+  {
+   "no": 15,
+   "name": "Arms:1/Body2",
+   "id": "0eb7ff0c-054b-11ec-acd8-020dc2b44123:0ea2549c-054b-11ec-a5f9-020dc2b44123"
+  },
+  {
+   "no": 16,
+   "name": "Brace:1/Body1",
+   "id": "0eb87440-054b-11ec-9cfd-020dc2b44123:0eb3e08a-054b-11ec-ac63-020dc2b44123"
+  },
+  {
+   "no": 17,
+   "name": "Arms:1/Body1",
+   "id": "0eb7ff0c-054b-11ec-acd8-020dc2b44123:0ea0f4d4-054b-11ec-8528-020dc2b44123"
+  },
+  {
+   "no": 18,
+   "name": "Neck connector:1/Body2",
+   "id": "0eb69f80-054b-11ec-8964-020dc2b44123:0e9f9592-054b-11ec-ab49-020dc2b44123"
+  },
+  {
+   "no": 19,
+   "name": "30mm Nut (1):1/Body1",
+   "id": "0eb7b0ec-054b-11ec-b0af-020dc2b44123:0ea0a6d4-054b-11ec-81de-020dc2b44123"
+  },
+  {
+   "no": 20,
+   "name": "15mm Nut:1/Body1",
+   "id": "0eb6ed9c-054b-11ec-b673-020dc2b44123:0e9ada30-054b-11ec-bb96-020dc2b44123"
+  },
+  {
+   "no": 21,
+   "name": "Neck connector:1/Body1",
+   "id": "0eb69f80-054b-11ec-8964-020dc2b44123:0e9f46f0-054b-11ec-a676-020dc2b44123"
+  },
+  {
+   "no": 22,
+   "name": "30mm Nut:1/Body1",
+   "id": "0eb762d4-054b-11ec-af39-020dc2b44123:0eb31d12-054b-11ec-b343-020dc2b44123"
+  },
+  {
+   "no": 23,
+   "name": "15mm Nut (1):1/Body1",
+   "id": "0eb714ac-054b-11ec-93b5-020dc2b44123:0ea00a68-054b-11ec-980c-020dc2b44123"
+  },
+  {
+   "no": 24,
+   "name": "Neck:1/Body1",
+   "id": "0eb65164-054b-11ec-8f7d-020dc2b44123:0e9cfd22-054b-11ec-96ac-020dc2b44123"
+  },
+  {
+   "no": 25,
+   "name": "Base:1/Body1",
+   "id": "0eb6033e-054b-11ec-b76e-020dc2b44123:0e9b4f90-054b-11ec-ba4c-020dc2b44123"
+  },
+  {
+   "no": 26,
+   "name": "36mm Nut:1/Body2",
+   "id": "0ebc44d4-054b-11ec-b006-020dc2b44123:0ea3db1c-054b-11ec-9f73-020dc2b44123"
+  },
+  {
+   "no": 27,
+   "name": "36mm Screw:1/Body1",
+   "id": "0ebbcfa2-054b-11ec-86ed-020dc2b44123:0ea45024-054b-11ec-b7bf-020dc2b44123"
+  },
+  {
+   "no": 28,
+   "name": "36mm Screw:1/Body2",
+   "id": "0ebbcfa2-054b-11ec-86ed-020dc2b44123:0ea49e80-054b-11ec-be79-020dc2b44123"
+  },
+  {
+   "no": 29,
+   "name": "36mm Nut:1/Body1",
+   "id": "0ebc44d4-054b-11ec-b006-020dc2b44123:0ea38d02-054b-11ec-a186-020dc2b44123"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   5,
+   6
+  ],
+  [
+   1,
+   8,
+   13
+  ],
+  [
+   6,
+   7,
+   14
+  ],
+  [
+   8,
+   9,
+   13
+  ],
+  [
+   8,
+   10,
+   13
+  ],
+  [
+   8,
+   11,
+   13
+  ],
+  [
+   8,
+   12,
+   13
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   5,
+   6,
+   14
+  ],
+  [
+   14,
+   24
+  ],
+  [
+   15,
+   25
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   16,
+   21
+  ],
+  [
+   17,
+   25
+  ],
+  [
+   18,
+   19,
+   24
+  ],
+  [
+   18,
+   20
+  ],
+  [
+   21,
+   22,
+   24
+  ],
+  [
+   21,
+   23
+  ],
+  [
+   24,
+   25
+  ],
+  [
+   25,
+   26
+  ],
+  [
+   25,
+   27
+  ],
+  [
+   25,
+   28
+  ],
+  [
+   25,
+   29
+  ]
+ ]
+}

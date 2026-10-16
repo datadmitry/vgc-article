@@ -1,0 +1,95 @@
+{
+ "assembly": "23218_02d26ab4",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Axle:1/Body1",
+   "id": "9c2b1a68-055e-11ec-8c82-0acddec473cb:9c272318-055e-11ec-a0da-0acddec473cb"
+  },
+  {
+   "no": 2,
+   "name": "Axle Pin:1/Body1",
+   "id": "9c2b8f98-055e-11ec-9b47-0acddec473cb:9c280d3a-055e-11ec-b1cc-0acddec473cb"
+  },
+  {
+   "no": 3,
+   "name": "Yoke:1/Body1",
+   "id": "9c2a571c-055e-11ec-b86d-0acddec473cb:9c285b52-055e-11ec-bda6-0acddec473cb"
+  },
+  {
+   "no": 4,
+   "name": "Crank Handle:1/Body1",
+   "id": "9c2acc48-055e-11ec-9846-0acddec473cb:9c27e688-055e-11ec-9a81-0acddec473cb"
+  },
+  {
+   "no": 5,
+   "name": "Crank Disk:1/Body1",
+   "id": "9c29e1ee-055e-11ec-9993-0acddec473cb:9c26fbfa-055e-11ec-82ac-0acddec473cb"
+  },
+  {
+   "no": 6,
+   "name": "Pivot Axle:1/Body1",
+   "id": "9c29badc-055e-11ec-9917-0acddec473cb:9c254e90-055e-11ec-978d-0acddec473cb"
+  },
+  {
+   "no": 7,
+   "name": "Dowel Pin v1 (1):2/Body1",
+   "id": "9c2b688a-055e-11ec-8173-0acddec473cb:9c27bf1c-055e-11ec-b60f-0acddec473cb"
+  },
+  {
+   "no": 8,
+   "name": "Baclpllate v1:1/Body1",
+   "id": "9c296cba-055e-11ec-b2ef-0acddec473cb:9c263898-055e-11ec-b82d-0acddec473cb"
+  },
+  {
+   "no": 9,
+   "name": "Dowel Pin v1 (1):1/Body1",
+   "id": "9c2aa538-055e-11ec-b1a2-0acddec473cb:9c27bf1c-055e-11ec-b60f-0acddec473cb"
+  },
+  {
+   "no": 10,
+   "name": "Dowel Pin v1 (1):1/Body1",
+   "id": "9c2a300a-055e-11ec-8de8-0acddec473cb:9c27bf1c-055e-11ec-b60f-0acddec473cb"
+  },
+  {
+   "no": 11,
+   "name": "Basaplate v1:1/Body1",
+   "id": "9c291e9b-055e-11ec-a06b-0acddec473cb:9c25ea7a-055e-11ec-b836-0acddec473cb"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   1,
+   5,
+   8
+  ],
+  [
+   8,
+   9,
+   11
+  ],
+  [
+   8,
+   10,
+   11
+  ],
+  [
+   6,
+   8
+  ]
+ ]
+}

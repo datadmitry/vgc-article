@@ -1,0 +1,58 @@
+{
+ "assembly": "21884_cc2c39f9",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body19",
+   "id": "root:ff4cb13a-0568-11ec-9a0f-02b45a41c5bd"
+  },
+  {
+   "no": 2,
+   "name": "water (1) (1)",
+   "id": "root:ff4cff9c-0568-11ec-a2ec-02b45a41c5bd"
+  },
+  {
+   "no": 3,
+   "name": "fuß (1)",
+   "id": "root:ff4648e8-0568-11ec-8e3e-02b45a41c5bd"
+  },
+  {
+   "no": 4,
+   "name": "fuß",
+   "id": "root:ff45fa7e-0568-11ec-82ec-02b45a41c5bd"
+  },
+  {
+   "no": 5,
+   "name": "rohr (1)",
+   "id": "root:ff39ecb4-0568-11ec-9193-02b45a41c5bd"
+  },
+  {
+   "no": 6,
+   "name": "griff",
+   "id": "root:ff266498-0568-11ec-84a3-02b45a41c5bd"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   5,
+   6
+  ]
+ ]
+}

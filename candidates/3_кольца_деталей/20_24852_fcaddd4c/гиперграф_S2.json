@@ -1,0 +1,87 @@
+{
+ "parts": [
+  "rączka_tworzywo:1/Body1",
+  "śruba m7 długa:1/Body1",
+  "krętak:1/Body1",
+  "kołek:1/Body1",
+  "śruba dolna m8:1/Body2",
+  "ściskacz stołu dolny:1/Body1",
+  "śruba dolna m8:1/Body1",
+  "tuleja:1/Body1",
+  "tuleja:1/Body4",
+  "tuleja:1/Body3",
+  "tuleja:1/Body2",
+  "wajcha:1/Body1",
+  "śruba m7:1/Body1",
+  "ostrze:1/Body1",
+  "matryca:1/Body1",
+  "wałek:1/Body1",
+  "korpus:1/Body2",
+  "korpus:1/Body1"
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   12
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   8,
+   18
+  ],
+  [
+   12,
+   13,
+   16
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   15,
+   18
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   17,
+   18
+  ],
+  [
+   7,
+   17
+  ]
+ ]
+}

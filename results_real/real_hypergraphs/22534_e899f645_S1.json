@@ -1,0 +1,167 @@
+{
+ "assembly": "22534_e899f645",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "1016 - Handle Screw v1:1/Body1",
+   "id": "ab16e380-05f9-11ec-a23e-06368d9f66a5:ab094e3a-05f9-11ec-afd2-06368d9f66a5"
+  },
+  {
+   "no": 2,
+   "name": "1010 - Binder Screw v1 (1):1/Body1",
+   "id": "ab1a8c40-05f9-11ec-abff-06368d9f66a5:ab052fb6-05f9-11ec-9e0c-06368d9f66a5"
+  },
+  {
+   "no": 3,
+   "name": "1012 - Stop Screw (Short) v1:1/Body1",
+   "id": "ab15aa42-05f9-11ec-8cbb-06368d9f66a5:ab0cd0a8-05f9-11ec-ad35-06368d9f66a5"
+  },
+  {
+   "no": 4,
+   "name": "1013 - Stop Screw (Long) v1:1/Body1",
+   "id": "ab164706-05f9-11ec-8a57-06368d9f66a5:ab0d6d36-05f9-11ec-8e4d-06368d9f66a5"
+  },
+  {
+   "no": 5,
+   "name": "1018 - Dial v1:1/Body1",
+   "id": "ab15354a-05f9-11ec-b22c-06368d9f66a5:ab0815f4-05f9-11ec-82bc-06368d9f66a5"
+  },
+  {
+   "no": 6,
+   "name": "1004 - Dial Nut v1:1/Body1",
+   "id": "ab13fc92-05f9-11ec-bb7e-06368d9f66a5:ab0a5fee-05f9-11ec-baea-06368d9f66a5"
+  },
+  {
+   "no": 7,
+   "name": "1011 - Handle v1:1/Body1",
+   "id": "ab1471da-05f9-11ec-8d08-06368d9f66a5:ab05a518-05f9-11ec-adb5-06368d9f66a5"
+  },
+  {
+   "no": 8,
+   "name": "1003 - Dial Bush v1:1/Body1",
+   "id": "ab138762-05f9-11ec-bf80-06368d9f66a5:ab0e578c-05f9-11ec-9881-06368d9f66a5"
+  },
+  {
+   "no": 9,
+   "name": "1002 - Slide Screw v1:1/Body1",
+   "id": "ab12eb1a-05f9-11ec-9405-06368d9f66a5:ab0e0928-05f9-11ec-8cd0-06368d9f66a5"
+  },
+  {
+   "no": 10,
+   "name": "9 - Nut v1:1/Body1",
+   "id": "ab11b2a8-05f9-11ec-be28-06368d9f66a5:ab0aae1e-05f9-11ec-abd0-06368d9f66a5"
+  },
+  {
+   "no": 11,
+   "name": "12 - Body v1:1/Body5",
+   "id": "ab10ef46-05f9-11ec-aec6-06368d9f66a5:ab01fc1c-05f9-11ec-ad95-06368d9f66a5"
+  },
+  {
+   "no": 12,
+   "name": "12 - Body v1:1/Body2",
+   "id": "ab10ef46-05f9-11ec-aec6-06368d9f66a5:ab00e9e4-05f9-11ec-9e1d-06368d9f66a5"
+  },
+  {
+   "no": 13,
+   "name": "1010 - Binder Screw v1:1/Body1",
+   "id": "ab1a1706-05f9-11ec-979d-06368d9f66a5:ab09eb12-05f9-11ec-96a7-06368d9f66a5"
+  },
+  {
+   "no": 14,
+   "name": "1017 - Binder Screw v1:1/Body1",
+   "id": "ab17f4a2-05f9-11ec-888d-06368d9f66a5:ab04e188-05f9-11ec-9f2c-06368d9f66a5"
+  },
+  {
+   "no": 15,
+   "name": "Component1:1/Body1",
+   "id": "ab1004ec-05f9-11ec-852d-06368d9f66a5:ab0249fa-05f9-11ec-b912-06368d9f66a5"
+  },
+  {
+   "no": 16,
+   "name": "1019 - Gib Screw v1:1/Body1",
+   "id": "ab189094-05f9-11ec-bbd4-06368d9f66a5:ab03d000-05f9-11ec-9150-06368d9f66a5"
+  },
+  {
+   "no": 17,
+   "name": "F-1002 - Tool Clamp Screw v1:1/Body1",
+   "id": "ab1b4f98-05f9-11ec-a747-06368d9f66a5:ab055706-05f9-11ec-94ff-06368d9f66a5"
+  },
+  {
+   "no": 18,
+   "name": "F-1002 - Tool Clamp Screw v1 (1):1/Body1",
+   "id": "ab1bebdc-05f9-11ec-9d62-06368d9f66a5:ab08d922-05f9-11ec-ae40-06368d9f66a5"
+  },
+  {
+   "no": 19,
+   "name": "1019 - Gib Screw v1 (1):1/Body1",
+   "id": "ab1953ee-05f9-11ec-8b24-06368d9f66a5:ab044558-05f9-11ec-bcf4-06368d9f66a5"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   3,
+   12
+  ],
+  [
+   9,
+   12
+  ],
+  [
+   12,
+   14
+  ],
+  [
+   4,
+   15
+  ],
+  [
+   10,
+   15
+  ],
+  [
+   12,
+   15
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   15,
+   18
+  ],
+  [
+   15,
+   19
+  ]
+ ]
+}

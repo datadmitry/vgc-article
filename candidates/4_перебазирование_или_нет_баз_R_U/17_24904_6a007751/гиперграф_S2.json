@@ -1,0 +1,72 @@
+{
+ "parts": [
+  "spina:1/Body2",
+  "filo 2:1/Body1",
+  "interrutore:1/Body1",
+  "filo:1/Body1",
+  "supporto lampada:1/Body1",
+  "lampadina:1/Isolante",
+  "lampadina:1/Polo 1",
+  "lampadina:1/Filetto polo 2",
+  "lampadina:1/guarnizione",
+  "lampadina:1/bulbo",
+  "vite bassa:1/Body1",
+  "asta:1/Body1",
+  "perno:1/Body1",
+  "vite alta:1/Body1",
+  "base:1/Body1"
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   5,
+   8,
+   10
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   13
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   8,
+   9,
+   10
+  ],
+  [
+   11,
+   12,
+   15
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   13,
+   14
+  ]
+ ]
+}

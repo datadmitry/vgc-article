@@ -1,0 +1,202 @@
+{
+ "assembly": "23026_e6f08109",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body68",
+   "id": "root:380bcf94-05cf-11ec-bf67-067e2be2e287"
+  },
+  {
+   "no": 2,
+   "name": "Body71",
+   "id": "root:380e40fe-05cf-11ec-80f9-067e2be2e287"
+  },
+  {
+   "no": 3,
+   "name": "Body67",
+   "id": "root:380ae59a-05cf-11ec-897e-067e2be2e287"
+  },
+  {
+   "no": 4,
+   "name": "Body74",
+   "id": "root:3810fff0-05cf-11ec-a03d-067e2be2e287"
+  },
+  {
+   "no": 5,
+   "name": "Body59",
+   "id": "root:38047cfe-05cf-11ec-b062-067e2be2e287"
+  },
+  {
+   "no": 6,
+   "name": "Body62",
+   "id": "root:3806c6e2-05cf-11ec-9ffb-067e2be2e287"
+  },
+  {
+   "no": 7,
+   "name": "Body32",
+   "id": "root:37ede736-05cf-11ec-9986-067e2be2e287"
+  },
+  {
+   "no": 8,
+   "name": "HINGE",
+   "id": "root:37ef1fbe-05cf-11ec-a9f2-067e2be2e287"
+  },
+  {
+   "no": 9,
+   "name": "Body30",
+   "id": "root:37ec87c6-05cf-11ec-a34f-067e2be2e287"
+  },
+  {
+   "no": 10,
+   "name": "WHEEL ROT (1) (1) (1) (1) (1)",
+   "id": "root:37ed4b12-05cf-11ec-972f-067e2be2e287"
+  },
+  {
+   "no": 11,
+   "name": "Body21",
+   "id": "root:37e73092-05cf-11ec-bc38-067e2be2e287"
+  },
+  {
+   "no": 12,
+   "name": "wheel legs:1/Body1",
+   "id": "3826d1c8-05cf-11ec-a3f5-067e2be2e287:3813981c-05cf-11ec-856b-067e2be2e287"
+  },
+  {
+   "no": 13,
+   "name": "Body11",
+   "id": "root:37e3fc24-05cf-11ec-a68f-067e2be2e287"
+  },
+  {
+   "no": 14,
+   "name": "Body29",
+   "id": "root:37ec1298-05cf-11ec-a253-067e2be2e287"
+  },
+  {
+   "no": 15,
+   "name": "rotor (1) (1)",
+   "id": "root:37e3ae30-05cf-11ec-bdee-067e2be2e287"
+  },
+  {
+   "no": 16,
+   "name": "rotor",
+   "id": "root:37e24ea6-05cf-11ec-a2cb-067e2be2e287"
+  },
+  {
+   "no": 17,
+   "name": "BASE",
+   "id": "root:37e1b268-05cf-11ec-bdcb-067e2be2e287"
+  },
+  {
+   "no": 18,
+   "name": "base ro (1) (1)",
+   "id": "root:37e35ffe-05cf-11ec-b560-067e2be2e287"
+  },
+  {
+   "no": 19,
+   "name": "Body2",
+   "id": "root:37e22766-05cf-11ec-8069-067e2be2e287"
+  },
+  {
+   "no": 20,
+   "name": "base ro (1)",
+   "id": "root:37e33922-05cf-11ec-b3b8-067e2be2e287"
+  },
+  {
+   "no": 21,
+   "name": "base ro",
+   "id": "root:37e2c3b6-05cf-11ec-b13d-067e2be2e287"
+  },
+  {
+   "no": 22,
+   "name": "Body66",
+   "id": "root:3809d428-05cf-11ec-ac92-067e2be2e287"
+  }
+ ],
+ "bases": [
+  [
+   7,
+   17
+  ],
+  [
+   17,
+   22
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   17,
+   18
+  ],
+  [
+   17,
+   20
+  ],
+  [
+   17,
+   19
+  ],
+  [
+   17,
+   21
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   12,
+   16
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   13,
+   15
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   13,
+   14
+  ]
+ ]
+}

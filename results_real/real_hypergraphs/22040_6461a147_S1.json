@@ -1,0 +1,81 @@
+{
+ "assembly": "22040_6461a147",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Gear Wheel v1:1/Body1",
+   "id": "32861b0a-05dc-11ec-ac83-020dc2b44123:327f3d38-05dc-11ec-963d-020dc2b44123"
+  },
+  {
+   "no": 2,
+   "name": "hex nut v1:1/Body1",
+   "id": "3286de54-05dc-11ec-b45e-020dc2b44123:328271be-05dc-11ec-bfd2-020dc2b44123"
+  },
+  {
+   "no": 3,
+   "name": "Shaft v3:1/Body1",
+   "id": "32844648-05dc-11ec-ab64-020dc2b44123:327b93c6-05dc-11ec-a53b-020dc2b44123"
+  },
+  {
+   "no": 4,
+   "name": "hex nut v1 (1):1/Body1",
+   "id": "32870564-05dc-11ec-abd7-020dc2b44123:328298a6-05dc-11ec-a341-020dc2b44123"
+  },
+  {
+   "no": 5,
+   "name": "V-Pulley v1 (1):1/Body1",
+   "id": "32850998-05dc-11ec-af08-020dc2b44123:32822364-05dc-11ec-bc0b-020dc2b44123"
+  },
+  {
+   "no": 6,
+   "name": "Gland v3:1/Body1",
+   "id": "3284bb80-05dc-11ec-9a9c-020dc2b44123:3278d4ee-05dc-11ec-beb6-020dc2b44123"
+  },
+  {
+   "no": 7,
+   "name": "Bracket v10:1/Body1",
+   "id": "3283832e-05dc-11ec-bc02-020dc2b44123:327d8fc6-05dc-11ec-9ce7-020dc2b44123"
+  },
+  {
+   "no": 8,
+   "name": "Stud v1:1/Body1",
+   "id": "328557b8-05dc-11ec-be53-020dc2b44123:3279bf08-05dc-11ec-80e0-020dc2b44123"
+  },
+  {
+   "no": 9,
+   "name": "Stud v1 (1):1/Body1",
+   "id": "3285a5d8-05dc-11ec-b880-020dc2b44123:327fd9ac-05dc-11ec-a563-020dc2b44123"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   7
+  ]
+ ]
+}

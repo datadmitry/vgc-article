@@ -1,0 +1,121 @@
+{
+ "assembly": "22461_0ba0e480",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Nut v1:1/Body1",
+   "id": "342b486e-0589-11ec-ad34-06f9a8846f7f:34252e3a-0589-11ec-946c-06f9a8846f7f"
+  },
+  {
+   "no": 2,
+   "name": "Washer v1:1/Body1",
+   "id": "342bbd90-0589-11ec-b227-06f9a8846f7f:34263fb0-0589-11ec-80e6-06f9a8846f7f"
+  },
+  {
+   "no": 3,
+   "name": "Hand Wheel v1:1/Body1",
+   "id": "342a5e26-0589-11ec-a70f-06f9a8846f7f:341f6174-0589-11ec-872c-06f9a8846f7f"
+  },
+  {
+   "no": 4,
+   "name": "Gland Tightening Nut v1:1/Body1",
+   "id": "3429c180-0589-11ec-82ba-06f9a8846f7f:3425a374-0589-11ec-bc30-06f9a8846f7f"
+  },
+  {
+   "no": 5,
+   "name": "Gland v1:1/Body1",
+   "id": "342a0fa8-0589-11ec-8ecc-06f9a8846f7f:3425f174-0589-11ec-9287-06f9a8846f7f"
+  },
+  {
+   "no": 6,
+   "name": "Bonnet v1:1/Body1",
+   "id": "34292542-0589-11ec-9532-06f9a8846f7f:34180ee4-0589-11ec-afa1-06f9a8846f7f"
+  },
+  {
+   "no": 7,
+   "name": "Stem v1:1/Body1",
+   "id": "3428894c-0589-11ec-8201-06f9a8846f7f:341f133e-0589-11ec-a82d-06f9a8846f7f"
+  },
+  {
+   "no": 8,
+   "name": "Sleeve v1 (1):1/Body1",
+   "id": "3428d722-0589-11ec-bae8-06f9a8846f7f:3418841e-0589-11ec-85fb-06f9a8846f7f"
+  },
+  {
+   "no": 9,
+   "name": "Actuating Screw End v1:1/Body1",
+   "id": "34283ad2-0589-11ec-8fea-06f9a8846f7f:341e775c-0589-11ec-882f-06f9a8846f7f"
+  },
+  {
+   "no": 10,
+   "name": "Valve Seat v1:1/Body1",
+   "id": "342813cc-0589-11ec-bf53-06f9a8846f7f:341e295c-0589-11ec-a7a3-06f9a8846f7f"
+  },
+  {
+   "no": 11,
+   "name": "Screw v1:1/Body1",
+   "id": "3429735e-0589-11ec-8ad5-06f9a8846f7f:3424b8ec-0589-11ec-8b0f-06f9a8846f7f"
+  },
+  {
+   "no": 12,
+   "name": "Collar v1:1/Body1",
+   "id": "3427c5cc-0589-11ec-b424-06f9a8846f7f:341e9e40-0589-11ec-ad2b-06f9a8846f7f"
+  },
+  {
+   "no": 13,
+   "name": "Valve Body v2:1/Body3",
+   "id": "34279efa-0589-11ec-b282-06f9a8846f7f:3418f936-0589-11ec-bedd-06f9a8846f7f"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   8,
+   12
+  ],
+  [
+   10,
+   12
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   10,
+   13
+  ]
+ ]
+}

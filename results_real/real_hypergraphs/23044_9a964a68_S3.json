@@ -1,0 +1,293 @@
+{
+ "assembly": "23044_9a964a68",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Propeller (Abstraction) v8 (5):12/Body1",
+   "id": "115bb270-05ac-11ec-a1f1-0acddec473cb:1116453a-05ac-11ec-8ba2-0acddec473cb"
+  },
+  {
+   "no": 2,
+   "name": "Propeller Cap v8 (3):2/Body1",
+   "id": "115d872e-05ac-11ec-a62a-0acddec473cb:1116e180-05ac-11ec-8c14-0acddec473cb"
+  },
+  {
+   "no": 3,
+   "name": "Propeller (Abstraction) v8 (4):11/Body1",
+   "id": "1159ddac-05ac-11ec-93bd-0acddec473cb:1114be76-05ac-11ec-b82f-0acddec473cb"
+  },
+  {
+   "no": 4,
+   "name": "Propeller Clamp v2 (3):2/Body1",
+   "id": "115f5bf0-05ac-11ec-be27-0acddec473cb:1116ba7a-05ac-11ec-b7ab-0acddec473cb"
+  },
+  {
+   "no": 5,
+   "name": "AX-2810Q-750KV Brushless Quadcopter Motor Shaft v3 (3):6/Body1",
+   "id": "1154ad90-05ac-11ec-a9a5-0acddec473cb:1113ad2e-05ac-11ec-8902-0acddec473cb"
+  },
+  {
+   "no": 6,
+   "name": "AX-2810Q-750KV Brushless Quadcopter Motor Core v4 (3):6/Body1",
+   "id": "1152ffe2-05ac-11ec-bd7d-0acddec473cb:11135edc-05ac-11ec-8733-0acddec473cb"
+  },
+  {
+   "no": 7,
+   "name": "PVC Cap 1.5in v9 (3):2/Body1",
+   "id": "114fcb8c-05ac-11ec-810f-0acddec473cb:1114e5a4-05ac-11ec-b269-0acddec473cb"
+  },
+  {
+   "no": 8,
+   "name": "PVC Pipe 0.5in v3 (3):2/Body1",
+   "id": "11565b40-05ac-11ec-98d9-0acddec473cb:11161e3e-05ac-11ec-8e3b-0acddec473cb"
+  },
+  {
+   "no": 9,
+   "name": "Propeller (Abstraction) v8 (3):10/Body1",
+   "id": "114962ee-05ac-11ec-85aa-0acddec473cb:1115cfda-05ac-11ec-9ed4-0acddec473cb"
+  },
+  {
+   "no": 10,
+   "name": "Propeller Cap v8 (2):2/Body1",
+   "id": "114ae990-05ac-11ec-be2a-0acddec473cb:1111b13a-05ac-11ec-8b63-0acddec473cb"
+  },
+  {
+   "no": 11,
+   "name": "Propeller (Abstraction) v8 (2):9/Body1",
+   "id": "1147dc4c-05ac-11ec-bd22-0acddec473cb:1113d41e-05ac-11ec-ab10-0acddec473cb"
+  },
+  {
+   "no": 12,
+   "name": "Propeller Clamp v2 (2):2/Body1",
+   "id": "114c7038-05ac-11ec-a980-0acddec473cb:11138618-05ac-11ec-b279-0acddec473cb"
+  },
+  {
+   "no": 13,
+   "name": "AX-2810Q-750KV Brushless Quadcopter Motor Shaft v3 (1):5/Body1",
+   "id": "1143bd9e-05ac-11ec-b6db-0acddec473cb:111051a6-05ac-11ec-a87e-0acddec473cb"
+  },
+  {
+   "no": 14,
+   "name": "AX-2810Q-750KV Brushless Quadcopter Motor Core v4 (1):5/Body1",
+   "id": "11425e12-05ac-11ec-a5d3-0acddec473cb:1111ff66-05ac-11ec-8659-0acddec473cb"
+  },
+  {
+   "no": 15,
+   "name": "PVC Cap 1.5in v9 (2):2/Body1",
+   "id": "113fc600-05ac-11ec-b122-0acddec473cb:1112748c-05ac-11ec-b966-0acddec473cb"
+  },
+  {
+   "no": 16,
+   "name": "PVC Pipe 0.5in v3 (2):2/Body1",
+   "id": "11451d2e-05ac-11ec-a814-0acddec473cb:11109fb4-05ac-11ec-8bee-0acddec473cb"
+  },
+  {
+   "no": 17,
+   "name": "Propeller (Abstraction) v8 (7):8/Body1",
+   "id": "113a95e2-05ac-11ec-911c-0acddec473cb:1117569e-05ac-11ec-aab3-0acddec473cb"
+  },
+  {
+   "no": 18,
+   "name": "Propeller Cap v8 (1):2/Body1",
+   "id": "113bce62-05ac-11ec-abb0-0acddec473cb:110e7cf8-05ac-11ec-9dea-0acddec473cb"
+  },
+  {
+   "no": 19,
+   "name": "Propeller (Abstraction) v8 (6):7/Body1",
+   "id": "11395d64-05ac-11ec-b84d-0acddec473cb:11177d92-05ac-11ec-b4a0-0acddec473cb"
+  },
+  {
+   "no": 20,
+   "name": "Propeller Clamp v2 (1):2/Body1",
+   "id": "113d06e8-05ac-11ec-b52c-0acddec473cb:110ef218-05ac-11ec-97e4-0acddec473cb"
+  },
+  {
+   "no": 21,
+   "name": "AX-2810Q-750KV Brushless Quadcopter Motor Shaft v3 (2):4/Body1",
+   "id": "11360202-05ac-11ec-9e3a-0acddec473cb:111310b6-05ac-11ec-b5b5-0acddec473cb"
+  },
+  {
+   "no": 22,
+   "name": "AX-2810Q-750KV Brushless Quadcopter Motor Core v4 (2):4/Body1",
+   "id": "1134c9a4-05ac-11ec-8467-0acddec473cb:11113c06-05ac-11ec-8d46-0acddec473cb"
+  },
+  {
+   "no": 23,
+   "name": "PVC Cap 1.5in v9 (1):2/Body1",
+   "id": "1132cdb4-05ac-11ec-8118-0acddec473cb:110f8e66-05ac-11ec-8344-0acddec473cb"
+  },
+  {
+   "no": 24,
+   "name": "PVC Pipe 0.5in v3 (1):2/Body1",
+   "id": "11371370-05ac-11ec-b246-0acddec473cb:110e55de-05ac-11ec-8b04-0acddec473cb"
+  },
+  {
+   "no": 25,
+   "name": "Propeller (Abstraction) v8 (1):6/Body1",
+   "id": "112eaf02-05ac-11ec-8ffc-0acddec473cb:1111d868-05ac-11ec-b513-0acddec473cb"
+  },
+  {
+   "no": 26,
+   "name": "Propeller Cap v8:2/Body1",
+   "id": "112f9962-05ac-11ec-a50d-0acddec473cb:110f4058-05ac-11ec-a857-0acddec473cb"
+  },
+  {
+   "no": 27,
+   "name": "Propeller (Abstraction) v8:5/Body1",
+   "id": "112dc4a4-05ac-11ec-946b-0acddec473cb:11111508-05ac-11ec-b7e9-0acddec473cb"
+  },
+  {
+   "no": 28,
+   "name": "Propeller Clamp v2:2/Body1",
+   "id": "113083c0-05ac-11ec-ade6-0acddec473cb:110ecb0c-05ac-11ec-901d-0acddec473cb"
+  },
+  {
+   "no": 29,
+   "name": "AX-2810Q-750KV Brushless Quadcopter Motor Shaft v3:3/Body1",
+   "id": "112b0580-05ac-11ec-8845-0acddec473cb:1110037e-05ac-11ec-ba30-0acddec473cb"
+  },
+  {
+   "no": 30,
+   "name": "AX-2810Q-750KV Brushless Quadcopter Motor Core v4:3/Body1",
+   "id": "112a422e-05ac-11ec-a57c-0acddec473cb:111078a8-05ac-11ec-bd7a-0acddec473cb"
+  },
+  {
+   "no": 31,
+   "name": "PVC Cap 1.5in v9:2/Body1",
+   "id": "11289480-05ac-11ec-a076-0acddec473cb:1117cbc0-05ac-11ec-b0f3-0acddec473cb"
+  },
+  {
+   "no": 32,
+   "name": "PVC Pipe 0.5in v3:2/Body1",
+   "id": "112befe2-05ac-11ec-bb4b-0acddec473cb:110f1924-05ac-11ec-acea-0acddec473cb"
+  },
+  {
+   "no": 33,
+   "name": "PVC Cap 6in v7:2/Body1",
+   "id": "111ed082-05ac-11ec-9ab7-0acddec473cb:110ccf34-05ac-11ec-acb4-0acddec473cb"
+  }
+ ],
+ "bases": [
+  [
+   8,
+   33
+  ],
+  [
+   16,
+   33
+  ],
+  [
+   24,
+   33
+  ],
+  [
+   32,
+   33
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   31,
+   32
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   2,
+   3,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   9,
+   10,
+   11,
+   13
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   17,
+   18
+  ],
+  [
+   17,
+   19
+  ],
+  [
+   19,
+   20
+  ],
+  [
+   17,
+   18,
+   19,
+   21
+  ],
+  [
+   21,
+   22
+  ],
+  [
+   25,
+   26
+  ],
+  [
+   25,
+   27
+  ],
+  [
+   27,
+   28
+  ],
+  [
+   25,
+   26,
+   27,
+   29
+  ],
+  [
+   29,
+   30
+  ]
+ ]
+}

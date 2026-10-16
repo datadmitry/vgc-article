@@ -1,0 +1,83 @@
+{
+ "assembly": "20970_d20c6c35",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "sitting:1/Body1",
+   "id": "90814bc8-0610-11ec-a066-06f9a8846f7f:907e8d0a-0610-11ec-84d3-06f9a8846f7f"
+  },
+  {
+   "no": 2,
+   "name": "Component8:1/Body1",
+   "id": "908172d8-0610-11ec-9a86-06f9a8846f7f:907f01fe-0610-11ec-a71b-06f9a8846f7f"
+  },
+  {
+   "no": 3,
+   "name": "Component8:2/Body1",
+   "id": "908199e8-0610-11ec-9590-06f9a8846f7f:907f01fe-0610-11ec-a71b-06f9a8846f7f"
+  },
+  {
+   "no": 4,
+   "name": "legs right:1/Body1",
+   "id": "9080fda6-0610-11ec-a1b6-06f9a8846f7f:907eb418-0610-11ec-9fc3-06f9a8846f7f"
+  },
+  {
+   "no": 5,
+   "name": "armrest left:1/Body1",
+   "id": "90806174-0610-11ec-962d-06f9a8846f7f:907e3ee2-0610-11ec-b6c7-06f9a8846f7f"
+  },
+  {
+   "no": 6,
+   "name": "back rest:1/Body1",
+   "id": "9080af8a-0610-11ec-adbb-06f9a8846f7f:907f293e-0610-11ec-a205-06f9a8846f7f"
+  },
+  {
+   "no": 7,
+   "name": "armrest right:1/Body1",
+   "id": "9080134a-0610-11ec-bc96-06f9a8846f7f:907e17a4-0610-11ec-ac81-06f9a8846f7f"
+  },
+  {
+   "no": 8,
+   "name": "legs left:1/Body1",
+   "id": "907fec3a-0610-11ec-b5dd-06f9a8846f7f:907da252-0610-11ec-94a0-06f9a8846f7f"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   5,
+   6,
+   7
+  ],
+  [
+   1,
+   4,
+   7
+  ],
+  [
+   1,
+   5,
+   8
+  ],
+  [
+   1,
+   2,
+   5,
+   8
+  ],
+  [
+   1,
+   3,
+   4,
+   7
+  ]
+ ]
+}

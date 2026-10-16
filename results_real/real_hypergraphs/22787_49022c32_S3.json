@@ -1,0 +1,271 @@
+{
+ "assembly": "22787_49022c32",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "plugWire2 v6:2/Body1",
+   "id": "6652fc7a-057d-11ec-a9da-0a4d7f7b7031:6422611e-057d-11ec-b635-0a4d7f7b7031"
+  },
+  {
+   "no": 2,
+   "name": "plugWire2 v6:2/Body2",
+   "id": "6652fc7a-057d-11ec-a9da-0a4d7f7b7031:6422af36-057d-11ec-8147-0a4d7f7b7031"
+  },
+  {
+   "no": 3,
+   "name": "plugWire1 v6:1/Body3",
+   "id": "66266e3e-057d-11ec-8d42-0a4d7f7b7031:64910188-057d-11ec-8c6b-0a4d7f7b7031"
+  },
+  {
+   "no": 4,
+   "name": "plugWire2 v6:2/Body6",
+   "id": "6652fc7a-057d-11ec-a9da-0a4d7f7b7031:64256e58-057d-11ec-b187-0a4d7f7b7031"
+  },
+  {
+   "no": 5,
+   "name": "plugWire1 v6:1/Body2",
+   "id": "66266e3e-057d-11ec-8d42-0a4d7f7b7031:6490b352-057d-11ec-b428-0a4d7f7b7031"
+  },
+  {
+   "no": 6,
+   "name": "ECM v4:1/Body3",
+   "id": "660ec78c-057d-11ec-ba1a-0a4d7f7b7031:63bce87e-057d-11ec-837b-0a4d7f7b7031"
+  },
+  {
+   "no": 7,
+   "name": "ECM v4:1/Body2",
+   "id": "660ec78c-057d-11ec-ba1a-0a4d7f7b7031:63bc9a78-057d-11ec-8359-0a4d7f7b7031"
+  },
+  {
+   "no": 8,
+   "name": "ECM v4:1/Body1",
+   "id": "660ec78c-057d-11ec-ba1a-0a4d7f7b7031:63bc4c26-057d-11ec-a6f9-0a4d7f7b7031"
+  },
+  {
+   "no": 9,
+   "name": "EndCapBottom v4 (2):2/Body1",
+   "id": "6569fc30-057d-11ec-81ee-0a4d7f7b7031:640c8f70-057d-11ec-9c63-0a4d7f7b7031"
+  },
+  {
+   "no": 10,
+   "name": "EndCapTop v2:2/Body1",
+   "id": "659d683a-057d-11ec-b4e8-0a4d7f7b7031:63ef1c2e-057d-11ec-beed-0a4d7f7b7031"
+  },
+  {
+   "no": 11,
+   "name": "EndCapBottom v4 (3):1/Body1",
+   "id": "655514a4-057d-11ec-b9cf-0a4d7f7b7031:6425bc86-057d-11ec-aebe-0a4d7f7b7031"
+  },
+  {
+   "no": 12,
+   "name": "EndCapTop v2 (1):1/Body1",
+   "id": "657f58ee-057d-11ec-b79a-0a4d7f7b7031:63fde940-057d-11ec-98e4-0a4d7f7b7031"
+  },
+  {
+   "no": 13,
+   "name": "NewPistonRod v6:2/Body1",
+   "id": "6547590a-057d-11ec-90c7-0a4d7f7b7031:64424534-057d-11ec-b546-0a4d7f7b7031"
+  },
+  {
+   "no": 14,
+   "name": "PistonPin v2:2/Body1",
+   "id": "65497be6-057d-11ec-ac0f-0a4d7f7b7031:6441f6fe-057d-11ec-8439-0a4d7f7b7031"
+  },
+  {
+   "no": 15,
+   "name": "NewPistonRod v2:2/Body1",
+   "id": "6552a39e-057d-11ec-b3ff-0a4d7f7b7031:641e4264-057d-11ec-b5fe-0a4d7f7b7031"
+  },
+  {
+   "no": 16,
+   "name": "NewPistonRod v6 (1):1/Body1",
+   "id": "65436162-057d-11ec-a81c-0a4d7f7b7031:64488706-057d-11ec-a3ba-0a4d7f7b7031"
+  },
+  {
+   "no": 17,
+   "name": "PistonPin v2 (1):1/Body1",
+   "id": "65458446-057d-11ec-a9aa-0a4d7f7b7031:64335108-057d-11ec-9456-0a4d7f7b7031"
+  },
+  {
+   "no": 18,
+   "name": "NewPistonRod v2 (1):2/Body1",
+   "id": "654dc19c-057d-11ec-ab87-0a4d7f7b7031:64203e24-057d-11ec-8f89-0a4d7f7b7031"
+  },
+  {
+   "no": 19,
+   "name": "Piston v3:2/Body1",
+   "id": "652ec808-057d-11ec-9b01-0a4d7f7b7031:645b4b5e-057d-11ec-b9b8-0a4d7f7b7031"
+  },
+  {
+   "no": 20,
+   "name": "Piston v3 (1):1/Body1",
+   "id": "651a7cb6-057d-11ec-8ff0-0a4d7f7b7031:647cdd2c-057d-11ec-8cdc-0a4d7f7b7031"
+  },
+  {
+   "no": 21,
+   "name": "Crankshaft v7:1/Body1",
+   "id": "64de5e12-057d-11ec-90cf-0a4d7f7b7031:64847e98-057d-11ec-acaf-0a4d7f7b7031"
+  },
+  {
+   "no": 22,
+   "name": "FlyWheel v9:1/Body1",
+   "id": "64f20d1e-057d-11ec-904f-0a4d7f7b7031:648f53d0-057d-11ec-83e4-0a4d7f7b7031"
+  },
+  {
+   "no": 23,
+   "name": "Head v8 (13):1/Body1",
+   "id": "64db77fa-057d-11ec-886f-0a4d7f7b7031:64991812-057d-11ec-a77a-0a4d7f7b7031"
+  },
+  {
+   "no": 24,
+   "name": "SparkPlug v5:2/Body1",
+   "id": "65146228-057d-11ec-bc38-0a4d7f7b7031:648604f6-057d-11ec-b404-0a4d7f7b7031"
+  },
+  {
+   "no": 25,
+   "name": "SparkPlug v5 (1):1/Body1",
+   "id": "650df98c-057d-11ec-8b84-0a4d7f7b7031:647d79ba-057d-11ec-97fc-0a4d7f7b7031"
+  },
+  {
+   "no": 26,
+   "name": "CoolantIn v4:1/Body1",
+   "id": "65d25ade-057d-11ec-918c-0a4d7f7b7031:63d552da-057d-11ec-bab2-0a4d7f7b7031"
+  },
+  {
+   "no": 27,
+   "name": "Block v17:1/Body1",
+   "id": "64cde35a-057d-11ec-849b-0a4d7f7b7031:644c577a-057d-11ec-87ac-0a4d7f7b7031"
+  },
+  {
+   "no": 28,
+   "name": "WaterOut v4 (1):1/Body1",
+   "id": "65bc61dc-057d-11ec-abd9-0a4d7f7b7031:63fb02dc-057d-11ec-b0b7-0a4d7f7b7031"
+  }
+ ],
+ "bases": [
+  [
+   23,
+   27
+  ],
+  [
+   8,
+   27
+  ],
+  [
+   19,
+   27
+  ],
+  [
+   20,
+   27
+  ],
+  [
+   23,
+   26
+  ],
+  [
+   9,
+   27
+  ],
+  [
+   9,
+   21
+  ],
+  [
+   21,
+   22
+  ],
+  [
+   11,
+   21,
+   27
+  ],
+  [
+   9,
+   10,
+   21,
+   27
+  ],
+  [
+   11,
+   12,
+   21,
+   27
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   23,
+   25
+  ],
+  [
+   3,
+   8
+  ],
+  [
+   13,
+   21
+  ],
+  [
+   3,
+   16,
+   21
+  ],
+  [
+   27,
+   28
+  ],
+  [
+   2,
+   8
+  ],
+  [
+   3,
+   4,
+   16
+  ],
+  [
+   13,
+   14,
+   19
+  ],
+  [
+   16,
+   17,
+   20
+  ],
+  [
+   13,
+   15,
+   21
+  ],
+  [
+   16,
+   18,
+   21
+  ],
+  [
+   3,
+   6,
+   8
+  ],
+  [
+   2,
+   7,
+   8
+  ],
+  [
+   3,
+   5,
+   6
+  ],
+  [
+   1,
+   2,
+   7
+  ]
+ ]
+}

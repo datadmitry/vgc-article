@@ -1,0 +1,151 @@
+{
+ "assembly": "23769_aa3ef5f3",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body19",
+   "id": "root:65048734-05a5-11ec-aa1a-06cb0e3bb9e7"
+  },
+  {
+   "no": 2,
+   "name": "Body31",
+   "id": "root:65083076-05a5-11ec-bc89-06cb0e3bb9e7"
+  },
+  {
+   "no": 3,
+   "name": "Body18",
+   "id": "root:650411f8-05a5-11ec-b6b8-06cb0e3bb9e7"
+  },
+  {
+   "no": 4,
+   "name": "Body30",
+   "id": "root:6507bb48-05a5-11ec-a4a1-06cb0e3bb9e7"
+  },
+  {
+   "no": 5,
+   "name": "Body17",
+   "id": "root:65039ca4-05a5-11ec-984f-06cb0e3bb9e7"
+  },
+  {
+   "no": 6,
+   "name": "Body16",
+   "id": "root:65034e8a-05a5-11ec-9ae7-06cb0e3bb9e7"
+  },
+  {
+   "no": 7,
+   "name": "Body29",
+   "id": "root:6507460a-05a5-11ec-8e6c-06cb0e3bb9e7"
+  },
+  {
+   "no": 8,
+   "name": "Body15",
+   "id": "root:65030066-05a5-11ec-8c6b-06cb0e3bb9e7"
+  },
+  {
+   "no": 9,
+   "name": "Body14",
+   "id": "root:65028b62-05a5-11ec-8846-06cb0e3bb9e7"
+  },
+  {
+   "no": 10,
+   "name": "Body13",
+   "id": "root:65023d12-05a5-11ec-8f05-06cb0e3bb9e7"
+  },
+  {
+   "no": 11,
+   "name": "Body12",
+   "id": "root:6501ef0a-05a5-11ec-baf3-06cb0e3bb9e7"
+  },
+  {
+   "no": 12,
+   "name": "Body11",
+   "id": "root:6501a118-05a5-11ec-8021-06cb0e3bb9e7"
+  },
+  {
+   "no": 13,
+   "name": "Body10",
+   "id": "root:650152ee-05a5-11ec-92f4-06cb0e3bb9e7"
+  },
+  {
+   "no": 14,
+   "name": "Body9",
+   "id": "root:650104e8-05a5-11ec-ada0-06cb0e3bb9e7"
+  },
+  {
+   "no": 15,
+   "name": "Body8",
+   "id": "root:6500b6cc-05a5-11ec-8539-06cb0e3bb9e7"
+  },
+  {
+   "no": 16,
+   "name": "Body7",
+   "id": "root:65006968-05a5-11ec-831f-06cb0e3bb9e7"
+  }
+ ],
+ "bases": [
+  [
+   5,
+   16
+  ],
+  [
+   9,
+   16
+  ],
+  [
+   1,
+   16
+  ],
+  [
+   3,
+   16
+  ],
+  [
+   6,
+   16
+  ],
+  [
+   8,
+   16
+  ],
+  [
+   6,
+   7,
+   8
+  ],
+  [
+   1,
+   2,
+   9
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   8,
+   14
+  ],
+  [
+   5,
+   12
+  ],
+  [
+   9,
+   15
+  ],
+  [
+   3,
+   11
+  ],
+  [
+   1,
+   10
+  ]
+ ]
+}

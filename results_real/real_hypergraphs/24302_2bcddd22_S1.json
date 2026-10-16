@@ -1,0 +1,128 @@
+{
+ "assembly": "24302_2bcddd22",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "2SupportRollerBracket:1/Body6",
+   "id": "974e7d52-060f-11ec-a91a-06214ff114d7:974b21f4-060f-11ec-a687-06214ff114d7"
+  },
+  {
+   "no": 2,
+   "name": "2SupportRollerBracket:1/Body8",
+   "id": "974e7d52-060f-11ec-a91a-06214ff114d7:974bbe1e-060f-11ec-8cbf-06214ff114d7"
+  },
+  {
+   "no": 3,
+   "name": "2SupportRollerBracket:1/Body5",
+   "id": "974e7d52-060f-11ec-a91a-06214ff114d7:974ad3be-060f-11ec-b355-06214ff114d7"
+  },
+  {
+   "no": 4,
+   "name": "2SupportRollerBracket:1/Body7",
+   "id": "974e7d52-060f-11ec-a91a-06214ff114d7:974b9724-060f-11ec-8f12-06214ff114d7"
+  },
+  {
+   "no": 5,
+   "name": "2SupportRollerBracket:1/Body4",
+   "id": "974e7d52-060f-11ec-a91a-06214ff114d7:974a103a-060f-11ec-87e9-06214ff114d7"
+  },
+  {
+   "no": 6,
+   "name": "3AdjustingScrewNut:1/Body1",
+   "id": "974e2f3a-060f-11ec-be80-06214ff114d7:97479f90-060f-11ec-a831-06214ff114d7"
+  },
+  {
+   "no": 7,
+   "name": "1StockSupportBase:1/Body11",
+   "id": "974f67b4-060f-11ec-b10b-06214ff114d7:974136ee-060f-11ec-9dd6-06214ff114d7"
+  },
+  {
+   "no": 8,
+   "name": "7AdjustingNutHandle:4/Body2",
+   "id": "9750521c-060f-11ec-b7ea-06214ff114d7:974862d0-060f-11ec-8c8f-06214ff114d7"
+  },
+  {
+   "no": 9,
+   "name": "7AdjustingNutHandle:2/Body2",
+   "id": "974fb5dc-060f-11ec-87d3-06214ff114d7:974862d0-060f-11ec-8c8f-06214ff114d7"
+  },
+  {
+   "no": 10,
+   "name": "7AdjustingNutHandle:3/Body2",
+   "id": "975003fa-060f-11ec-b8c9-06214ff114d7:974862d0-060f-11ec-8c8f-06214ff114d7"
+  },
+  {
+   "no": 11,
+   "name": "4StockSupportRoller:1/Body1",
+   "id": "974de11c-060f-11ec-8e9f-06214ff114d7:9748d7fa-060f-11ec-8aba-06214ff114d7"
+  },
+  {
+   "no": 12,
+   "name": "4StockSupportRoller:1/Body3",
+   "id": "974de11c-060f-11ec-8e9f-06214ff114d7:97492618-060f-11ec-b542-06214ff114d7"
+  },
+  {
+   "no": 13,
+   "name": "5SupportAdjustingScrew:1/Body1",
+   "id": "974d92fa-060f-11ec-bf66-06214ff114d7:97494d28-060f-11ec-a6cf-06214ff114d7"
+  },
+  {
+   "no": 14,
+   "name": "6AdjustingScrewGuide:1/Body1",
+   "id": "974d44d2-060f-11ec-a3a6-06214ff114d7:974889e6-060f-11ec-9851-06214ff114d7"
+  },
+  {
+   "no": 15,
+   "name": "7AdjustingNutHandle:1/Body2",
+   "id": "974d1dd2-060f-11ec-9791-06214ff114d7:974862d0-060f-11ec-8c8f-06214ff114d7"
+  },
+  {
+   "no": 16,
+   "name": "PIN:1/Body2",
+   "id": "974ccfac-060f-11ec-a44c-06214ff114d7:97483bbe-060f-11ec-a12a-06214ff114d7"
+  }
+ ],
+ "bases": [
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   10
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   5,
+   13
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   7,
+   14
+  ],
+  [
+   6,
+   15
+  ],
+  [
+   5,
+   16
+  ]
+ ]
+}

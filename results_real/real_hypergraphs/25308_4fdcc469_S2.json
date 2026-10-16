@@ -1,0 +1,139 @@
+{
+ "assembly": "25308_4fdcc469",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Button 1",
+   "id": "root:49341d38-05e7-11ec-bdfd-02222d9c29db"
+  },
+  {
+   "no": 2,
+   "name": "Outter Shell Front",
+   "id": "root:4935a3cc-05e7-11ec-ac44-02222d9c29db"
+  },
+  {
+   "no": 3,
+   "name": "Button 5",
+   "id": "root:49326efa-05e7-11ec-bcbc-02222d9c29db"
+  },
+  {
+   "no": 4,
+   "name": "Button 2",
+   "id": "root:49310f68-05e7-11ec-93b8-02222d9c29db"
+  },
+  {
+   "no": 5,
+   "name": "Button 14",
+   "id": "root:492f3aae-05e7-11ec-bc93-02222d9c29db"
+  },
+  {
+   "no": 6,
+   "name": "Button 3",
+   "id": "root:492d3edc-05e7-11ec-8aba-02222d9c29db"
+  },
+  {
+   "no": 7,
+   "name": "Button 8",
+   "id": "root:492bb83a-05e7-11ec-ab06-02222d9c29db"
+  },
+  {
+   "no": 8,
+   "name": "Button 6",
+   "id": "root:492a319a-05e7-11ec-8ba7-02222d9c29db"
+  },
+  {
+   "no": 9,
+   "name": "Button 7",
+   "id": "root:49280eba-05e7-11ec-9948-02222d9c29db"
+  },
+  {
+   "no": 10,
+   "name": "Button 11",
+   "id": "root:49254fb8-05e7-11ec-ad53-02222d9c29db"
+  },
+  {
+   "no": 11,
+   "name": "Button 4",
+   "id": "root:492353c8-05e7-11ec-b1b1-02222d9c29db"
+  },
+  {
+   "no": 12,
+   "name": "Button 12",
+   "id": "root:492130ee-05e7-11ec-bc28-02222d9c29db"
+  },
+  {
+   "no": 13,
+   "name": "Button 9",
+   "id": "root:491f833a-05e7-11ec-ac8a-02222d9c29db"
+  },
+  {
+   "no": 14,
+   "name": "Button 10",
+   "id": "root:491d6058-05e7-11ec-9060-02222d9c29db"
+  },
+  {
+   "no": 15,
+   "name": "Button 13",
+   "id": "root:491b166c-05e7-11ec-a577-02222d9c29db"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   6
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   2,
+   8
+  ],
+  [
+   2,
+   9
+  ],
+  [
+   2,
+   10
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   2,
+   12
+  ],
+  [
+   2,
+   13
+  ],
+  [
+   2,
+   14
+  ],
+  [
+   2,
+   15
+  ]
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "assembly": "25566_1b09fdfe",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "pedal (1)",
+   "id": "root:1a89bc46-0594-11ec-93cd-0ab656c65e69"
+  },
+  {
+   "no": 2,
+   "name": "pedal rod (1)",
+   "id": "root:1a8bdf24-0594-11ec-aa2b-0ab656c65e69"
+  },
+  {
+   "no": 3,
+   "name": "crank arm (1)",
+   "id": "root:1a885cbe-0594-11ec-8f5b-0ab656c65e69"
+  },
+  {
+   "no": 4,
+   "name": "Body59",
+   "id": "root:1a874b4c-0594-11ec-b0bd-0ab656c65e69"
+  },
+  {
+   "no": 5,
+   "name": "Spring (1)",
+   "id": "root:1a8ca270-0594-11ec-aab9-0ab656c65e69"
+  },
+  {
+   "no": 6,
+   "name": "pedal rod",
+   "id": "root:1a848c30-0594-11ec-af99-0ab656c65e69"
+  },
+  {
+   "no": 7,
+   "name": "pedal",
+   "id": "root:1a854f78-0594-11ec-aac5-0ab656c65e69"
+  },
+  {
+   "no": 8,
+   "name": "crank arm",
+   "id": "root:1a832ca4-0594-11ec-8cdf-0ab656c65e69"
+  },
+  {
+   "no": 9,
+   "name": "Body48",
+   "id": "root:1a80bba4-0594-11ec-8506-0ab656c65e69"
+  },
+  {
+   "no": 10,
+   "name": "Spring",
+   "id": "root:1a81f41c-0594-11ec-a936-0ab656c65e69"
+  },
+  {
+   "no": 11,
+   "name": "Body2",
+   "id": "root:1a6bfb30-0594-11ec-b336-0ab656c65e69"
+  },
+  {
+   "no": 12,
+   "name": "Body1",
+   "id": "root:1a6b85e8-0594-11ec-b868-0ab656c65e69"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   12
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   11,
+   12
+  ]
+ ]
+}

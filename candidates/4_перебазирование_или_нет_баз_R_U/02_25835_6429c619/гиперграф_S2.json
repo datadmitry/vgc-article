@@ -1,0 +1,51 @@
+{
+ "parts": [
+  "kanat4:1/kanat4",
+  "motor4:1/motor4",
+  "kanat3:1/kanat3",
+  "motor2:1/motor2",
+  "kanat2:1/kanat2",
+  "motor1:1/motor1",
+  "kanat1\":1/kanat1",
+  "motor3:1/motor3",
+  "üst yatak:1/üst yatak",
+  "alt yatak:1/alt yatak"
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   1,
+   9,
+   10
+  ],
+  [
+   3,
+   9,
+   10
+  ],
+  [
+   5,
+   9,
+   10
+  ],
+  [
+   7,
+   10
+  ]
+ ]
+}

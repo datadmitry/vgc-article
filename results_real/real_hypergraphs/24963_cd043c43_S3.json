@@ -1,0 +1,211 @@
+{
+ "assembly": "24963_cd043c43",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component28:1/Body1",
+   "id": "622edd14-054c-11ec-8e09-02d1834e9dbb:6210cdc0-054c-11ec-985c-02d1834e9dbb"
+  },
+  {
+   "no": 2,
+   "name": "Component29:1/Body1",
+   "id": "622f7952-054c-11ec-99fe-02d1834e9dbb:620d4b4c-054c-11ec-9d94-02d1834e9dbb"
+  },
+  {
+   "no": 3,
+   "name": "Component27:1/Body1",
+   "id": "622e40d8-054c-11ec-9127-02d1834e9dbb:621c6682-054c-11ec-9c1b-02d1834e9dbb"
+  },
+  {
+   "no": 4,
+   "name": "legs:1/Body1",
+   "id": "6229fb10-054c-11ec-bd4f-02d1834e9dbb:6201b2a8-054c-11ec-a3b5-02d1834e9dbb"
+  },
+  {
+   "no": 5,
+   "name": "toe (1):1/Body1",
+   "id": "622fee82-054c-11ec-b6f8-02d1834e9dbb:62175d78-054c-11ec-9763-02d1834e9dbb"
+  },
+  {
+   "no": 6,
+   "name": "toe:1/Body1",
+   "id": "622b3394-054c-11ec-90e2-02d1834e9dbb:621ded24-054c-11ec-9585-02d1834e9dbb"
+  },
+  {
+   "no": 7,
+   "name": "Component11:2/Body1",
+   "id": "622ae574-054c-11ec-9486-02d1834e9dbb:62234458-054c-11ec-8316-02d1834e9dbb"
+  },
+  {
+   "no": 8,
+   "name": "Component11:1/Body1",
+   "id": "622a9752-054c-11ec-a4d6-02d1834e9dbb:62234458-054c-11ec-8316-02d1834e9dbb"
+  },
+  {
+   "no": 9,
+   "name": "Component6:1/Body1",
+   "id": "622937c6-054c-11ec-a6a6-02d1834e9dbb:6200ef48-054c-11ec-a304-02d1834e9dbb"
+  },
+  {
+   "no": 10,
+   "name": "jaw:2/Body1",
+   "id": "622dcba4-054c-11ec-bc86-02d1834e9dbb:6209eff4-054c-11ec-b303-02d1834e9dbb"
+  },
+  {
+   "no": 11,
+   "name": "head right:2/Body1",
+   "id": "622d5674-054c-11ec-b6d7-02d1834e9dbb:620b2874-054c-11ec-96c9-02d1834e9dbb"
+  },
+  {
+   "no": 12,
+   "name": "jaw:1/Body1",
+   "id": "622c9324-054c-11ec-ae04-02d1834e9dbb:6209eff4-054c-11ec-b303-02d1834e9dbb"
+  },
+  {
+   "no": 13,
+   "name": "head right:1/Body1",
+   "id": "622ba8c6-054c-11ec-9d88-02d1834e9dbb:620b2874-054c-11ec-96c9-02d1834e9dbb"
+  },
+  {
+   "no": 14,
+   "name": "arm joint:1/Body1",
+   "id": "6228e9a4-054c-11ec-8db4-02d1834e9dbb:62053502-054c-11ec-9485-02d1834e9dbb"
+  },
+  {
+   "no": 15,
+   "name": "wing:1/Body1",
+   "id": "622c1df4-054c-11ec-928b-02d1834e9dbb:62193230-054c-11ec-adb2-02d1834e9dbb"
+  },
+  {
+   "no": 16,
+   "name": "Component7:1/Body1",
+   "id": "6229acf4-054c-11ec-91f0-02d1834e9dbb:61fd93e2-054c-11ec-83d3-02d1834e9dbb"
+  },
+  {
+   "no": 17,
+   "name": "Component17:1/Body1",
+   "id": "62282658-054c-11ec-84ef-02d1834e9dbb:6213b3ee-054c-11ec-af10-02d1834e9dbb"
+  },
+  {
+   "no": 18,
+   "name": "column:1/column",
+   "id": "622678a4-054c-11ec-8adc-02d1834e9dbb:62069490-054c-11ec-a9cf-02d1834e9dbb"
+  },
+  {
+   "no": 19,
+   "name": "Component15:1/Body1",
+   "id": "622ce140-054c-11ec-8944-02d1834e9dbb:621fc1e2-054c-11ec-8ee7-02d1834e9dbb"
+  },
+  {
+   "no": 20,
+   "name": "vertebra 1:1/Body1",
+   "id": "62289b82-054c-11ec-b37c-02d1834e9dbb:61ff8fcc-054c-11ec-a7da-02d1834e9dbb"
+  },
+  {
+   "no": 21,
+   "name": "Component9:1/Body1",
+   "id": "6227d830-054c-11ec-bf54-02d1834e9dbb:62220bd8-054c-11ec-831b-02d1834e9dbb"
+  },
+  {
+   "no": 22,
+   "name": "Component10:1/Body1",
+   "id": "62278a10-054c-11ec-9dcd-02d1834e9dbb:6214ec7a-054c-11ec-b985-02d1834e9dbb"
+  },
+  {
+   "no": 23,
+   "name": "Component8:1/Body1",
+   "id": "62273bf8-054c-11ec-b638-02d1834e9dbb:620eaae2-054c-11ec-b7ce-02d1834e9dbb"
+  }
+ ],
+ "bases": [
+  [
+   4,
+   18
+  ],
+  [
+   17,
+   18
+  ],
+  [
+   3,
+   17
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   9,
+   18
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   18,
+   23
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   4,
+   8
+  ],
+  [
+   18,
+   20
+  ],
+  [
+   18,
+   21
+  ],
+  [
+   18,
+   19
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   9,
+   12
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   18,
+   22
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   6
+  ]
+ ]
+}

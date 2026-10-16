@@ -1,0 +1,171 @@
+{
+ "assembly": "23245_ccd099b6",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Disk Axle:1/Body1",
+   "id": "e8287cfe-05bd-11ec-a1cc-0621f375c677:e82262ba-05bd-11ec-94fd-0621f375c677"
+  },
+  {
+   "no": 2,
+   "name": "Axle Pin:1/Body1",
+   "id": "e828cb1c-05bd-11ec-920d-0621f375c677:e822d7c0-05bd-11ec-a0d8-0621f375c677"
+  },
+  {
+   "no": 3,
+   "name": "Crank:1/Body1",
+   "id": "e826cf54-05bd-11ec-bdfe-0621f375c677:e82102f8-05bd-11ec-a47b-0621f375c677"
+  },
+  {
+   "no": 4,
+   "name": "Crank Handle:1/Body1",
+   "id": "e8271d74-05bd-11ec-bac3-0621f375c677:e8212a36-05bd-11ec-a864-0621f375c677"
+  },
+  {
+   "no": 5,
+   "name": "Drive Axke:1/Body1",
+   "id": "e8268134-05bd-11ec-a3a2-0621f375c677:e820b4ca-05bd-11ec-92cc-0621f375c677"
+  },
+  {
+   "no": 6,
+   "name": "Spider:1/Body2",
+   "id": "e8256fba-05bd-11ec-a2fe-0621f375c677:e821c67e-05bd-11ec-8998-0621f375c677"
+  },
+  {
+   "no": 7,
+   "name": "Spider:1/Body1",
+   "id": "e8256fba-05bd-11ec-a2fe-0621f375c677:e8217834-05bd-11ec-bd22-0621f375c677"
+  },
+  {
+   "no": 8,
+   "name": "Roller:3/Body1",
+   "id": "e8265a1e-05bd-11ec-96c6-0621f375c677:e8208dba-05bd-11ec-a716-0621f375c677"
+  },
+  {
+   "no": 9,
+   "name": "Roller:2/Body1",
+   "id": "e8260c08-05bd-11ec-94f6-0621f375c677:e8208dba-05bd-11ec-a716-0621f375c677"
+  },
+  {
+   "no": 10,
+   "name": "Roller:1/Body1",
+   "id": "e825bdda-05bd-11ec-820d-0621f375c677:e8208dba-05bd-11ec-a716-0621f375c677"
+  },
+  {
+   "no": 11,
+   "name": "Roller Axle:3/Body1",
+   "id": "e82807ca-05bd-11ec-83d2-0621f375c677:e822fef4-05bd-11ec-bcdf-0621f375c677"
+  },
+  {
+   "no": 12,
+   "name": "Roller Axle:1/Body1",
+   "id": "e8276b8c-05bd-11ec-9a92-0621f375c677:e822fef4-05bd-11ec-bcdf-0621f375c677"
+  },
+  {
+   "no": 13,
+   "name": "Roller Axle:2/Body1",
+   "id": "e827b9ae-05bd-11ec-8ffb-0621f375c677:e822fef4-05bd-11ec-bcdf-0621f375c677"
+  },
+  {
+   "no": 14,
+   "name": "Spacer:1/Body1",
+   "id": "e824fa8c-05bd-11ec-8c1b-0621f375c677:e81eb8fa-05bd-11ec-8cda-0621f375c677"
+  },
+  {
+   "no": 15,
+   "name": "Bearing:2/Body1",
+   "id": "e82548ae-05bd-11ec-8b70-0621f375c677:e821ed6e-05bd-11ec-91f3-0621f375c677"
+  },
+  {
+   "no": 16,
+   "name": "Bearing:1/Body1",
+   "id": "e824d386-05bd-11ec-bdf5-0621f375c677:e821ed6e-05bd-11ec-91f3-0621f375c677"
+  },
+  {
+   "no": 17,
+   "name": "Base Plate:1/Body1",
+   "id": "e8248564-05bd-11ec-a5f5-0621f375c677:e81f0724-05bd-11ec-a550-0621f375c677"
+  },
+  {
+   "no": 18,
+   "name": "Back Plate:1/Body1",
+   "id": "e824ac74-05bd-11ec-89f3-0621f375c677:e8215158-05bd-11ec-a239-0621f375c677"
+  },
+  {
+   "no": 19,
+   "name": "Disk:1/Body1",
+   "id": "e8241035-05bd-11ec-921b-0621f375c677:e8221480-05bd-11ec-a3f2-0621f375c677"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   7,
+   11
+  ],
+  [
+   7,
+   12
+  ],
+  [
+   7,
+   13
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   6,
+   16
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   17,
+   18
+  ],
+  [
+   1,
+   19
+  ],
+  [
+   18,
+   19
+  ]
+ ]
+}

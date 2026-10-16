@@ -1,0 +1,125 @@
+{
+ "assembly": "24573_f09c67f3",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component9:1/Body1",
+   "id": "210437e2-060b-11ec-806c-06ca3c0dfbd1:20ffa43e-060b-11ec-911e-06ca3c0dfbd1"
+  },
+  {
+   "no": 2,
+   "name": "Insert Plate:1/Insert Plate",
+   "id": "21060ca2-060b-11ec-9d56-06ca3c0dfbd1:20fe6be2-060b-11ec-a21b-06ca3c0dfbd1"
+  },
+  {
+   "no": 3,
+   "name": "Top Plate:1/Top Plate",
+   "id": "2103e9c2-060b-11ec-a6e1-06ca3c0dfbd1:20fe1d94-060b-11ec-9026-06ca3c0dfbd1"
+  },
+  {
+   "no": 4,
+   "name": "Drill Guide:1/Body1",
+   "id": "2104fb30-060b-11ec-ba04-06ca3c0dfbd1:210067a8-060b-11ec-a0e4-06ca3c0dfbd1"
+  },
+  {
+   "no": 5,
+   "name": "Drill Guide:2/Body1",
+   "id": "21054954-060b-11ec-aa70-06ca3c0dfbd1:210067a8-060b-11ec-a0e4-06ca3c0dfbd1"
+  },
+  {
+   "no": 6,
+   "name": "Handle:1/Handle",
+   "id": "21037490-060b-11ec-826b-06ca3c0dfbd1:20ff07fa-060b-11ec-9fd7-06ca3c0dfbd1"
+  },
+  {
+   "no": 7,
+   "name": "Pin_Handle:1/Pin",
+   "id": "21039ba2-060b-11ec-9f81-06ca3c0dfbd1:20fdf6d8-060b-11ec-8a45-06ca3c0dfbd1"
+  },
+  {
+   "no": 8,
+   "name": "Component3:1/Body1",
+   "id": "2102b146-060b-11ec-8a13-06ca3c0dfbd1:20fcbdd2-060b-11ec-b005-06ca3c0dfbd1"
+  },
+  {
+   "no": 9,
+   "name": "Bolt:1/Bolt",
+   "id": "2102ff64-060b-11ec-bb1e-06ca3c0dfbd1:20fff24c-060b-11ec-937c-06ca3c0dfbd1"
+  },
+  {
+   "no": 10,
+   "name": "Bolt (1):1/Bolt (1)",
+   "id": "21032674-060b-11ec-9219-06ca3c0dfbd1:20feb9e2-060b-11ec-89f1-06ca3c0dfbd1"
+  },
+  {
+   "no": 11,
+   "name": "Vertical Plate:1/Vertical Frame",
+   "id": "21028a30-060b-11ec-a4a2-06ca3c0dfbd1:20fda862-060b-11ec-870c-06ca3c0dfbd1"
+  },
+  {
+   "no": 12,
+   "name": "Base:1/Body1",
+   "id": "2104ad12-060b-11ec-b22d-06ca3c0dfbd1:20fe92e2-060b-11ec-9089-06ca3c0dfbd1"
+  },
+  {
+   "no": 13,
+   "name": "Component10:1/Body1",
+   "id": "21045ef4-060b-11ec-a5bd-06ca3c0dfbd1:21001962-060b-11ec-8cef-06ca3c0dfbd1"
+  },
+  {
+   "no": 14,
+   "name": "Shaft:1/Shaft",
+   "id": "21023c1b-060b-11ec-893c-06ca3c0dfbd1:20fd0c40-060b-11ec-92f0-06ca3c0dfbd1"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   6,
+   7,
+   14
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   3,
+   11
+  ],
+  [
+   8,
+   9,
+   11
+  ],
+  [
+   8,
+   10,
+   11
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   11,
+   14
+  ]
+ ]
+}

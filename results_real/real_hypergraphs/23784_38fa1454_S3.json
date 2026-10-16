@@ -1,0 +1,236 @@
+{
+ "assembly": "23784_38fa1454",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Control valve:1/Control Valve",
+   "id": "81de0eae-059b-11ec-8143-061e4e83ef1b:81cea558-059b-11ec-8b3e-061e4e83ef1b"
+  },
+  {
+   "no": 2,
+   "name": "Frame:1/Frame",
+   "id": "81deaa76-059b-11ec-8fd5-061e4e83ef1b:81ce56e8-059b-11ec-877a-061e4e83ef1b"
+  },
+  {
+   "no": 3,
+   "name": "Star grip:1/Star grip",
+   "id": "81dd720a-059b-11ec-bc41-061e4e83ef1b:81d2756c-059b-11ec-8b99-061e4e83ef1b"
+  },
+  {
+   "no": 4,
+   "name": "Ring:1/Ring",
+   "id": "81dc607e-059b-11ec-9794-061e4e83ef1b:81d1161c-059b-11ec-ae6c-061e4e83ef1b"
+  },
+  {
+   "no": 5,
+   "name": "Shaft:1/Shaft",
+   "id": "81dbc4ca-059b-11ec-b8d1-061e4e83ef1b:81d1b238-059b-11ec-bf3f-061e4e83ef1b"
+  },
+  {
+   "no": 6,
+   "name": "Link:1/Body1",
+   "id": "81dcfcd0-059b-11ec-94cb-061e4e83ef1b:81d18b18-059b-11ec-9d10-061e4e83ef1b"
+  },
+  {
+   "no": 7,
+   "name": "Coupling male:1/Coupling male",
+   "id": "81da64ae-059b-11ec-a179-061e4e83ef1b:81cfdd64-059b-11ec-8f32-061e4e83ef1b"
+  },
+  {
+   "no": 8,
+   "name": "Return Hose:1/Pressure hose",
+   "id": "81db4f1c-059b-11ec-a680-061e4e83ef1b:81d13d06-059b-11ec-8b0f-061e4e83ef1b"
+  },
+  {
+   "no": 9,
+   "name": "Pressure Hose:1/Return hose",
+   "id": "81dad9e4-059b-11ec-bff0-061e4e83ef1b:81d02ba2-059b-11ec-ae59-061e4e83ef1b"
+  },
+  {
+   "no": 10,
+   "name": "Handhold:1/Handhold",
+   "id": "81da168a-059b-11ec-9e40-061e4e83ef1b:81cf8f80-059b-11ec-947a-061e4e83ef1b"
+  },
+  {
+   "no": 11,
+   "name": "Link (1):1/Body1",
+   "id": "81d9a15a-059b-11ec-8473-061e4e83ef1b:81cf1a34-059b-11ec-979e-061e4e83ef1b"
+  },
+  {
+   "no": 12,
+   "name": "Blade:1/Body1",
+   "id": "81d90518-059b-11ec-b432-061e4e83ef1b:81d079d8-059b-11ec-be30-061e4e83ef1b"
+  },
+  {
+   "no": 13,
+   "name": "Component24:1/Body1",
+   "id": "81df1f9a-059b-11ec-bdde-061e4e83ef1b:81d338f4-059b-11ec-8fed-061e4e83ef1b"
+  },
+  {
+   "no": 14,
+   "name": "Blade (1):1/Body1",
+   "id": "81d868da-059b-11ec-9ee4-061e4e83ef1b:81cf4142-059b-11ec-9703-061e4e83ef1b"
+  },
+  {
+   "no": 15,
+   "name": "Component25:1/Body1",
+   "id": "81dfe2fe-059b-11ec-9748-061e4e83ef1b:81d0c7f4-059b-11ec-924d-061e4e83ef1b"
+  },
+  {
+   "no": 16,
+   "name": "ISO 2341:1/Body1",
+   "id": "81d7f3ac-059b-11ec-81f5-061e4e83ef1b:81d052a6-059b-11ec-b53f-061e4e83ef1b"
+  },
+  {
+   "no": 17,
+   "name": "ISO 2341 (1):1/Body1",
+   "id": "81d7a59e-059b-11ec-a21d-061e4e83ef1b:81cecc10-059b-11ec-bb90-061e4e83ef1b"
+  },
+  {
+   "no": 18,
+   "name": "ISO 2340 (2):1/Body1",
+   "id": "81d7577e-059b-11ec-903f-061e4e83ef1b:81ce2fca-059b-11ec-9c9e-061e4e83ef1b"
+  },
+  {
+   "no": 19,
+   "name": "ISO 4032:1/Body1",
+   "id": "81d7095c-059b-11ec-908c-061e4e83ef1b:81cde194-059b-11ec-ab06-061e4e83ef1b"
+  },
+  {
+   "no": 20,
+   "name": "ISO 2340 (3):1/Body1",
+   "id": "81d6941a-059b-11ec-b200-061e4e83ef1b:81cd937a-059b-11ec-ba81-061e4e83ef1b"
+  },
+  {
+   "no": 21,
+   "name": "ISO 2340:1/Body1",
+   "id": "81d645f8-059b-11ec-8505-061e4e83ef1b:81cd45d4-059b-11ec-936c-061e4e83ef1b"
+  },
+  {
+   "no": 22,
+   "name": "ISO 2340 (1):1/Body1",
+   "id": "81d5f7dc-059b-11ec-8e22-061e4e83ef1b:81cd1e78-059b-11ec-9f51-061e4e83ef1b"
+  },
+  {
+   "no": 23,
+   "name": "Handle:1/Body1",
+   "id": "81d5a9c0-059b-11ec-9aac-061e4e83ef1b:81cdba80-059b-11ec-9bbd-061e4e83ef1b"
+  },
+  {
+   "no": 24,
+   "name": "ISO 4032 (1):1/Body1",
+   "id": "81d53488-059b-11ec-9cac-061e4e83ef1b:81cca906-059b-11ec-be44-061e4e83ef1b"
+  }
+ ],
+ "bases": [
+  [
+   2,
+   12
+  ],
+  [
+   2,
+   14
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   10
+  ],
+  [
+   2,
+   4,
+   5
+  ],
+  [
+   5,
+   6,
+   12
+  ],
+  [
+   5,
+   11,
+   14
+  ],
+  [
+   2,
+   23
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   7,
+   8,
+   10
+  ],
+  [
+   2,
+   12,
+   17
+  ],
+  [
+   2,
+   14,
+   16
+  ],
+  [
+   2,
+   11,
+   14,
+   20
+  ],
+  [
+   2,
+   6,
+   12,
+   18
+  ],
+  [
+   5,
+   11,
+   14,
+   22
+  ],
+  [
+   5,
+   6,
+   12,
+   21
+  ],
+  [
+   2,
+   19,
+   23
+  ],
+  [
+   2,
+   23,
+   24
+  ]
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "assembly": "21797_69df08d5",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "long strip (1):1/Body7",
+   "id": "bb22b6a6-05b8-11ec-a2f9-02af3d83c7bf:bb0ee082-05b8-11ec-b091-02af3d83c7bf"
+  },
+  {
+   "no": 2,
+   "name": "Long Strip color Change:1/Body1",
+   "id": "bb23ef2e-05b8-11ec-b4d8-02af3d83c7bf:bb123c14-05b8-11ec-a5d2-02af3d83c7bf"
+  },
+  {
+   "no": 3,
+   "name": "Long Strip color Change:1/Body2",
+   "id": "bb23ef2e-05b8-11ec-b4d8-02af3d83c7bf:bb126346-05b8-11ec-b067-02af3d83c7bf"
+  },
+  {
+   "no": 4,
+   "name": "Long Strip color Change:1/Body3",
+   "id": "bb23ef2e-05b8-11ec-b4d8-02af3d83c7bf:bb12b14a-05b8-11ec-a465-02af3d83c7bf"
+  },
+  {
+   "no": 5,
+   "name": "Short Strip:1/Body1",
+   "id": "bb21a564-05b8-11ec-8680-02af3d83c7bf:bb11c6d2-05b8-11ec-9126-02af3d83c7bf"
+  },
+  {
+   "no": 6,
+   "name": "Short Strip color change:1/Body1",
+   "id": "bb235306-05b8-11ec-a871-02af3d83c7bf:bb0f7cfe-05b8-11ec-af00-02af3d83c7bf"
+  },
+  {
+   "no": 7,
+   "name": "Short Strip color change:1/Body2",
+   "id": "bb235306-05b8-11ec-a871-02af3d83c7bf:bb0fcb06-05b8-11ec-9cc0-02af3d83c7bf"
+  },
+  {
+   "no": 8,
+   "name": "Short Strip color change:1/Body3",
+   "id": "bb235306-05b8-11ec-a871-02af3d83c7bf:bb0ff21c-05b8-11ec-b395-02af3d83c7bf"
+  },
+  {
+   "no": 9,
+   "name": "Box Outline:1/Body2",
+   "id": "bb1e70e6-05b8-11ec-a36a-02af3d83c7bf:bb10403e-05b8-11ec-8041-02af3d83c7bf"
+  },
+  {
+   "no": 10,
+   "name": "Log 3:1/Body1",
+   "id": "bb1d8686-05b8-11ec-9651-02af3d83c7bf:bb14fb68-05b8-11ec-9c35-02af3d83c7bf"
+  },
+  {
+   "no": 11,
+   "name": "Fish:1/Body1",
+   "id": "bb1dfbb8-05b8-11ec-b1ec-02af3d83c7bf:bb14380c-05b8-11ec-a41f-02af3d83c7bf"
+  },
+  {
+   "no": 12,
+   "name": "log 2:1/Body1",
+   "id": "bb1d386c-05b8-11ec-9df0-02af3d83c7bf:bb14ad30-05b8-11ec-9385-02af3d83c7bf"
+  },
+  {
+   "no": 13,
+   "name": "Log 1:1/Body1",
+   "id": "bb1cc334-05b8-11ec-a7be-02af3d83c7bf:bb1374a4-05b8-11ec-b771-02af3d83c7bf"
+  },
+  {
+   "no": 14,
+   "name": "Head:1/Body1",
+   "id": "bb1c26f4-05b8-11ec-9c62-02af3d83c7bf:bb12d864-05b8-11ec-85cd-02af3d83c7bf"
+  },
+  {
+   "no": 15,
+   "name": "Letter E at Head:1/Body1",
+   "id": "bb1bb1ca-05b8-11ec-bfe8-02af3d83c7bf:bb13c2dc-05b8-11ec-a285-02af3d83c7bf"
+  },
+  {
+   "no": 16,
+   "name": "left foot:1/Body1",
+   "id": "bb1b3c9e-05b8-11ec-aae1-02af3d83c7bf:bb16f71c-05b8-11ec-8926-02af3d83c7bf"
+  },
+  {
+   "no": 17,
+   "name": "right foot:1/Body1",
+   "id": "bb1aee74-05b8-11ec-b58b-02af3d83c7bf:bb17453e-05b8-11ec-804a-02af3d83c7bf"
+  },
+  {
+   "no": 18,
+   "name": "Letter A:1/Body1",
+   "id": "bb1a7948-05b8-11ec-8279-02af3d83c7bf:bb1681cc-05b8-11ec-9069-02af3d83c7bf"
+  },
+  {
+   "no": 19,
+   "name": "Letter G:1/Body1",
+   "id": "bb1a0410-05b8-11ec-a33b-02af3d83c7bf:bb160ca8-05b8-11ec-8660-02af3d83c7bf"
+  },
+  {
+   "no": 20,
+   "name": "Letter L:1/Body1",
+   "id": "bb198ee4-05b8-11ec-bb4c-02af3d83c7bf:bb159788-05b8-11ec-b526-02af3d83c7bf"
+  },
+  {
+   "no": 21,
+   "name": "Letter E:1/Body1",
+   "id": "bb1919b6-05b8-11ec-b04c-02af3d83c7bf:bb154946-05b8-11ec-9c54-02af3d83c7bf"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   5,
+   9
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   11,
+   14
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   15,
+   18
+  ],
+  [
+   9,
+   11,
+   12,
+   13
+  ],
+  [
+   18,
+   19
+  ],
+  [
+   19,
+   20
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   11,
+   16,
+   18
+  ],
+  [
+   13,
+   17,
+   18
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   1,
+   2,
+   9
+  ],
+  [
+   1,
+   3,
+   9
+  ],
+  [
+   1,
+   4,
+   9
+  ],
+  [
+   5,
+   6,
+   9
+  ],
+  [
+   5,
+   8,
+   9
+  ],
+  [
+   5,
+   7,
+   9
+  ]
+ ]
+}

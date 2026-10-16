@@ -1,0 +1,114 @@
+{
+ "assembly": "25424_c1308e72",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Cover:1/Body1",
+   "id": "fee8f4ee-0564-11ec-8b85-0a8cb97d1be9:fce9065e-0564-11ec-98ff-0a8cb97d1be9"
+  },
+  {
+   "no": 2,
+   "name": "Ant:1/Body1",
+   "id": "fee96a1c-0564-11ec-83d4-0a8cb97d1be9:fe997582-0564-11ec-9578-0a8cb97d1be9"
+  },
+  {
+   "no": 3,
+   "name": "Butt Speaker Cover:1/Body1",
+   "id": "fee65cde-0564-11ec-bef1-0a8cb97d1be9:fdccfddc-0564-11ec-94bb-0a8cb97d1be9"
+  },
+  {
+   "no": 4,
+   "name": "Top Lense:1/Body1",
+   "id": "fee7955e-0564-11ec-abe3-0a8cb97d1be9:fdc50e74-0564-11ec-b7ab-0a8cb97d1be9"
+  },
+  {
+   "no": 5,
+   "name": "Top Lense:1/Body2",
+   "id": "fee7955e-0564-11ec-abe3-0a8cb97d1be9:fdc8b7fa-0564-11ec-8e77-0a8cb97d1be9"
+  },
+  {
+   "no": 6,
+   "name": "Main Body:1/Body2",
+   "id": "fee60ebe-0564-11ec-902b-0a8cb97d1be9:fe6d8366-0564-11ec-b6f5-0a8cb97d1be9"
+  },
+  {
+   "no": 7,
+   "name": "Top Light:1/Body3",
+   "id": "fee80a8c-0564-11ec-922d-0a8cb97d1be9:fe679010-0564-11ec-9e0a-0a8cb97d1be9"
+  },
+  {
+   "no": 8,
+   "name": "Front Lense:1/Body1",
+   "id": "fee6d20c-0564-11ec-a9bb-0a8cb97d1be9:fe62fc22-0564-11ec-90f5-0a8cb97d1be9"
+  },
+  {
+   "no": 9,
+   "name": "Front Top Light:1/Body1",
+   "id": "fee9df50-0564-11ec-ab21-0a8cb97d1be9:fe6a766e-0564-11ec-afbc-0a8cb97d1be9"
+  },
+  {
+   "no": 10,
+   "name": "Rear Detail:1/Body1",
+   "id": "fee7202e-0564-11ec-ac36-0a8cb97d1be9:fcf673e8-0564-11ec-9a49-0a8cb97d1be9"
+  },
+  {
+   "no": 11,
+   "name": "Top Light:1/Body2",
+   "id": "fee80a8c-0564-11ec-922d-0a8cb97d1be9:fe654636-0564-11ec-bcb6-0a8cb97d1be9"
+  },
+  {
+   "no": 12,
+   "name": "Arm:1/Body1",
+   "id": "fee0dea4-0564-11ec-814c-0a8cb97d1be9:febf9b14-0564-11ec-9866-0a8cb97d1be9"
+  }
+ ],
+ "bases": [
+  [
+   6,
+   10
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   3,
+   4,
+   6
+  ],
+  [
+   3,
+   5,
+   6
+  ],
+  [
+   6,
+   12
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   11
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   1,
+   2
+  ]
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "assembly": "24070_485194e7",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Pencil Grip Screw v2 (1):2/Body3",
+   "id": "0620ca5a-0602-11ec-97f0-0a2ba9429539:06130eb4-0602-11ec-816f-0a2ba9429539"
+  },
+  {
+   "no": 2,
+   "name": "Pencil Grip Thumbscrew v2 (1):2/Body1",
+   "id": "06211880-0602-11ec-87aa-0a2ba9429539:06149566-0602-11ec-b3ab-0a2ba9429539"
+  },
+  {
+   "no": 3,
+   "name": "Pencil Grip Screw v2:1/Body3",
+   "id": "061ece8c-0602-11ec-ac02-0a2ba9429539:0611d63e-0602-11ec-82a3-0a2ba9429539"
+  },
+  {
+   "no": 4,
+   "name": "Pencil Grip Thumbscrew v2:1/Body1",
+   "id": "061f1ca8-0602-11ec-968c-0a2ba9429539:060c57f8-0602-11ec-b0a0-0a2ba9429539"
+  },
+  {
+   "no": 5,
+   "name": "Central Needle Retainer v4:1/Body1",
+   "id": "061b4c18-0602-11ec-9e00-0a2ba9429539:0617f0be-0602-11ec-8859-0a2ba9429539"
+  },
+  {
+   "no": 6,
+   "name": "Untitled v1:1/Body1",
+   "id": "061c5d86-0602-11ec-907f-0a2ba9429539:060e2cd0-0602-11ec-9bec-0a2ba9429539"
+  },
+  {
+   "no": 7,
+   "name": "Swivel Tube v3:1/Body1",
+   "id": "061afdfa-0602-11ec-a578-0a2ba9429539:060ddeb4-0602-11ec-85be-0a2ba9429539"
+  },
+  {
+   "no": 8,
+   "name": "Adjustment Thumbscrew v3:1/Body1",
+   "id": "061dbd18-0602-11ec-b094-0a2ba9429539:0615a72c-0602-11ec-9604-0a2ba9429539"
+  },
+  {
+   "no": 9,
+   "name": "Pencil Grip v9:1/Body1",
+   "id": "061a88c8-0602-11ec-ae49-0a2ba9429539:061028d4-0602-11ec-bb0f-0a2ba9429539"
+  },
+  {
+   "no": 10,
+   "name": "Pencil Lead v3:1/Body1",
+   "id": "06229f1e-0602-11ec-9522-0a2ba9429539:0618b458-0602-11ec-a8ec-0a2ba9429539"
+  },
+  {
+   "no": 11,
+   "name": "Swivel Leg v6:1/Body1",
+   "id": "061a3aac-0602-11ec-9e35-0a2ba9429539:06111302-0602-11ec-b71e-0a2ba9429539"
+  },
+  {
+   "no": 12,
+   "name": "Pivot v1:1/Body1",
+   "id": "061d6ef6-0602-11ec-8c2b-0a2ba9429539:0611af38-0602-11ec-98d6-0a2ba9429539"
+  },
+  {
+   "no": 13,
+   "name": "Swivel Boss v3:1/Body1",
+   "id": "0619ec86-0602-11ec-99d5-0a2ba9429539:06100170-0602-11ec-b4f1-0a2ba9429539"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   5,
+   6,
+   7
+  ],
+  [
+   7,
+   13
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   3,
+   4,
+   11
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   11,
+   12,
+   13
+  ]
+ ]
+}

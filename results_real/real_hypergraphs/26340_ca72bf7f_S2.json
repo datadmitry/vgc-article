@@ -1,0 +1,55 @@
+{
+ "assembly": "26340_ca72bf7f",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Torso:1/Body1",
+   "id": "36ad926e-0611-11ec-91d2-0ac51587b959:369acde4-0611-11ec-82e3-0ac51587b959"
+  },
+  {
+   "no": 2,
+   "name": "Back Slider:1/Body1",
+   "id": "36bea968-0611-11ec-9cf6-0ac51587b959:36968828-0611-11ec-b7f4-0ac51587b959"
+  },
+  {
+   "no": 3,
+   "name": "Waist:1/Body1",
+   "id": "36a9c1da-0611-11ec-b0c7-0ac51587b959:368faa2e-0611-11ec-820e-0ac51587b959"
+  },
+  {
+   "no": 4,
+   "name": "Left Thigh:1/Body1",
+   "id": "36a295ec-0611-11ec-874b-0ac51587b959:368e7274-0611-11ec-80e2-0ac51587b959"
+  },
+  {
+   "no": 5,
+   "name": "Right Thigh:1/Body1",
+   "id": "36a1d29c-0611-11ec-8e33-0ac51587b959:3698f954-0611-11ec-8cc1-0ac51587b959"
+  },
+  {
+   "no": 6,
+   "name": "Body12",
+   "id": "root:369a7fe2-0611-11ec-acaf-0ac51587b959"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3,
+   6
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ]
+ ]
+}

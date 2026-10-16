@@ -1,0 +1,121 @@
+{
+ "assembly": "24012_097cf980",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component8:1/Body1",
+   "id": "8b323854-05d6-11ec-88fe-0690942d3ea3:8b2da470-05d6-11ec-a0cf-0690942d3ea3"
+  },
+  {
+   "no": 2,
+   "name": "Component9:1/Body1",
+   "id": "8b325f5e-05d6-11ec-a4f7-0690942d3ea3:8b2e40b4-05d6-11ec-81ef-0690942d3ea3"
+  },
+  {
+   "no": 3,
+   "name": "screw:1/Body1",
+   "id": "8b31c31a-05d6-11ec-b1cb-0690942d3ea3:8b2df29a-05d6-11ec-b6c7-0690942d3ea3"
+  },
+  {
+   "no": 4,
+   "name": "nut:1/Body1",
+   "id": "8b31ea34-05d6-11ec-b974-0690942d3ea3:8b2e19da-05d6-11ec-87db-0690942d3ea3"
+  },
+  {
+   "no": 5,
+   "name": "cap:1/Body1",
+   "id": "8b317500-05d6-11ec-9d1b-0690942d3ea3:8b2e8ec8-05d6-11ec-8920-0690942d3ea3"
+  },
+  {
+   "no": 6,
+   "name": "Component4:1/Body1",
+   "id": "8b314df4-05d6-11ec-b33b-0690942d3ea3:8b2d07ac-05d6-11ec-a62d-0690942d3ea3"
+  },
+  {
+   "no": 7,
+   "name": "piston pin:1/Body1",
+   "id": "8b30ffd4-05d6-11ec-adf9-0690942d3ea3:8b2f03ec-05d6-11ec-8012-0690942d3ea3"
+  },
+  {
+   "no": 8,
+   "name": "Body1",
+   "id": "root:8b27ff1c-05d6-11ec-bd06-0690942d3ea3"
+  },
+  {
+   "no": 9,
+   "name": "ring:4/Body1",
+   "id": "8b30b1b8-05d6-11ec-8633-0690942d3ea3:8b2edce4-05d6-11ec-8ce6-0690942d3ea3"
+  },
+  {
+   "no": 10,
+   "name": "ring:3/Body1",
+   "id": "8b308aa4-05d6-11ec-a8e6-0690942d3ea3:8b2edce4-05d6-11ec-8ce6-0690942d3ea3"
+  },
+  {
+   "no": 11,
+   "name": "ring:2/Body1",
+   "id": "8b303c86-05d6-11ec-8340-0690942d3ea3:8b2edce4-05d6-11ec-8ce6-0690942d3ea3"
+  },
+  {
+   "no": 12,
+   "name": "ring:1/Body1",
+   "id": "8b301576-05d6-11ec-a291-0690942d3ea3:8b2edce4-05d6-11ec-8ce6-0690942d3ea3"
+  },
+  {
+   "no": 13,
+   "name": "ring5:1/Body1",
+   "id": "8b30d8c6-05d6-11ec-a235-0690942d3ea3:8b2dcb6e-05d6-11ec-baf5-0690942d3ea3"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   6
+  ],
+  [
+   1,
+   5,
+   6
+  ],
+  [
+   3,
+   4,
+   6
+  ],
+  [
+   3,
+   5,
+   6
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   8,
+   12
+  ],
+  [
+   8,
+   13
+  ]
+ ]
+}

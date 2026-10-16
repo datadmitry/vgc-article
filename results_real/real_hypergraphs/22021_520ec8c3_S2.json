@@ -1,0 +1,234 @@
+{
+ "assembly": "22021_520ec8c3",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component12:1/Body1",
+   "id": "2d49e986-05d2-11ec-b78f-06368d9f66a5:2d337bc6-05d2-11ec-b738-06368d9f66a5"
+  },
+  {
+   "no": 2,
+   "name": "Component11:5/Body1",
+   "id": "2d4b709c-05d2-11ec-9574-06368d9f66a5:2d2cc506-05d2-11ec-8bb9-06368d9f66a5"
+  },
+  {
+   "no": 3,
+   "name": "Component11:3/Body1",
+   "id": "2d4444b6-05d2-11ec-8cb0-06368d9f66a5:2d2cc506-05d2-11ec-8bb9-06368d9f66a5"
+  },
+  {
+   "no": 4,
+   "name": "Component12:1/Body1",
+   "id": "2d464074-05d2-11ec-9e6d-06368d9f66a5:2d337bc6-05d2-11ec-b738-06368d9f66a5"
+  },
+  {
+   "no": 5,
+   "name": "Component12:1/Body1",
+   "id": "2d438118-05d2-11ec-88a4-06368d9f66a5:2d337bc6-05d2-11ec-b738-06368d9f66a5"
+  },
+  {
+   "no": 6,
+   "name": "Component11:4/Body1",
+   "id": "2d47036e-05d2-11ec-87c7-06368d9f66a5:2d2cc506-05d2-11ec-8bb9-06368d9f66a5"
+  },
+  {
+   "no": 7,
+   "name": "Component11:2/Body1",
+   "id": "2d41ac7e-05d2-11ec-8b05-06368d9f66a5:2d2cc506-05d2-11ec-8bb9-06368d9f66a5"
+  },
+  {
+   "no": 8,
+   "name": "Component12:1/Body1",
+   "id": "2d50a064-05d2-11ec-a938-06368d9f66a5:2d337bc6-05d2-11ec-b738-06368d9f66a5"
+  },
+  {
+   "no": 9,
+   "name": "Component12:1/Body1",
+   "id": "2d411062-05d2-11ec-b2d3-06368d9f66a5:2d337bc6-05d2-11ec-b738-06368d9f66a5"
+  },
+  {
+   "no": 10,
+   "name": "Component11:6/Body1",
+   "id": "2d51ffe8-05d2-11ec-b759-06368d9f66a5:2d2cc506-05d2-11ec-8bb9-06368d9f66a5"
+  },
+  {
+   "no": 11,
+   "name": "Component12:1/Body1",
+   "id": "2d3b922e-05d2-11ec-8ad6-06368d9f66a5:2d337bc6-05d2-11ec-b738-06368d9f66a5"
+  },
+  {
+   "no": 12,
+   "name": "Component11:1/Body1",
+   "id": "2d3ca398-05d2-11ec-b82a-06368d9f66a5:2d2cc506-05d2-11ec-8bb9-06368d9f66a5"
+  },
+  {
+   "no": 13,
+   "name": "Component8:3/Body1",
+   "id": "2d396f1a-05d2-11ec-bcb2-06368d9f66a5:2d30e3ca-05d2-11ec-80ae-06368d9f66a5"
+  },
+  {
+   "no": 14,
+   "name": "Component7:3/Body1",
+   "id": "2d38f9e6-05d2-11ec-bafb-06368d9f66a5:2d2ff95e-05d2-11ec-bcbd-06368d9f66a5"
+  },
+  {
+   "no": 15,
+   "name": "Component8:1/Body1",
+   "id": "2d383676-05d2-11ec-94e2-06368d9f66a5:2d30e3ca-05d2-11ec-80ae-06368d9f66a5"
+  },
+  {
+   "no": 16,
+   "name": "Component7:1/Body1",
+   "id": "2d37e876-05d2-11ec-8076-06368d9f66a5:2d2ff95e-05d2-11ec-bcbd-06368d9f66a5"
+  },
+  {
+   "no": 17,
+   "name": "Component6:2/Body1",
+   "id": "2d379a50-05d2-11ec-accd-06368d9f66a5:2d2c4fdc-05d2-11ec-b1f8-06368d9f66a5"
+  },
+  {
+   "no": 18,
+   "name": "Component6:1/Body1",
+   "id": "2d374c52-05d2-11ec-b896-06368d9f66a5:2d2c4fdc-05d2-11ec-b1f8-06368d9f66a5"
+  },
+  {
+   "no": 19,
+   "name": "Component5:1/Body1",
+   "id": "2d36fe1e-05d2-11ec-85b4-06368d9f66a5:2d2bb3a2-05d2-11ec-844f-06368d9f66a5"
+  },
+  {
+   "no": 20,
+   "name": "Component4:1/Body1",
+   "id": "2d36b01e-05d2-11ec-9f1a-06368d9f66a5:2d2aa21e-05d2-11ec-ac5d-06368d9f66a5"
+  },
+  {
+   "no": 21,
+   "name": "Component3:1/Body1",
+   "id": "2d3661e8-05d2-11ec-99e6-06368d9f66a5:2d2f5d26-05d2-11ec-95f3-06368d9f66a5"
+  },
+  {
+   "no": 22,
+   "name": "Component2:1/Body1",
+   "id": "2d35ec76-05d2-11ec-810f-06368d9f66a5:2d2ee7ee-05d2-11ec-8f49-06368d9f66a5"
+  },
+  {
+   "no": 23,
+   "name": "Component1:1/Body1",
+   "id": "2d359e86-05d2-11ec-be5c-06368d9f66a5:2d2e72d0-05d2-11ec-8a69-06368d9f66a5"
+  },
+  {
+   "no": 24,
+   "name": "Component9:1/Body1",
+   "id": "2d39e486-05d2-11ec-b6d7-06368d9f66a5:2d2fab50-05d2-11ec-9a67-06368d9f66a5"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   13
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   13
+  ],
+  [
+   3,
+   15
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   6,
+   15
+  ],
+  [
+   7,
+   13
+  ],
+  [
+   7,
+   15
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   10,
+   15
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   12,
+   15
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   14,
+   18,
+   19
+  ],
+  [
+   16,
+   17,
+   19
+  ],
+  [
+   19,
+   20
+  ],
+  [
+   19,
+   21
+  ],
+  [
+   19,
+   22
+  ],
+  [
+   19,
+   23
+  ]
+ ]
+}

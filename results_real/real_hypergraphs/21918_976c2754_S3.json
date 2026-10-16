@@ -1,0 +1,142 @@
+{
+ "assembly": "21918_976c2754",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Jack Screw v2:1/Body1",
+   "id": "57d6dcfe-057a-11ec-a7bb-0a8b801be05d:57c8fa7e-057a-11ec-a1f8-0a8b801be05d"
+  },
+  {
+   "no": 2,
+   "name": "Screw Clearance Washer v1:1/Body1",
+   "id": "57d9ea3e-057a-11ec-90dc-0a8b801be05d:57cfff50-057a-11ec-ac40-0a8b801be05d"
+  },
+  {
+   "no": 3,
+   "name": "Lift Plate v1:1/Body1",
+   "id": "57d57d70-057a-11ec-8e12-0a8b801be05d:57c4dc2e-057a-11ec-97b8-0a8b801be05d"
+  },
+  {
+   "no": 4,
+   "name": "Upper Rivet v1 (1):1/Body1",
+   "id": "57d667d0-057a-11ec-abba-0a8b801be05d:57c8d374-057a-11ec-9c54-0a8b801be05d"
+  },
+  {
+   "no": 5,
+   "name": "Upper Rivet v1:1/Body1",
+   "id": "57d619ae-057a-11ec-a5d2-0a8b801be05d:57c85e38-057a-11ec-b284-0a8b801be05d"
+  },
+  {
+   "no": 6,
+   "name": "Nut v2:1/Body1",
+   "id": "57d52f58-057a-11ec-ac62-0a8b801be05d:57c7c22e-057a-11ec-a801-0a8b801be05d"
+  },
+  {
+   "no": 7,
+   "name": "Upper Right Arm v2:1/Body3",
+   "id": "57d49312-057a-11ec-9303-0a8b801be05d:57c37ca6-057a-11ec-9768-0a8b801be05d"
+  },
+  {
+   "no": 8,
+   "name": "Upper Left Arm v2:1/Body3",
+   "id": "57d3f6d2-057a-11ec-9c11-0a8b801be05d:57c466ca-057a-11ec-ba72-0a8b801be05d"
+  },
+  {
+   "no": 9,
+   "name": "Screw Clearance Rivet v1 (1):1/Body1",
+   "id": "57d3a8b8-057a-11ec-8971-0a8b801be05d:57c8853e-057a-11ec-b279-0a8b801be05d"
+  },
+  {
+   "no": 10,
+   "name": "Lower Right Arm v1:1/Body3",
+   "id": "57d30c74-057a-11ec-95e6-0a8b801be05d:57c74cba-057a-11ec-8f8a-0a8b801be05d"
+  },
+  {
+   "no": 11,
+   "name": "Lower Left Arm v1:1/Body3",
+   "id": "57d27030-057a-11ec-8c9a-0a8b801be05d:57c55128-057a-11ec-8656-0a8b801be05d"
+  },
+  {
+   "no": 12,
+   "name": "Lower Rivet v1 (1):1/Body2",
+   "id": "57d2221c-057a-11ec-9b50-0a8b801be05d:57c725d2-057a-11ec-9b34-0a8b801be05d"
+  },
+  {
+   "no": 13,
+   "name": "Lower Rivet v1:1/Body2",
+   "id": "57d1d3f4-057a-11ec-ba58-0a8b801be05d:57c5c658-057a-11ec-9773-0a8b801be05d"
+  },
+  {
+   "no": 14,
+   "name": "Base v1:1/Body1",
+   "id": "57d185d3-057a-11ec-8f1b-0a8b801be05d:57c5ed58-057a-11ec-9fee-0a8b801be05d"
+  },
+  {
+   "no": 15,
+   "name": "Handle v2:1/Body1",
+   "id": "57da5f6e-057a-11ec-a086-0a8b801be05d:57d02666-057a-11ec-9d25-0a8b801be05d"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   6
+  ],
+  [
+   6,
+   11
+  ],
+  [
+   11,
+   14
+  ],
+  [
+   10,
+   11,
+   14
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   3,
+   7,
+   8
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   11,
+   13,
+   14
+  ],
+  [
+   10,
+   12,
+   14
+  ],
+  [
+   3,
+   5,
+   8
+  ],
+  [
+   3,
+   4,
+   7
+  ],
+  [
+   1,
+   2,
+   9
+  ]
+ ]
+}

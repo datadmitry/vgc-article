@@ -1,0 +1,121 @@
+{
+ "assembly": "23211_3aac9c7e",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Axle:1/Body1",
+   "id": "0a26a67e-05f1-11ec-ad87-0ac51587b959:0a1ede76-05f1-11ec-9094-0ac51587b959"
+  },
+  {
+   "no": 2,
+   "name": "Dowel Pin v1:5/Body1",
+   "id": "0a26f49e-05f1-11ec-8298-0ac51587b959:0a1e4212-05f1-11ec-813e-0ac51587b959"
+  },
+  {
+   "no": 3,
+   "name": "Crank Disk:1/Body1",
+   "id": "0a260a46-05f1-11ec-b1a7-0ac51587b959:0a1f538c-05f1-11ec-9343-0ac51587b959"
+  },
+  {
+   "no": 4,
+   "name": "Crank Handle:1/Body1",
+   "id": "0a26585c-05f1-11ec-b14d-0ac51587b959:0a2287e4-05f1-11ec-9cfb-0ac51587b959"
+  },
+  {
+   "no": 5,
+   "name": "Gide Rod:1/Body1",
+   "id": "0a256e08-05f1-11ec-90df-0ac51587b959:0a2212ba-05f1-11ec-b4cf-0ac51587b959"
+  },
+  {
+   "no": 6,
+   "name": "Dowel Pin v1:4/Body1",
+   "id": "0a25bc38-05f1-11ec-b151-0ac51587b959:0a1e4212-05f1-11ec-813e-0ac51587b959"
+  },
+  {
+   "no": 7,
+   "name": "Yoke:1/Body1",
+   "id": "0a251fde-05f1-11ec-bfff-0ac51587b959:0a217662-05f1-11ec-a824-0ac51587b959"
+  },
+  {
+   "no": 8,
+   "name": "Guide Block:1/Body1",
+   "id": "0a245c8c-05f1-11ec-a40e-0ac51587b959:0a214f52-05f1-11ec-975a-0ac51587b959"
+  },
+  {
+   "no": 9,
+   "name": "Dowel Pin v1:3/Body1",
+   "id": "0a24d1be-05f1-11ec-85bb-0ac51587b959:0a1e4212-05f1-11ec-813e-0ac51587b959"
+  },
+  {
+   "no": 10,
+   "name": "Dowel Pin v1:2/Body1",
+   "id": "0a24aaae-05f1-11ec-a9c3-0ac51587b959:0a1e4212-05f1-11ec-813e-0ac51587b959"
+  },
+  {
+   "no": 11,
+   "name": "Baclpllate v1:1/Body1",
+   "id": "0a23c04c-05f1-11ec-8dac-0ac51587b959:0a1fa1b6-05f1-11ec-a441-0ac51587b959"
+  },
+  {
+   "no": 12,
+   "name": "Dowel Pin v1:1/Body1",
+   "id": "0a243586-05f1-11ec-8972-0ac51587b959:0a1e4212-05f1-11ec-813e-0ac51587b959"
+  },
+  {
+   "no": 13,
+   "name": "Dowel Pin v1:1/Body1",
+   "id": "0a240e6e-05f1-11ec-82d4-0ac51587b959:0a1e4212-05f1-11ec-813e-0ac51587b959"
+  },
+  {
+   "no": 14,
+   "name": "Basaplate v1:1/Body1",
+   "id": "0a23722f-05f1-11ec-aa84-0ac51587b959:0a1e9046-05f1-11ec-8ef3-0ac51587b959"
+  }
+ ],
+ "bases": [
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   6,
+   7
+  ],
+  [
+   1,
+   2,
+   11
+  ],
+  [
+   1,
+   3,
+   11
+  ],
+  [
+   8,
+   9,
+   11
+  ],
+  [
+   8,
+   10,
+   11
+  ],
+  [
+   11,
+   12,
+   14
+  ],
+  [
+   11,
+   13,
+   14
+  ]
+ ]
+}

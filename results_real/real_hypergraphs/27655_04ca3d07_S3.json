@@ -1,0 +1,217 @@
+{
+ "assembly": "27655_04ca3d07",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Serra",
+   "id": "root:1ca8608c-0563-11ec-86a4-02222d9c29db"
+  },
+  {
+   "no": 2,
+   "name": "Tornillo 3",
+   "id": "root:1cab6da8-0563-11ec-8d5a-02222d9c29db"
+  },
+  {
+   "no": 3,
+   "name": "Cilindre 2",
+   "id": "root:1caaaa52-0563-11ec-805a-02222d9c29db"
+  },
+  {
+   "no": 4,
+   "name": "Obridor",
+   "id": "root:1ca7eb58-0563-11ec-b50d-02222d9c29db"
+  },
+  {
+   "no": 5,
+   "name": "Tornillo 2",
+   "id": "root:1ca97202-0563-11ec-81f2-02222d9c29db"
+  },
+  {
+   "no": 6,
+   "name": "Cilindre anella",
+   "id": "root:1ca727fe-0563-11ec-a4b8-02222d9c29db"
+  },
+  {
+   "no": 7,
+   "name": "Anella",
+   "id": "root:1ca775fe-0563-11ec-816c-02222d9c29db"
+  },
+  {
+   "no": 8,
+   "name": "Cul Navalla",
+   "id": "root:1ca6b2b6-0563-11ec-8b09-02222d9c29db"
+  },
+  {
+   "no": 9,
+   "name": "Cilindre 3",
+   "id": "root:1cab1f86-0563-11ec-80a4-02222d9c29db"
+  },
+  {
+   "no": 10,
+   "name": "Tornillo 4",
+   "id": "root:1cac0a0c-0563-11ec-94a5-02222d9c29db"
+  },
+  {
+   "no": 11,
+   "name": "Separador Intern",
+   "id": "root:1ca664e4-0563-11ec-84d0-02222d9c29db"
+  },
+  {
+   "no": 12,
+   "name": "Cilindre 1",
+   "id": "root:1caa5c8a-0563-11ec-95f3-02222d9c29db"
+  },
+  {
+   "no": 13,
+   "name": "Tornillo 1",
+   "id": "root:1ca8fcc6-0563-11ec-b75e-02222d9c29db"
+  },
+  {
+   "no": 14,
+   "name": "Pisto tisores",
+   "id": "root:1ca5efb4-0563-11ec-ab45-02222d9c29db"
+  },
+  {
+   "no": 15,
+   "name": "Tisores 2",
+   "id": "root:1ca63d9c-0563-11ec-8a38-02222d9c29db"
+  },
+  {
+   "no": 16,
+   "name": "Molla Tisores",
+   "id": "root:1ca5a192-0563-11ec-a8dd-02222d9c29db"
+  },
+  {
+   "no": 17,
+   "name": "Tisores 1",
+   "id": "root:1ca55338-0563-11ec-ab4a-02222d9c29db"
+  },
+  {
+   "no": 18,
+   "name": "Navalla Gran",
+   "id": "root:1ca48fdc-0563-11ec-ad45-02222d9c29db"
+  },
+  {
+   "no": 19,
+   "name": "Navalla Petita",
+   "id": "root:1ca3cc80-0563-11ec-bcc4-02222d9c29db"
+  },
+  {
+   "no": 20,
+   "name": "Obridor Espiral",
+   "id": "root:1ca1a9e6-0563-11ec-99a6-02222d9c29db"
+  },
+  {
+   "no": 21,
+   "name": "Cap Navalla",
+   "id": "root:1ca09840-0563-11ec-9db3-02222d9c29db"
+  },
+  {
+   "no": 22,
+   "name": "Escut",
+   "id": "root:1caa0e36-0563-11ec-91d7-02222d9c29db"
+  }
+ ],
+ "bases": [
+  [
+   8,
+   18
+  ],
+  [
+   15,
+   18
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   1,
+   17
+  ],
+  [
+   1,
+   2,
+   8
+  ],
+  [
+   8,
+   10,
+   18
+  ],
+  [
+   8,
+   9,
+   18
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   4,
+   11
+  ],
+  [
+   11,
+   20
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   19,
+   21
+  ],
+  [
+   21,
+   22
+  ],
+  [
+   11,
+   13,
+   19,
+   21
+  ],
+  [
+   4,
+   5,
+   11,
+   21
+  ],
+  [
+   1,
+   3,
+   11,
+   17
+  ],
+  [
+   11,
+   14,
+   17,
+   18
+  ],
+  [
+   11,
+   12,
+   20,
+   21
+  ],
+  [
+   6,
+   8,
+   11
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   1,
+   16,
+   17
+  ]
+ ]
+}

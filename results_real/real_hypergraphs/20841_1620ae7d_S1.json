@@ -1,0 +1,92 @@
+{
+ "assembly": "20841_1620ae7d",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Billes v1:1/Body14",
+   "id": "e66a68b0-05e9-11ec-b84c-0a23aa40f633:e66893d2-05e9-11ec-ac81-0a23aa40f633"
+  },
+  {
+   "no": 2,
+   "name": "Bague exterieur v1 (1):1/Body1",
+   "id": "e66b5310-05e9-11ec-9d93-0a23aa40f633:e668e200-05e9-11ec-a102-0a23aa40f633"
+  },
+  {
+   "no": 3,
+   "name": "Billes v1:1/Body13",
+   "id": "e66a68b0-05e9-11ec-b84c-0a23aa40f633:e6686ce6-05e9-11ec-9664-0a23aa40f633"
+  },
+  {
+   "no": 4,
+   "name": "Billes v1:1/Body12",
+   "id": "e66a68b0-05e9-11ec-b84c-0a23aa40f633:e6681eb4-05e9-11ec-9787-0a23aa40f633"
+  },
+  {
+   "no": 5,
+   "name": "Billes v1:1/Body11",
+   "id": "e66a68b0-05e9-11ec-b84c-0a23aa40f633:e667f7ae-05e9-11ec-ad99-0a23aa40f633"
+  },
+  {
+   "no": 6,
+   "name": "Billes v1:1/Body10",
+   "id": "e66a68b0-05e9-11ec-b84c-0a23aa40f633:e667a986-05e9-11ec-a56c-0a23aa40f633"
+  },
+  {
+   "no": 7,
+   "name": "Billes v1:1/Body9",
+   "id": "e66a68b0-05e9-11ec-b84c-0a23aa40f633:e6678280-05e9-11ec-89f0-0a23aa40f633"
+  },
+  {
+   "no": 8,
+   "name": "Billes v1:1/Body8",
+   "id": "e66a68b0-05e9-11ec-b84c-0a23aa40f633:e6675b74-05e9-11ec-92d2-0a23aa40f633"
+  },
+  {
+   "no": 9,
+   "name": "Billes v1:1/Body7",
+   "id": "e66a68b0-05e9-11ec-b84c-0a23aa40f633:e6670d50-05e9-11ec-b307-0a23aa40f633"
+  },
+  {
+   "no": 10,
+   "name": "Billes v1:1/Body6",
+   "id": "e66a68b0-05e9-11ec-b84c-0a23aa40f633:e666e646-05e9-11ec-9aa5-0a23aa40f633"
+  },
+  {
+   "no": 11,
+   "name": "Billes v1:1/Body5",
+   "id": "e66a68b0-05e9-11ec-b84c-0a23aa40f633:e666bf34-05e9-11ec-ac4a-0a23aa40f633"
+  },
+  {
+   "no": 12,
+   "name": "Billes v1:1/Body4",
+   "id": "e66a68b0-05e9-11ec-b84c-0a23aa40f633:e666981c-05e9-11ec-844c-0a23aa40f633"
+  },
+  {
+   "no": 13,
+   "name": "Billes v1:1/Body3",
+   "id": "e66a68b0-05e9-11ec-b84c-0a23aa40f633:e6667112-05e9-11ec-8d2a-0a23aa40f633"
+  },
+  {
+   "no": 14,
+   "name": "Billes v1:1/Body2",
+   "id": "e66a68b0-05e9-11ec-b84c-0a23aa40f633:e6664a00-05e9-11ec-b65e-0a23aa40f633"
+  },
+  {
+   "no": 15,
+   "name": "Billes v1:1/Body1",
+   "id": "e66a68b0-05e9-11ec-b84c-0a23aa40f633:e665fbe2-05e9-11ec-a83a-0a23aa40f633"
+  },
+  {
+   "no": 16,
+   "name": "bague interieur v1:1/Body1",
+   "id": "e66a1a89-05e9-11ec-9dd0-0a23aa40f633:e6690908-05e9-11ec-96aa-0a23aa40f633"
+  }
+ ],
+ "bases": [
+  [
+   2,
+   16
+  ]
+ ]
+}

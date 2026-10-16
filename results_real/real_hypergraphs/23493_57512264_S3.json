@@ -1,0 +1,145 @@
+{
+ "assembly": "23493_57512264",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "bolec_maly:1/Body1",
+   "id": "44f58ac6-05f6-11ec-9da1-0ac00e04190b:44dcf9b0-05f6-11ec-b18a-0ac00e04190b"
+  },
+  {
+   "no": 2,
+   "name": "sprezyna_dluga:1/Body1",
+   "id": "44f5fff0-05f6-11ec-a95b-0ac00e04190b:44dd4802-05f6-11ec-b1a0-0ac00e04190b"
+  },
+  {
+   "no": 3,
+   "name": "bolec:1/Body1",
+   "id": "44f42b30-05f6-11ec-aeaf-0ac00e04190b:44ebee08-05f6-11ec-8ec0-0ac00e04190b"
+  },
+  {
+   "no": 4,
+   "name": "obudowa:1/Body1",
+   "id": "44f47954-05f6-11ec-b9f8-0ac00e04190b:44ed7492-05f6-11ec-a059-0ac00e04190b"
+  },
+  {
+   "no": 5,
+   "name": "p_gora:1/Body1",
+   "id": "44f3dd10-05f6-11ec-a658-0ac00e04190b:44ebc706-05f6-11ec-ae96-0ac00e04190b"
+  },
+  {
+   "no": 6,
+   "name": "szczyt:1/Body1",
+   "id": "44f53ca4-05f6-11ec-b5e7-0ac00e04190b:44e11888-05f6-11ec-b9f7-0ac00e04190b"
+  },
+  {
+   "no": 7,
+   "name": "popychacz:1/Body1",
+   "id": "44f2f2ae-05f6-11ec-b9a9-0ac00e04190b:44ea6734-05f6-11ec-ad16-0ac00e04190b"
+  },
+  {
+   "no": 8,
+   "name": "rurka:1/Body1",
+   "id": "44f2a490-05f6-11ec-bb2c-0ac00e04190b:44eb03d2-05f6-11ec-93ed-0ac00e04190b"
+  },
+  {
+   "no": 9,
+   "name": "p_dol:1/Body1",
+   "id": "44f22f62-05f6-11ec-9222-0ac00e04190b:44ee37e4-05f6-11ec-9a00-0ac00e04190b"
+  },
+  {
+   "no": 10,
+   "name": "stojak:1/Body1",
+   "id": "44f16c0c-05f6-11ec-96b1-0ac00e04190b:44e2ed62-05f6-11ec-98dc-0ac00e04190b"
+  },
+  {
+   "no": 11,
+   "name": "sprezyna_dol:1/Body1",
+   "id": "44f4c776-05f6-11ec-84b4-0ac00e04190b:44ed9ba4-05f6-11ec-a089-0ac00e04190b"
+  },
+  {
+   "no": 12,
+   "name": "blaszka:1/Body1",
+   "id": "44f05a9c-05f6-11ec-9b62-0ac00e04190b:44dea762-05f6-11ec-b035-0ac00e04190b"
+  },
+  {
+   "no": 13,
+   "name": "sprezyna_mala:1/Body1",
+   "id": "44f14500-05f6-11ec-bd9e-0ac00e04190b:44eb2aa2-05f6-11ec-bf2c-0ac00e04190b"
+  },
+  {
+   "no": 14,
+   "name": "podstawa2:1/Body1",
+   "id": "44efbe62-05f6-11ec-b869-0ac00e04190b:44ec3c02-05f6-11ec-b3c1-0ac00e04190b"
+  },
+  {
+   "no": 15,
+   "name": "podstawa1:1/Body1",
+   "id": "44ef703b-05f6-11ec-b01f-0ac00e04190b:44e13f86-05f6-11ec-8314-0ac00e04190b"
+  }
+ ],
+ "bases": [
+  [
+   14,
+   15
+  ],
+  [
+   10,
+   14
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   4,
+   10
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   12,
+   14
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   3,
+   4,
+   5,
+   8
+  ],
+  [
+   5,
+   6,
+   9
+  ],
+  [
+   7,
+   8,
+   9
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   1,
+   2,
+   7
+  ],
+  [
+   12,
+   13,
+   14
+  ]
+ ]
+}

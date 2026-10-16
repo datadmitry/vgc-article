@@ -1,0 +1,117 @@
+{
+ "assembly": "23236_d5867507",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Axle:2/Body1",
+   "id": "a9bac028-057c-11ec-b21a-02af5ee8a5cd:a9b71748-057c-11ec-8646-02af5ee8a5cd"
+  },
+  {
+   "no": 2,
+   "name": "Axle Pin:2/Body1",
+   "id": "a9bb0e42-057c-11ec-be63-02af5ee8a5cd:a9b7b2e8-057c-11ec-a50a-02af5ee8a5cd"
+  },
+  {
+   "no": 3,
+   "name": "Axle:1/Body1",
+   "id": "a9ba4ae8-057c-11ec-9919-02af5ee8a5cd:a9b71748-057c-11ec-8646-02af5ee8a5cd"
+  },
+  {
+   "no": 4,
+   "name": "Axle Pin:1/Body1",
+   "id": "a9ba7212-057c-11ec-9d8b-02af5ee8a5cd:a9b7b2e8-057c-11ec-a50a-02af5ee8a5cd"
+  },
+  {
+   "no": 5,
+   "name": "Spacer:1/Body1",
+   "id": "a9b9d5ba-057c-11ec-9b62-02af5ee8a5cd:a9b409da-057c-11ec-b5b4-02af5ee8a5cd"
+  },
+  {
+   "no": 6,
+   "name": "Drive Pin Arm:1/Body1",
+   "id": "a9b9aeae-057c-11ec-818c-02af5ee8a5cd:a9b6efb4-057c-11ec-bf2a-02af5ee8a5cd"
+  },
+  {
+   "no": 7,
+   "name": "Drive Pin:1/Body1",
+   "id": "a9b9fcd8-057c-11ec-96fd-02af5ee8a5cd:a9b36d3e-057c-11ec-bea1-02af5ee8a5cd"
+  },
+  {
+   "no": 8,
+   "name": "Locking Disck:1/Body1",
+   "id": "a9b96088-057c-11ec-a195-02af5ee8a5cd:a9b4310a-057c-11ec-9a9b-02af5ee8a5cd"
+  },
+  {
+   "no": 9,
+   "name": "Crank Handle:1/Body1",
+   "id": "a9bb3554-057c-11ec-946d-02af5ee8a5cd:a9b7da28-057c-11ec-8ca3-02af5ee8a5cd"
+  },
+  {
+   "no": 10,
+   "name": "Geneva Wheel:1/Body1",
+   "id": "a9b91288-057c-11ec-a5e8-02af5ee8a5cd:a9b3bb88-057c-11ec-a378-02af5ee8a5cd"
+  },
+  {
+   "no": 11,
+   "name": "Back Plate:1/Body1",
+   "id": "a9b8eb76-057c-11ec-ac20-02af5ee8a5cd:a9b17166-057c-11ec-8266-02af5ee8a5cd"
+  },
+  {
+   "no": 12,
+   "name": "Base Plate:1/Body1",
+   "id": "a9b8c464-057c-11ec-aa47-02af5ee8a5cd:a9b47efe-057c-11ec-8e69-02af5ee8a5cd"
+  }
+ ],
+ "bases": [
+  [
+   11,
+   12
+  ],
+  [
+   6,
+   11
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   5,
+   11
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   1,
+   6,
+   8,
+   11
+  ],
+  [
+   3,
+   5,
+   10,
+   11
+  ],
+  [
+   6,
+   7,
+   11
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ]
+ ]
+}

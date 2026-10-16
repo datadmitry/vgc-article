@@ -1,0 +1,58 @@
+{
+ "assembly": "21185_ac5324ba",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Drum:1/Body1",
+   "id": "ab07f124-054e-11ec-9d8a-063ccfae095b:ab035e0a-054e-11ec-a227-063ccfae095b"
+  },
+  {
+   "no": 2,
+   "name": "Shaft:1/Body1",
+   "id": "ab083f4c-054e-11ec-a1e6-063ccfae095b:ab030fd4-054e-11ec-b59b-063ccfae095b"
+  },
+  {
+   "no": 3,
+   "name": "Body:1/Body1",
+   "id": "ab07a302-054e-11ec-9af9-063ccfae095b:ab03ab82-054e-11ec-9acd-063ccfae095b"
+  },
+  {
+   "no": 4,
+   "name": "1.25Wheel v1 (3):1/Body2",
+   "id": "ab05f552-054e-11ec-aed3-063ccfae095b:ab00ed2e-054e-11ec-a0e2-063ccfae095b"
+  },
+  {
+   "no": 5,
+   "name": "1.25Wheel v1:1/Body2",
+   "id": "ab05ce42-054e-11ec-978c-063ccfae095b:ab0050e4-054e-11ec-94a4-063ccfae095b"
+  },
+  {
+   "no": 6,
+   "name": "Cap:1/Body1",
+   "id": "ab05320c-054e-11ec-bc07-063ccfae095b:ab0384da-054e-11ec-b594-063ccfae095b"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   2,
+   6
+  ]
+ ]
+}

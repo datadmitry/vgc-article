@@ -1,0 +1,61 @@
+{
+ "parts": [
+  "dot56 scale model:1/MAinBody",
+  "dot56 scale model:1/Windshield",
+  "Wheel PressFit:4/PressClip Retainer",
+  "Wheel PressFit:4/Tire",
+  "Wheel PressFit:3/PressClip Retainer",
+  "Wheel PressFit:3/Tire",
+  "dot56 scale model:1/RearWheel Hub Tunnel",
+  "Wheel PressFit:2/PressClip Retainer",
+  "Wheel PressFit:2/Tire",
+  "Wheel PressFit:1/PressClip Retainer",
+  "Wheel PressFit:1/Tire"
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   10,
+   11
+  ]
+ ]
+}

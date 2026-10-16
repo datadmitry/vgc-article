@@ -1,0 +1,79 @@
+{
+ "assembly": "24818_e99cc4bd",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "IKOT:1/Body1",
+   "id": "7557bbe2-054a-11ec-84ea-0a8cb97d1be9:7550b6a8-054a-11ec-96d4-0a8cb97d1be9"
+  },
+  {
+   "no": 2,
+   "name": "PIN:5/Body1",
+   "id": "7559deb6-054a-11ec-8d11-0a8cb97d1be9:754aeaca-054a-11ec-8b2c-0a8cb97d1be9"
+  },
+  {
+   "no": 3,
+   "name": "SPRING:3/Body1",
+   "id": "755990a2-054a-11ec-8fb2-0a8cb97d1be9:754f5782-054a-11ec-a642-0a8cb97d1be9"
+  },
+  {
+   "no": 4,
+   "name": "SPRING:1/Body1",
+   "id": "755746b8-054a-11ec-a5b0-0a8cb97d1be9:754f5782-054a-11ec-a642-0a8cb97d1be9"
+  },
+  {
+   "no": 5,
+   "name": "PIN:1/Body1",
+   "id": "75571f9e-054a-11ec-a779-0a8cb97d1be9:754aeaca-054a-11ec-8b2c-0a8cb97d1be9"
+  },
+  {
+   "no": 6,
+   "name": "MID:1/Body1",
+   "id": "7556d186-054a-11ec-aa6b-0a8cb97d1be9:7551ef64-054a-11ec-b3dc-0a8cb97d1be9"
+  },
+  {
+   "no": 7,
+   "name": "BASE:1/Body1",
+   "id": "75568322-054a-11ec-949e-0a8cb97d1be9:754b38a8-054a-11ec-b42c-0a8cb97d1be9"
+  },
+  {
+   "no": 8,
+   "name": "WHEEL:1/Outer",
+   "id": "755300e8-054a-11ec-bc41-0a8cb97d1be9:754c49dc-054a-11ec-8029-0a8cb97d1be9"
+  }
+ ],
+ "bases": [
+  [
+   7,
+   8
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   6,
+   7,
+   8
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   3,
+   5
+  ],
+  [
+   1,
+   4
+  ]
+ ]
+}

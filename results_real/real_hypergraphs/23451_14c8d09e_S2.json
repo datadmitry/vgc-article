@@ -1,0 +1,82 @@
+{
+ "assembly": "23451_14c8d09e",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component11:1/LEVEL H20",
+   "id": "e1bdee2c-055f-11ec-aeac-063ccfae095b:df360ac6-055f-11ec-b648-063ccfae095b"
+  },
+  {
+   "no": 2,
+   "name": "Component12:1/WATER",
+   "id": "e1be635e-055f-11ec-8c5f-063ccfae095b:df271694-055f-11ec-b97a-063ccfae095b"
+  },
+  {
+   "no": 3,
+   "name": "Component6:1/BISCUIT",
+   "id": "e1bb7d28-055f-11ec-9a53-063ccfae095b:df391758-055f-11ec-bbef-063ccfae095b"
+  },
+  {
+   "no": 4,
+   "name": "Component8:1/BLACK SPHERE",
+   "id": "e1bc8e8c-055f-11ec-a0e0-063ccfae095b:df27b2a8-055f-11ec-8c25-063ccfae095b"
+  },
+  {
+   "no": 5,
+   "name": "Component1:1/BODY",
+   "id": "df401ce6-055f-11ec-9c54-063ccfae095b:df081c5a-055f-11ec-97e1-063ccfae095b"
+  },
+  {
+   "no": 6,
+   "name": "Component10:1/HOT RING",
+   "id": "e1bd78f8-055f-11ec-afa5-063ccfae095b:df26c878-055f-11ec-b253-063ccfae095b"
+  },
+  {
+   "no": 7,
+   "name": "Component9:1/BASE",
+   "id": "e1bcdcb6-055f-11ec-a94f-063ccfae095b:df27d9cc-055f-11ec-a8d9-063ccfae095b"
+  },
+  {
+   "no": 8,
+   "name": "Component5:1/LID2",
+   "id": "e1ba92c8-055f-11ec-8828-063ccfae095b:df39660c-055f-11ec-a2fe-063ccfae095b"
+  },
+  {
+   "no": 9,
+   "name": "Component7:1/LID1",
+   "id": "e1bbcb24-055f-11ec-b1a6-063ccfae095b:df21e5da-055f-11ec-8c32-063ccfae095b"
+  }
+ ],
+ "bases": [
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   2,
+   5
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   5,
+   9
+  ]
+ ]
+}

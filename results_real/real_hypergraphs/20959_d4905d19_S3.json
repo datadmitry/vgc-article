@@ -1,0 +1,248 @@
+{
+ "assembly": "20959_d4905d19",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Einleger_Rahmen:1/Body1",
+   "id": "6cff900a-060c-11ec-bf76-0a17b33ae929:678d0eb6-060c-11ec-a384-0a17b33ae929"
+  },
+  {
+   "no": 2,
+   "name": "Display_Konsole:1/Body1",
+   "id": "6cffde26-060c-11ec-bcde-0a17b33ae929:6b9689cc-060c-11ec-acfc-0a17b33ae929"
+  },
+  {
+   "no": 3,
+   "name": "Scheibe_einleger:1/Body1",
+   "id": "6cfea5a6-060c-11ec-a7f9-0a17b33ae929:6770109a-060c-11ec-a043-0a17b33ae929"
+  },
+  {
+   "no": 4,
+   "name": "Scheibe:1/Body1",
+   "id": "6cfe5786-060c-11ec-8e2d-0a17b33ae929:6bdeddc6-060c-11ec-97d3-0a17b33ae929"
+  },
+  {
+   "no": 5,
+   "name": "Dichtung_Gehäuse_Konsole:1/Body1",
+   "id": "6cebe0ee-060c-11ec-a74d-0a17b33ae929:697dbb98-060c-11ec-8639-0a17b33ae929"
+  },
+  {
+   "no": 6,
+   "name": "Dichtung_Gehäuse_Konsole:1/Body2",
+   "id": "6cebe0ee-060c-11ec-a74d-0a17b33ae929:6aeab978-060c-11ec-963b-0a17b33ae929"
+  },
+  {
+   "no": 7,
+   "name": "Gehäuse:1/Body1",
+   "id": "6ceb92cc-060c-11ec-8ed6-0a17b33ae929:67a1f650-060c-11ec-aee9-0a17b33ae929"
+  },
+  {
+   "no": 8,
+   "name": "Dichtung_Gehäuse_Handgrip:1/Body1",
+   "id": "6cec07fa-060c-11ec-a622-0a17b33ae929:66217088-060c-11ec-8c03-0a17b33ae929"
+  },
+  {
+   "no": 9,
+   "name": "Schrift:1/Body24",
+   "id": "6cec561c-060c-11ec-8986-0a17b33ae929:6c744054-060c-11ec-86d6-0a17b33ae929"
+  },
+  {
+   "no": 10,
+   "name": "Schrift:1/Body22",
+   "id": "6cec561c-060c-11ec-8986-0a17b33ae929:6c7132dc-060c-11ec-97ab-0a17b33ae929"
+  },
+  {
+   "no": 11,
+   "name": "Schrift:1/Body20",
+   "id": "6cec561c-060c-11ec-8986-0a17b33ae929:6c6aca06-060c-11ec-9fa2-0a17b33ae929"
+  },
+  {
+   "no": 12,
+   "name": "Schrift:1/Body18",
+   "id": "6cec561c-060c-11ec-8986-0a17b33ae929:6c5ebc48-060c-11ec-b062-0a17b33ae929"
+  },
+  {
+   "no": 13,
+   "name": "Schrift:1/Body16",
+   "id": "6cec561c-060c-11ec-8986-0a17b33ae929:6c598bfa-060c-11ec-83e8-0a17b33ae929"
+  },
+  {
+   "no": 14,
+   "name": "Schrift:1/Body15",
+   "id": "6cec561c-060c-11ec-8986-0a17b33ae929:6c551f24-060c-11ec-b402-0a17b33ae929"
+  },
+  {
+   "no": 15,
+   "name": "Schrift:1/Body13",
+   "id": "6cec561c-060c-11ec-8986-0a17b33ae929:6c47638c-060c-11ec-b381-0a17b33ae929"
+  },
+  {
+   "no": 16,
+   "name": "Schrift:1/Body12",
+   "id": "6cec561c-060c-11ec-8986-0a17b33ae929:6c425aae-060c-11ec-a727-0a17b33ae929"
+  },
+  {
+   "no": 17,
+   "name": "Schrift:1/Body11",
+   "id": "6cec561c-060c-11ec-8986-0a17b33ae929:6c3bcb24-060c-11ec-a54e-0a17b33ae929"
+  },
+  {
+   "no": 18,
+   "name": "Schrift:1/Body8",
+   "id": "6cec561c-060c-11ec-8986-0a17b33ae929:6c266e42-060c-11ec-9448-0a17b33ae929"
+  },
+  {
+   "no": 19,
+   "name": "Schrift:1/Body5",
+   "id": "6cec561c-060c-11ec-8986-0a17b33ae929:6c207a9a-060c-11ec-b6f8-0a17b33ae929"
+  },
+  {
+   "no": 20,
+   "name": "Schrift:1/Body1",
+   "id": "6cec561c-060c-11ec-8986-0a17b33ae929:6bf6f976-060c-11ec-9057-0a17b33ae929"
+  },
+  {
+   "no": 21,
+   "name": "Konsole:1/Body4",
+   "id": "6ceb1d9e-060c-11ec-94f9-0a17b33ae929:661d039a-060c-11ec-9773-0a17b33ae929"
+  },
+  {
+   "no": 22,
+   "name": "Konsole:1/Body5",
+   "id": "6ceb1d9e-060c-11ec-94f9-0a17b33ae929:661e151e-060c-11ec-b74e-0a17b33ae929"
+  },
+  {
+   "no": 23,
+   "name": "Konsole:1/Body3",
+   "id": "6ceb1d9e-060c-11ec-94f9-0a17b33ae929:65d12d74-060c-11ec-bd0b-0a17b33ae929"
+  },
+  {
+   "no": 24,
+   "name": "Body150",
+   "id": "root:6bd84dd4-060c-11ec-b402-0a17b33ae929"
+  },
+  {
+   "no": 25,
+   "name": "Body149",
+   "id": "root:6bd6a02c-060c-11ec-bb48-0a17b33ae929"
+  },
+  {
+   "no": 26,
+   "name": "Body121",
+   "id": "root:6bcd9f74-060c-11ec-b353-0a17b33ae929"
+  }
+ ],
+ "bases": [
+  [
+   4,
+   23
+  ],
+  [
+   3,
+   4,
+   23
+  ],
+  [
+   2,
+   3,
+   4
+  ],
+  [
+   2,
+   26
+  ],
+  [
+   3,
+   4,
+   5,
+   23
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   21,
+   23
+  ],
+  [
+   21,
+   22,
+   23
+  ],
+  [
+   1,
+   2,
+   3,
+   4
+  ],
+  [
+   23,
+   25
+  ],
+  [
+   23,
+   24,
+   25
+  ],
+  [
+   5,
+   6,
+   7,
+   23
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   7,
+   20
+  ],
+  [
+   7,
+   18
+  ],
+  [
+   7,
+   13
+  ],
+  [
+   7,
+   19
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   7,
+   16
+  ],
+  [
+   7,
+   14
+  ],
+  [
+   7,
+   17
+  ],
+  [
+   7,
+   12
+  ],
+  [
+   7,
+   11
+  ],
+  [
+   7,
+   15
+  ]
+ ]
+}

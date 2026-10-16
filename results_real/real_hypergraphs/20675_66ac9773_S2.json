@@ -1,0 +1,121 @@
+{
+ "assembly": "20675_66ac9773",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Wheel (1)(Mirror):1/Body1",
+   "id": "d4a4fe34-058d-11ec-ab18-067e2be2e287:d1d75f34-058d-11ec-a7df-067e2be2e287"
+  },
+  {
+   "no": 2,
+   "name": "Wheel (1)(Mirror):1/Body2",
+   "id": "d4a4fe34-058d-11ec-ab18-067e2be2e287:d1f03e5e-058d-11ec-aed5-067e2be2e287"
+  },
+  {
+   "no": 3,
+   "name": "Main Body Shell",
+   "id": "root:d0b0e0a8-058d-11ec-adb2-067e2be2e287"
+  },
+  {
+   "no": 4,
+   "name": "Window Trim",
+   "id": "root:d02da6cc-058d-11ec-b2ad-067e2be2e287"
+  },
+  {
+   "no": 5,
+   "name": "Window Trim LT",
+   "id": "root:cfcc7424-058d-11ec-91eb-067e2be2e287"
+  },
+  {
+   "no": 6,
+   "name": "Window Trim Rear",
+   "id": "root:cfc03f28-058d-11ec-8505-067e2be2e287"
+  },
+  {
+   "no": 7,
+   "name": "Front Top Windshield",
+   "id": "root:cf9844d8-058d-11ec-827b-067e2be2e287"
+  },
+  {
+   "no": 8,
+   "name": "Window Trim Rear (1)",
+   "id": "root:cf881852-058d-11ec-9384-067e2be2e287"
+  },
+  {
+   "no": 9,
+   "name": "Side Windows RT",
+   "id": "root:cf40fd1a-058d-11ec-b8e7-067e2be2e287"
+  },
+  {
+   "no": 10,
+   "name": "Side Windows LT",
+   "id": "root:cf057ac0-058d-11ec-b461-067e2be2e287"
+  },
+  {
+   "no": 11,
+   "name": "Window Trim rear",
+   "id": "root:cef7bf1a-058d-11ec-ac69-067e2be2e287"
+  },
+  {
+   "no": 12,
+   "name": "Lift Gate Trim",
+   "id": "root:cf907ca8-058d-11ec-b049-067e2be2e287"
+  },
+  {
+   "no": 13,
+   "name": "Rear Window",
+   "id": "root:cedbac0a-058d-11ec-b930-067e2be2e287"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   3,
+   11,
+   13
+  ],
+  [
+   3,
+   6,
+   13
+  ],
+  [
+   6,
+   8,
+   13
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   11,
+   12,
+   13
+  ]
+ ]
+}

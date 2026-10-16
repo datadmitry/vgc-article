@@ -1,0 +1,94 @@
+{
+ "assembly": "29122_80d91b52",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body8",
+   "id": "root:7143c108-057e-11ec-953c-02d1834e9dbb"
+  },
+  {
+   "no": 2,
+   "name": "Component1:1/Body1",
+   "id": "71498d52-057e-11ec-a9be-02d1834e9dbb:7137176c-057e-11ec-b1d5-02d1834e9dbb"
+  },
+  {
+   "no": 3,
+   "name": "Body2",
+   "id": "root:7139aefa-057e-11ec-aeec-02d1834e9dbb"
+  },
+  {
+   "no": 4,
+   "name": "Body14",
+   "id": "root:7147dffe-057e-11ec-89cc-02d1834e9dbb"
+  },
+  {
+   "no": 5,
+   "name": "Body13",
+   "id": "root:71476abe-057e-11ec-921e-02d1834e9dbb"
+  },
+  {
+   "no": 6,
+   "name": "Body12",
+   "id": "root:71463246-057e-11ec-aacc-02d1834e9dbb"
+  },
+  {
+   "no": 7,
+   "name": "Body11",
+   "id": "root:7145bd28-057e-11ec-9760-02d1834e9dbb"
+  },
+  {
+   "no": 8,
+   "name": "Body10",
+   "id": "root:7144d2b6-057e-11ec-b9ac-02d1834e9dbb"
+  },
+  {
+   "no": 9,
+   "name": "Body9",
+   "id": "root:71440f46-057e-11ec-8861-02d1834e9dbb"
+  },
+  {
+   "no": 10,
+   "name": "Body6",
+   "id": "root:714372de-057e-11ec-9225-02d1834e9dbb"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   3,
+   8
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   3,
+   10
+  ]
+ ]
+}

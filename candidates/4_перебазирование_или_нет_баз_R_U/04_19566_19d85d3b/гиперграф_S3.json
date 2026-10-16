@@ -1,0 +1,74 @@
+{
+ "parts": [
+  "N64_Controller:1/ShellTop (1)",
+  "N64_Controller:1/AButton (1)",
+  "N64_Controller:1/Body27",
+  "N64_Controller:1/ShellBottom",
+  "N64_Controller:1/PakReleaseButton",
+  "N64_Controller:1/ZButton",
+  "N64_Controller:1/LButton",
+  "N64_Controller:1/RButton",
+  "N64_Controller:1/StickSupport",
+  "N64_Controller:1/CUpButton",
+  "N64_Controller:1/CLeftButton",
+  "N64_Controller:1/CRightButton",
+  "N64_Controller:1/CDownButton",
+  "N64_Controller:1/StartButton"
+ ],
+ "bases": [
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   4,
+   7
+  ],
+  [
+   1,
+   4,
+   8
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   1,
+   13
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   14
+  ]
+ ]
+}

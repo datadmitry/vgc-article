@@ -1,0 +1,179 @@
+{
+ "assembly": "21599_80057f94",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Plunger:1/blue plunger",
+   "id": "221241a4-058b-11ec-8e6e-026936bafcd9:220e712e-058b-11ec-86f9-026936bafcd9"
+  },
+  {
+   "no": 2,
+   "name": "Plunger:1/Body3",
+   "id": "221241a4-058b-11ec-8e6e-026936bafcd9:220e9862-058b-11ec-a59b-026936bafcd9"
+  },
+  {
+   "no": 3,
+   "name": "Plunger:1/red plunger",
+   "id": "221241a4-058b-11ec-8e6e-026936bafcd9:220e22f0-058b-11ec-a722-026936bafcd9"
+  },
+  {
+   "no": 4,
+   "name": "mid 2",
+   "id": "root:22079346-058b-11ec-9150-026936bafcd9"
+  },
+  {
+   "no": 5,
+   "name": "Body11",
+   "id": "root:2208088c-058b-11ec-8dcd-026936bafcd9"
+  },
+  {
+   "no": 6,
+   "name": "mid",
+   "id": "root:22065b00-058b-11ec-884b-026936bafcd9"
+  },
+  {
+   "no": 7,
+   "name": "base",
+   "id": "root:220522ac-058b-11ec-9d8e-026936bafcd9"
+  },
+  {
+   "no": 8,
+   "name": "Body13",
+   "id": "root:2209dd2e-058b-11ec-b0ae-026936bafcd9"
+  },
+  {
+   "no": 9,
+   "name": "glass tubes",
+   "id": "root:2203c336-058b-11ec-96b9-026936bafcd9"
+  },
+  {
+   "no": 10,
+   "name": "Body23",
+   "id": "root:220dfbfa-058b-11ec-8262-026936bafcd9"
+  },
+  {
+   "no": 11,
+   "name": "Body22",
+   "id": "root:220d86ca-058b-11ec-804f-026936bafcd9"
+  },
+  {
+   "no": 12,
+   "name": "Body21",
+   "id": "root:220d38a4-058b-11ec-9f3d-026936bafcd9"
+  },
+  {
+   "no": 13,
+   "name": "Body20",
+   "id": "root:220d1186-058b-11ec-bdf0-026936bafcd9"
+  },
+  {
+   "no": 14,
+   "name": "Body19",
+   "id": "root:220cc36e-058b-11ec-bfee-026936bafcd9"
+  },
+  {
+   "no": 15,
+   "name": "Body18",
+   "id": "root:220c7552-058b-11ec-a2ec-026936bafcd9"
+  },
+  {
+   "no": 16,
+   "name": "Body17",
+   "id": "root:220c276e-058b-11ec-8dd4-026936bafcd9"
+  },
+  {
+   "no": 17,
+   "name": "Body16",
+   "id": "root:220bd906-058b-11ec-8319-026936bafcd9"
+  },
+  {
+   "no": 18,
+   "name": "Body15",
+   "id": "root:220bb1f6-058b-11ec-988e-026936bafcd9"
+  },
+  {
+   "no": 19,
+   "name": "Body14",
+   "id": "root:220b63cc-058b-11ec-9d17-026936bafcd9"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   9,
+   12
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   9,
+   14
+  ],
+  [
+   9,
+   15
+  ],
+  [
+   9,
+   16
+  ],
+  [
+   9,
+   17
+  ],
+  [
+   9,
+   18
+  ],
+  [
+   9,
+   19
+  ]
+ ]
+}

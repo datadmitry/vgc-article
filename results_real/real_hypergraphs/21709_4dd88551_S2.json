@@ -1,0 +1,151 @@
+{
+ "assembly": "21709_4dd88551",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "gears v3 (2):1/Body1",
+   "id": "4fdd2568-05bc-11ec-a355-0ab656c65e69:4fce5886-05bc-11ec-8e07-0ab656c65e69"
+  },
+  {
+   "no": 2,
+   "name": "TOY v1:1/Body9",
+   "id": "4fd24ffe-05bc-11ec-a518-0ab656c65e69:4fcc358a-05bc-11ec-8108-0ab656c65e69"
+  },
+  {
+   "no": 3,
+   "name": "gearno4 v2 (1):1/Body2",
+   "id": "4fdb29a2-05bc-11ec-8e4b-0ab656c65e69:4fcf1c26-05bc-11ec-8da2-0ab656c65e69"
+  },
+  {
+   "no": 4,
+   "name": "gears no55 v2:1/Body3",
+   "id": "4fdbecee-05bc-11ec-b601-0ab656c65e69:4fd02d68-05bc-11ec-b4d2-0ab656c65e69"
+  },
+  {
+   "no": 5,
+   "name": "gears v3:2/Body3",
+   "id": "4fd86a7a-05bc-11ec-bf77-0ab656c65e69:4fcfdf28-05bc-11ec-8145-0ab656c65e69"
+  },
+  {
+   "no": 6,
+   "name": "TOY v1:1/Body5",
+   "id": "4fd24ffe-05bc-11ec-a518-0ab656c65e69:4fcbe764-05bc-11ec-a53b-0ab656c65e69"
+  },
+  {
+   "no": 7,
+   "name": "gears v3 (2):1/Body1",
+   "id": "4fd7a728-05bc-11ec-9e12-0ab656c65e69:4fce5886-05bc-11ec-8e07-0ab656c65e69"
+  },
+  {
+   "no": 8,
+   "name": "gears v3 (1):1/Body3",
+   "id": "4fd695ba-05bc-11ec-b80e-0ab656c65e69:4fcdbc36-05bc-11ec-a325-0ab656c65e69"
+  },
+  {
+   "no": 9,
+   "name": "Component13:1/Body1",
+   "id": "4fde36da-05bc-11ec-abe5-0ab656c65e69:4fcfb874-05bc-11ec-9041-0ab656c65e69"
+  },
+  {
+   "no": 10,
+   "name": "TOY v1:1/Body3",
+   "id": "4fd24ffe-05bc-11ec-a518-0ab656c65e69:4fcb722e-05bc-11ec-8bf2-0ab656c65e69"
+  },
+  {
+   "no": 11,
+   "name": "TOY v1:1/Body7",
+   "id": "4fd24ffe-05bc-11ec-a518-0ab656c65e69:4fcc0e74-05bc-11ec-b6eb-0ab656c65e69"
+  },
+  {
+   "no": 12,
+   "name": "gears v3 (1):1/Body2",
+   "id": "4fd695ba-05bc-11ec-b80e-0ab656c65e69:4fccd1c8-05bc-11ec-8c7e-0ab656c65e69"
+  },
+  {
+   "no": 13,
+   "name": "gears v3:1/Body3",
+   "id": "4fd5f986-05bc-11ec-87c8-0ab656c65e69:4fcfdf28-05bc-11ec-8145-0ab656c65e69"
+  },
+  {
+   "no": 14,
+   "name": "gears v4:1/Body4",
+   "id": "4fd5844c-05bc-11ec-a73f-0ab656c65e69:4fccaab0-05bc-11ec-8abf-0ab656c65e69"
+  },
+  {
+   "no": 15,
+   "name": "gears v4:1/Body3",
+   "id": "4fd5844c-05bc-11ec-a73f-0ab656c65e69:4fcc5c94-05bc-11ec-8e67-0ab656c65e69"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   3,
+   4,
+   7
+  ],
+  [
+   3,
+   7,
+   15
+  ],
+  [
+   4,
+   7,
+   13
+  ],
+  [
+   2,
+   8
+  ],
+  [
+   3,
+   4,
+   8
+  ],
+  [
+   3,
+   8,
+   15
+  ],
+  [
+   6,
+   8,
+   12
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   8,
+   10,
+   12
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   4,
+   13,
+   14
+  ]
+ ]
+}

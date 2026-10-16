@@ -1,0 +1,117 @@
+{
+ "assembly": "23209_1592b0a4",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Cam Follower:1/Body1",
+   "id": "e7429c98-056f-11ec-afb3-02631ee0d5cb:e73db9dc-056f-11ec-ae7c-02631ee0d5cb"
+  },
+  {
+   "no": 2,
+   "name": "Follower Rod:1/Body1",
+   "id": "e742eab8-056f-11ec-b1cf-02631ee0d5cb:e73be590-056f-11ec-a284-02631ee0d5cb"
+  },
+  {
+   "no": 3,
+   "name": "Cam Axle:1/Body1",
+   "id": "e7424e6e-056f-11ec-8a98-02631ee0d5cb:e73b2278-056f-11ec-b06c-02631ee0d5cb"
+  },
+  {
+   "no": 4,
+   "name": "Axle Pin:1/Body1",
+   "id": "e743870a-056f-11ec-a04b-02631ee0d5cb:e73e082e-056f-11ec-ba29-02631ee0d5cb"
+  },
+  {
+   "no": 5,
+   "name": "Cam:1/Body1",
+   "id": "e742005c-056f-11ec-a6e6-02631ee0d5cb:e73c5b08-056f-11ec-a155-02631ee0d5cb"
+  },
+  {
+   "no": 6,
+   "name": "Crank Handle:1/Body1",
+   "id": "e74338da-056f-11ec-bc2a-02631ee0d5cb:e73e2f1a-056f-11ec-8942-02631ee0d5cb"
+  },
+  {
+   "no": 7,
+   "name": "Follower Block:1/Body1",
+   "id": "e741641e-056f-11ec-aece-02631ee0d5cb:e73c33e4-056f-11ec-8989-02631ee0d5cb"
+  },
+  {
+   "no": 8,
+   "name": "Dowel Pin:3/Body1",
+   "id": "e7418b2c-056f-11ec-88e9-02631ee0d5cb:e73e7d36-056f-11ec-aad8-02631ee0d5cb"
+  },
+  {
+   "no": 9,
+   "name": "Dowel Pin:4/Body1",
+   "id": "e741d94c-056f-11ec-8db1-02631ee0d5cb:e73e7d36-056f-11ec-aad8-02631ee0d5cb"
+  },
+  {
+   "no": 10,
+   "name": "Cam Follower Baclpllate v3:1/Body1",
+   "id": "e740a0be-056f-11ec-98e8-02631ee0d5cb:e73ea44c-056f-11ec-b186-02631ee0d5cb"
+  },
+  {
+   "no": 11,
+   "name": "Dowel Pin:2/Body1",
+   "id": "e7413d0c-056f-11ec-9d70-02631ee0d5cb:e73e7d36-056f-11ec-aad8-02631ee0d5cb"
+  },
+  {
+   "no": 12,
+   "name": "Dowel Pin:1/Body1",
+   "id": "e740eeee-056f-11ec-bacf-02631ee0d5cb:e73e7d36-056f-11ec-aad8-02631ee0d5cb"
+  },
+  {
+   "no": 13,
+   "name": "Basaplate v3:1/Body1",
+   "id": "e74079cc-056f-11ec-950b-02631ee0d5cb:e73f67ca-056f-11ec-ab7b-02631ee0d5cb"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   3,
+   10
+  ],
+  [
+   7,
+   9,
+   10
+  ],
+  [
+   7,
+   8,
+   10
+  ],
+  [
+   10,
+   11,
+   13
+  ],
+  [
+   10,
+   12,
+   13
+  ]
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "assembly": "23155_d7305c5f",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Ring split top L",
+   "id": "root:1cf02cde-058d-11ec-b0f7-0690f2e5563f"
+  },
+  {
+   "no": 2,
+   "name": "Ring split top R",
+   "id": "root:1cf0a1dc-058d-11ec-a26d-0690f2e5563f"
+  },
+  {
+   "no": 3,
+   "name": "Ring split bottom L",
+   "id": "root:1cef695c-058d-11ec-adfa-0690f2e5563f"
+  },
+  {
+   "no": 4,
+   "name": "Ring Split bottom R",
+   "id": "root:1cefb790-058d-11ec-b2cd-0690f2e5563f"
+  },
+  {
+   "no": 5,
+   "name": "Orange pannel top logo",
+   "id": "root:1cee0a00-058d-11ec-8a74-0690f2e5563f"
+  },
+  {
+   "no": 6,
+   "name": "Inner Section",
+   "id": "root:1cecd15c-058d-11ec-ad8e-0690f2e5563f"
+  },
+  {
+   "no": 7,
+   "name": "Orange pannel bottom LED's and battery",
+   "id": "root:1cebbfd2-058d-11ec-be84-0690f2e5563f"
+  },
+  {
+   "no": 8,
+   "name": "Inner case BR",
+   "id": "root:1ceb23a4-058d-11ec-b9e0-0690f2e5563f"
+  },
+  {
+   "no": 9,
+   "name": "Inner case BL",
+   "id": "root:1ceaae58-058d-11ec-9096-0690f2e5563f"
+  },
+  {
+   "no": 10,
+   "name": "Inner case TR",
+   "id": "root:1cea391e-058d-11ec-85f9-0690f2e5563f"
+  },
+  {
+   "no": 11,
+   "name": "Inner case TL",
+   "id": "root:1ce99d48-058d-11ec-86fe-0690f2e5563f"
+  },
+  {
+   "no": 12,
+   "name": "Inner Section 2",
+   "id": "root:1ce864da-058d-11ec-a3da-0690f2e5563f"
+  },
+  {
+   "no": 13,
+   "name": "Loop",
+   "id": "root:1ce816a6-058d-11ec-9e8c-0690f2e5563f"
+  },
+  {
+   "no": 14,
+   "name": "Top Sphelar hemisphere",
+   "id": "root:1ce7c886-058d-11ec-beb9-0690f2e5563f"
+  },
+  {
+   "no": 15,
+   "name": "Sphelar sheild top",
+   "id": "root:1ce77a8c-058d-11ec-9f97-0690f2e5563f"
+  },
+  {
+   "no": 16,
+   "name": "Bottom Sphelar hemisphere (1)",
+   "id": "root:1ce7536e-058d-11ec-ad9d-0690f2e5563f"
+  },
+  {
+   "no": 17,
+   "name": "sphelar bottom sheild",
+   "id": "root:1ce6de38-058d-11ec-bdbf-0690f2e5563f"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   5,
+   15
+  ],
+  [
+   2,
+   5,
+   11,
+   15
+  ],
+  [
+   1,
+   5,
+   10,
+   15
+  ],
+  [
+   5,
+   10,
+   11,
+   14
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   1,
+   2,
+   6,
+   12
+  ],
+  [
+   1,
+   6,
+   10,
+   12
+  ],
+  [
+   3,
+   6,
+   9,
+   12
+  ],
+  [
+   3,
+   4,
+   6,
+   12
+  ],
+  [
+   4,
+   6,
+   8,
+   12
+  ],
+  [
+   6,
+   8,
+   9,
+   12
+  ],
+  [
+   2,
+   6,
+   11,
+   12
+  ],
+  [
+   6,
+   10,
+   11,
+   12
+  ],
+  [
+   3,
+   7,
+   9,
+   17
+  ],
+  [
+   3,
+   4,
+   7,
+   17
+  ],
+  [
+   7,
+   8,
+   9,
+   16
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   4,
+   7,
+   8,
+   17
+  ],
+  [
+   10,
+   11,
+   13,
+   14
+  ]
+ ]
+}

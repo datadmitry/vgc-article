@@ -1,0 +1,227 @@
+{
+ "assembly": "22323_aa6edb8b",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Stud v1:6/Body1",
+   "id": "b7751464-0591-11ec-957b-02af3d83c7bf:b76b2988-0591-11ec-903f-02af3d83c7bf"
+  },
+  {
+   "no": 2,
+   "name": "Hex Nut v1:6/Body1",
+   "id": "b77589a4-0591-11ec-9dec-02af3d83c7bf:b76becba-0591-11ec-89f2-02af3d83c7bf"
+  },
+  {
+   "no": 3,
+   "name": "Stud v1:5/Body1",
+   "id": "b7742a0c-0591-11ec-a1c6-02af3d83c7bf:b76b2988-0591-11ec-903f-02af3d83c7bf"
+  },
+  {
+   "no": 4,
+   "name": "Hex Nut v1:5/Body1",
+   "id": "b7749f30-0591-11ec-a624-02af3d83c7bf:b76becba-0591-11ec-89f2-02af3d83c7bf"
+  },
+  {
+   "no": 5,
+   "name": "Stud v1:4/Body1",
+   "id": "b77366e8-0591-11ec-b1f5-02af3d83c7bf:b76b2988-0591-11ec-903f-02af3d83c7bf"
+  },
+  {
+   "no": 6,
+   "name": "Hex Nut v1:4/Body1",
+   "id": "b773dbe4-0591-11ec-94d2-02af3d83c7bf:b76becba-0591-11ec-89f2-02af3d83c7bf"
+  },
+  {
+   "no": 7,
+   "name": "Stud v1:3/Body1",
+   "id": "b772ca6e-0591-11ec-8857-02af3d83c7bf:b76b2988-0591-11ec-903f-02af3d83c7bf"
+  },
+  {
+   "no": 8,
+   "name": "Hex Nut v1:3/Body1",
+   "id": "b7731898-0591-11ec-b425-02af3d83c7bf:b76becba-0591-11ec-89f2-02af3d83c7bf"
+  },
+  {
+   "no": 9,
+   "name": "Stud v1:2/Body1",
+   "id": "b772071e-0591-11ec-b0d4-02af3d83c7bf:b76b2988-0591-11ec-903f-02af3d83c7bf"
+  },
+  {
+   "no": 10,
+   "name": "Hex Nut v1:2/Body1",
+   "id": "b7725546-0591-11ec-8663-02af3d83c7bf:b76becba-0591-11ec-89f2-02af3d83c7bf"
+  },
+  {
+   "no": 11,
+   "name": "Stud 2 v1 (1):1/Body1",
+   "id": "b771b90a-0591-11ec-9cff-02af3d83c7bf:b76b506c-0591-11ec-bf28-02af3d83c7bf"
+  },
+  {
+   "no": 12,
+   "name": "Hex Nut 2 v1 (1):1/Body1",
+   "id": "b775fedc-0591-11ec-b38d-02af3d83c7bf:b76c13f4-0591-11ec-a1e8-02af3d83c7bf"
+  },
+  {
+   "no": 13,
+   "name": "Stud 2 v1:1/Body1",
+   "id": "b7716ae2-0591-11ec-a7e1-02af3d83c7bf:b76b777a-0591-11ec-8c07-02af3d83c7bf"
+  },
+  {
+   "no": 14,
+   "name": "Hex Nut 2 v1 (2):1/Body1",
+   "id": "b7769b06-0591-11ec-a022-02af3d83c7bf:b76b9e86-0591-11ec-bb44-02af3d83c7bf"
+  },
+  {
+   "no": 15,
+   "name": "Stud v1:1/Body1",
+   "id": "b770cea4-0591-11ec-b491-02af3d83c7bf:b76b2988-0591-11ec-903f-02af3d83c7bf"
+  },
+  {
+   "no": 16,
+   "name": "Hex Nut v1:1/Body1",
+   "id": "b7711cc0-0591-11ec-a491-02af3d83c7bf:b76becba-0591-11ec-89f2-02af3d83c7bf"
+  },
+  {
+   "no": 17,
+   "name": "Spindle v1 (2):1/Body1",
+   "id": "b7700b52-0591-11ec-86c7-02af3d83c7bf:b76adb74-0591-11ec-b0ac-02af3d83c7bf"
+  },
+  {
+   "no": 18,
+   "name": "Hand Wheel v1:1/Body2",
+   "id": "b7705974-0591-11ec-8c2d-02af3d83c7bf:b76c3ade-0591-11ec-8d04-02af3d83c7bf"
+  },
+  {
+   "no": 19,
+   "name": "Gland v4:1/Body1",
+   "id": "b76fbd2e-0591-11ec-843c-02af3d83c7bf:b76a1834-0591-11ec-bf7a-02af3d83c7bf"
+  },
+  {
+   "no": 20,
+   "name": "Cover v1:1/Body1",
+   "id": "b76f6f18-0591-11ec-ab07-02af3d83c7bf:b76a8d34-0591-11ec-bd0f-02af3d83c7bf"
+  },
+  {
+   "no": 21,
+   "name": "Valve Seat v1:1/Body1",
+   "id": "b76ed322-0591-11ec-a32f-02af3d83c7bf:b769c9c6-0591-11ec-a2a3-02af3d83c7bf"
+  },
+  {
+   "no": 22,
+   "name": "Valve v1:1/Body1",
+   "id": "b76f20f0-0591-11ec-8ee2-02af3d83c7bf:b76a662e-0591-11ec-a601-02af3d83c7bf"
+  },
+  {
+   "no": 23,
+   "name": "Body v4:1/Body1",
+   "id": "b76e5dae-0591-11ec-bdd5-02af3d83c7bf:b765ab18-0591-11ec-9cc9-02af3d83c7bf"
+  }
+ ],
+ "bases": [
+  [
+   20,
+   23
+  ],
+  [
+   17,
+   20
+  ],
+  [
+   17,
+   18
+  ],
+  [
+   21,
+   23
+  ],
+  [
+   21,
+   22
+  ],
+  [
+   19,
+   20
+  ],
+  [
+   1,
+   20,
+   23
+  ],
+  [
+   3,
+   20,
+   23
+  ],
+  [
+   5,
+   20,
+   23
+  ],
+  [
+   7,
+   20,
+   23
+  ],
+  [
+   9,
+   20,
+   23
+  ],
+  [
+   15,
+   20,
+   23
+  ],
+  [
+   11,
+   19,
+   20
+  ],
+  [
+   13,
+   19,
+   20
+  ],
+  [
+   1,
+   2,
+   20
+  ],
+  [
+   3,
+   4,
+   20
+  ],
+  [
+   5,
+   6,
+   20
+  ],
+  [
+   7,
+   8,
+   20
+  ],
+  [
+   9,
+   10,
+   20
+  ],
+  [
+   15,
+   16,
+   20
+  ],
+  [
+   11,
+   12,
+   19
+  ],
+  [
+   13,
+   14,
+   19
+  ]
+ ]
+}

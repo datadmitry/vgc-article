@@ -1,0 +1,85 @@
+{
+ "assembly": "26677_d8a200f0",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component11:1/soporte",
+   "id": "42bc7362-055c-11ec-b178-0a2b8709b52f:42b1ec12-055c-11ec-97c0-0a2b8709b52f"
+  },
+  {
+   "no": 2,
+   "name": "Component7:1/union b (1)",
+   "id": "42b9db50-055c-11ec-8563-0a2b8709b52f:42af05f4-055c-11ec-8419-0a2b8709b52f"
+  },
+  {
+   "no": 3,
+   "name": "Component12:1/pantalla",
+   "id": "42bd0fa4-055c-11ec-afb4-0a2b8709b52f:42aa9976-055c-11ec-b0e3-0a2b8709b52f"
+  },
+  {
+   "no": 4,
+   "name": "Component13:1/ANILLA PEQ",
+   "id": "42bd84cc-055c-11ec-9889-0a2b8709b52f:42b23a7a-055c-11ec-a542-0a2b8709b52f"
+  },
+  {
+   "no": 5,
+   "name": "Component17:1/varilla3",
+   "id": "42bff5d2-055c-11ec-a14b-0a2b8709b52f:42b5bc9e-055c-11ec-bcf9-0a2b8709b52f"
+  },
+  {
+   "no": 6,
+   "name": "Component20:1/soporte bomb",
+   "id": "42c1f1a2-055c-11ec-ac1a-0a2b8709b52f:42b5e3c6-055c-11ec-ad6a-0a2b8709b52f"
+  },
+  {
+   "no": 7,
+   "name": "Component19:1/espiral",
+   "id": "42c15564-055c-11ec-8709-0a2b8709b52f:42b40f28-055c-11ec-8945-0a2b8709b52f"
+  },
+  {
+   "no": 8,
+   "name": "Component18:1/bombilla",
+   "id": "42c0920a-055c-11ec-9092-0a2b8709b52f:42b2888c-055c-11ec-a7c6-0a2b8709b52f"
+  },
+  {
+   "no": 9,
+   "name": "Component4:1/union a (1) (1)",
+   "id": "42b91800-055c-11ec-aa75-0a2b8709b52f:42b261ac-055c-11ec-b20d-0a2b8709b52f"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   6
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   2,
+   9
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   3,
+   5
+  ]
+ ]
+}

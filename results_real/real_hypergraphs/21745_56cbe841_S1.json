@@ -1,0 +1,133 @@
+{
+ "assembly": "21745_56cbe841",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "M5 SHOULDER SCREW v3 (3):1/Body2",
+   "id": "1e7d35ac-057f-11ec-b379-0adcfe058e47:1e75e2ac-057f-11ec-b53e-0adcfe058e47"
+  },
+  {
+   "no": 2,
+   "name": "VALVE PORT BLOCK v6:1/Body1",
+   "id": "1e7daad0-057f-11ec-861e-0adcfe058e47:1e7630e2-057f-11ec-9a7f-0adcfe058e47"
+  },
+  {
+   "no": 3,
+   "name": "M5 SHOULDER SCREW v3 (3):1/Body1",
+   "id": "1e7d35ac-057f-11ec-b379-0adcfe058e47:1e75bbb6-057f-11ec-8928-0adcfe058e47"
+  },
+  {
+   "no": 4,
+   "name": "PISTON1 v2 (2):1/Body1",
+   "id": "1e7cc070-057f-11ec-bcbb-0adcfe058e47:1e779070-057f-11ec-a4b8-0adcfe058e47"
+  },
+  {
+   "no": 5,
+   "name": "PISTON1 v2 (2):1/Body4",
+   "id": "1e7cc070-057f-11ec-bcbb-0adcfe058e47:1e77de7a-057f-11ec-bf02-0adcfe058e47"
+  },
+  {
+   "no": 6,
+   "name": "PISTON1 v2 (1):1/Body4",
+   "id": "1e7c4b46-057f-11ec-bda2-0adcfe058e47:1e754668-057f-11ec-87ff-0adcfe058e47"
+  },
+  {
+   "no": 7,
+   "name": "PISTON1 v2 (1):1/Body1",
+   "id": "1e7c4b46-057f-11ec-bda2-0adcfe058e47:1e74f878-057f-11ec-8eb3-0adcfe058e47"
+  },
+  {
+   "no": 8,
+   "name": "PISTON1 v2:1/Body4",
+   "id": "1e7bfd02-057f-11ec-aa41-0adcfe058e47:1e776924-057f-11ec-9710-0adcfe058e47"
+  },
+  {
+   "no": 9,
+   "name": "PISTON1 v2:1/Body1",
+   "id": "1e7bfd02-057f-11ec-aa41-0adcfe058e47:1e774236-057f-11ec-b941-0adcfe058e47"
+  },
+  {
+   "no": 10,
+   "name": "M5 SHOULDER SCREW v3 (2):1/Body1",
+   "id": "1e7b87fa-057f-11ec-a649-0adcfe058e47:1e76a634-057f-11ec-b0b0-0adcfe058e47"
+  },
+  {
+   "no": 11,
+   "name": "M5 SHOULDER SCREW v3 (2):1/Body2",
+   "id": "1e7b87fa-057f-11ec-a649-0adcfe058e47:1e76f418-057f-11ec-a3f5-0adcfe058e47"
+  },
+  {
+   "no": 12,
+   "name": "Cylinder Vert v2:1/Body1",
+   "id": "1e7b12cc-057f-11ec-b339-0adcfe058e47:1e74d0d0-057f-11ec-8555-0adcfe058e47"
+  },
+  {
+   "no": 13,
+   "name": "Cylinder Horizontal v2:1/Body1",
+   "id": "1e7a2868-057f-11ec-8520-0adcfe058e47:1e72fc76-057f-11ec-9c3b-0adcfe058e47"
+  },
+  {
+   "no": 14,
+   "name": "FLYWHEEL WEB v2:1/Body1",
+   "id": "1e7a7668-057f-11ec-8d9c-0adcfe058e47:1e756d74-057f-11ec-8bd5-0adcfe058e47"
+  },
+  {
+   "no": 15,
+   "name": "FLYWHEEL POST v4:1/Body1",
+   "id": "1e796510-057f-11ec-a17f-0adcfe058e47:1e7323a2-057f-11ec-aa4a-0adcfe058e47"
+  },
+  {
+   "no": 16,
+   "name": "Component1:1/Body1",
+   "id": "1e7916f6-057f-11ec-bac6-0adcfe058e47:1e71c3dc-057f-11ec-a10d-0adcfe058e47"
+  },
+  {
+   "no": 17,
+   "name": "Flywheel Rim v4 v2:1/Body6",
+   "id": "1e7ac48c-057f-11ec-8a0c-0adcfe058e47:1e767f18-057f-11ec-a0a5-0adcfe058e47"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   12
+  ],
+  [
+   4,
+   12
+  ],
+  [
+   6,
+   12
+  ],
+  [
+   8,
+   12
+  ],
+  [
+   5,
+   13
+  ],
+  [
+   7,
+   13
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   14,
+   17
+  ]
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "assembly": "24055_82f753d7",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "PetcockBody:1/corte 32 (1)",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1e45134-0592-11ec-afa9-0a34f52892d9"
+  },
+  {
+   "no": 2,
+   "name": "PetcockBody:1/corte 31",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1e6e926-0592-11ec-a9e3-0a34f52892d9"
+  },
+  {
+   "no": 3,
+   "name": "PetcockBody:1/Body45",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1e366d8-0592-11ec-9c78-0a34f52892d9"
+  },
+  {
+   "no": 4,
+   "name": "PetcockBody:1/Body43",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1e2f1b6-0592-11ec-abdb-0a34f52892d9"
+  },
+  {
+   "no": 5,
+   "name": "PetcockBody:1/Body40",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1e2556c-0592-11ec-903b-0a34f52892d9"
+  },
+  {
+   "no": 6,
+   "name": "PetcockBody:1/Body30",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1e20736-0592-11ec-9496-0a34f52892d9"
+  },
+  {
+   "no": 7,
+   "name": "PetcockBody:1/Body29",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1e1b922-0592-11ec-afa1-0a34f52892d9"
+  },
+  {
+   "no": 8,
+   "name": "PetcockBody:1/Body28",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1e16b06-0592-11ec-882a-0a34f52892d9"
+  },
+  {
+   "no": 9,
+   "name": "PetcockBody:1/Body27",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1e0f634-0592-11ec-9878-0a34f52892d9"
+  },
+  {
+   "no": 10,
+   "name": "PetcockBody:1/Body26",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1e0a808-0592-11ec-a834-0a34f52892d9"
+  },
+  {
+   "no": 11,
+   "name": "PetcockBody:1/Body7",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1e00b74-0592-11ec-a07a-0a34f52892d9"
+  },
+  {
+   "no": 12,
+   "name": "PetcockBody:1/Body11",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1e05998-0592-11ec-8b32-0a34f52892d9"
+  },
+  {
+   "no": 13,
+   "name": "PetcockBody:1/Body6",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1dfbd46-0592-11ec-b149-0a34f52892d9"
+  },
+  {
+   "no": 14,
+   "name": "PetcockBody:1/Body3",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1defa24-0592-11ec-ad6b-0a34f52892d9"
+  },
+  {
+   "no": 15,
+   "name": "PetcockBody:1/Body5",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1df6f14-0592-11ec-8f76-0a34f52892d9"
+  },
+  {
+   "no": 16,
+   "name": "PetcockBody:1/Body4",
+   "id": "a1ef4d90-0592-11ec-8422-0a34f52892d9:a1df4826-0592-11ec-9418-0a34f52892d9"
+  },
+  {
+   "no": 17,
+   "name": "ValvePlate:1/2",
+   "id": "a1ee3c26-0592-11ec-b96b-0a34f52892d9:a1dc3ae6-0592-11ec-99ff-0a34f52892d9"
+  },
+  {
+   "no": 18,
+   "name": "PetcockKnob:1/Body7",
+   "id": "a1eeb152-0592-11ec-b5c4-0a34f52892d9:a1dcfe80-0592-11ec-8418-0a34f52892d9"
+  },
+  {
+   "no": 19,
+   "name": "ValvePlate:1/1",
+   "id": "a1ee3c26-0592-11ec-b96b-0a34f52892d9:a1dbecbe-0592-11ec-a511-0a34f52892d9"
+  },
+  {
+   "no": 20,
+   "name": "OuterPlate:1/Body3",
+   "id": "a1edc6ee-0592-11ec-8b74-0a34f52892d9:a1de5dc6-0592-11ec-aaf9-0a34f52892d9"
+  },
+  {
+   "no": 21,
+   "name": "InternalGasket:1/Body5",
+   "id": "a1ed51c0-0592-11ec-adb3-0a34f52892d9:a1e9a85a-0592-11ec-a4cf-0a34f52892d9"
+  },
+  {
+   "no": 22,
+   "name": "InternalGasket:1/Body4",
+   "id": "a1ed51c0-0592-11ec-adb3-0a34f52892d9:a1e98168-0592-11ec-8cef-0a34f52892d9"
+  },
+  {
+   "no": 23,
+   "name": "InternalGasket:1/Body3",
+   "id": "a1ed51c0-0592-11ec-adb3-0a34f52892d9:a1e9335c-0592-11ec-a5f8-0a34f52892d9"
+  },
+  {
+   "no": 24,
+   "name": "InternalGasket:1/Body2",
+   "id": "a1ed51c0-0592-11ec-adb3-0a34f52892d9:a1e8e540-0592-11ec-a8fd-0a34f52892d9"
+  },
+  {
+   "no": 25,
+   "name": "InternalGasket:1/Body1",
+   "id": "a1ed51c0-0592-11ec-adb3-0a34f52892d9:a1e86fd8-0592-11ec-8a45-0a34f52892d9"
+  },
+  {
+   "no": 26,
+   "name": "HoseBarb:1/Body1",
+   "id": "a1ed2ab6-0592-11ec-8010-0a34f52892d9:a1ddc16e-0592-11ec-a207-0a34f52892d9"
+  },
+  {
+   "no": 27,
+   "name": "FuelTubeFilterReserve:1/Body1",
+   "id": "a1ecdc98-0592-11ec-b27d-0a34f52892d9:a1de0fba-0592-11ec-9581-0a34f52892d9"
+  },
+  {
+   "no": 28,
+   "name": "FuelTubeFilter:1/Body2",
+   "id": "a1ec8e76-0592-11ec-b6c4-0a34f52892d9:a1db2954-0592-11ec-ab76-0a34f52892d9"
+  },
+  {
+   "no": 29,
+   "name": "ValvePlateO'Ring:1/Body1",
+   "id": "a1ec6762-0592-11ec-8643-0a34f52892d9:a1dd7392-0592-11ec-9e8c-0a34f52892d9"
+  },
+  {
+   "no": 30,
+   "name": "OringGasket:1/Body1",
+   "id": "a1ec1940-0592-11ec-aa50-0a34f52892d9:a1db9ede-0592-11ec-a479-0a34f52892d9"
+  }
+ ],
+ "bases": [
+  [
+   17,
+   18
+  ],
+  [
+   9,
+   19
+  ],
+  [
+   12,
+   20
+  ],
+  [
+   9,
+   24
+  ],
+  [
+   10,
+   26
+  ],
+  [
+   5,
+   27
+  ],
+  [
+   5,
+   28
+  ],
+  [
+   17,
+   29
+  ],
+  [
+   5,
+   30
+  ]
+ ]
+}

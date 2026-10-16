@@ -1,0 +1,2843 @@
+{
+    "tree": {
+        "root": {
+            "b211a8db-056e-11ec-ae76-067e2be2e287": {},
+            "b2126c24-056e-11ec-b5ae-067e2be2e287": {},
+            "b2129336-056e-11ec-84a8-067e2be2e287": {},
+            "b212ba46-056e-11ec-8030-067e2be2e287": {},
+            "b212e15c-056e-11ec-9609-067e2be2e287": {},
+            "b2130866-056e-11ec-aa35-067e2be2e287": {},
+            "b2135688-056e-11ec-822e-067e2be2e287": {}
+        }
+    },
+    "root": {
+        "component": "b21133ba-056e-11ec-9116-067e2be2e287"
+    },
+    "occurrences": {
+        "b211a8db-056e-11ec-ae76-067e2be2e287": {
+            "name": "clamp-plane:1",
+            "type": "Occurrence",
+            "component": "b2115ada-056e-11ec-b5f5-067e2be2e287",
+            "is_grounded": false,
+            "is_visible": true,
+            "timeline_index": 0,
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 2.6705518629400924,
+                    "y": 5.955292038624156,
+                    "z": -50.75595205941342
+                },
+                "area": 2086.8509158475695,
+                "volume": 1205.4769245269074,
+                "density": 0.00057025728,
+                "mass": 0.6874319920834795
+            },
+            "transform": {
+                "origin": {
+                    "type": "Point3D",
+                    "x": -1.2547809229924758,
+                    "y": 5.002792038624172,
+                    "z": -3.7480111156316975
+                },
+                "x_axis": {
+                    "type": "Vector3D",
+                    "x": 1.0000000000000002,
+                    "y": 5.55111512312578e-17,
+                    "z": -5.551115123125785e-17,
+                    "length": 1.0000000000000002
+                },
+                "y_axis": {
+                    "type": "Vector3D",
+                    "x": -1.943997064645103e-32,
+                    "y": 1.0,
+                    "z": -5.55111512312579e-17,
+                    "length": 1.0
+                },
+                "z_axis": {
+                    "type": "Vector3D",
+                    "x": 2.946882270065431e-16,
+                    "y": 3.368065043701255e-16,
+                    "z": 1.0000000000000002,
+                    "length": 1.0000000000000002
+                }
+            },
+            "bodies": {
+                "b20fd422-056e-11ec-b069-067e2be2e287": {
+                    "is_visible": true
+                }
+            }
+        },
+        "b2126c24-056e-11ec-b5ae-067e2be2e287": {
+            "name": "back-panel:1",
+            "type": "Occurrence",
+            "component": "b2115adb-056e-11ec-b14a-067e2be2e287",
+            "is_grounded": false,
+            "is_visible": true,
+            "timeline_index": 5,
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": -2.207280922992492,
+                    "y": 10.717792038624157,
+                    "z": -50.73801111563171
+                },
+                "area": 5229.0218,
+                "volume": 4547.410260000003,
+                "density": 0.00057025728,
+                "mass": 2.5931938059116946
+            },
+            "transform": {
+                "origin": {
+                    "type": "Point3D",
+                    "x": 10.084171488807202,
+                    "y": -1.982207961375825,
+                    "z": -3.710105418287597
+                },
+                "x_axis": {
+                    "type": "Vector3D",
+                    "x": 1.0000000000000002,
+                    "y": 5.551115123125783e-17,
+                    "z": 6.695352868347749e-17,
+                    "length": 1.0000000000000002
+                },
+                "y_axis": {
+                    "type": "Vector3D",
+                    "x": -1.943997064645103e-32,
+                    "y": 1.0,
+                    "z": -5.55111512312579e-17,
+                    "length": 1.0
+                },
+                "z_axis": {
+                    "type": "Vector3D",
+                    "x": 1.7222354709180774e-16,
+                    "y": 3.368065043701255e-16,
+                    "z": 1.0000000000000002,
+                    "length": 1.0000000000000002
+                }
+            },
+            "bodies": {
+                "b2107092-056e-11ec-8f54-067e2be2e287": {
+                    "is_visible": true
+                }
+            }
+        },
+        "b2129336-056e-11ec-84a8-067e2be2e287": {
+            "name": "clamp-anti-tip:1",
+            "type": "Occurrence",
+            "component": "b21181cb-056e-11ec-b39c-067e2be2e287",
+            "is_grounded": false,
+            "is_visible": true,
+            "timeline_index": 8,
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": -0.6197809229924793,
+                    "y": 1.5102920386241574,
+                    "z": -50.7380111156317
+                },
+                "area": 1569.3517000000006,
+                "volume": 833.6918810000021,
+                "density": 0.00057025728,
+                "mass": 0.47541886441714487
+            },
+            "transform": {
+                "origin": {
+                    "type": "Point3D",
+                    "x": -26.65478054152275,
+                    "y": -1.982207961375832,
+                    "z": -13.90801096304381
+                },
+                "x_axis": {
+                    "type": "Vector3D",
+                    "x": 1.0000000000000002,
+                    "y": 5.55111512312578e-17,
+                    "z": -5.551115123125785e-17,
+                    "length": 1.0000000000000002
+                },
+                "y_axis": {
+                    "type": "Vector3D",
+                    "x": -1.943997064645103e-32,
+                    "y": 1.0,
+                    "z": -5.55111512312579e-17,
+                    "length": 1.0
+                },
+                "z_axis": {
+                    "type": "Vector3D",
+                    "x": 2.946882270065431e-16,
+                    "y": 3.368065043701255e-16,
+                    "z": 1.0000000000000002,
+                    "length": 1.0000000000000002
+                }
+            },
+            "bodies": {
+                "b210be9e-056e-11ec-a3e9-067e2be2e287": {
+                    "is_visible": true
+                }
+            }
+        },
+        "b212ba46-056e-11ec-8030-067e2be2e287": {
+            "name": "end-cap:1",
+            "type": "Occurrence",
+            "component": "b211a8da-056e-11ec-a30b-067e2be2e287",
+            "is_grounded": false,
+            "is_visible": true,
+            "timeline_index": 11,
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 3.905559851542147,
+                    "y": 14.252073522704329,
+                    "z": -2.795511115631701
+                },
+                "area": 1015.2311847484059,
+                "volume": 808.63619581413,
+                "density": 0.00057025728,
+                "mass": 0.46113067753451314
+            },
+            "transform": {
+                "origin": {
+                    "type": "Point3D",
+                    "x": -23.4797806178167,
+                    "y": -1.9822079613758317,
+                    "z": -17.083010886749868
+                },
+                "x_axis": {
+                    "type": "Vector3D",
+                    "x": 1.0000000000000002,
+                    "y": 5.551115123125781e-17,
+                    "z": 5.721188726109821e-18,
+                    "length": 1.0000000000000002
+                },
+                "y_axis": {
+                    "type": "Vector3D",
+                    "x": -1.943997064645103e-32,
+                    "y": 1.0,
+                    "z": -5.55111512312579e-17,
+                    "length": 1.0
+                },
+                "z_axis": {
+                    "type": "Vector3D",
+                    "x": 2.334558870491754e-16,
+                    "y": 3.368065043701255e-16,
+                    "z": 1.0000000000000002,
+                    "length": 1.0000000000000002
+                }
+            },
+            "bodies": {
+                "b2110ca4-056e-11ec-8d9c-067e2be2e287": {
+                    "is_visible": true
+                }
+            }
+        },
+        "b212e15c-056e-11ec-9609-067e2be2e287": {
+            "name": "end-cap:2",
+            "type": "Occurrence",
+            "component": "b211a8da-056e-11ec-a30b-067e2be2e287",
+            "is_grounded": false,
+            "is_visible": true,
+            "timeline_index": 17,
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 3.9055598515421046,
+                    "y": 14.252073522704299,
+                    "z": -98.68051111563173
+                },
+                "area": 1015.2311847484059,
+                "volume": 808.63619581413,
+                "density": 0.00057025728,
+                "mass": 0.46113067753451314
+            },
+            "transform": {
+                "origin": {
+                    "type": "Point3D",
+                    "x": -23.479780617816736,
+                    "y": -1.9822079613758574,
+                    "z": -112.9680108867499
+                },
+                "x_axis": {
+                    "type": "Vector3D",
+                    "x": 1.0,
+                    "y": -5.551115123125779e-17,
+                    "z": 1.281858686408452e-16,
+                    "length": 1.0
+                },
+                "y_axis": {
+                    "type": "Vector3D",
+                    "x": 1.1102230246251564e-16,
+                    "y": 0.9999999999999999,
+                    "z": -5.551115123125784e-17,
+                    "length": 0.9999999999999999
+                },
+                "z_axis": {
+                    "type": "Vector3D",
+                    "x": 1.109912071344401e-16,
+                    "y": 3.368065043701255e-16,
+                    "z": 1.0000000000000002,
+                    "length": 1.0000000000000002
+                }
+            },
+            "bodies": {
+                "b2110ca4-056e-11ec-8d9c-067e2be2e287": {
+                    "is_visible": true
+                }
+            }
+        },
+        "b2130866-056e-11ec-aa35-067e2be2e287": {
+            "name": "shelf:1",
+            "type": "Occurrence",
+            "component": "b21181ca-056e-11ec-aee4-067e2be2e287",
+            "is_grounded": false,
+            "is_visible": true,
+            "timeline_index": 20,
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 3.866967910472343,
+                    "y": 24.37217473878881,
+                    "z": -50.738011115631714
+                },
+                "area": 3053.755332979735,
+                "volume": 2515.9948997306788,
+                "density": 0.00057025728,
+                "mass": 1.4347644080142896
+            },
+            "transform": {
+                "origin": {
+                    "type": "Point3D",
+                    "x": -27.904569965823438,
+                    "y": 23.417792038624174,
+                    "z": -6.5129586498517185
+                },
+                "x_axis": {
+                    "type": "Vector3D",
+                    "x": 1.0000000000000002,
+                    "y": 5.551115123125789e-17,
+                    "z": 1.8941820859821286e-16,
+                    "length": 1.0000000000000002
+                },
+                "y_axis": {
+                    "type": "Vector3D",
+                    "x": -1.943997064645103e-32,
+                    "y": 1.0,
+                    "z": -5.55111512312579e-17,
+                    "length": 1.0
+                },
+                "z_axis": {
+                    "type": "Vector3D",
+                    "x": 4.9758867177072394e-17,
+                    "y": 3.368065043701255e-16,
+                    "z": 1.0000000000000002,
+                    "length": 1.0000000000000002
+                }
+            },
+            "bodies": {
+                "b210978c-056e-11ec-bf02-067e2be2e287": {
+                    "is_visible": true
+                }
+            }
+        },
+        "b2135688-056e-11ec-822e-067e2be2e287": {
+            "name": "shelf-lip:1",
+            "type": "Occurrence",
+            "component": "b21181cc-056e-11ec-8f6b-067e2be2e287",
+            "is_grounded": false,
+            "is_visible": true,
+            "timeline_index": 24,
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 11.669020260426594,
+                    "y": 25.9481265717772,
+                    "z": -50.7380111156317
+                },
+                "area": 1207.3610303641033,
+                "volume": 606.3213680000015,
+                "density": 0.00057025728,
+                "mass": 0.3457591741215599
+            },
+            "transform": {
+                "origin": {
+                    "type": "Point3D",
+                    "x": -14.483441947401163,
+                    "y": 25.742235664456945,
+                    "z": -8.828011039337763
+                },
+                "x_axis": {
+                    "type": "Vector3D",
+                    "x": 0.9961946980917458,
+                    "y": -0.08715574274765811,
+                    "z": 7.154968700193993e-17,
+                    "length": 1.0000000000000002
+                },
+                "y_axis": {
+                    "type": "Vector3D",
+                    "x": 0.08715574274765818,
+                    "y": 0.9961946980917458,
+                    "z": -4.946340831930758e-17,
+                    "length": 1.0000000000000002
+                },
+                "z_axis": {
+                    "type": "Vector3D",
+                    "x": 1.7221067702472875e-16,
+                    "y": 3.368065043701255e-16,
+                    "z": 1.0000000000000002,
+                    "length": 1.0000000000000002
+                }
+            },
+            "bodies": {
+                "b210e5ca-056e-11ec-982b-067e2be2e287": {
+                    "is_visible": true
+                }
+            }
+        }
+    },
+    "components": {
+        "b21133ba-056e-11ec-9116-067e2be2e287": {
+            "name": "root",
+            "type": "Component",
+            "part_number": "Untitled"
+        },
+        "b2115ada-056e-11ec-b5f5-067e2be2e287": {
+            "name": "clamp-plane",
+            "type": "Component",
+            "part_number": "clamp-plane",
+            "bodies": [
+                "b20fd422-056e-11ec-b069-067e2be2e287"
+            ]
+        },
+        "b2115adb-056e-11ec-b14a-067e2be2e287": {
+            "name": "back-panel",
+            "type": "Component",
+            "part_number": "back-panel",
+            "bodies": [
+                "b2107092-056e-11ec-8f54-067e2be2e287"
+            ]
+        },
+        "b21181ca-056e-11ec-aee4-067e2be2e287": {
+            "name": "shelf",
+            "type": "Component",
+            "part_number": "shelf",
+            "bodies": [
+                "b210978c-056e-11ec-bf02-067e2be2e287"
+            ]
+        },
+        "b21181cb-056e-11ec-b39c-067e2be2e287": {
+            "name": "clamp-anti-tip",
+            "type": "Component",
+            "part_number": "clamp-anti-tip",
+            "bodies": [
+                "b210be9e-056e-11ec-a3e9-067e2be2e287"
+            ]
+        },
+        "b21181cc-056e-11ec-8f6b-067e2be2e287": {
+            "name": "shelf-lip",
+            "type": "Component",
+            "part_number": "shelf-lip",
+            "bodies": [
+                "b210e5ca-056e-11ec-982b-067e2be2e287"
+            ]
+        },
+        "b211a8da-056e-11ec-a30b-067e2be2e287": {
+            "name": "end-cap",
+            "type": "Component",
+            "part_number": "end-cap",
+            "bodies": [
+                "b2110ca4-056e-11ec-8d9c-067e2be2e287"
+            ]
+        }
+    },
+    "bodies": {
+        "b20fd422-056e-11ec-b069-067e2be2e287": {
+            "name": "Body1",
+            "type": "BRepBody",
+            "png": "b20fd422-056e-11ec-b069-067e2be2e287.png",
+            "smt": "b20fd422-056e-11ec-b069-067e2be2e287.smt",
+            "step": "b20fd422-056e-11ec-b069-067e2be2e287.step",
+            "obj": "b20fd422-056e-11ec-b069-067e2be2e287.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 3.925332785932581,
+                    "y": 0.9525000000000005,
+                    "z": -47.00794094378171
+                },
+                "area": 2086.8509158475695,
+                "volume": 1205.4769245269074,
+                "density": 0.00057025728,
+                "mass": 0.6874319920834795
+            },
+            "appearance": {
+                "id": "ACADGen-110",
+                "name": "Plywood - New"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-021_physmat_aspects:Prism-145",
+                    "name": "Oak - Semigloss"
+                },
+                "id": "PrismMaterial-021",
+                "name": "Wood"
+            }
+        },
+        "b2107092-056e-11ec-8f54-067e2be2e287": {
+            "name": "Body1",
+            "type": "BRepBody",
+            "png": "b2107092-056e-11ec-8f54-067e2be2e287.png",
+            "smt": "b2107092-056e-11ec-8f54-067e2be2e287.smt",
+            "step": "b2107092-056e-11ec-8f54-067e2be2e287.step",
+            "obj": "b2107092-056e-11ec-8f54-067e2be2e287.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": -12.291452411799682,
+                    "y": 12.700000000000001,
+                    "z": -47.02790569734411
+                },
+                "area": 5229.0218,
+                "volume": 4547.410260000003,
+                "density": 0.00057025728,
+                "mass": 2.5931938059116946
+            },
+            "appearance": {
+                "id": "ACADGen-110",
+                "name": "Plywood - New"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-021_physmat_aspects:Prism-145",
+                    "name": "Oak - Semigloss"
+                },
+                "id": "PrismMaterial-021",
+                "name": "Wood"
+            }
+        },
+        "b210978c-056e-11ec-bf02-067e2be2e287": {
+            "name": "Body1",
+            "type": "BRepBody",
+            "png": "b210978c-056e-11ec-bf02-067e2be2e287.png",
+            "smt": "b210978c-056e-11ec-bf02-067e2be2e287.smt",
+            "step": "b210978c-056e-11ec-bf02-067e2be2e287.step",
+            "obj": "b210978c-056e-11ec-bf02-067e2be2e287.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 31.771537876295778,
+                    "y": 0.9543827001646538,
+                    "z": -44.22505246577999
+                },
+                "area": 3053.755332979735,
+                "volume": 2515.9948997306788,
+                "density": 0.00057025728,
+                "mass": 1.4347644080142896
+            },
+            "appearance": {
+                "id": "ACADGen-110",
+                "name": "Plywood - New"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-021_physmat_aspects:Prism-145",
+                    "name": "Oak - Semigloss"
+                },
+                "id": "PrismMaterial-021",
+                "name": "Wood"
+            }
+        },
+        "b210be9e-056e-11ec-a3e9-067e2be2e287": {
+            "name": "Body1",
+            "type": "BRepBody",
+            "png": "b210be9e-056e-11ec-a3e9-067e2be2e287.png",
+            "smt": "b210be9e-056e-11ec-a3e9-067e2be2e287.smt",
+            "step": "b210be9e-056e-11ec-a3e9-067e2be2e287.step",
+            "obj": "b210be9e-056e-11ec-a3e9-067e2be2e287.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 26.034999618530275,
+                    "y": 3.4925000000000006,
+                    "z": -36.830000152587886
+                },
+                "area": 1569.3517000000006,
+                "volume": 833.6918810000021,
+                "density": 0.00057025728,
+                "mass": 0.47541886441714487
+            },
+            "appearance": {
+                "id": "ACADGen-110",
+                "name": "Plywood - New"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-021_physmat_aspects:Prism-145",
+                    "name": "Oak - Semigloss"
+                },
+                "id": "PrismMaterial-021",
+                "name": "Wood"
+            }
+        },
+        "b210e5ca-056e-11ec-982b-067e2be2e287": {
+            "name": "Body1",
+            "type": "BRepBody",
+            "png": "b210e5ca-056e-11ec-982b-067e2be2e287.png",
+            "smt": "b210e5ca-056e-11ec-982b-067e2be2e287.smt",
+            "step": "b210e5ca-056e-11ec-982b-067e2be2e287.step",
+            "obj": "b210e5ca-056e-11ec-982b-067e2be2e287.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 26.03499961853027,
+                    "y": 2.484444698661038,
+                    "z": -41.91000007629394
+                },
+                "area": 1207.3610303641033,
+                "volume": 606.3213680000015,
+                "density": 0.00057025728,
+                "mass": 0.3457591741215599
+            },
+            "appearance": {
+                "id": "ACADGen-110",
+                "name": "Plywood - New"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-021_physmat_aspects:Prism-145",
+                    "name": "Oak - Semigloss"
+                },
+                "id": "PrismMaterial-021",
+                "name": "Wood"
+            }
+        },
+        "b2110ca4-056e-11ec-8d9c-067e2be2e287": {
+            "name": "Body1",
+            "type": "BRepBody",
+            "png": "b2110ca4-056e-11ec-8d9c-067e2be2e287.png",
+            "smt": "b2110ca4-056e-11ec-8d9c-067e2be2e287.smt",
+            "step": "b2110ca4-056e-11ec-8d9c-067e2be2e287.step",
+            "obj": "b2110ca4-056e-11ec-8d9c-067e2be2e287.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 27.38534046935884,
+                    "y": 16.234281484080157,
+                    "z": 14.287499771118163
+                },
+                "area": 1015.2311847484059,
+                "volume": 808.63619581413,
+                "density": 0.00057025728,
+                "mass": 0.46113067753451314
+            },
+            "appearance": {
+                "id": "ACADGen-110",
+                "name": "Plywood - New"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-021_physmat_aspects:Prism-145",
+                    "name": "Oak - Semigloss"
+                },
+                "id": "PrismMaterial-021",
+                "name": "Wood"
+            }
+        }
+    },
+    "joints": {
+        "b213a4a8-056e-11ec-a65c-067e2be2e287": {
+            "name": "Rigid1",
+            "type": "Joint",
+            "parent_component": "b21133ba-056e-11ec-9116-067e2be2e287",
+            "occurrence_one": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+            "occurrence_two": "b211a8db-056e-11ec-ae76-067e2be2e287",
+            "timeline_index": 7,
+            "joint_motion": {
+                "joint_type": "RigidJointType"
+            },
+            "geometry_or_origin_one": {
+                "type": "JointGeometry",
+                "geometry_type": "JointPlanarBRepFaceGeometry",
+                "key_point_type": "MiddleKeyPoint",
+                "origin": {
+                    "type": "Point3D",
+                    "x": -1.254780922992488,
+                    "y": 23.417792038624164,
+                    "z": -50.7380111156317
+                },
+                "primary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 2.7369110631344083e-48,
+                    "y": 1.0,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "secondary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 2.465190328815662e-32,
+                    "y": 4.930380657631324e-32,
+                    "z": -1.0,
+                    "length": 1.0
+                },
+                "tertiary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -1.0,
+                    "y": -2.101519337029637e-33,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "entity_one": {
+                    "type": "BRepFace",
+                    "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                    "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                    "surface_type": "PlaneSurfaceType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": -12.291452411799682,
+                        "y": 25.4,
+                        "z": -47.0279056973441
+                    },
+                    "index": 0,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": -11.338952411799681,
+                            "y": 25.4,
+                            "z": -0.037905697344100986
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": -13.243952411799683,
+                            "y": 25.4,
+                            "z": -94.0179056973441
+                        }
+                    }
+                },
+                "entity_two": {
+                    "type": "BRepEdge",
+                    "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                    "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                    "curve_type": "Line3DCurveType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": -11.338952411799681,
+                        "y": 25.4,
+                        "z": -47.0279056973441
+                    },
+                    "index": 3,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": -11.338952411799681,
+                            "y": 25.4,
+                            "z": -0.037905697344100986
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": -11.338952411799681,
+                            "y": 25.4,
+                            "z": -94.0179056973441
+                        }
+                    }
+                }
+            },
+            "geometry_or_origin_two": {
+                "type": "JointGeometry",
+                "geometry_type": "JointPlanarBRepFaceGeometry",
+                "key_point_type": "MiddleKeyPoint",
+                "origin": {
+                    "type": "Point3D",
+                    "x": -1.2547809229924898,
+                    "y": 6.907792038624156,
+                    "z": -50.7380111156317
+                },
+                "primary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 0.0,
+                    "y": 1.0,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "secondary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 4.930380657631324e-32,
+                    "y": -4.930380657631324e-32,
+                    "z": 1.0,
+                    "length": 1.0
+                },
+                "tertiary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 1.0,
+                    "y": -5.955386488395276e-33,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "entity_one": {
+                    "type": "BRepFace",
+                    "occurrence": "b211a8db-056e-11ec-ae76-067e2be2e287",
+                    "body": "b20fd422-056e-11ec-b069-067e2be2e287",
+                    "surface_type": "PlaneSurfaceType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": 4.127500000000004,
+                        "y": 1.905,
+                        "z": -46.99
+                    },
+                    "index": 2,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": 8.255,
+                            "y": 1.905,
+                            "z": 0.0
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": 0.0,
+                            "y": 1.905,
+                            "z": -93.98
+                        }
+                    }
+                },
+                "entity_two": {
+                    "type": "BRepEdge",
+                    "occurrence": "b211a8db-056e-11ec-ae76-067e2be2e287",
+                    "body": "b20fd422-056e-11ec-b069-067e2be2e287",
+                    "curve_type": "Line3DCurveType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": 0.0,
+                        "y": 1.905,
+                        "z": -46.99
+                    },
+                    "index": 9,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": 0.0,
+                            "y": 1.905,
+                            "z": 0.0
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": 0.0,
+                            "y": 1.905,
+                            "z": -93.98
+                        }
+                    }
+                }
+            },
+            "offset": {
+                "type": "ModelParameter",
+                "value": 16.51,
+                "name": "d30",
+                "role": "alignOffset"
+            },
+            "angle": {
+                "type": "ModelParameter",
+                "value": 3.141592653589793,
+                "name": "d29",
+                "role": "alignAngle"
+            },
+            "is_flipped": false
+        },
+        "b21c5738-056e-11ec-9ade-067e2be2e287": {
+            "name": "Rigid2",
+            "type": "Joint",
+            "parent_component": "b21133ba-056e-11ec-9116-067e2be2e287",
+            "occurrence_one": "b2129336-056e-11ec-84a8-067e2be2e287",
+            "occurrence_two": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+            "timeline_index": 10,
+            "joint_motion": {
+                "joint_type": "RigidJointType"
+            },
+            "geometry_or_origin_one": {
+                "type": "JointGeometry",
+                "geometry_type": "JointPlanarBRepFaceGeometry",
+                "key_point_type": "MiddleKeyPoint",
+                "origin": {
+                    "type": "Point3D",
+                    "x": -1.254780922992481,
+                    "y": -1.9822079613758434,
+                    "z": -50.7380111156317
+                },
+                "primary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 0.0,
+                    "y": -1.0,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "secondary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -4.930380657631324e-32,
+                    "y": 4.930380657631324e-32,
+                    "z": -1.0,
+                    "length": 1.0
+                },
+                "tertiary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 1.0,
+                    "y": -5.955386488395276e-33,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "entity_one": {
+                    "type": "BRepFace",
+                    "occurrence": "b2129336-056e-11ec-84a8-067e2be2e287",
+                    "body": "b210be9e-056e-11ec-a3e9-067e2be2e287",
+                    "surface_type": "PlaneSurfaceType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": 26.03499961853027,
+                        "y": 0.0,
+                        "z": -36.83000015258789
+                    },
+                    "index": 1,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": 26.669999618530273,
+                            "y": 0.0,
+                            "z": 10.15999984741211
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": 25.39999961853027,
+                            "y": 0.0,
+                            "z": -83.8200001525879
+                        }
+                    }
+                },
+                "entity_two": {
+                    "type": "BRepEdge",
+                    "occurrence": "b2129336-056e-11ec-84a8-067e2be2e287",
+                    "body": "b210be9e-056e-11ec-a3e9-067e2be2e287",
+                    "curve_type": "Line3DCurveType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": 25.39999961853027,
+                        "y": 0.0,
+                        "z": -36.83000015258789
+                    },
+                    "index": 7,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": 25.39999961853027,
+                            "y": 0.0,
+                            "z": 10.15999984741211
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": 25.39999961853027,
+                            "y": 0.0,
+                            "z": -83.8200001525879
+                        }
+                    }
+                }
+            },
+            "geometry_or_origin_two": {
+                "type": "JointGeometry",
+                "geometry_type": "JointPlanarBRepFaceGeometry",
+                "key_point_type": "MiddleKeyPoint",
+                "origin": {
+                    "type": "Point3D",
+                    "x": -1.254780922992488,
+                    "y": -1.9822079613758414,
+                    "z": -50.7380111156317
+                },
+                "primary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -2.7369110631344083e-48,
+                    "y": -1.0,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "secondary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -2.465190328815662e-32,
+                    "y": -4.930380657631324e-32,
+                    "z": 1.0,
+                    "length": 1.0
+                },
+                "tertiary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -1.0,
+                    "y": -2.101519337029637e-33,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "entity_one": {
+                    "type": "BRepFace",
+                    "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                    "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                    "surface_type": "PlaneSurfaceType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": -12.291452411799682,
+                        "y": 0.0,
+                        "z": -47.0279056973441
+                    },
+                    "index": 1,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": -11.338952411799681,
+                            "y": 0.0,
+                            "z": -0.037905697344100986
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": -13.243952411799683,
+                            "y": 0.0,
+                            "z": -94.0179056973441
+                        }
+                    }
+                },
+                "entity_two": {
+                    "type": "BRepEdge",
+                    "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                    "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                    "curve_type": "Line3DCurveType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": -11.338952411799681,
+                        "y": 0.0,
+                        "z": -47.0279056973441
+                    },
+                    "index": 5,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": -11.338952411799681,
+                            "y": 0.0,
+                            "z": -0.037905697344100986
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": -11.338952411799681,
+                            "y": 0.0,
+                            "z": -94.0179056973441
+                        }
+                    }
+                }
+            },
+            "offset": {
+                "type": "ModelParameter",
+                "value": 0.0,
+                "name": "d45",
+                "role": "alignOffset"
+            },
+            "angle": {
+                "type": "ModelParameter",
+                "value": 3.141592653589793,
+                "name": "d44",
+                "role": "alignAngle"
+            },
+            "is_flipped": false
+        },
+        "b21e04e6-056e-11ec-a031-067e2be2e287": {
+            "name": "Rigid3",
+            "type": "Joint",
+            "parent_component": "b21133ba-056e-11ec-9116-067e2be2e287",
+            "occurrence_one": "b212ba46-056e-11ec-8030-067e2be2e287",
+            "occurrence_two": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+            "timeline_index": 13,
+            "joint_motion": {
+                "joint_type": "RigidJointType"
+            },
+            "geometry_or_origin_one": {
+                "type": "JointGeometry",
+                "geometry_type": "JointPlanarBRepFaceGeometry",
+                "key_point_type": "EndKeyPoint",
+                "origin": {
+                    "type": "Point3D",
+                    "x": -3.159780922992475,
+                    "y": -1.982207961375826,
+                    "z": -3.7480111156317015
+                },
+                "primary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -2.7369110631344083e-48,
+                    "y": -1.0,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "secondary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 1.0,
+                    "y": -1.9269335756828198e-33,
+                    "z": -7.703719777548943e-34,
+                    "length": 1.0
+                },
+                "tertiary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 0.0,
+                    "y": -4.930380657631324e-32,
+                    "z": 1.0,
+                    "length": 1.0
+                },
+                "entity_one": {
+                    "type": "BRepFace",
+                    "occurrence": "b212ba46-056e-11ec-8030-067e2be2e287",
+                    "body": "b2110ca4-056e-11ec-8d9c-067e2be2e287",
+                    "surface_type": "PlaneSurfaceType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": 25.01189567216906,
+                        "y": 0.0,
+                        "z": 14.287499771118163
+                    },
+                    "index": 2,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": 29.703791649513906,
+                            "y": 0.0,
+                            "z": 15.239999771118164
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": 20.31999969482422,
+                            "y": 0.0,
+                            "z": 13.334999771118163
+                        }
+                    }
+                },
+                "entity_two": {
+                    "type": "BRepEdge",
+                    "occurrence": "b212ba46-056e-11ec-8030-067e2be2e287",
+                    "body": "b2110ca4-056e-11ec-8d9c-067e2be2e287",
+                    "curve_type": "Line3DCurveType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": 20.31999969482422,
+                        "y": 0.0,
+                        "z": 14.287499771118163
+                    },
+                    "index": 8,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": 20.31999969482422,
+                            "y": 0.0,
+                            "z": 15.239999771118164
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": 20.31999969482422,
+                            "y": 0.0,
+                            "z": 13.334999771118163
+                        }
+                    }
+                }
+            },
+            "geometry_or_origin_two": {
+                "type": "JointGeometry",
+                "geometry_type": "JointPlanarBRepFaceGeometry",
+                "key_point_type": "StartKeyPoint",
+                "origin": {
+                    "type": "Point3D",
+                    "x": -3.159780922992482,
+                    "y": -1.9822079613758254,
+                    "z": -3.748011115631699
+                },
+                "primary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -2.7369110631344083e-48,
+                    "y": -1.0,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "secondary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 2.465190328815662e-32,
+                    "y": 4.930380657631324e-32,
+                    "z": -1.0,
+                    "length": 1.0
+                },
+                "tertiary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 1.0,
+                    "y": 2.101519337029637e-33,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "entity_one": {
+                    "type": "BRepFace",
+                    "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                    "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                    "surface_type": "PlaneSurfaceType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": -12.291452411799682,
+                        "y": 0.0,
+                        "z": -47.0279056973441
+                    },
+                    "index": 1,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": -11.338952411799681,
+                            "y": 0.0,
+                            "z": -0.037905697344100986
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": -13.243952411799683,
+                            "y": 0.0,
+                            "z": -94.0179056973441
+                        }
+                    }
+                },
+                "entity_two": {
+                    "type": "BRepEdge",
+                    "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                    "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                    "curve_type": "Line3DCurveType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": -13.243952411799683,
+                        "y": 0.0,
+                        "z": -47.0279056973441
+                    },
+                    "index": 7,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": -13.243952411799683,
+                            "y": 0.0,
+                            "z": -0.037905697344100986
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": -13.243952411799683,
+                            "y": 0.0,
+                            "z": -94.0179056973441
+                        }
+                    }
+                }
+            },
+            "offset": {
+                "type": "ModelParameter",
+                "value": 0.0,
+                "name": "d60",
+                "role": "alignOffset"
+            },
+            "angle": {
+                "type": "ModelParameter",
+                "value": 1.5707963267948966,
+                "name": "d59",
+                "role": "alignAngle"
+            },
+            "is_flipped": false
+        },
+        "b21fd9a6-056e-11ec-aa41-067e2be2e287": {
+            "name": "Rigid4",
+            "type": "Joint",
+            "parent_component": "b21133ba-056e-11ec-9116-067e2be2e287",
+            "occurrence_one": "b212e15c-056e-11ec-9609-067e2be2e287",
+            "occurrence_two": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+            "timeline_index": 19,
+            "joint_motion": {
+                "joint_type": "RigidJointType"
+            },
+            "geometry_or_origin_one": {
+                "type": "JointGeometry",
+                "geometry_type": "JointPlanarBRepFaceGeometry",
+                "key_point_type": "StartKeyPoint",
+                "origin": {
+                    "type": "Point3D",
+                    "x": -3.159780922992521,
+                    "y": -1.9822079613758534,
+                    "z": -97.72801111563173
+                },
+                "primary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -6.161249684579766e-33,
+                    "y": -1.0,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "secondary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 1.232595164407831e-32,
+                    "y": 0.0,
+                    "z": -1.0,
+                    "length": 1.0
+                },
+                "tertiary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 1.0,
+                    "y": 6.12997224974208e-33,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "entity_one": {
+                    "type": "BRepFace",
+                    "occurrence": "b212e15c-056e-11ec-9609-067e2be2e287",
+                    "body": "b2110ca4-056e-11ec-8d9c-067e2be2e287",
+                    "surface_type": "PlaneSurfaceType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": 25.01189567216906,
+                        "y": 0.0,
+                        "z": 14.287499771118163
+                    },
+                    "index": 2,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": 29.703791649513906,
+                            "y": 0.0,
+                            "z": 15.239999771118164
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": 20.31999969482422,
+                            "y": 0.0,
+                            "z": 13.334999771118163
+                        }
+                    }
+                },
+                "entity_two": {
+                    "type": "BRepEdge",
+                    "occurrence": "b212e15c-056e-11ec-9609-067e2be2e287",
+                    "body": "b2110ca4-056e-11ec-8d9c-067e2be2e287",
+                    "curve_type": "Line3DCurveType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": 20.31999969482422,
+                        "y": 0.0,
+                        "z": 14.287499771118163
+                    },
+                    "index": 8,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": 20.31999969482422,
+                            "y": 0.0,
+                            "z": 15.239999771118164
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": 20.31999969482422,
+                            "y": 0.0,
+                            "z": 13.334999771118163
+                        }
+                    }
+                }
+            },
+            "geometry_or_origin_two": {
+                "type": "JointGeometry",
+                "geometry_type": "JointPlanarBRepFaceGeometry",
+                "key_point_type": "EndKeyPoint",
+                "origin": {
+                    "type": "Point3D",
+                    "x": -3.159780922992498,
+                    "y": -1.9822079613758574,
+                    "z": -97.7280111156317
+                },
+                "primary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -2.7369110631344083e-48,
+                    "y": -1.0,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "secondary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 1.0,
+                    "y": 2.101519337029637e-33,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "tertiary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -2.465190328815662e-32,
+                    "y": -4.930380657631324e-32,
+                    "z": 1.0,
+                    "length": 1.0
+                },
+                "entity_one": {
+                    "type": "BRepFace",
+                    "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                    "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                    "surface_type": "PlaneSurfaceType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": -12.291452411799682,
+                        "y": 0.0,
+                        "z": -47.0279056973441
+                    },
+                    "index": 1,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": -11.338952411799681,
+                            "y": 0.0,
+                            "z": -0.037905697344100986
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": -13.243952411799683,
+                            "y": 0.0,
+                            "z": -94.0179056973441
+                        }
+                    }
+                },
+                "entity_two": {
+                    "type": "BRepEdge",
+                    "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                    "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                    "curve_type": "Line3DCurveType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": -13.243952411799683,
+                        "y": 0.0,
+                        "z": -47.0279056973441
+                    },
+                    "index": 7,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": -13.243952411799683,
+                            "y": 0.0,
+                            "z": -0.037905697344100986
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": -13.243952411799683,
+                            "y": 0.0,
+                            "z": -94.0179056973441
+                        }
+                    }
+                }
+            },
+            "offset": {
+                "type": "ModelParameter",
+                "value": 0.0,
+                "name": "d76",
+                "role": "alignOffset"
+            },
+            "angle": {
+                "type": "ModelParameter",
+                "value": -1.5707963267948966,
+                "name": "d75",
+                "role": "alignAngle"
+            },
+            "is_flipped": false
+        },
+        "b221ae6c-056e-11ec-803b-067e2be2e287": {
+            "name": "Rigid5",
+            "type": "Joint",
+            "parent_component": "b21133ba-056e-11ec-9116-067e2be2e287",
+            "occurrence_one": "b2130866-056e-11ec-aa35-067e2be2e287",
+            "occurrence_two": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+            "timeline_index": 22,
+            "joint_motion": {
+                "joint_type": "RigidJointType"
+            },
+            "geometry_or_origin_one": {
+                "type": "JointGeometry",
+                "geometry_type": "JointPlanarBRepFaceGeometry",
+                "key_point_type": "MiddleKeyPoint",
+                "origin": {
+                    "type": "Point3D",
+                    "x": -3.1597809229924856,
+                    "y": 23.41779203862416,
+                    "z": -50.7380111156317
+                },
+                "primary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -2.3947971802426073e-48,
+                    "y": -1.0,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "secondary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 0.0,
+                    "y": 4.930380657631324e-32,
+                    "z": -1.0,
+                    "length": 1.0
+                },
+                "tertiary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 1.0,
+                    "y": -2.1675264816237706e-33,
+                    "z": -2.465190328815662e-32,
+                    "length": 1.0
+                },
+                "entity_one": {
+                    "type": "BRepFace",
+                    "occurrence": "b2130866-056e-11ec-aa35-067e2be2e287",
+                    "body": "b210978c-056e-11ec-bf02-067e2be2e287",
+                    "surface_type": "PlaneSurfaceType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": 31.729789042830944,
+                        "y": 0.0,
+                        "z": -44.225052465779996
+                    },
+                    "index": 1,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": 38.714789042830944,
+                            "y": 0.0,
+                            "z": 2.764947534219999
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": 24.744789042830945,
+                            "y": 0.0,
+                            "z": -91.21505246577999
+                        }
+                    }
+                },
+                "entity_two": {
+                    "type": "BRepEdge",
+                    "occurrence": "b2130866-056e-11ec-aa35-067e2be2e287",
+                    "body": "b210978c-056e-11ec-bf02-067e2be2e287",
+                    "curve_type": "Line3DCurveType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": 24.744789042830945,
+                        "y": 0.0,
+                        "z": -44.225052465779996
+                    },
+                    "index": 7,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": 24.744789042830945,
+                            "y": 0.0,
+                            "z": 2.764947534219999
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": 24.744789042830945,
+                            "y": 0.0,
+                            "z": -91.21505246577999
+                        }
+                    }
+                }
+            },
+            "geometry_or_origin_two": {
+                "type": "JointGeometry",
+                "geometry_type": "JointPlanarBRepFaceGeometry",
+                "key_point_type": "MiddleKeyPoint",
+                "origin": {
+                    "type": "Point3D",
+                    "x": -3.1597809229924927,
+                    "y": 23.417792038624164,
+                    "z": -50.7380111156317
+                },
+                "primary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 2.7369110631344083e-48,
+                    "y": 1.0,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "secondary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -2.465190328815662e-32,
+                    "y": -4.930380657631324e-32,
+                    "z": 1.0,
+                    "length": 1.0
+                },
+                "tertiary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 1.0,
+                    "y": 2.101519337029637e-33,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "entity_one": {
+                    "type": "BRepFace",
+                    "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                    "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                    "surface_type": "PlaneSurfaceType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": -12.291452411799682,
+                        "y": 25.4,
+                        "z": -47.0279056973441
+                    },
+                    "index": 0,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": -11.338952411799681,
+                            "y": 25.4,
+                            "z": -0.037905697344100986
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": -13.243952411799683,
+                            "y": 25.4,
+                            "z": -94.0179056973441
+                        }
+                    }
+                },
+                "entity_two": {
+                    "type": "BRepEdge",
+                    "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                    "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                    "curve_type": "Line3DCurveType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": -13.243952411799683,
+                        "y": 25.4,
+                        "z": -47.0279056973441
+                    },
+                    "index": 1,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": -13.243952411799683,
+                            "y": 25.4,
+                            "z": -0.037905697344100986
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": -13.243952411799683,
+                            "y": 25.4,
+                            "z": -94.0179056973441
+                        }
+                    }
+                }
+            },
+            "offset": {
+                "type": "ModelParameter",
+                "value": 0.0,
+                "name": "d91",
+                "role": "alignOffset"
+            },
+            "angle": {
+                "type": "ModelParameter",
+                "value": 3.141592653589793,
+                "name": "d90",
+                "role": "alignAngle"
+            },
+            "is_flipped": true
+        },
+        "b2238324-056e-11ec-b9df-067e2be2e287": {
+            "name": "Rigid6",
+            "type": "Joint",
+            "parent_component": "b21133ba-056e-11ec-9116-067e2be2e287",
+            "occurrence_one": "b2135688-056e-11ec-822e-067e2be2e287",
+            "occurrence_two": "b2130866-056e-11ec-aa35-067e2be2e287",
+            "timeline_index": 27,
+            "joint_motion": {
+                "joint_type": "RigidJointType"
+            },
+            "geometry_or_origin_one": {
+                "type": "JointGeometry",
+                "geometry_type": "JointPlanarBRepFaceGeometry",
+                "key_point_type": "MiddleKeyPoint",
+                "origin": {
+                    "type": "Point3D",
+                    "x": 10.810219077007519,
+                    "y": 23.417792038624167,
+                    "z": -50.73801111563172
+                },
+                "primary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 0.08715574274765817,
+                    "y": -0.9961946980917455,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "secondary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -1.038653536696205e-51,
+                    "y": -1.476674591169379e-19,
+                    "z": -1.0,
+                    "length": 1.0
+                },
+                "tertiary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 0.9961946980917455,
+                    "y": 0.08715574274765817,
+                    "z": -1.2870067079000466e-20,
+                    "length": 1.0
+                },
+                "entity_one": {
+                    "type": "BRepFace",
+                    "occurrence": "b2135688-056e-11ec-822e-067e2be2e287",
+                    "body": "b210e5ca-056e-11ec-982b-067e2be2e287",
+                    "surface_type": "PlaneSurfaceType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": 26.03499961853027,
+                        "y": -0.05555530133896231,
+                        "z": -41.91000007629395
+                    },
+                    "index": 1,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": 26.669999618530273,
+                            "y": 0.0,
+                            "z": 5.079999923706055
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": 25.39999961853027,
+                            "y": -0.11111060267792387,
+                            "z": -88.90000007629395
+                        }
+                    }
+                },
+                "entity_two": {
+                    "type": "BRepEdge",
+                    "occurrence": "b2135688-056e-11ec-822e-067e2be2e287",
+                    "body": "b210e5ca-056e-11ec-982b-067e2be2e287",
+                    "curve_type": "Line3DCurveType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": 25.39999961853027,
+                        "y": -0.11111060267792389,
+                        "z": -41.91000007629395
+                    },
+                    "index": 7,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": 25.39999961853027,
+                            "y": -0.11111060267792387,
+                            "z": 5.079999923706055
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": 25.39999961853027,
+                            "y": -0.11111060267792387,
+                            "z": -88.90000007629395
+                        }
+                    }
+                }
+            },
+            "geometry_or_origin_two": {
+                "type": "JointGeometry",
+                "geometry_type": "JointPlanarBRepFaceGeometry",
+                "key_point_type": "MiddleKeyPoint",
+                "origin": {
+                    "type": "Point3D",
+                    "x": 10.810219077007513,
+                    "y": 23.41779203862416,
+                    "z": -50.73801111563171
+                },
+                "primary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -2.3947971802426073e-48,
+                    "y": -1.0,
+                    "z": 0.0,
+                    "length": 1.0
+                },
+                "secondary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": 0.0,
+                    "y": -4.930380657631324e-32,
+                    "z": 1.0,
+                    "length": 1.0
+                },
+                "tertiary_axis_vector": {
+                    "type": "Vector3D",
+                    "x": -1.0,
+                    "y": 2.1675264816237706e-33,
+                    "z": 2.465190328815662e-32,
+                    "length": 1.0
+                },
+                "entity_one": {
+                    "type": "BRepFace",
+                    "occurrence": "b2130866-056e-11ec-aa35-067e2be2e287",
+                    "body": "b210978c-056e-11ec-bf02-067e2be2e287",
+                    "surface_type": "PlaneSurfaceType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": 31.729789042830944,
+                        "y": 0.0,
+                        "z": -44.225052465779996
+                    },
+                    "index": 1,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": 38.714789042830944,
+                            "y": 0.0,
+                            "z": 2.764947534219999
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": 24.744789042830945,
+                            "y": 0.0,
+                            "z": -91.21505246577999
+                        }
+                    }
+                },
+                "entity_two": {
+                    "type": "BRepEdge",
+                    "occurrence": "b2130866-056e-11ec-aa35-067e2be2e287",
+                    "body": "b210978c-056e-11ec-bf02-067e2be2e287",
+                    "curve_type": "Line3DCurveType",
+                    "point_on_entity": {
+                        "type": "Point3D",
+                        "x": 38.714789042830944,
+                        "y": 0.0,
+                        "z": -44.225052465779996
+                    },
+                    "index": 5,
+                    "bounding_box": {
+                        "type": "BoundingBox3D",
+                        "max_point": {
+                            "type": "Point3D",
+                            "x": 38.714789042830944,
+                            "y": 0.0,
+                            "z": 2.764947534219999
+                        },
+                        "min_point": {
+                            "type": "Point3D",
+                            "x": 38.714789042830944,
+                            "y": 0.0,
+                            "z": -91.21505246577999
+                        }
+                    }
+                }
+            },
+            "offset": {
+                "type": "ModelParameter",
+                "value": 0.0,
+                "name": "d110",
+                "role": "alignOffset"
+            },
+            "angle": {
+                "type": "ModelParameter",
+                "value": 3.141592653589793,
+                "name": "d109",
+                "role": "alignAngle"
+            },
+            "is_flipped": false
+        }
+    },
+    "contacts": [
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b210978c-056e-11ec-bf02-067e2be2e287",
+                "occurrence": "b2130866-056e-11ec-aa35-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 38.798121994839384,
+                    "y": 0.9524999999999999,
+                    "z": -44.225052465779996
+                },
+                "index": 2,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 38.881454946847825,
+                        "y": 1.905,
+                        "z": 2.764947534219999
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 38.714789042830944,
+                        "y": 0.0,
+                        "z": -91.21505246577999
+                    }
+                },
+                "id": 23
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b210e5ca-056e-11ec-982b-067e2be2e287",
+                "occurrence": "b2135688-056e-11ec-822e-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 25.39999961853027,
+                    "y": 2.428889397322077,
+                    "z": -41.91000007629395
+                },
+                "index": 4,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 25.39999961853027,
+                        "y": 4.968889397322077,
+                        "z": 5.079999923706055
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 25.39999961853027,
+                        "y": -0.11111060267792387,
+                        "z": -88.90000007629395
+                    }
+                },
+                "id": 25
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b2110ca4-056e-11ec-8d9c-067e2be2e287",
+                "occurrence": "b212e15c-056e-11ec-9609-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 28.25749969482422,
+                    "y": 15.240000000000002,
+                    "z": 15.239999771118164
+                },
+                "index": 4,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 36.19499969482422,
+                        "y": 30.48,
+                        "z": 15.239999771118164
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 20.31999969482422,
+                        "y": 0.0,
+                        "z": 15.239999771118164
+                    }
+                },
+                "id": 31
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b210e5ca-056e-11ec-982b-067e2be2e287",
+                "occurrence": "b2135688-056e-11ec-822e-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 26.03499961853027,
+                    "y": 2.4844446986610382,
+                    "z": -88.90000007629395
+                },
+                "index": 5,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 26.669999618530273,
+                        "y": 5.08,
+                        "z": -88.90000007629395
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 25.39999961853027,
+                        "y": -0.11111060267792389,
+                        "z": -88.90000007629395
+                    }
+                },
+                "id": 26
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b2110ca4-056e-11ec-8d9c-067e2be2e287",
+                "occurrence": "b212e15c-056e-11ec-9609-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 28.25749969482422,
+                    "y": 15.240000000000002,
+                    "z": 15.239999771118164
+                },
+                "index": 4,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 36.19499969482422,
+                        "y": 30.48,
+                        "z": 15.239999771118164
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 20.31999969482422,
+                        "y": 0.0,
+                        "z": 15.239999771118164
+                    }
+                },
+                "id": 31
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b210978c-056e-11ec-bf02-067e2be2e287",
+                "occurrence": "b2130866-056e-11ec-aa35-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 31.813121994839385,
+                    "y": 0.9525,
+                    "z": -91.21505246577999
+                },
+                "index": 5,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 38.881454946847825,
+                        "y": 1.9049999999999998,
+                        "z": -91.21505246577999
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 24.744789042830945,
+                        "y": 0.0,
+                        "z": -91.21505246577999
+                    }
+                },
+                "id": 26
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b2110ca4-056e-11ec-8d9c-067e2be2e287",
+                "occurrence": "b212ba46-056e-11ec-8030-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 28.25749969482422,
+                    "y": 15.24,
+                    "z": 13.334999771118163
+                },
+                "index": 6,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 36.19499969482422,
+                        "y": 30.48,
+                        "z": 13.334999771118163
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 20.31999969482422,
+                        "y": 0.0,
+                        "z": 13.334999771118163
+                    }
+                },
+                "id": 33
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b210e5ca-056e-11ec-982b-067e2be2e287",
+                "occurrence": "b2135688-056e-11ec-822e-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 26.03499961853027,
+                    "y": 2.4844446986610382,
+                    "z": 5.079999923706055
+                },
+                "index": 3,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 26.669999618530273,
+                        "y": 5.08,
+                        "z": 5.079999923706055
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 25.39999961853027,
+                        "y": -0.11111060267792387,
+                        "z": 5.079999923706055
+                    }
+                },
+                "id": 24
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b2110ca4-056e-11ec-8d9c-067e2be2e287",
+                "occurrence": "b212ba46-056e-11ec-8030-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 28.25749969482422,
+                    "y": 15.24,
+                    "z": 13.334999771118163
+                },
+                "index": 6,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 36.19499969482422,
+                        "y": 30.48,
+                        "z": 13.334999771118163
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 20.31999969482422,
+                        "y": 0.0,
+                        "z": 13.334999771118163
+                    }
+                },
+                "id": 33
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b210978c-056e-11ec-bf02-067e2be2e287",
+                "occurrence": "b2130866-056e-11ec-aa35-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 31.813121994839385,
+                    "y": 0.9525,
+                    "z": 2.7649475342200063
+                },
+                "index": 3,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 38.881454946847825,
+                        "y": 1.905,
+                        "z": 2.7649475342200063
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 24.744789042830945,
+                        "y": 0.0,
+                        "z": 2.7649475342200063
+                    }
+                },
+                "id": 24
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b210be9e-056e-11ec-a3e9-067e2be2e287",
+                "occurrence": "b2129336-056e-11ec-84a8-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 26.03499961853027,
+                    "y": 3.4925,
+                    "z": -83.8200001525879
+                },
+                "index": 5,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 26.669999618530273,
+                        "y": 6.985,
+                        "z": -83.8200001525879
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 25.39999961853027,
+                        "y": 0.0,
+                        "z": -83.8200001525879
+                    }
+                },
+                "id": 27
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b2110ca4-056e-11ec-8d9c-067e2be2e287",
+                "occurrence": "b212e15c-056e-11ec-9609-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 28.25749969482422,
+                    "y": 15.240000000000002,
+                    "z": 15.239999771118164
+                },
+                "index": 4,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 36.19499969482422,
+                        "y": 30.48,
+                        "z": 15.239999771118164
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 20.31999969482422,
+                        "y": 0.0,
+                        "z": 15.239999771118164
+                    }
+                },
+                "id": 31
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b210be9e-056e-11ec-a3e9-067e2be2e287",
+                "occurrence": "b2129336-056e-11ec-84a8-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 26.03499961853027,
+                    "y": 3.4925,
+                    "z": 10.15999984741211
+                },
+                "index": 3,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 26.669999618530273,
+                        "y": 6.985,
+                        "z": 10.15999984741211
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 25.39999961853027,
+                        "y": 0.0,
+                        "z": 10.15999984741211
+                    }
+                },
+                "id": 25
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b2110ca4-056e-11ec-8d9c-067e2be2e287",
+                "occurrence": "b212ba46-056e-11ec-8030-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 28.25749969482422,
+                    "y": 15.24,
+                    "z": 13.334999771118163
+                },
+                "index": 6,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 36.19499969482422,
+                        "y": 30.48,
+                        "z": 13.334999771118163
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 20.31999969482422,
+                        "y": 0.0,
+                        "z": 13.334999771118163
+                    }
+                },
+                "id": 33
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": -12.291452411799682,
+                    "y": 12.7,
+                    "z": -94.0179056973441
+                },
+                "index": 5,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": -11.338952411799681,
+                        "y": 25.4,
+                        "z": -94.0179056973441
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": -13.243952411799683,
+                        "y": 0.0,
+                        "z": -94.0179056973441
+                    }
+                },
+                "id": 26
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b2110ca4-056e-11ec-8d9c-067e2be2e287",
+                "occurrence": "b212e15c-056e-11ec-9609-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 28.25749969482422,
+                    "y": 15.240000000000002,
+                    "z": 15.239999771118164
+                },
+                "index": 4,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 36.19499969482422,
+                        "y": 30.48,
+                        "z": 15.239999771118164
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 20.31999969482422,
+                        "y": 0.0,
+                        "z": 15.239999771118164
+                    }
+                },
+                "id": 31
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": -12.291452411799682,
+                    "y": 12.7,
+                    "z": -0.037905697344100986
+                },
+                "index": 3,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": -11.338952411799681,
+                        "y": 25.4,
+                        "z": -0.037905697344100986
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": -13.243952411799683,
+                        "y": 0.0,
+                        "z": -0.037905697344100986
+                    }
+                },
+                "id": 24
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b2110ca4-056e-11ec-8d9c-067e2be2e287",
+                "occurrence": "b212ba46-056e-11ec-8030-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 28.25749969482422,
+                    "y": 15.24,
+                    "z": 13.334999771118163
+                },
+                "index": 6,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 36.19499969482422,
+                        "y": 30.48,
+                        "z": 13.334999771118163
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 20.31999969482422,
+                        "y": 0.0,
+                        "z": 13.334999771118163
+                    }
+                },
+                "id": 33
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": -11.338952411799681,
+                    "y": 12.7,
+                    "z": -47.0279056973441
+                },
+                "index": 2,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": -11.338952411799681,
+                        "y": 25.4,
+                        "z": -0.037905697344100986
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": -11.338952411799681,
+                        "y": 0.0,
+                        "z": -94.0179056973441
+                    }
+                },
+                "id": 23
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b210be9e-056e-11ec-a3e9-067e2be2e287",
+                "occurrence": "b2129336-056e-11ec-84a8-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 25.39999961853027,
+                    "y": 3.4925,
+                    "z": -36.83000015258789
+                },
+                "index": 4,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 25.39999961853027,
+                        "y": 6.985,
+                        "z": 10.15999984741211
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 25.39999961853027,
+                        "y": 0.0,
+                        "z": -83.8200001525879
+                    }
+                },
+                "id": 26
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": -12.291452411799682,
+                    "y": 25.4,
+                    "z": -47.0279056973441
+                },
+                "index": 0,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": -11.338952411799681,
+                        "y": 25.4,
+                        "z": -0.037905697344100986
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": -13.243952411799683,
+                        "y": 25.4,
+                        "z": -94.0179056973441
+                    }
+                },
+                "id": 1
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b210978c-056e-11ec-bf02-067e2be2e287",
+                "occurrence": "b2130866-056e-11ec-aa35-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 31.729789042830944,
+                    "y": 0.0,
+                    "z": -44.225052465779996
+                },
+                "index": 1,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 38.714789042830944,
+                        "y": 0.0,
+                        "z": 2.764947534219999
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 24.744789042830945,
+                        "y": 0.0,
+                        "z": -91.21505246577999
+                    }
+                },
+                "id": 1
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b20fd422-056e-11ec-b069-067e2be2e287",
+                "occurrence": "b211a8db-056e-11ec-ae76-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 4.1275,
+                    "y": 0.9525,
+                    "z": -93.98
+                },
+                "index": 113,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 8.255,
+                        "y": 1.905,
+                        "z": -93.98
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": -93.98
+                    }
+                },
+                "id": 674
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b2110ca4-056e-11ec-8d9c-067e2be2e287",
+                "occurrence": "b212e15c-056e-11ec-9609-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 28.25749969482422,
+                    "y": 15.240000000000002,
+                    "z": 15.239999771118164
+                },
+                "index": 4,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 36.19499969482422,
+                        "y": 30.48,
+                        "z": 15.239999771118164
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 20.31999969482422,
+                        "y": 0.0,
+                        "z": 15.239999771118164
+                    }
+                },
+                "id": 31
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b20fd422-056e-11ec-b069-067e2be2e287",
+                "occurrence": "b211a8db-056e-11ec-ae76-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 0.0,
+                    "y": 0.9525,
+                    "z": -46.99
+                },
+                "index": 112,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 0.0,
+                        "y": 1.905,
+                        "z": 0.0
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": -93.98
+                    }
+                },
+                "id": 673
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b2107092-056e-11ec-8f54-067e2be2e287",
+                "occurrence": "b2126c24-056e-11ec-b5ae-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": -11.338952411799681,
+                    "y": 12.7,
+                    "z": -47.0279056973441
+                },
+                "index": 2,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": -11.338952411799681,
+                        "y": 25.4,
+                        "z": -0.037905697344100986
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": -11.338952411799681,
+                        "y": 0.0,
+                        "z": -94.0179056973441
+                    }
+                },
+                "id": 23
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b20fd422-056e-11ec-b069-067e2be2e287",
+                "occurrence": "b211a8db-056e-11ec-ae76-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 4.1275,
+                    "y": 0.9525,
+                    "z": 0.0
+                },
+                "index": 111,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 8.255,
+                        "y": 1.905,
+                        "z": 0.0
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    }
+                },
+                "id": 672
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b2110ca4-056e-11ec-8d9c-067e2be2e287",
+                "occurrence": "b212ba46-056e-11ec-8030-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 28.25749969482422,
+                    "y": 15.24,
+                    "z": 13.334999771118163
+                },
+                "index": 6,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 36.19499969482422,
+                        "y": 30.48,
+                        "z": 13.334999771118163
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 20.31999969482422,
+                        "y": 0.0,
+                        "z": 13.334999771118163
+                    }
+                },
+                "id": 33
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "b20fd422-056e-11ec-b069-067e2be2e287",
+                "occurrence": "b211a8db-056e-11ec-ae76-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 4.127500000000004,
+                    "y": 0.0,
+                    "z": -46.99
+                },
+                "index": 5,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 8.255,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": -93.98
+                    }
+                },
+                "id": 566
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "b210be9e-056e-11ec-a3e9-067e2be2e287",
+                "occurrence": "b2129336-056e-11ec-84a8-067e2be2e287",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 26.03499961853027,
+                    "y": 6.985,
+                    "z": -36.83000015258789
+                },
+                "index": 0,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 26.669999618530273,
+                        "y": 6.985,
+                        "z": 10.15999984741211
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 25.39999961853027,
+                        "y": 6.985,
+                        "z": -83.8200001525879
+                    }
+                },
+                "id": 4
+            }
+        }
+    ],
+    "properties": {
+        "name": "Untitled",
+        "bounding_box": {
+            "type": "BoundingBox3D",
+            "max_point": {
+                "type": "Point3D",
+                "x": 12.715219077007532,
+                "y": 28.58914889821978,
+                "z": -1.8430111156316968
+            },
+            "min_point": {
+                "type": "Point3D",
+                "x": -3.1597809229925176,
+                "y": -1.982207961375859,
+                "z": -99.63301111563173
+            }
+        },
+        "vertex_count": 276,
+        "edge_count": 414,
+        "face_count": 152,
+        "loop_count": 152,
+        "shell_count": 7,
+        "body_count": 7,
+        "area": 15176.803148688221,
+        "volume": 11326.167724885852,
+        "density": 0.00057025728,
+        "mass": 6.458829599617194,
+        "center_of_mass": {
+            "type": "Point3D",
+            "x": 1.3937611361580748,
+            "y": 13.886333189930893,
+            "z": -50.73992062238268
+        },
+        "principal_axes": {
+            "x_axis": {
+                "type": "Vector3D",
+                "x": 0.9670435670230542,
+                "y": -0.2546109569583989,
+                "z": 8.720999180575838e-06,
+                "length": 0.9999999999999999
+            },
+            "y_axis": {
+                "type": "Vector3D",
+                "x": 0.25461095706838055,
+                "y": 0.9670435669086159,
+                "z": -1.5536552614932355e-05,
+                "length": 1.0
+            },
+            "z_axis": {
+                "type": "Vector3D",
+                "x": -4.47780962546873e-06,
+                "y": 1.7244985207944522e-05,
+                "z": 0.9999999998412801,
+                "length": 1.0000000000000002
+            }
+        },
+        "xyz_moments_of_inertia": {
+            "xx": 24636.40222550238,
+            "yy": 22974.955937321123,
+            "zz": 1951.2996896500638,
+            "xy": -246.2377556622781,
+            "yz": 4550.738257859593,
+            "xz": 456.7933651777174
+        },
+        "surface_types": [
+            {
+                "surface_type": "PlaneSurfaceType",
+                "face_count": 132
+            },
+            {
+                "surface_type": "CylinderSurfaceType",
+                "face_count": 20
+            }
+        ],
+        "vertex_valence": [
+            {
+                "valence": 3,
+                "count": 276
+            }
+        ],
+        "design_type": "ParametricDesignType",
+        "likes_count": 0,
+        "comments_count": 0,
+        "views_count": 908,
+        "products": [
+            "Fusion 360"
+        ],
+        "categories": [
+            "Furniture + Household"
+        ],
+        "industries": [
+            "Architecture, Engineering & Construction"
+        ]
+    }
+}

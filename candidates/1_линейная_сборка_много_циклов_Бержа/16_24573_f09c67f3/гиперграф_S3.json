@@ -1,0 +1,75 @@
+{
+ "parts": [
+  "Component9:1/Body1",
+  "Insert Plate:1/Insert Plate",
+  "Top Plate:1/Top Plate",
+  "Drill Guide:1/Body1",
+  "Drill Guide:2/Body1",
+  "Handle:1/Handle",
+  "Pin_Handle:1/Pin",
+  "Component3:1/Body1",
+  "Bolt:1/Bolt",
+  "Bolt (1):1/Bolt (1)",
+  "Vertical Plate:1/Vertical Frame",
+  "Base:1/Body1",
+  "Component10:1/Body1",
+  "Shaft:1/Shaft"
+ ],
+ "bases": [
+  [
+   11,
+   12
+  ],
+  [
+   3,
+   11
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   11,
+   14
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   6,
+   14
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   8,
+   10,
+   11
+  ],
+  [
+   8,
+   9,
+   11
+  ],
+  [
+   6,
+   7,
+   14
+  ]
+ ]
+}

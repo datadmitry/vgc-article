@@ -1,0 +1,127 @@
+{
+ "assembly": "25456_9e34edbf",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Main Inside:1/Body2",
+   "id": "774a4b98-054a-11ec-bccf-0a2b8709b52f:76ad2100-054a-11ec-a2ed-0a2b8709b52f"
+  },
+  {
+   "no": 2,
+   "name": "Inner Face:1/Body3",
+   "id": "774ae7d8-054a-11ec-9795-0a2b8709b52f:7614ffb4-054a-11ec-ac23-0a2b8709b52f"
+  },
+  {
+   "no": 3,
+   "name": "Main Inside:1/Body4",
+   "id": "774a4b98-054a-11ec-bccf-0a2b8709b52f:76afb97a-054a-11ec-b35f-0a2b8709b52f"
+  },
+  {
+   "no": 4,
+   "name": "Inner Face:1/Body1",
+   "id": "774ae7d8-054a-11ec-9795-0a2b8709b52f:760e6fd8-054a-11ec-8dae-0a2b8709b52f"
+  },
+  {
+   "no": 5,
+   "name": "Main Inside:1/Body3",
+   "id": "774a4b98-054a-11ec-bccf-0a2b8709b52f:76af43e8-054a-11ec-9c7e-0a2b8709b52f"
+  },
+  {
+   "no": 6,
+   "name": "Front Light Guard:1/Body2",
+   "id": "774a99a8-054a-11ec-a2a1-0a2b8709b52f:76a4bcfa-054a-11ec-ba0b-0a2b8709b52f"
+  },
+  {
+   "no": 7,
+   "name": "Rear Cap:1/Body1",
+   "id": "7749d65a-054a-11ec-b79b-0a2b8709b52f:76a77c02-054a-11ec-bd3d-0a2b8709b52f"
+  },
+  {
+   "no": 8,
+   "name": "Front Cap:1/Body1",
+   "id": "7749af50-054a-11ec-a7de-0a2b8709b52f:768f11a8-054a-11ec-8fd2-0a2b8709b52f"
+  },
+  {
+   "no": 9,
+   "name": "Main Body:1/Body2",
+   "id": "77496134-054a-11ec-baae-0a2b8709b52f:765cde24-054a-11ec-837d-0a2b8709b52f"
+  },
+  {
+   "no": 10,
+   "name": "Main Body:1/Body1",
+   "id": "77496134-054a-11ec-baae-0a2b8709b52f:7625c87a-054a-11ec-94a3-0a2b8709b52f"
+  },
+  {
+   "no": 11,
+   "name": "Body23",
+   "id": "root:76237e78-054a-11ec-901b-0a2b8709b52f"
+  },
+  {
+   "no": 12,
+   "name": "Body22",
+   "id": "root:7623094a-054a-11ec-9144-0a2b8709b52f"
+  },
+  {
+   "no": 13,
+   "name": "Body21",
+   "id": "root:76229436-054a-11ec-acd2-0a2b8709b52f"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   1,
+   8,
+   9,
+   10
+  ],
+  [
+   1,
+   2,
+   9
+  ],
+  [
+   1,
+   4,
+   10
+  ],
+  [
+   1,
+   7,
+   9,
+   10
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   1,
+   13
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   3
+  ]
+ ]
+}

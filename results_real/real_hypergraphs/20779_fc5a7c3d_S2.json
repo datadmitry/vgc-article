@@ -1,0 +1,58 @@
+{
+ "assembly": "20779_fc5a7c3d",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Solid4:1/Body1",
+   "id": "151f95d2-05bb-11ec-a0b5-06f4bdc1466b:14f5c6d4-05bb-11ec-8128-06f4bdc1466b"
+  },
+  {
+   "no": 2,
+   "name": "4-40 UNC x 1-4 Phillips Pan Head:4/Body1",
+   "id": "1520a740-05bb-11ec-b6ef-06f4bdc1466b:1506ddb6-05bb-11ec-b4d5-06f4bdc1466b"
+  },
+  {
+   "no": 3,
+   "name": "4-40 UNC x 1-4 Phillips Pan Head:3/Body1",
+   "id": "1520591e-05bb-11ec-93a7-06f4bdc1466b:1506ddb6-05bb-11ec-b4d5-06f4bdc1466b"
+  },
+  {
+   "no": 4,
+   "name": "4-40 UNC x 1-4 Phillips Pan Head:2/Body1",
+   "id": "15200afe-05bb-11ec-ada9-06f4bdc1466b:1506ddb6-05bb-11ec-b4d5-06f4bdc1466b"
+  },
+  {
+   "no": 5,
+   "name": "4-40 UNC x 1-4 Phillips Pan Head:1/Body1",
+   "id": "151fbce2-05bb-11ec-8852-06f4bdc1466b:1506ddb6-05bb-11ec-b4d5-06f4bdc1466b"
+  },
+  {
+   "no": 6,
+   "name": "Solid3:1/Body1",
+   "id": "151a65b0-05bb-11ec-b412-06f4bdc1466b:1507ef24-05bb-11ec-bcf6-06f4bdc1466b"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   6
+  ],
+  [
+   1,
+   3,
+   6
+  ],
+  [
+   1,
+   4,
+   6
+  ],
+  [
+   1,
+   5,
+   6
+  ]
+ ]
+}

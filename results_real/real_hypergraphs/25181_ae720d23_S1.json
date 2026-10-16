@@ -1,0 +1,120 @@
+{
+ "assembly": "25181_ae720d23",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "doorglass:2/Body1",
+   "id": "4eca4678-05c8-11ec-bb61-0ac00e04190b:4eba1a22-05c8-11ec-98b2-0ac00e04190b"
+  },
+  {
+   "no": 2,
+   "name": "door:2/Body1",
+   "id": "4ecabba4-05c8-11ec-9f40-0ac00e04190b:4e97c510-05c8-11ec-915a-0ac00e04190b"
+  },
+  {
+   "no": 3,
+   "name": "wheel back last day:1/Body1",
+   "id": "4ec84aa2-05c8-11ec-99c7-0ac00e04190b:4e9a3612-05c8-11ec-b5d5-0ac00e04190b"
+  },
+  {
+   "no": 4,
+   "name": "tyre back wheel last day:2/Body1",
+   "id": "4ecbf422-05c8-11ec-bdbc-0ac00e04190b:4e9ad214-05c8-11ec-a94b-0ac00e04190b"
+  },
+  {
+   "no": 5,
+   "name": "door:1/Body1",
+   "id": "4ec7122c-05c8-11ec-9505-0ac00e04190b:4e97c510-05c8-11ec-915a-0ac00e04190b"
+  },
+  {
+   "no": 6,
+   "name": "doorglass:1/Body1",
+   "id": "4ec7875e-05c8-11ec-8cbb-0ac00e04190b:4eba1a22-05c8-11ec-98b2-0ac00e04190b"
+  },
+  {
+   "no": 7,
+   "name": "v3:1/Body1",
+   "id": "4ec627ca-05c8-11ec-9ce6-0ac00e04190b:4e99c0a8-05c8-11ec-bf8a-0ac00e04190b"
+  },
+  {
+   "no": 8,
+   "name": "wheel back last day:2/Body1",
+   "id": "4ecc695a-05c8-11ec-b17a-0ac00e04190b:4e9a3612-05c8-11ec-b5d5-0ac00e04190b"
+  },
+  {
+   "no": 9,
+   "name": "motor inside_MIR:1/Body1",
+   "id": "4ec5d99e-05c8-11ec-9e2c-0ac00e04190b:4e9a5cfe-05c8-11ec-add7-0ac00e04190b"
+  },
+  {
+   "no": 10,
+   "name": "rim:2/Body1",
+   "id": "4ec95c12-05c8-11ec-a45e-0ac00e04190b:4eba6826-05c8-11ec-8e23-0ac00e04190b"
+  },
+  {
+   "no": 11,
+   "name": "motor for turning:2/Body1",
+   "id": "4ec90df0-05c8-11ec-b3c4-0ac00e04190b:4e97017a-05c8-11ec-a215-0ac00e04190b"
+  },
+  {
+   "no": 12,
+   "name": "rubber tube:1/Body1",
+   "id": "4ec58b82-05c8-11ec-abee-0ac00e04190b:4e99999a-05c8-11ec-9647-0ac00e04190b"
+  },
+  {
+   "no": 13,
+   "name": "ROAD:1/Body1",
+   "id": "4ec6c40c-05c8-11ec-b1ba-0ac00e04190b:4eb97d98-05c8-11ec-a67e-0ac00e04190b"
+  },
+  {
+   "no": 14,
+   "name": "motor for turning:1/Body1",
+   "id": "4ec51650-05c8-11ec-ac33-0ac00e04190b:4e97017a-05c8-11ec-a215-0ac00e04190b"
+  },
+  {
+   "no": 15,
+   "name": "motor inside:1/Body1",
+   "id": "4ec53d5e-05c8-11ec-ab42-0ac00e04190b:4eb9cbd8-05c8-11ec-9a56-0ac00e04190b"
+  },
+  {
+   "no": 16,
+   "name": "rim:1/Body1",
+   "id": "4ec4c834-05c8-11ec-bd33-0ac00e04190b:4eba6826-05c8-11ec-8e23-0ac00e04190b"
+  },
+  {
+   "no": 17,
+   "name": "FRAME:1/Body1",
+   "id": "4ec11eb4-05c8-11ec-8aba-0ac00e04190b:4e9b2058-05c8-11ec-9e63-0ac00e04190b"
+  },
+  {
+   "no": 18,
+   "name": "glass:1/Body1",
+   "id": "4ec47a18-05c8-11ec-82c4-0ac00e04190b:4e975000-05c8-11ec-b1b9-0ac00e04190b"
+  },
+  {
+   "no": 19,
+   "name": "light:1/Body1",
+   "id": "4ec7d574-05c8-11ec-8a45-0ac00e04190b:4e9aab2e-05c8-11ec-826b-0ac00e04190b"
+  },
+  {
+   "no": 20,
+   "name": "light:2/Body1",
+   "id": "4ecb7efa-05c8-11ec-a6a6-0ac00e04190b:4e9aab2e-05c8-11ec-826b-0ac00e04190b"
+  }
+ ],
+ "bases": [
+  [
+   7,
+   17
+  ],
+  [
+   11,
+   17
+  ],
+  [
+   14,
+   17
+  ]
+ ]
+}

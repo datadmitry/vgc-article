@@ -1,0 +1,256 @@
+{
+ "assembly": "25205_ff63b6f0",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "VALVE:2/VALVE",
+   "id": "5e839e98-05e6-11ec-a90f-0a17b33ae929:5e647de2-05e6-11ec-aa86-0a17b33ae929"
+  },
+  {
+   "no": 2,
+   "name": "VALVE SUPPORT:2/VALVE SUPPORT",
+   "id": "5e84b006-05e6-11ec-9c28-0a17b33ae929:5e64cc24-05e6-11ec-94b3-0a17b33ae929"
+  },
+  {
+   "no": 3,
+   "name": "INLET/OUTLET VALVE HOUSING:2/INLET/OUTLET VALVE HOUSING",
+   "id": "5e835070-05e6-11ec-ae3d-0a17b33ae929:5e71c462-05e6-11ec-bec2-0a17b33ae929"
+  },
+  {
+   "no": 4,
+   "name": "Coil:2/Coil",
+   "id": "5e8413c0-05e6-11ec-a08d-0a17b33ae929:5e6ede0c-05e6-11ec-ad09-0a17b33ae929"
+  },
+  {
+   "no": 5,
+   "name": "CYLINDER HEAD:1/CYLINDER HEAD",
+   "id": "5e809154-05e6-11ec-901f-0a17b33ae929:5e71eb62-05e6-11ec-8391-0a17b33ae929"
+  },
+  {
+   "no": 6,
+   "name": "CASING:1/CASING",
+   "id": "5e7e957e-05e6-11ec-852b-0a17b33ae929:5e65dd78-05e6-11ec-a29f-0a17b33ae929"
+  },
+  {
+   "no": 7,
+   "name": "DRIVE SHAFT BUSH:2/DRIVE SHAFT BUSH",
+   "id": "5e82db38-05e6-11ec-89b1-0a17b33ae929:5e7769b8-05e6-11ec-8809-0a17b33ae929"
+  },
+  {
+   "no": 8,
+   "name": "ฺBolt:1/Body1",
+   "id": "5e828d1c-05e6-11ec-b064-0a17b33ae929:5e7064dc-05e6-11ec-b99e-0a17b33ae929"
+  },
+  {
+   "no": 9,
+   "name": "ฺBolt:6/Body1",
+   "id": "5e87bd42-05e6-11ec-97f7-0a17b33ae929:5e7064dc-05e6-11ec-b99e-0a17b33ae929"
+  },
+  {
+   "no": 10,
+   "name": "ฺBolt:5/Body1",
+   "id": "5e86f9f6-05e6-11ec-8224-0a17b33ae929:5e7064dc-05e6-11ec-b99e-0a17b33ae929"
+  },
+  {
+   "no": 11,
+   "name": "ฺBolt:7/Body1",
+   "id": "5e885986-05e6-11ec-bd31-0a17b33ae929:5e7064dc-05e6-11ec-b99e-0a17b33ae929"
+  },
+  {
+   "no": 12,
+   "name": "ฺBolt:4/Body1",
+   "id": "5e865db0-05e6-11ec-9766-0a17b33ae929:5e7064dc-05e6-11ec-b99e-0a17b33ae929"
+  },
+  {
+   "no": 13,
+   "name": "ฺBolt:2/Body1",
+   "id": "5e852534-05e6-11ec-af1a-0a17b33ae929:5e7064dc-05e6-11ec-b99e-0a17b33ae929"
+  },
+  {
+   "no": 14,
+   "name": "ฺBolt:3/Body1",
+   "id": "5e85c16e-05e6-11ec-85ed-0a17b33ae929:5e7064dc-05e6-11ec-b99e-0a17b33ae929"
+  },
+  {
+   "no": 15,
+   "name": "PISTON:1/PISTON",
+   "id": "5e7e204a-05e6-11ec-b4eb-0a17b33ae929:5e651a38-05e6-11ec-8249-0a17b33ae929"
+  },
+  {
+   "no": 16,
+   "name": "INLET/OUTLET VALVE HOUSING:1/INLET/OUTLET VALVE HOUSING",
+   "id": "5e7d35ec-05e6-11ec-a24e-0a17b33ae929:5e71c462-05e6-11ec-bec2-0a17b33ae929"
+  },
+  {
+   "no": 17,
+   "name": "VALVE:1/VALVE",
+   "id": "5e7d840c-05e6-11ec-bcd4-0a17b33ae929:5e647de2-05e6-11ec-aa86-0a17b33ae929"
+  },
+  {
+   "no": 18,
+   "name": "Coil:1/Coil",
+   "id": "5e8217ee-05e6-11ec-bd0a-0a17b33ae929:5e6ede0c-05e6-11ec-ad09-0a17b33ae929"
+  },
+  {
+   "no": 19,
+   "name": "VALVE SUPPORT:1/VALVE SUPPORT",
+   "id": "5e7ce7d0-05e6-11ec-8194-0a17b33ae929:5e64cc24-05e6-11ec-94b3-0a17b33ae929"
+  },
+  {
+   "no": 20,
+   "name": "SHAFT:1/SHAFT",
+   "id": "5e7c4b8a-05e6-11ec-95f6-0a17b33ae929:5e65b654-05e6-11ec-949f-0a17b33ae929"
+  },
+  {
+   "no": 21,
+   "name": "CRANK SCREW:1/CRANK SCREW",
+   "id": "5e7c99ae-05e6-11ec-bd0f-0a17b33ae929:5e7016a8-05e6-11ec-a4c3-0a17b33ae929"
+  },
+  {
+   "no": 22,
+   "name": "CONNECTING ROD:1/CONNECTING ROD",
+   "id": "5e7bfd70-05e6-11ec-ac57-0a17b33ae929:5e6456b4-05e6-11ec-9744-0a17b33ae929"
+  },
+  {
+   "no": 23,
+   "name": "COVER:1/COVER",
+   "id": "5e7a01a2-05e6-11ec-ac25-0a17b33ae929:5e5b560a-05e6-11ec-828f-0a17b33ae929"
+  },
+  {
+   "no": 24,
+   "name": "PLUG:1/PLUG",
+   "id": "5e7dd228-05e6-11ec-93f0-0a17b33ae929:5e6fef76-05e6-11ec-8472-0a17b33ae929"
+  },
+  {
+   "no": 25,
+   "name": "PISTON BUSH:1/PISTON BUSH",
+   "id": "5e79b378-05e6-11ec-bc81-0a17b33ae929:5e77b7d2-05e6-11ec-b43d-0a17b33ae929"
+  },
+  {
+   "no": 26,
+   "name": "DRIVE SHAFT BUSH:1/DRIVE SHAFT BUSH",
+   "id": "5e798c68-05e6-11ec-a1eb-0a17b33ae929:5e7769b8-05e6-11ec-8809-0a17b33ae929"
+  },
+  {
+   "no": 27,
+   "name": "GUDGEON PIN:1/GUDGEON PIN",
+   "id": "5e793e4b-05e6-11ec-afc9-0a17b33ae929:5e77427a-05e6-11ec-b5e5-0a17b33ae929"
+  }
+ ],
+ "bases": [
+  [
+   6,
+   23
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   6,
+   25
+  ],
+  [
+   5,
+   25
+  ],
+  [
+   5,
+   15,
+   25
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   5,
+   16
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   20
+  ],
+  [
+   6,
+   20,
+   26
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   21,
+   22
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   16,
+   19
+  ],
+  [
+   15,
+   27
+  ],
+  [
+   6,
+   8,
+   23
+  ],
+  [
+   6,
+   9,
+   23
+  ],
+  [
+   6,
+   10,
+   23
+  ],
+  [
+   6,
+   11,
+   23
+  ],
+  [
+   6,
+   12,
+   23
+  ],
+  [
+   6,
+   13,
+   23
+  ],
+  [
+   6,
+   14,
+   23
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   16,
+   18
+  ]
+ ]
+}

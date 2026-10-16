@@ -1,0 +1,205 @@
+{
+ "assembly": "25395_5e6c2bd3",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Censor:1/Body1",
+   "id": "8d2b76cc-05b9-11ec-ba16-06368d9f66a5:8cef09f6-05b9-11ec-926f-06368d9f66a5"
+  },
+  {
+   "no": 2,
+   "name": "Mounting Plate:1/Mounting plate",
+   "id": "8d275828-05b9-11ec-9151-06368d9f66a5:8ceb87ae-05b9-11ec-a534-06368d9f66a5"
+  },
+  {
+   "no": 3,
+   "name": "94997A450:1/Body1",
+   "id": "8d297af8-05b9-11ec-a8d0-06368d9f66a5:8cd98686-05b9-11ec-9b2d-06368d9f66a5"
+  },
+  {
+   "no": 4,
+   "name": "Bell Body:1/Body11",
+   "id": "8d25d174-05b9-11ec-9701-06368d9f66a5:8cef584c-05b9-11ec-b968-06368d9f66a5"
+  },
+  {
+   "no": 5,
+   "name": "Main Board (1):1/Body1",
+   "id": "8d23d5a6-05b9-11ec-acaf-06368d9f66a5:8cd91110-05b9-11ec-b933-06368d9f66a5"
+  },
+  {
+   "no": 6,
+   "name": "Bottom Connector (2):1/Body1",
+   "id": "8d24c018-05b9-11ec-95ba-06368d9f66a5:8ceb397e-05b9-11ec-940f-06368d9f66a5"
+  },
+  {
+   "no": 7,
+   "name": "raspberry_pi_B+_(micro_USB_contacts):1/Body1",
+   "id": "8d1f8fec-05b9-11ec-8386-06368d9f66a5:8cd392c6-05b9-11ec-a775-06368d9f66a5"
+  },
+  {
+   "no": 8,
+   "name": "raspberry_pi_B+_(micro_USB_contacts):1/Body2",
+   "id": "8d1f8fec-05b9-11ec-8386-06368d9f66a5:8cd47d54-05b9-11ec-b0a2-06368d9f66a5"
+  },
+  {
+   "no": 9,
+   "name": "raspberry_pi_B+_(micro_USB_contacts):1/Body6",
+   "id": "8d1f8fec-05b9-11ec-8386-06368d9f66a5:8cd62af4-05b9-11ec-b71f-06368d9f66a5"
+  },
+  {
+   "no": 10,
+   "name": "raspberry_pi_B+_(micro_USB_contacts):1/Body5",
+   "id": "8d1f8fec-05b9-11ec-8386-06368d9f66a5:8cd5b5c8-05b9-11ec-be38-06368d9f66a5"
+  },
+  {
+   "no": 11,
+   "name": "raspberry_pi_B+_(micro_USB_contacts):1/Body4",
+   "id": "8d1f8fec-05b9-11ec-8386-06368d9f66a5:8cd567ae-05b9-11ec-95f5-06368d9f66a5"
+  },
+  {
+   "no": 12,
+   "name": "raspberry_pi_B+_(micro_USB_contacts):1/Body3",
+   "id": "8d1f8fec-05b9-11ec-8386-06368d9f66a5:8cd4f280-05b9-11ec-9a83-06368d9f66a5"
+  },
+  {
+   "no": 13,
+   "name": "raspberry_pi_B+_(micro_USB_cover):1/Body1",
+   "id": "8d13f740-05b9-11ec-9013-06368d9f66a5:8ccc8de8-05b9-11ec-b604-06368d9f66a5"
+  },
+  {
+   "no": 14,
+   "name": "Main Board:1/Body1",
+   "id": "8d063b66-05b9-11ec-bffb-06368d9f66a5:8cd84dd0-05b9-11ec-9cdb-06368d9f66a5"
+  },
+  {
+   "no": 15,
+   "name": "Bottom Connector (1):1/Body1",
+   "id": "8d06b09a-05b9-11ec-84e1-06368d9f66a5:8cd67900-05b9-11ec-bea3-06368d9f66a5"
+  },
+  {
+   "no": 16,
+   "name": "Top Connector (1):1/Body1",
+   "id": "8d05c636-05b9-11ec-b764-06368d9f66a5:8cd73c58-05b9-11ec-9991-06368d9f66a5"
+  },
+  {
+   "no": 17,
+   "name": "Tinyduino Battery v1:1/Body1",
+   "id": "8cf8a6dc-05b9-11ec-849b-06368d9f66a5:8cd7ffc0-05b9-11ec-b2ef-06368d9f66a5"
+  },
+  {
+   "no": 18,
+   "name": "Bottom Connector:1/Bottom Connector",
+   "id": "8cf7e398-05b9-11ec-b2f2-06368d9f66a5:8cd78a6c-05b9-11ec-b05a-06368d9f66a5"
+  },
+  {
+   "no": 19,
+   "name": "Top Connector:1/Top Connector",
+   "id": "8cf79574-05b9-11ec-aa84-06368d9f66a5:8cd7b1c8-05b9-11ec-9e27-06368d9f66a5"
+  },
+  {
+   "no": 20,
+   "name": "WiFi Board:1/WiFi Board",
+   "id": "8cf7475c-05b9-11ec-a791-06368d9f66a5:8cd6c736-05b9-11ec-ace6-06368d9f66a5"
+  },
+  {
+   "no": 21,
+   "name": "Battery:1/Battery",
+   "id": "8cf858b6-05b9-11ec-991a-06368d9f66a5:8cd6ee22-05b9-11ec-adba-06368d9f66a5"
+  }
+ ],
+ "bases": [
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   4,
+   17
+  ],
+  [
+   4,
+   20
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   19,
+   20
+  ],
+  [
+   14,
+   19
+  ],
+  [
+   5,
+   14,
+   16
+  ],
+  [
+   5,
+   13,
+   14
+  ],
+  [
+   5,
+   6,
+   16
+  ],
+  [
+   14,
+   15,
+   19
+  ],
+  [
+   2,
+   18,
+   20
+  ],
+  [
+   7,
+   13,
+   14
+  ],
+  [
+   7,
+   8,
+   14
+  ],
+  [
+   7,
+   11,
+   14
+  ],
+  [
+   7,
+   9,
+   14
+  ],
+  [
+   7,
+   10,
+   14
+  ],
+  [
+   7,
+   12,
+   14
+  ]
+ ]
+}

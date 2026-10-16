@@ -1,0 +1,287 @@
+{
+ "assembly": "24338_848cab42",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "With Bump Ring:1/Body1",
+   "id": "7d56ea0c-0606-11ec-bb37-0a8cb97d1be9:7d4229cc-0606-11ec-a7df-0a8cb97d1be9"
+  },
+  {
+   "no": 2,
+   "name": "Lens:1/Cylinder and glass lens",
+   "id": "7d50f69e-0606-11ec-a909-0a8cb97d1be9:7d425092-0606-11ec-9c0d-0a8cb97d1be9"
+  },
+  {
+   "no": 3,
+   "name": "Fluted Ring:1/Body1",
+   "id": "7d553c5e-0606-11ec-b433-0a8cb97d1be9:7d40f18c-0606-11ec-9708-0a8cb97d1be9"
+  },
+  {
+   "no": 4,
+   "name": "Smooth Ring:1/Body1",
+   "id": "7d545224-0606-11ec-82f9-0a8cb97d1be9:7d40a34c-0606-11ec-8718-0a8cb97d1be9"
+  },
+  {
+   "no": 5,
+   "name": "Limit Ring:1/Body1",
+   "id": "7d538ee4-0606-11ec-b45b-0a8cb97d1be9:7d402e08-0606-11ec-9ca4-0a8cb97d1be9"
+  },
+  {
+   "no": 6,
+   "name": "Focus Ring:1/Body1",
+   "id": "7d52cb52-0606-11ec-8da3-0a8cb97d1be9:7d405512-0606-11ec-8ff6-0a8cb97d1be9"
+  },
+  {
+   "no": 7,
+   "name": "caucho top6:1/Body1",
+   "id": "7d4bed94-0606-11ec-8d38-0a8cb97d1be9:7d40ca6e-0606-11ec-a0d6-0a8cb97d1be9"
+  },
+  {
+   "no": 8,
+   "name": "Camera top:1/Top main",
+   "id": "7d490764-0606-11ec-908b-0a8cb97d1be9:7d3c0f4c-0606-11ec-a601-0a8cb97d1be9"
+  },
+  {
+   "no": 9,
+   "name": "caucho top4:1/Body1",
+   "id": "7d4b0352-0606-11ec-9a60-0a8cb97d1be9:7d4006d2-0606-11ec-80f2-0a8cb97d1be9"
+  },
+  {
+   "no": 10,
+   "name": "caucho top3:1/Body1",
+   "id": "7d4a8e50-0606-11ec-85fc-0a8cb97d1be9:7d3fb8dc-0606-11ec-8e55-0a8cb97d1be9"
+  },
+  {
+   "no": 11,
+   "name": "caucho top5:1/Body1",
+   "id": "7d4b7870-0606-11ec-b24c-0a8cb97d1be9:7d3cf982-0606-11ec-8887-0a8cb97d1be9"
+  },
+  {
+   "no": 12,
+   "name": "caucho top2:1/Body1",
+   "id": "7d4a3fda-0606-11ec-a002-0a8cb97d1be9:7d3ea79e-0606-11ec-8b97-0a8cb97d1be9"
+  },
+  {
+   "no": 13,
+   "name": "caucho top1:1/Body1",
+   "id": "7d49caa2-0606-11ec-ae0d-0a8cb97d1be9:7d3cd2b6-0606-11ec-9d7f-0a8cb97d1be9"
+  },
+  {
+   "no": 14,
+   "name": "Camera body:1/Top holder",
+   "id": "7d45fa64-0606-11ec-9ef9-0a8cb97d1be9:7d3b7318-0606-11ec-ad13-0a8cb97d1be9"
+  },
+  {
+   "no": 15,
+   "name": "Camera body:1/Main camera body",
+   "id": "7d45fa64-0606-11ec-9ef9-0a8cb97d1be9:7d3ad68a-0606-11ec-bf03-0a8cb97d1be9"
+  },
+  {
+   "no": 16,
+   "name": "caucho cuerpo3:1/Body1",
+   "id": "7d4d4d40-0606-11ec-a36d-0a8cb97d1be9:7d3cabba-0606-11ec-88b3-0a8cb97d1be9"
+  },
+  {
+   "no": 17,
+   "name": "caucho cuerpo2:1/Body1",
+   "id": "7d4cd82e-0606-11ec-a5fc-0a8cb97d1be9:7d3de40c-0606-11ec-8cbf-0a8cb97d1be9"
+  },
+  {
+   "no": 18,
+   "name": "caucho cuerpo4:1/Body1",
+   "id": "7d4dc25c-0606-11ec-8dd8-0a8cb97d1be9:7d3e5922-0606-11ec-9cc9-0a8cb97d1be9"
+  },
+  {
+   "no": 19,
+   "name": "caucho cuerpo7:1/Body1",
+   "id": "7d4f4942-0606-11ec-bb92-0a8cb97d1be9:7d3f6ac6-0606-11ec-b233-0a8cb97d1be9"
+  },
+  {
+   "no": 20,
+   "name": "caucho cuerpo1:1/Body1",
+   "id": "7d4c62c0-0606-11ec-b881-0a8cb97d1be9:7d3dbd10-0606-11ec-aa7a-0a8cb97d1be9"
+  },
+  {
+   "no": 21,
+   "name": "caucho cuerpo5:1/Body1",
+   "id": "7d4e377a-0606-11ec-9b42-0a8cb97d1be9:7d3d47a6-0606-11ec-8fbd-0a8cb97d1be9"
+  },
+  {
+   "no": 22,
+   "name": "caucho cuerpo6:1/Body1",
+   "id": "7d4ed3c0-0606-11ec-ab48-0a8cb97d1be9:7d3e80a8-0606-11ec-86cc-0a8cb97d1be9"
+  },
+  {
+   "no": 23,
+   "name": "caucho cuerpo8:1/Body1",
+   "id": "7d4fe54a-0606-11ec-8a6e-0a8cb97d1be9:7d3f91ee-0606-11ec-86d2-0a8cb97d1be9"
+  },
+  {
+   "no": 24,
+   "name": "caucho cuerpo9:1/Body1",
+   "id": "7d505a90-0606-11ec-a954-0a8cb97d1be9:7d3c5dc0-0606-11ec-81dc-0a8cb97d1be9"
+  },
+  {
+   "no": 25,
+   "name": "Button side:1/Body1",
+   "id": "7d48b94c-0606-11ec-abd2-0a8cb97d1be9:7d429ed8-0606-11ec-b0b5-0a8cb97d1be9"
+  },
+  {
+   "no": 26,
+   "name": "Button fluted:1/Body1",
+   "id": "7d484458-0606-11ec-89c5-0a8cb97d1be9:7d3ef586-0606-11ec-b939-0a8cb97d1be9"
+  },
+  {
+   "no": 27,
+   "name": "Button hollow:1/Body1",
+   "id": "7d47f61e-0606-11ec-a599-0a8cb97d1be9:7d3f1c92-0606-11ec-b791-0a8cb97d1be9"
+  },
+  {
+   "no": 28,
+   "name": "Curve top:1/Body1",
+   "id": "7d47a7c2-0606-11ec-9a09-0a8cb97d1be9:7d3e0af8-0606-11ec-bdd7-0a8cb97d1be9"
+  },
+  {
+   "no": 29,
+   "name": "Button with steps:1/Body1",
+   "id": "7d4759a4-0606-11ec-b3ac-0a8cb97d1be9:7d3d6ea8-0606-11ec-9431-0a8cb97d1be9"
+  },
+  {
+   "no": 30,
+   "name": "L-piece:1/Body1",
+   "id": "7d47329a-0606-11ec-a8c4-0a8cb97d1be9:7d431470-0606-11ec-b103-0a8cb97d1be9"
+  },
+  {
+   "no": 31,
+   "name": "Lens ring:1/Body1",
+   "id": "7d46e480-0606-11ec-a34c-0a8cb97d1be9:7d3b9a08-0606-11ec-850f-0a8cb97d1be9"
+  },
+  {
+   "no": 32,
+   "name": "Button shutter:1/Body1",
+   "id": "7d466f4a-0606-11ec-ab2c-0a8cb97d1be9:7d42c608-0606-11ec-bb9f-0a8cb97d1be9"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   2,
+   3,
+   4
+  ],
+  [
+   2,
+   4,
+   6
+  ],
+  [
+   2,
+   5,
+   6
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   8,
+   12
+  ],
+  [
+   8,
+   13
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   8,
+   14,
+   15
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   15,
+   18
+  ],
+  [
+   15,
+   19
+  ],
+  [
+   15,
+   20
+  ],
+  [
+   15,
+   21
+  ],
+  [
+   15,
+   22
+  ],
+  [
+   15,
+   23
+  ],
+  [
+   15,
+   24
+  ],
+  [
+   15,
+   25
+  ],
+  [
+   15,
+   26
+  ],
+  [
+   15,
+   27,
+   28
+  ],
+  [
+   15,
+   28,
+   29
+  ],
+  [
+   15,
+   30
+  ],
+  [
+   15,
+   31
+  ],
+  [
+   15,
+   32
+  ]
+ ]
+}

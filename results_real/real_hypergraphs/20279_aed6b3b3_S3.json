@@ -1,0 +1,217 @@
+{
+ "assembly": "20279_aed6b3b3",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "microservo v1:2/Body3",
+   "id": "ca4bd726-05fb-11ec-ac2c-0a8cb97d1be9:ca2bcbfa-05fb-11ec-b5c2-0a8cb97d1be9"
+  },
+  {
+   "no": 2,
+   "name": "horn:2/Body1",
+   "id": "ca4cc18c-05fb-11ec-b184-0a8cb97d1be9:ca37b2c2-05fb-11ec-a153-0a8cb97d1be9"
+  },
+  {
+   "no": 3,
+   "name": "microservo v1:2/Body1",
+   "id": "ca4bd726-05fb-11ec-ac2c-0a8cb97d1be9:ca2a9312-05fb-11ec-87d5-0a8cb97d1be9"
+  },
+  {
+   "no": 4,
+   "name": "microservo v1:2/Body2",
+   "id": "ca4bd726-05fb-11ec-ac2c-0a8cb97d1be9:ca2b7d6e-05fb-11ec-b512-0a8cb97d1be9"
+  },
+  {
+   "no": 5,
+   "name": "Webcam v28:1/Body7",
+   "id": "ca4a508c-05fb-11ec-a471-0a8cb97d1be9:ca39aeb4-05fb-11ec-bf37-0a8cb97d1be9"
+  },
+  {
+   "no": 6,
+   "name": "Webcam v28:1/Body8",
+   "id": "ca4a508c-05fb-11ec-a471-0a8cb97d1be9:ca3abfd8-05fb-11ec-95a0-0a8cb97d1be9"
+  },
+  {
+   "no": 7,
+   "name": "Webcam v28:1/Body9",
+   "id": "ca4a508c-05fb-11ec-a471-0a8cb97d1be9:ca3b0e3a-05fb-11ec-87b3-0a8cb97d1be9"
+  },
+  {
+   "no": 8,
+   "name": "webcam stand (print):1/Body23",
+   "id": "ca4b6206-05fb-11ec-ade7-0a8cb97d1be9:ca2f9c78-05fb-11ec-ad20-0a8cb97d1be9"
+  },
+  {
+   "no": 9,
+   "name": "base:1/Body7",
+   "id": "ca49b44c-05fb-11ec-8e04-0a8cb97d1be9:ca20a86e-05fb-11ec-ac75-0a8cb97d1be9"
+  },
+  {
+   "no": 10,
+   "name": "outer ring:1/Body1",
+   "id": "ca498d3e-05fb-11ec-b0a9-0a8cb97d1be9:ca38011e-05fb-11ec-a87f-0a8cb97d1be9"
+  },
+  {
+   "no": 11,
+   "name": "inner ring:1/Body5",
+   "id": "ca493f1a-05fb-11ec-9020-0a8cb97d1be9:ca2d5290-05fb-11ec-b581-0a8cb97d1be9"
+  },
+  {
+   "no": 12,
+   "name": "horn:1/Body1",
+   "id": "ca48f0fa-05fb-11ec-a448-0a8cb97d1be9:ca37b2c2-05fb-11ec-a153-0a8cb97d1be9"
+  },
+  {
+   "no": 13,
+   "name": "microservo v1:1/Body3",
+   "id": "ca482dac-05fb-11ec-894d-0a8cb97d1be9:ca2bcbfa-05fb-11ec-b5c2-0a8cb97d1be9"
+  },
+  {
+   "no": 14,
+   "name": "microservo v1:1/Body1",
+   "id": "ca482dac-05fb-11ec-894d-0a8cb97d1be9:ca2a9312-05fb-11ec-87d5-0a8cb97d1be9"
+  },
+  {
+   "no": 15,
+   "name": "microservo v1:1/Body2",
+   "id": "ca482dac-05fb-11ec-894d-0a8cb97d1be9:ca2b7d6e-05fb-11ec-b512-0a8cb97d1be9"
+  },
+  {
+   "no": 16,
+   "name": "mount:1/Body1",
+   "id": "ca47916e-05fb-11ec-9ae7-0a8cb97d1be9:ca393958-05fb-11ec-a496-0a8cb97d1be9"
+  },
+  {
+   "no": 17,
+   "name": "hub:1/Body1",
+   "id": "ca476a46-05fb-11ec-b90f-0a8cb97d1be9:ca25ffd0-05fb-11ec-92b9-0a8cb97d1be9"
+  },
+  {
+   "no": 18,
+   "name": "disc:1/Body1",
+   "id": "ca4a026e-05fb-11ec-a3f3-0a8cb97d1be9:ca25b148-05fb-11ec-a68b-0a8cb97d1be9"
+  },
+  {
+   "no": 19,
+   "name": "motor:1/Body5",
+   "id": "ca46cde6-05fb-11ec-ae68-0a8cb97d1be9:ca2d0492-05fb-11ec-b1b7-0a8cb97d1be9"
+  },
+  {
+   "no": 20,
+   "name": "motor:1/Body2",
+   "id": "ca46cde6-05fb-11ec-ae68-0a8cb97d1be9:ca2c415e-05fb-11ec-b78a-0a8cb97d1be9"
+  },
+  {
+   "no": 21,
+   "name": "motor:1/Body4",
+   "id": "ca46cde6-05fb-11ec-ae68-0a8cb97d1be9:ca2cb664-05fb-11ec-8d53-0a8cb97d1be9"
+  },
+  {
+   "no": 22,
+   "name": "motor:1/Body3",
+   "id": "ca46cde6-05fb-11ec-ae68-0a8cb97d1be9:ca2c8f50-05fb-11ec-a2e2-0a8cb97d1be9"
+  },
+  {
+   "no": 23,
+   "name": "motor:1/Body1",
+   "id": "ca46cde6-05fb-11ec-ae68-0a8cb97d1be9:ca2bf346-05fb-11ec-877d-0a8cb97d1be9"
+  }
+ ],
+ "bases": [
+  [
+   18,
+   23
+  ],
+  [
+   11,
+   23
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   10,
+   14
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   17,
+   18,
+   23
+  ],
+  [
+   11,
+   19,
+   23
+  ],
+  [
+   11,
+   16,
+   19,
+   23
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   2,
+   10
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   20,
+   23
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   12,
+   13,
+   14
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   20,
+   22
+  ]
+ ]
+}

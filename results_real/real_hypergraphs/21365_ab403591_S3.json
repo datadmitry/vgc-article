@@ -1,0 +1,157 @@
+{
+ "assembly": "21365_ab403591",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body15",
+   "id": "root:a0e8d7b6-05a8-11ec-9a03-02af5ee8a5cd"
+  },
+  {
+   "no": 2,
+   "name": "Body18",
+   "id": "root:a0ea10cc-05a8-11ec-a59d-02af5ee8a5cd"
+  },
+  {
+   "no": 3,
+   "name": "Body17",
+   "id": "root:a0e99b6c-05a8-11ec-8a5b-02af5ee8a5cd"
+  },
+  {
+   "no": 4,
+   "name": "Body16",
+   "id": "root:a0e94d74-05a8-11ec-b00d-02af5ee8a5cd"
+  },
+  {
+   "no": 5,
+   "name": "Body1",
+   "id": "root:a0d85d5a-05a8-11ec-9500-02af5ee8a5cd"
+  },
+  {
+   "no": 6,
+   "name": "Body5",
+   "id": "root:a0d83676-05a8-11ec-9167-02af5ee8a5cd"
+  },
+  {
+   "no": 7,
+   "name": "Propeller 4:1/Body2",
+   "id": "a1173a8c-05a8-11ec-a3bc-02af5ee8a5cd:a0ed4490-05a8-11ec-b42e-02af5ee8a5cd"
+  },
+  {
+   "no": 8,
+   "name": "Propeller 4:1/Body1",
+   "id": "a1173a8c-05a8-11ec-a3bc-02af5ee8a5cd:a0ea5edc-05a8-11ec-a83c-02af5ee8a5cd"
+  },
+  {
+   "no": 9,
+   "name": "Body4",
+   "id": "root:a0d7e846-05a8-11ec-9465-02af5ee8a5cd"
+  },
+  {
+   "no": 10,
+   "name": "Propeller 2:1/Body2",
+   "id": "a116ec6c-05a8-11ec-8806-02af5ee8a5cd:a1123170-05a8-11ec-989d-02af5ee8a5cd"
+  },
+  {
+   "no": 11,
+   "name": "Propeller 2:1/Body1",
+   "id": "a116ec6c-05a8-11ec-8806-02af5ee8a5cd:a1016894-05a8-11ec-8a13-02af5ee8a5cd"
+  },
+  {
+   "no": 12,
+   "name": "Body3",
+   "id": "root:a0d79a2e-05a8-11ec-b5e7-02af5ee8a5cd"
+  },
+  {
+   "no": 13,
+   "name": "Propeller 3:1/Body2",
+   "id": "a1171380-05a8-11ec-8f94-02af5ee8a5cd:a0c76d14-05a8-11ec-9734-02af5ee8a5cd"
+  },
+  {
+   "no": 14,
+   "name": "Propeller 3:1/Body1",
+   "id": "a1171380-05a8-11ec-8f94-02af5ee8a5cd:a0c39c88-05a8-11ec-b2fd-02af5ee8a5cd"
+  },
+  {
+   "no": 15,
+   "name": "Body2",
+   "id": "root:a0d772a8-05a8-11ec-919d-02af5ee8a5cd"
+  },
+  {
+   "no": 16,
+   "name": "Propeller 1:1/Body2",
+   "id": "a1169e4a-05a8-11ec-a4ad-02af5ee8a5cd:a0b0ff5a-05a8-11ec-954b-02af5ee8a5cd"
+  },
+  {
+   "no": 17,
+   "name": "Propeller 1:1/Body1",
+   "id": "a1169e4a-05a8-11ec-a4ad-02af5ee8a5cd:a0ace0ae-05a8-11ec-a273-02af5ee8a5cd"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   5,
+   15
+  ],
+  [
+   5,
+   12
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   12,
+   14
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ]
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "assembly": "24627_7ee9cadb",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "PCB Board:1/Body1",
+   "id": "c05bcdb4-05b1-11ec-8d4f-02b45a41c5bd:c0564f70-05b1-11ec-8dce-02b45a41c5bd"
+  },
+  {
+   "no": 2,
+   "name": "Box that contains Magic Smoke:1/Body1",
+   "id": "c05c1bcc-05b1-11ec-a630-02b45a41c5bd:c056c49e-05b1-11ec-9406-02b45a41c5bd"
+  },
+  {
+   "no": 3,
+   "name": "Component4:1/Body1",
+   "id": "c05b5878-05b1-11ec-a1cd-02b45a41c5bd:c0560186-05b1-11ec-9417-02b45a41c5bd"
+  },
+  {
+   "no": 4,
+   "name": "Component6:1/Body1",
+   "id": "c05abc36-05b1-11ec-902b-02b45a41c5bd:c0553e0a-05b1-11ec-b1b8-02b45a41c5bd"
+  },
+  {
+   "no": 5,
+   "name": "Component8:1/Body1",
+   "id": "c05a4708-05b1-11ec-8314-02b45a41c5bd:c054a1c2-05b1-11ec-b794-02b45a41c5bd"
+  },
+  {
+   "no": 6,
+   "name": "Component10:1/Body1",
+   "id": "c059aac6-05b1-11ec-993a-02b45a41c5bd:c0551718-05b1-11ec-9e56-02b45a41c5bd"
+  },
+  {
+   "no": 7,
+   "name": "Component14:1/Body1",
+   "id": "c0593592-05b1-11ec-b9ab-02b45a41c5bd:c0569d9a-05b1-11ec-b0d7-02b45a41c5bd"
+  },
+  {
+   "no": 8,
+   "name": "Component12:1/Body1",
+   "id": "c058c06c-05b1-11ec-ac56-02b45a41c5bd:c0556518-05b1-11ec-be0f-02b45a41c5bd"
+  },
+  {
+   "no": 9,
+   "name": "Component2:1/Body1",
+   "id": "c0584b34-05b1-11ec-aa9a-02b45a41c5bd:c0562862-05b1-11ec-a3b3-02b45a41c5bd"
+  },
+  {
+   "no": 10,
+   "name": "Body2",
+   "id": "root:c055da82-05b1-11ec-9939-02b45a41c5bd"
+  },
+  {
+   "no": 11,
+   "name": "Body1",
+   "id": "root:c055b34a-05b1-11ec-a5ce-02b45a41c5bd"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3,
+   9
+  ],
+  [
+   1,
+   3,
+   10
+  ],
+  [
+   1,
+   3,
+   11
+  ],
+  [
+   1,
+   3,
+   7
+  ],
+  [
+   1,
+   4,
+   5
+  ],
+  [
+   1,
+   4,
+   7
+  ],
+  [
+   1,
+   5,
+   6
+  ],
+  [
+   1,
+   6,
+   7
+  ],
+  [
+   1,
+   8,
+   9
+  ],
+  [
+   1,
+   8,
+   10
+  ],
+  [
+   1,
+   8,
+   11
+  ],
+  [
+   1,
+   7,
+   8
+  ]
+ ]
+}

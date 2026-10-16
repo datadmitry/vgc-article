@@ -1,0 +1,135 @@
+{
+ "parts": [
+  "book in",
+  "book cover",
+  "eraser head",
+  "eraser body",
+  "penfront",
+  "penhead",
+  "penbody",
+  "penend",
+  "base middle",
+  "sticker",
+  "base back",
+  "base front",
+  "middle right",
+  "middle left",
+  "st 4",
+  "st 5",
+  "st 3",
+  "st 6",
+  "st 1",
+  "st 2",
+  "side left",
+  "side right",
+  "stading right",
+  "scisor1",
+  "stading left"
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   9
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   2,
+   9,
+   12
+  ],
+  [
+   2,
+   9,
+   11
+  ],
+  [
+   2,
+   9,
+   11,
+   25
+  ],
+  [
+   9,
+   11,
+   12,
+   23
+  ],
+  [
+   9,
+   18
+  ],
+  [
+   9,
+   19
+  ],
+  [
+   9,
+   20
+  ],
+  [
+   9,
+   16
+  ],
+  [
+   9,
+   17
+  ],
+  [
+   9,
+   15
+  ],
+  [
+   9,
+   22
+  ],
+  [
+   2,
+   9,
+   21
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   9,
+   14
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   5,
+   7,
+   25
+  ],
+  [
+   5,
+   6
+  ]
+ ]
+}

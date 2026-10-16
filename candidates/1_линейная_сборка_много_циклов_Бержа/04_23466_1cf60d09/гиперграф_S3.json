@@ -1,0 +1,137 @@
+{
+ "parts": [
+  "Clamp Rod:1/Clamp Rod",
+  "Clamp Tree:1/Body1",
+  "Clamp Lever:1/Clamp Lever",
+  "Clamp Elbow (1):1/Clamp elbow 2",
+  "Component21:1/ISO 7045 (1)",
+  "Clamp Elbow:1/Clamp elbow 1",
+  "Component18:1/ISO 7045 (1) (2)",
+  "Clamp Base Support (1):1/Clamp Base Support (1)",
+  "Component19:1/ISO 7045 (1) (1) (1)",
+  "Component16:1/ISO 7045 (1) (1)",
+  "Clamp Base Support:1/Clamp Base Support",
+  "Component23:1/ISO 7045 (1) (1) (2)",
+  "Component22:1/ISO 7045 (1) (1) (2) (1)",
+  "Clamp Base (1):1/Clamp base 2",
+  "Component20:1/ISO 7045",
+  "Clamp Base:1/Clamp Base 1",
+  "Component17:1/ISO 7045 (2)",
+  "Clamp HInge:1/Clamp Hinge",
+  "Clamp Foot (1):1/Clamp Foot (1)",
+  "Clamp Foot:1/Clamp Foot",
+  "Clamp Foot Pin (1):1/Clamp Foot Pin (1)",
+  "Clamp Foot Pin:1/Clamp Foot Pin",
+  "Clamp Base Spacer:1/Clamp Base Spacer"
+ ],
+ "bases": [
+  [
+   1,
+   23
+  ],
+  [
+   14,
+   23
+  ],
+  [
+   16,
+   23
+  ],
+  [
+   14,
+   16,
+   19
+  ],
+  [
+   4,
+   14
+  ],
+  [
+   4,
+   20
+  ],
+  [
+   6,
+   16,
+   20
+  ],
+  [
+   4,
+   6,
+   14,
+   18
+  ],
+  [
+   1,
+   2,
+   4,
+   6
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   8,
+   14,
+   16
+  ],
+  [
+   11,
+   14,
+   16
+  ],
+  [
+   4,
+   6,
+   20,
+   21
+  ],
+  [
+   14,
+   16,
+   19,
+   22
+  ],
+  [
+   8,
+   9,
+   16
+  ],
+  [
+   8,
+   10,
+   14
+  ],
+  [
+   11,
+   13,
+   16
+  ],
+  [
+   16,
+   17,
+   22
+  ],
+  [
+   11,
+   12,
+   14
+  ],
+  [
+   14,
+   15,
+   22
+  ],
+  [
+   4,
+   5,
+   21
+  ],
+  [
+   6,
+   7,
+   21
+  ]
+ ]
+}

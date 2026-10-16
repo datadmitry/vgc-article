@@ -1,0 +1,54 @@
+{
+ "parts": [
+  "Back:1/Back",
+  "Back cushion:1/Back cushion",
+  "Seat:1/Seat",
+  "Seat cushion:1/Seat cushion",
+  "Leg 2:1/Body1",
+  "Support 2:1/Leg support 2",
+  "Support 1:1/Leg support",
+  "Leg 1:1/Body1"
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   3,
+   8
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   7,
+   8
+  ]
+ ]
+}

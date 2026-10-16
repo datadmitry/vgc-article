@@ -1,0 +1,231 @@
+{
+ "assembly": "23466_1cf60d09",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Clamp Rod:1/Clamp Rod",
+   "id": "4ca39836-0547-11ec-80a7-067e2be2e287:4c9540a6-0547-11ec-8e39-067e2be2e287"
+  },
+  {
+   "no": 2,
+   "name": "Clamp Tree:1/Body1",
+   "id": "4ca40d64-0547-11ec-86ba-067e2be2e287:4c945628-0547-11ec-a405-067e2be2e287"
+  },
+  {
+   "no": 3,
+   "name": "Clamp Lever:1/Clamp Lever",
+   "id": "4ca34a14-0547-11ec-8529-067e2be2e287:4c8a1d0c-0547-11ec-a59d-067e2be2e287"
+  },
+  {
+   "no": 4,
+   "name": "Clamp Elbow (1):1/Clamp elbow 2",
+   "id": "4ca2d4e4-0547-11ec-bb47-067e2be2e287:4c89cea2-0547-11ec-a8a4-067e2be2e287"
+  },
+  {
+   "no": 5,
+   "name": "Component21:1/ISO 7045 (1)",
+   "id": "4ca6f394-0547-11ec-a6a0-067e2be2e287:4c9407fa-0547-11ec-9aba-067e2be2e287"
+  },
+  {
+   "no": 6,
+   "name": "Clamp Elbow:1/Clamp elbow 1",
+   "id": "4ca25fb6-0547-11ec-9a10-067e2be2e287:4c8b0752-0547-11ec-835a-067e2be2e287"
+  },
+  {
+   "no": 7,
+   "name": "Component18:1/ISO 7045 (1) (2)",
+   "id": "4ca56cf8-0547-11ec-a3bc-067e2be2e287:4c94cb42-0547-11ec-afe0-067e2be2e287"
+  },
+  {
+   "no": 8,
+   "name": "Clamp Base Support (1):1/Clamp Base Support (1)",
+   "id": "4ca21194-0547-11ec-9cd3-067e2be2e287:4c939306-0547-11ec-a844-067e2be2e287"
+  },
+  {
+   "no": 9,
+   "name": "Component19:1/ISO 7045 (1) (1) (1)",
+   "id": "4ca5e224-0547-11ec-a49f-067e2be2e287:4c9c6c46-0547-11ec-be35-067e2be2e287"
+  },
+  {
+   "no": 10,
+   "name": "Component16:1/ISO 7045 (1) (1)",
+   "id": "4ca4a9a4-0547-11ec-aa22-067e2be2e287:4c9d3000-0547-11ec-ba0e-067e2be2e287"
+  },
+  {
+   "no": 11,
+   "name": "Clamp Base Support:1/Clamp Base Support",
+   "id": "4ca19c62-0547-11ec-81f1-067e2be2e287:4c8b2e62-0547-11ec-b063-067e2be2e287"
+  },
+  {
+   "no": 12,
+   "name": "Component23:1/ISO 7045 (1) (1) (2)",
+   "id": "4ca8051e-0547-11ec-ba30-067e2be2e287:4c951978-0547-11ec-a3e8-067e2be2e287"
+  },
+  {
+   "no": 13,
+   "name": "Component22:1/ISO 7045 (1) (1) (2) (1)",
+   "id": "4ca768c6-0547-11ec-b246-067e2be2e287:4c947d0a-0547-11ec-a615-067e2be2e287"
+  },
+  {
+   "no": 14,
+   "name": "Clamp Base (1):1/Clamp base 2",
+   "id": "4ca14e46-0547-11ec-ad83-067e2be2e287:4c9344c0-0547-11ec-9601-067e2be2e287"
+  },
+  {
+   "no": 15,
+   "name": "Component20:1/ISO 7045",
+   "id": "4ca65754-0547-11ec-9702-067e2be2e287:4c9c9394-0547-11ec-b3e1-067e2be2e287"
+  },
+  {
+   "no": 16,
+   "name": "Clamp Base:1/Clamp Base 1",
+   "id": "4ca10024-0547-11ec-9a7e-067e2be2e287:4c8a6b14-0547-11ec-9d6d-067e2be2e287"
+  },
+  {
+   "no": 17,
+   "name": "Component17:1/ISO 7045 (2)",
+   "id": "4ca4f7cc-0547-11ec-807d-067e2be2e287:4c9ce19c-0547-11ec-b9f5-067e2be2e287"
+  },
+  {
+   "no": 18,
+   "name": "Clamp HInge:1/Clamp Hinge",
+   "id": "4ca0d912-0547-11ec-8d48-067e2be2e287:4c92cfa2-0547-11ec-b6e7-067e2be2e287"
+  },
+  {
+   "no": 19,
+   "name": "Clamp Foot (1):1/Clamp Foot (1)",
+   "id": "4ca08af6-0547-11ec-bee5-067e2be2e287:4c93b9d8-0547-11ec-98c0-067e2be2e287"
+  },
+  {
+   "no": 20,
+   "name": "Clamp Foot:1/Clamp Foot",
+   "id": "4ca015c2-0547-11ec-8748-067e2be2e287:4c8ab986-0547-11ec-8c98-067e2be2e287"
+  },
+  {
+   "no": 21,
+   "name": "Clamp Foot Pin (1):1/Clamp Foot Pin (1)",
+   "id": "4c9fc7a2-0547-11ec-b0f8-067e2be2e287:4c92a86e-0547-11ec-8a9f-067e2be2e287"
+  },
+  {
+   "no": 22,
+   "name": "Clamp Foot Pin:1/Clamp Foot Pin",
+   "id": "4c9f7986-0547-11ec-a23d-067e2be2e287:4c931d9c-0547-11ec-aab3-067e2be2e287"
+  },
+  {
+   "no": 23,
+   "name": "Clamp Base Spacer:1/Clamp Base Spacer",
+   "id": "4c9f0455-0547-11ec-af03-067e2be2e287:4c8b556e-0547-11ec-b76d-067e2be2e287"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   23
+  ],
+  [
+   14,
+   23
+  ],
+  [
+   16,
+   23
+  ],
+  [
+   14,
+   16,
+   19
+  ],
+  [
+   4,
+   14
+  ],
+  [
+   4,
+   20
+  ],
+  [
+   6,
+   16,
+   20
+  ],
+  [
+   4,
+   6,
+   14,
+   18
+  ],
+  [
+   1,
+   2,
+   4,
+   6
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   8,
+   14,
+   16
+  ],
+  [
+   11,
+   14,
+   16
+  ],
+  [
+   4,
+   6,
+   20,
+   21
+  ],
+  [
+   14,
+   16,
+   19,
+   22
+  ],
+  [
+   8,
+   9,
+   16
+  ],
+  [
+   8,
+   10,
+   14
+  ],
+  [
+   11,
+   13,
+   16
+  ],
+  [
+   16,
+   17,
+   22
+  ],
+  [
+   11,
+   12,
+   14
+  ],
+  [
+   14,
+   15,
+   22
+  ],
+  [
+   4,
+   5,
+   21
+  ],
+  [
+   6,
+   7,
+   21
+  ]
+ ]
+}

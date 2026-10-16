@@ -1,0 +1,76 @@
+{
+ "assembly": "22652_dc7405ef",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "hard spiral:1/hard spiral",
+   "id": "6a058e42-05b5-11ec-91aa-0a23aa40f633:698f4cae-05b5-11ec-8a1e-0a23aa40f633"
+  },
+  {
+   "no": 2,
+   "name": "Component17:1/JOINER ",
+   "id": "6a0edcdc-05b5-11ec-b6ae-0a23aa40f633:69e29cc6-05b5-11ec-aff6-0a23aa40f633"
+  },
+  {
+   "no": 3,
+   "name": "earth:1/Body1",
+   "id": "6a04cae2-05b5-11ec-9d4b-0a23aa40f633:68fef39c-05b5-11ec-b00a-0a23aa40f633"
+  },
+  {
+   "no": 4,
+   "name": "earth sign:1/EARTH sticker",
+   "id": "6a0cb9fa-05b5-11ec-a9d5-0a23aa40f633:69f22d40-05b5-11ec-8f23-0a23aa40f633"
+  },
+  {
+   "no": 5,
+   "name": "rubber vail 1:1/RUBBER HOLDER",
+   "id": "6a0fee76-05b5-11ec-8f09-0a23aa40f633:69e0798c-05b5-11ec-9859-0a23aa40f633"
+  },
+  {
+   "no": 6,
+   "name": "heaven:1/Heaven",
+   "id": "6a0280e4-05b5-11ec-938a-0a23aa40f633:68f24992-05b5-11ec-a596-0a23aa40f633"
+  },
+  {
+   "no": 7,
+   "name": "fall v2:1/Fall",
+   "id": "6a031d24-05b5-11ec-9650-0a23aa40f633:68ed677a-05b5-11ec-93e4-0a23aa40f633"
+  },
+  {
+   "no": 8,
+   "name": "turn:1/turn",
+   "id": "6a016f92-05b5-11ec-a7ba-0a23aa40f633:687b1dc2-05b5-11ec-a1c6-0a23aa40f633"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   8
+  ]
+ ]
+}

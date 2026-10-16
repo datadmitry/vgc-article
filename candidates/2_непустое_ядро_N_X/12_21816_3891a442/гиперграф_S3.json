@@ -1,0 +1,114 @@
+{
+ "parts": [
+  "M5 Shoulder Screw v2 v1 (1):1/Body2",
+  "Piston v1:3/Body1",
+  "Piston v1:2/Body1",
+  "Piston v1:1/Body1",
+  "M5 Shoulder Screw v2 v1 (1):1/Body1",
+  "M5 Shoulder Screw v2 v1 (1):1/Body3",
+  "Cylinder - Horizontal v1:1/Body1",
+  "Flywheel Web v1:1/Body1",
+  "Flywheel Rim v1 v1:1/Body1",
+  "Flywheel Post v1:1/Body1",
+  "M5 Shoulder Screw v2 v1:1/Body2",
+  "M5 Shoulder Screw v2 v1:1/Body1",
+  "M5 Shoulder Screw v2 v1:1/Body3",
+  "Cylinder - Vertical v1:1/Body1",
+  "Valve Port Block v1:1/Body1",
+  "Base v1:1/Body1",
+  "90128A232 v1:2/Body1",
+  "90128A232 v1:3/Body1",
+  "90128A232 v1:4/Body1",
+  "90128A232 v1:1/Body1"
+ ],
+ "bases": [
+  [
+   10,
+   16
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   2,
+   7,
+   14
+  ],
+  [
+   3,
+   7,
+   14
+  ],
+  [
+   4,
+   7,
+   14
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   12,
+   14,
+   15
+  ],
+  [
+   1,
+   2,
+   3,
+   4
+  ],
+  [
+   2,
+   3,
+   4,
+   11
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   16,
+   19
+  ],
+  [
+   16,
+   20
+  ],
+  [
+   12,
+   13,
+   14,
+   15
+  ],
+  [
+   5,
+   6,
+   7,
+   10
+  ]
+ ]
+}

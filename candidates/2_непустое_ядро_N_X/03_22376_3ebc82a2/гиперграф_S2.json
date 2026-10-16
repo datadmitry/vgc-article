@@ -1,0 +1,68 @@
+{
+ "parts": [
+  "AngleBraceScrew:1/Body1",
+  "AngleBrace:1/AngleBracket",
+  "WingNut:1/Body1",
+  "EyeBolt:1/Body2",
+  "Lid2",
+  "String at Head",
+  "Bridge Bolt",
+  "Tail",
+  "Lid",
+  "Box",
+  "Stick",
+  "F5"
+ ],
+ "bases": [
+  [
+   2,
+   3,
+   4
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   8,
+   9,
+   10
+  ],
+  [
+   5,
+   8,
+   10
+  ],
+  [
+   1,
+   2,
+   11
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   9,
+   10,
+   11
+  ],
+  [
+   5,
+   10,
+   11
+  ]
+ ]
+}

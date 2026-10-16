@@ -1,0 +1,15 @@
+# Большие данные храним вне репозитория
+data/
+grafs/
+*.7z
+*.smt
+*.step
+*.obj
+# Сборка
+article/node_modules/
+article/out/article_forpdf.*
+__pycache__/
+*.pyc
+.venv/
+# Тяжёлые растровые копии рисунков (пересобираются make_figures.py)
+experiments/paper/figures/*.tif

@@ -1,0 +1,115 @@
+{
+ "assembly": "24749_17f29001",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "ressort_Dfaut:1/Body1",
+   "id": "e05d419c-056b-11ec-b8a3-02052889e3af:e0095526-056b-11ec-902c-02052889e3af"
+  },
+  {
+   "no": 2,
+   "name": "rondelle_Dfaut:2/Body1",
+   "id": "e0604ed4-056b-11ec-a48d-02052889e3af:e009067e-056b-11ec-82a2-02052889e3af"
+  },
+  {
+   "no": 3,
+   "name": "vis_de_manoeuvre_Dfaut:1/Body1",
+   "id": "e05a3454-056b-11ec-beb8-02052889e3af:e022a988-056b-11ec-96ac-02052889e3af"
+  },
+  {
+   "no": 4,
+   "name": "rondelle_Dfaut:1/Body1",
+   "id": "e05cf37a-056b-11ec-8bd1-02052889e3af:e009067e-056b-11ec-82a2-02052889e3af"
+  },
+  {
+   "no": 5,
+   "name": "tige_manoeuvre_Dfaut:1/Body1",
+   "id": "e05b45ca-056b-11ec-949c-02052889e3af:e02282b4-056b-11ec-a771-02052889e3af"
+  },
+  {
+   "no": 6,
+   "name": "socle_Dfaut:1/Body1",
+   "id": "e056b1d2-056b-11ec-8817-02052889e3af:e04e7458-056b-11ec-b76a-02052889e3af"
+  },
+  {
+   "no": 7,
+   "name": "vis_m8-16_Dfaut:1/Body1",
+   "id": "e058d4b8-056b-11ec-a0b7-02052889e3af:e04dd78c-056b-11ec-95cc-02052889e3af"
+  },
+  {
+   "no": 8,
+   "name": "vis_de_blocage_Dfaut:1/Body1",
+   "id": "e05f3d68-056b-11ec-9578-02052889e3af:e00e8554-056b-11ec-9676-02052889e3af"
+  },
+  {
+   "no": 9,
+   "name": "vis_de_blocage_Dfaut:1/Body1",
+   "id": "e05c08fa-056b-11ec-a1b3-02052889e3af:e00e8554-056b-11ec-9676-02052889e3af"
+  },
+  {
+   "no": 10,
+   "name": "SW3dPS-Corner Desk:1/Body1",
+   "id": "e05e2bf6-056b-11ec-90a2-02052889e3af:e04e2628-056b-11ec-a542-02052889e3af"
+  },
+  {
+   "no": 11,
+   "name": "mors_fixe_Dfaut:1/Body1",
+   "id": "e0526bf5-056b-11ec-b14e-02052889e3af:e0005440-056b-11ec-b070-02052889e3af"
+  },
+  {
+   "no": 12,
+   "name": "mors_mobile_Dfaut:1/Body1",
+   "id": "e053cb70-056b-11ec-94f5-02052889e3af:e0472176-056b-11ec-be93-02052889e3af"
+  }
+ ],
+ "bases": [
+  [
+   6,
+   10
+  ],
+  [
+   6,
+   11
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   6,
+   7,
+   11
+  ],
+  [
+   6,
+   8,
+   11
+  ],
+  [
+   6,
+   9,
+   11
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   4,
+   11
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   1,
+   2
+  ]
+ ]
+}

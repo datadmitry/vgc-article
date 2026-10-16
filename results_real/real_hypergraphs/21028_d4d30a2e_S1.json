@@ -1,0 +1,183 @@
+{
+ "assembly": "21028_d4d30a2e",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Schrauben:1/Body2",
+   "id": "6a02fc92-05ab-11ec-a1ae-0690942d3ea3:6976e978-05ab-11ec-9acd-0690942d3ea3"
+  },
+  {
+   "no": 2,
+   "name": "Schrauben:1/Body4",
+   "id": "6a02fc92-05ab-11ec-a1ae-0690942d3ea3:69795a5c-05ab-11ec-93e7-0690942d3ea3"
+  },
+  {
+   "no": 3,
+   "name": "Schrauben:1/Body1",
+   "id": "6a02fc92-05ab-11ec-a1ae-0690942d3ea3:69767428-05ab-11ec-a496-0690942d3ea3"
+  },
+  {
+   "no": 4,
+   "name": "Schrauben:1/Body3",
+   "id": "6a02fc92-05ab-11ec-a1ae-0690942d3ea3:69771088-05ab-11ec-9b61-0690942d3ea3"
+  },
+  {
+   "no": 5,
+   "name": "Federhalter:1/Body1",
+   "id": "6a01eb24-05ab-11ec-b116-0690942d3ea3:69cf1b74-05ab-11ec-b2e2-0690942d3ea3"
+  },
+  {
+   "no": 6,
+   "name": "Feder:1/Body1",
+   "id": "6a023940-05ab-11ec-9a12-0690942d3ea3:69f7d902-05ab-11ec-aac1-0690942d3ea3"
+  },
+  {
+   "no": 7,
+   "name": "Entriegelung:1/Body1",
+   "id": "6a019d08-05ab-11ec-b608-0690942d3ea3:697e155c-05ab-11ec-96a5-0690942d3ea3"
+  },
+  {
+   "no": 8,
+   "name": "Messerhalter:1/Body1",
+   "id": "69ffc842-05ab-11ec-ac2a-0690942d3ea3:69f80036-05ab-11ec-8bee-0690942d3ea3"
+  },
+  {
+   "no": 9,
+   "name": "Einhandöffner-bolzen:1/Body1",
+   "id": "6a001664-05ab-11ec-bd0a-0690942d3ea3:697da012-05ab-11ec-b394-0690942d3ea3"
+  },
+  {
+   "no": 10,
+   "name": "Hauptbolzen:1/Body1",
+   "id": "6a028762-05ab-11ec-add0-0690942d3ea3:69cf90ba-05ab-11ec-a1ef-0690942d3ea3"
+  },
+  {
+   "no": 11,
+   "name": "Bolzen-Messerabdeckklappe:1/Body1",
+   "id": "6a006480-05ab-11ec-bc9a-0690942d3ea3:69cef450-05ab-11ec-b824-0690942d3ea3"
+  },
+  {
+   "no": 12,
+   "name": "Bolzen-Klammer:1/Body1",
+   "id": "6a00b2a4-05ab-11ec-9268-0690942d3ea3:697dc722-05ab-11ec-baa1-0690942d3ea3"
+  },
+  {
+   "no": 13,
+   "name": "Messerabdeckklappe:1/Body1",
+   "id": "69ffa13a-05ab-11ec-b8c2-0690942d3ea3:697ba44a-05ab-11ec-9e5d-0690942d3ea3"
+  },
+  {
+   "no": 14,
+   "name": "Griff-Grundkörper:1/Body2",
+   "id": "69ff5312-05ab-11ec-b86b-0690942d3ea3:6996583a-05ab-11ec-b6db-0690942d3ea3"
+  },
+  {
+   "no": 15,
+   "name": "Messingbolzen:1/Body3",
+   "id": "6a0100c2-05ab-11ec-91a0-0690942d3ea3:6972557e-05ab-11ec-9394-0690942d3ea3"
+  },
+  {
+   "no": 16,
+   "name": "Messingbolzen:1/Body10",
+   "id": "6a0100c2-05ab-11ec-91a0-0690942d3ea3:6975fef8-05ab-11ec-89a4-0690942d3ea3"
+  },
+  {
+   "no": 17,
+   "name": "Messingbolzen:1/Body4",
+   "id": "6a0100c2-05ab-11ec-91a0-0690942d3ea3:6972caae-05ab-11ec-a00c-0690942d3ea3"
+  },
+  {
+   "no": 18,
+   "name": "Messingbolzen:1/Body2",
+   "id": "6a0100c2-05ab-11ec-91a0-0690942d3ea3:6971e06c-05ab-11ec-8e5f-0690942d3ea3"
+  },
+  {
+   "no": 19,
+   "name": "Messingbolzen:1/Body5",
+   "id": "6a0100c2-05ab-11ec-91a0-0690942d3ea3:69733fe8-05ab-11ec-8be8-0690942d3ea3"
+  },
+  {
+   "no": 20,
+   "name": "Griff-Grundkörper:1/Body1",
+   "id": "69ff5312-05ab-11ec-b86b-0690942d3ea3:697f4e28-05ab-11ec-8362-0690942d3ea3"
+  },
+  {
+   "no": 21,
+   "name": "Messingbolzen:1/Body8",
+   "id": "6a0100c2-05ab-11ec-91a0-0690942d3ea3:69749f66-05ab-11ec-bcfc-0690942d3ea3"
+  },
+  {
+   "no": 22,
+   "name": "Messingbolzen:1/Body1",
+   "id": "6a0100c2-05ab-11ec-91a0-0690942d3ea3:69711d3a-05ab-11ec-92c7-0690942d3ea3"
+  },
+  {
+   "no": 23,
+   "name": "Messingbolzen:1/Body9",
+   "id": "6a0100c2-05ab-11ec-91a0-0690942d3ea3:69753bb8-05ab-11ec-82a2-0690942d3ea3"
+  },
+  {
+   "no": 24,
+   "name": "Messingbolzen:1/Body7",
+   "id": "6a0100c2-05ab-11ec-91a0-0690942d3ea3:69742a36-05ab-11ec-85a6-0690942d3ea3"
+  },
+  {
+   "no": 25,
+   "name": "Messingbolzen:1/Body6",
+   "id": "6a0100c2-05ab-11ec-91a0-0690942d3ea3:69738dfe-05ab-11ec-a11e-0690942d3ea3"
+  },
+  {
+   "no": 26,
+   "name": "Klammer:1/Body1",
+   "id": "69fd5748-05ab-11ec-99da-0690942d3ea3:69f911c8-05ab-11ec-a3f2-0690942d3ea3"
+  },
+  {
+   "no": 27,
+   "name": "Holzschale-unten:1/Body2",
+   "id": "69fd0926-05ab-11ec-a666-0690942d3ea3:69be5280-05ab-11ec-a0bf-0690942d3ea3"
+  },
+  {
+   "no": 28,
+   "name": "Holzschale-unten:1/Body1",
+   "id": "69fd0926-05ab-11ec-a666-0690942d3ea3:69af3758-05ab-11ec-bcbe-0690942d3ea3"
+  },
+  {
+   "no": 29,
+   "name": "Holzschale-oben:1/Body2",
+   "id": "69fce218-05ab-11ec-896d-0690942d3ea3:69e2ca6e-05ab-11ec-b112-0690942d3ea3"
+  },
+  {
+   "no": 30,
+   "name": "Holzschale-oben:1/Body1",
+   "id": "69fce218-05ab-11ec-896d-0690942d3ea3:69d18c70-05ab-11ec-b537-0690942d3ea3"
+  },
+  {
+   "no": 31,
+   "name": "Klinge v3:1/Body1",
+   "id": "69fc9400-05ab-11ec-a72f-0690942d3ea3:697f000a-05ab-11ec-a795-0690942d3ea3"
+  }
+ ],
+ "bases": [
+  [
+   8,
+   9
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   8,
+   12
+  ],
+  [
+   8,
+   14
+  ],
+  [
+   8,
+   31
+  ]
+ ]
+}

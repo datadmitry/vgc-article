@@ -1,0 +1,209 @@
+{
+ "assembly": "24830_8328e407",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "M8x1 NUT (3)",
+   "id": "root:87e4b62e-05ba-11ec-b86a-06fd2e6e9381"
+  },
+  {
+   "no": 2,
+   "name": "M8xDIA10 STUD (3)",
+   "id": "root:87e55286-05ba-11ec-90b5-06fd2e6e9381"
+  },
+  {
+   "no": 3,
+   "name": "M8x1 NUT (2)",
+   "id": "root:87e35686-05ba-11ec-ab71-06fd2e6e9381"
+  },
+  {
+   "no": 4,
+   "name": "M8xDIA10 STUD (2)",
+   "id": "root:87e3cbf6-05ba-11ec-bf75-06fd2e6e9381"
+  },
+  {
+   "no": 5,
+   "name": "M8x1 NUT (1)",
+   "id": "root:87e1d036-05ba-11ec-9eb5-06fd2e6e9381"
+  },
+  {
+   "no": 6,
+   "name": "M8xDIA10 STUD (1)",
+   "id": "root:87e245b4-05ba-11ec-bf65-06fd2e6e9381"
+  },
+  {
+   "no": 7,
+   "name": "M8x1 NUT",
+   "id": "root:87e15ad4-05ba-11ec-abb7-06fd2e6e9381"
+  },
+  {
+   "no": 8,
+   "name": "M8xDIA10 STUD",
+   "id": "root:87e07066-05ba-11ec-8716-06fd2e6e9381"
+  },
+  {
+   "no": 9,
+   "name": "ReUse Parts",
+   "id": "root:87b282ba-05ba-11ec-8f22-06fd2e6e9381"
+  },
+  {
+   "no": 10,
+   "name": "Body31",
+   "id": "root:87dfd418-05ba-11ec-881a-06fd2e6e9381"
+  },
+  {
+   "no": 11,
+   "name": "Part 2 (1)",
+   "id": "root:87b17146-05ba-11ec-81a3-06fd2e6e9381"
+  },
+  {
+   "no": 12,
+   "name": "Body42",
+   "id": "root:87e63ce4-05ba-11ec-b0a0-06fd2e6e9381"
+  },
+  {
+   "no": 13,
+   "name": "Body43",
+   "id": "root:87e68b3e-05ba-11ec-b3a0-06fd2e6e9381"
+  },
+  {
+   "no": 14,
+   "name": "Part 4 (1)",
+   "id": "root:87b12314-05ba-11ec-ba8b-06fd2e6e9381"
+  },
+  {
+   "no": 15,
+   "name": "Body45",
+   "id": "root:87e77550-05ba-11ec-8d91-06fd2e6e9381"
+  },
+  {
+   "no": 16,
+   "name": "Body44",
+   "id": "root:87e70030-05ba-11ec-b349-06fd2e6e9381"
+  },
+  {
+   "no": 17,
+   "name": "Adjuster Support",
+   "id": "root:87afeab0-05ba-11ec-93bd-06fd2e6e9381"
+  },
+  {
+   "no": 18,
+   "name": "Part 5",
+   "id": "root:87af9cac-05ba-11ec-8391-06fd2e6e9381"
+  },
+  {
+   "no": 19,
+   "name": "Part 4",
+   "id": "root:87af4e7a-05ba-11ec-a100-06fd2e6e9381"
+  },
+  {
+   "no": 20,
+   "name": "Part 3",
+   "id": "root:87af2786-05ba-11ec-8cc9-06fd2e6e9381"
+  },
+  {
+   "no": 21,
+   "name": "Part 2",
+   "id": "root:87ae3ce4-05ba-11ec-a905-06fd2e6e9381"
+  },
+  {
+   "no": 22,
+   "name": "Base",
+   "id": "root:87acb62e-05ba-11ec-959d-06fd2e6e9381"
+  }
+ ],
+ "bases": [
+  [
+   9,
+   10
+  ],
+  [
+   11,
+   12,
+   21
+  ],
+  [
+   11,
+   13,
+   21
+  ],
+  [
+   14,
+   22
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   15,
+   19
+  ],
+  [
+   16,
+   19
+  ],
+  [
+   1,
+   2,
+   8,
+   17
+  ],
+  [
+   2,
+   8,
+   17,
+   18
+  ],
+  [
+   2,
+   7,
+   8,
+   17
+  ],
+  [
+   3,
+   4,
+   17
+  ],
+  [
+   4,
+   17,
+   22
+  ],
+  [
+   5,
+   6,
+   17
+  ],
+  [
+   6,
+   17,
+   22
+  ],
+  [
+   9,
+   17,
+   21
+  ],
+  [
+   11,
+   17,
+   21
+  ],
+  [
+   19,
+   22
+  ],
+  [
+   11,
+   20,
+   21
+  ]
+ ]
+}

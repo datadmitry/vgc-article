@@ -1,0 +1,104 @@
+{
+ "assembly": "26917_f0bc89f6",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "galka:1/Body1",
+   "id": "fb5de338-0542-11ec-81dd-023259ce419f:fb50eb1a-0542-11ec-b631-023259ce419f"
+  },
+  {
+   "no": 2,
+   "name": "galka2:1/Body1",
+   "id": "fb5e7f76-0542-11ec-91ab-023259ce419f:fb3c0374-0542-11ec-be41-023259ce419f"
+  },
+  {
+   "no": 3,
+   "name": "korba:1/Body1",
+   "id": "fb5cf8d8-0542-11ec-95d8-023259ce419f:fb31555c-0542-11ec-9031-023259ce419f"
+  },
+  {
+   "no": 4,
+   "name": "srubka:1/Body1",
+   "id": "fb5d6e18-0542-11ec-a3e4-023259ce419f:fb380bd0-0542-11ec-8857-023259ce419f"
+  },
+  {
+   "no": 5,
+   "name": "sruba:1/Body1",
+   "id": "fb5c5c94-0542-11ec-b903-023259ce419f:fb2f80ee-0542-11ec-837c-023259ce419f"
+  },
+  {
+   "no": 6,
+   "name": "mech1:1/Body1",
+   "id": "fb5be77a-0542-11ec-ab60-023259ce419f:fb2df9ca-0542-11ec-a4d8-023259ce419f"
+  },
+  {
+   "no": 7,
+   "name": "przod:1/Body1",
+   "id": "fb5b7234-0542-11ec-9ed3-023259ce419f:fb3a07b8-0542-11ec-acd4-023259ce419f"
+  },
+  {
+   "no": 8,
+   "name": "uchwyt:1/Body1",
+   "id": "fb5bc052-0542-11ec-b83a-023259ce419f:fb3bdc8c-0542-11ec-8ea3-023259ce419f"
+  },
+  {
+   "no": 9,
+   "name": "szufladka:1/Body1",
+   "id": "fb5b2418-0542-11ec-8152-023259ce419f:fb3b8e50-0542-11ec-840c-023259ce419f"
+  },
+  {
+   "no": 10,
+   "name": "Lejek:1/Body1",
+   "id": "fb5ad5f0-0542-11ec-a307-023259ce419f:fb3a7d08-0542-11ec-ab97-023259ce419f"
+  },
+  {
+   "no": 11,
+   "name": "MainBODY:1/MainBODY",
+   "id": "fb5a39b8-0542-11ec-a20b-023259ce419f:fb3acb10-0542-11ec-bae0-023259ce419f"
+  },
+  {
+   "no": 12,
+   "name": "tabliczka:1/Body1",
+   "id": "fb5ecd92-0542-11ec-a6cf-023259ce419f:fb3c5212-0542-11ec-b04f-023259ce419f"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   11,
+   12
+  ]
+ ]
+}

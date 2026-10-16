@@ -1,0 +1,39 @@
+{
+ "parts": [
+  "Main Pack:1/Body1",
+  "Walkie Talkie (Main):1/Body1",
+  "Belt Snap Top:1/Belt Snap",
+  "Belt Snap Bottom:1/Body2",
+  "Belt Snap Bottom:1/Belt Snap (2)",
+  "Walkie Talkie Pocket:1/Body1",
+  "Water Bottle Pocket:1/Body1",
+  "Shoulder Strap:1/Body1"
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   6
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   8
+  ]
+ ]
+}

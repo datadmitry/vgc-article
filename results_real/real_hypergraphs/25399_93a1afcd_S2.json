@@ -1,0 +1,76 @@
+{
+ "assembly": "25399_93a1afcd",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "SWINGARM, WELDMENT v3:1/Swingarm, Cast, Derailleur",
+   "id": "478917e4-05d0-11ec-aaae-06214ff114d7:44bc155a-05d0-11ec-abd9-06214ff114d7"
+  },
+  {
+   "no": 2,
+   "name": "SWINGARM, WELDMENT v3:1/Pivot, Swingarm, Derailleur",
+   "id": "478917e4-05d0-11ec-aaae-06214ff114d7:477960b0-05d0-11ec-a08f-06214ff114d7"
+  },
+  {
+   "no": 3,
+   "name": "SWINGARM, WELDMENT v3:1/Swingarm, Cast, Brake",
+   "id": "478917e4-05d0-11ec-aaae-06214ff114d7:434cf4fe-05d0-11ec-8891-06214ff114d7"
+  },
+  {
+   "no": 4,
+   "name": "SWINGARM, WELDMENT v3:1/Pivot, Rocker, Brake",
+   "id": "478917e4-05d0-11ec-aaae-06214ff114d7:4779d5c0-05d0-11ec-9331-06214ff114d7"
+  },
+  {
+   "no": 5,
+   "name": "SWINGARM, WELDMENT v3:1/Pivot, Swingarm, Brake",
+   "id": "478917e4-05d0-11ec-aaae-06214ff114d7:4779125c-05d0-11ec-8e8c-06214ff114d7"
+  },
+  {
+   "no": 6,
+   "name": "SWINGARM, WELDMENT v3:1/Pivot, Rocker, Derailleur",
+   "id": "478917e4-05d0-11ec-aaae-06214ff114d7:428b2c7a-05d0-11ec-babd-06214ff114d7"
+  },
+  {
+   "no": 7,
+   "name": "SWINGARM, WELDMENT v3:1/Dropout, Brake",
+   "id": "478917e4-05d0-11ec-aaae-06214ff114d7:427a149e-05d0-11ec-8307-06214ff114d7"
+  },
+  {
+   "no": 8,
+   "name": "SWINGARM, WELDMENT v3:1/Dropout, Derailleur",
+   "id": "478917e4-05d0-11ec-aaae-06214ff114d7:426c800c-05d0-11ec-80b3-06214ff114d7"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ]
+ ]
+}

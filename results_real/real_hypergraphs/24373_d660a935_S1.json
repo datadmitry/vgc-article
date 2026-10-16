@@ -1,0 +1,89 @@
+{
+ "assembly": "24373_d660a935",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Wing_Motor:1/Body1",
+   "id": "d4dfa6b4-05c0-11ec-8677-06f4bdc1466b:d4db8854-05c0-11ec-8f48-06f4bdc1466b"
+  },
+  {
+   "no": 2,
+   "name": "Wing_pale1:1/Body1",
+   "id": "d4e06a06-05c0-11ec-9038-06f4bdc1466b:d4dbd6ac-05c0-11ec-90ad-06f4bdc1466b"
+  },
+  {
+   "no": 3,
+   "name": "Wing_pale2:1/Body1",
+   "id": "d4e0b824-05c0-11ec-9062-06f4bdc1466b:d4dbfd52-05c0-11ec-b542-06f4bdc1466b"
+  },
+  {
+   "no": 4,
+   "name": "Wing_Arm:1/Body1",
+   "id": "d4df589c-05c0-11ec-ada0-06f4bdc1466b:d4db12ec-05c0-11ec-adc9-06f4bdc1466b"
+  },
+  {
+   "no": 5,
+   "name": "Top_Rear:1/Body1",
+   "id": "d4debc58-05c0-11ec-b518-06f4bdc1466b:d4da2878-05c0-11ec-8b01-06f4bdc1466b"
+  },
+  {
+   "no": 6,
+   "name": "Top_Glass:1/Body1",
+   "id": "d4df0a76-05c0-11ec-bf9f-06f4bdc1466b:d4db39f4-05c0-11ec-87fd-06f4bdc1466b"
+  },
+  {
+   "no": 7,
+   "name": "Top_Door:1/Body2",
+   "id": "d4de9548-05c0-11ec-bf2d-06f4bdc1466b:d4d8543a-05c0-11ec-b620-06f4bdc1466b"
+  },
+  {
+   "no": 8,
+   "name": "Top_Door:1/Body1",
+   "id": "d4de9548-05c0-11ec-bf2d-06f4bdc1466b:d4d7de92-05c0-11ec-af77-06f4bdc1466b"
+  },
+  {
+   "no": 9,
+   "name": "Top_Front:1/Top_Front",
+   "id": "d4de472e-05c0-11ec-92e1-06f4bdc1466b:d4d87b18-05c0-11ec-828a-06f4bdc1466b"
+  },
+  {
+   "no": 10,
+   "name": "Top_Floor:1/Body1",
+   "id": "d4ddf90a-05c0-11ec-8e82-06f4bdc1466b:d4d8a1fa-05c0-11ec-bff1-06f4bdc1466b"
+  },
+  {
+   "no": 11,
+   "name": "Bot_Link_Wing:1/Body1",
+   "id": "d4ddaae8-05c0-11ec-9d3c-06f4bdc1466b:d4da4f88-05c0-11ec-ad06-06f4bdc1466b"
+  },
+  {
+   "no": 12,
+   "name": "Bot_Middle:1/Body1",
+   "id": "d4dd83d8-05c0-11ec-84e1-06f4bdc1466b:d4d96566-05c0-11ec-a3f3-06f4bdc1466b"
+  },
+  {
+   "no": 13,
+   "name": "Bot_Link_Top:1/Body1",
+   "id": "d4dd35ba-05c0-11ec-8ae1-06f4bdc1466b:d4d8f036-05c0-11ec-821a-06f4bdc1466b"
+  }
+ ],
+ "bases": [
+  [
+   8,
+   9
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   10,
+   13
+  ]
+ ]
+}

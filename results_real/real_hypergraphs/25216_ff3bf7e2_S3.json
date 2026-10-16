@@ -1,0 +1,103 @@
+{
+ "assembly": "25216_ff3bf7e2",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "my screw v1:1/Body1",
+   "id": "2c34a6a8-05e4-11ec-b946-0ace72c19443:2c10caee-05e4-11ec-9265-0ace72c19443"
+  },
+  {
+   "no": 2,
+   "name": "my spread nut v3:1/Body1",
+   "id": "2c34f476-05e4-11ec-b81d-0ace72c19443:2c131524-05e4-11ec-9e2d-0ace72c19443"
+  },
+  {
+   "no": 3,
+   "name": "my spring v1 (2):3/Body1",
+   "id": "2c340a0c-05e4-11ec-a7bb-0ace72c19443:2c30d5fe-05e4-11ec-9d92-0ace72c19443"
+  },
+  {
+   "no": 4,
+   "name": "my arm v1 (2):3/Body1",
+   "id": "2c34582e-05e4-11ec-ac39-0ace72c19443:2c31247e-05e4-11ec-b187-0ace72c19443"
+  },
+  {
+   "no": 5,
+   "name": "my spring v1 (1):2/Body1",
+   "id": "2c3394f8-05e4-11ec-b1f2-0ace72c19443:2c0fb9e2-05e4-11ec-aaa6-0ace72c19443"
+  },
+  {
+   "no": 6,
+   "name": "my arm v1 (1):2/Body1",
+   "id": "2c33bc1e-05e4-11ec-b137-0ace72c19443:2c129fe8-05e4-11ec-b985-0ace72c19443"
+  },
+  {
+   "no": 7,
+   "name": "my arm v1:1/Body1",
+   "id": "2c32f89e-05e4-11ec-a0ef-0ace72c19443:2c0ea858-05e4-11ec-8d87-0ace72c19443"
+  },
+  {
+   "no": 8,
+   "name": "my spring v1:1/Body1",
+   "id": "2c3346f8-05e4-11ec-9008-0ace72c19443:2c1007c6-05e4-11ec-bb00-0ace72c19443"
+  },
+  {
+   "no": 9,
+   "name": "my yoke v3:1/Body1",
+   "id": "2c32839f-05e4-11ec-85b6-0ace72c19443:2c0d6fe4-05e4-11ec-a2f1-0ace72c19443"
+  },
+  {
+   "no": 10,
+   "name": "my handle v1:1/Body1",
+   "id": "2c73ab70-05e4-11ec-97ef-0ace72c19443:2c317254-05e4-11ec-8443-0ace72c19443"
+  },
+  {
+   "no": 11,
+   "name": "my knob v1:1/Body1",
+   "id": "2c742094-05e4-11ec-939e-0ace72c19443:2c11dc80-05e4-11ec-81e3-0ace72c19443"
+  },
+  {
+   "no": 12,
+   "name": "my knob v1 (1):2/Body1",
+   "id": "2c74bcc2-05e4-11ec-a9d3-0ace72c19443:2c122aba-05e4-11ec-a638-0ace72c19443"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   3,
+   4,
+   9
+  ],
+  [
+   5,
+   6,
+   9
+  ],
+  [
+   7,
+   8,
+   9
+  ]
+ ]
+}

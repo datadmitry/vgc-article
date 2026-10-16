@@ -1,0 +1,167 @@
+{
+ "assembly": "25417_0a92f44b",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Side Grip Handle:1/Body2",
+   "id": "57941b74-0566-11ec-b031-02af5ee8a5cd:577ff762-0566-11ec-93f9-02af5ee8a5cd"
+  },
+  {
+   "no": 2,
+   "name": "Side Grip Handle:1/Body7",
+   "id": "57941b74-0566-11ec-b031-02af5ee8a5cd:578108e8-0566-11ec-ae9c-02af5ee8a5cd"
+  },
+  {
+   "no": 3,
+   "name": "Side Grip Handle:1/Body1",
+   "id": "57941b74-0566-11ec-b031-02af5ee8a5cd:577e229e-0566-11ec-ad98-02af5ee8a5cd"
+  },
+  {
+   "no": 4,
+   "name": "Side Grip Handle:1/Body6",
+   "id": "57941b74-0566-11ec-b031-02af5ee8a5cd:577ee5e6-0566-11ec-801b-02af5ee8a5cd"
+  },
+  {
+   "no": 5,
+   "name": "Inner SLeave:1/Body1",
+   "id": "5793a652-0566-11ec-8734-02af5ee8a5cd:57843d08-0566-11ec-ba9f-02af5ee8a5cd"
+  },
+  {
+   "no": 6,
+   "name": "Lift Fabric:1/Body1",
+   "id": "579294ec-0566-11ec-99df-02af5ee8a5cd:57874a26-0566-11ec-8ca4-02af5ee8a5cd"
+  },
+  {
+   "no": 7,
+   "name": "Lid Box Magnet:1/Body1",
+   "id": "57957b12-0566-11ec-a514-02af5ee8a5cd:577a03d0-0566-11ec-afa5-02af5ee8a5cd"
+  },
+  {
+   "no": 8,
+   "name": "Lid Magnet:1/Body1",
+   "id": "5791aa68-0566-11ec-8f3e-02af5ee8a5cd:578415f0-0566-11ec-8c3d-02af5ee8a5cd"
+  },
+  {
+   "no": 9,
+   "name": "Lid Seal:1/Body1",
+   "id": "5791353a-0566-11ec-bc34-02af5ee8a5cd:5783eee8-0566-11ec-990c-02af5ee8a5cd"
+  },
+  {
+   "no": 10,
+   "name": "Metal Logo Holder:1/Body1",
+   "id": "579071ee-0566-11ec-b163-02af5ee8a5cd:577b8a9a-0566-11ec-81e4-02af5ee8a5cd"
+  },
+  {
+   "no": 11,
+   "name": "Logo Part:1/Body1",
+   "id": "5790c00c-0566-11ec-9885-02af5ee8a5cd:57852790-0566-11ec-8df1-02af5ee8a5cd"
+  },
+  {
+   "no": 12,
+   "name": "Leather Lid:1/Body1",
+   "id": "578ffcba-0566-11ec-88d5-02af5ee8a5cd:5781a512-0566-11ec-9d40-02af5ee8a5cd"
+  },
+  {
+   "no": 13,
+   "name": "Rear Attachment:1/Body1",
+   "id": "57921f98-0566-11ec-b0ac-02af5ee8a5cd:5783a0de-0566-11ec-a57d-02af5ee8a5cd"
+  },
+  {
+   "no": 14,
+   "name": "LunchBox Outer:1/Body1",
+   "id": "578f3974-0566-11ec-a87e-02af5ee8a5cd:5776cf64-0566-11ec-8c70-02af5ee8a5cd"
+  },
+  {
+   "no": 15,
+   "name": "Box Magnets:1/Body4",
+   "id": "5794ded2-0566-11ec-8d29-02af5ee8a5cd:578379ac-0566-11ec-b89d-02af5ee8a5cd"
+  },
+  {
+   "no": 16,
+   "name": "Box Magnets:1/Body3",
+   "id": "5794ded2-0566-11ec-8d29-02af5ee8a5cd:57832ba2-0566-11ec-b4a9-02af5ee8a5cd"
+  },
+  {
+   "no": 17,
+   "name": "Box Magnets:1/Body2",
+   "id": "5794ded2-0566-11ec-8d29-02af5ee8a5cd:57830476-0566-11ec-a664-02af5ee8a5cd"
+  },
+  {
+   "no": 18,
+   "name": "Box Magnets:1/Body1",
+   "id": "5794ded2-0566-11ec-8d29-02af5ee8a5cd:5782b68c-0566-11ec-a188-02af5ee8a5cd"
+  },
+  {
+   "no": 19,
+   "name": "Frame Magnets:1/Body4",
+   "id": "578e00ee-0566-11ec-a7f0-02af5ee8a5cd:577aee34-0566-11ec-8b3c-02af5ee8a5cd"
+  },
+  {
+   "no": 20,
+   "name": "Frame Magnets:1/Body3",
+   "id": "578e00ee-0566-11ec-a7f0-02af5ee8a5cd:577aa042-0566-11ec-bb34-02af5ee8a5cd"
+  },
+  {
+   "no": 21,
+   "name": "Frame Magnets:1/Body2",
+   "id": "578e00ee-0566-11ec-a7f0-02af5ee8a5cd:577a7900-0566-11ec-b3b3-02af5ee8a5cd"
+  },
+  {
+   "no": 22,
+   "name": "Frame Magnets:1/Body1",
+   "id": "578e00ee-0566-11ec-a7f0-02af5ee8a5cd:577a2aee-0566-11ec-89ff-02af5ee8a5cd"
+  },
+  {
+   "no": 23,
+   "name": "Handle Frame:1/Body1",
+   "id": "578cef86-0566-11ec-b71f-02af5ee8a5cd:57787d4c-0566-11ec-b085-02af5ee8a5cd"
+  },
+  {
+   "no": 24,
+   "name": "Handle Grip:1/Body1",
+   "id": "578d64b6-0566-11ec-883b-02af5ee8a5cd:5778f25e-0566-11ec-9ea0-02af5ee8a5cd"
+  },
+  {
+   "no": 25,
+   "name": "Pins:1/Body1",
+   "id": "578e7628-0566-11ec-8cf6-02af5ee8a5cd:577b1530-0566-11ec-80fd-02af5ee8a5cd"
+  },
+  {
+   "no": 26,
+   "name": "Pins:1/Body2",
+   "id": "578e7628-0566-11ec-8cf6-02af5ee8a5cd:577b635a-0566-11ec-82fe-02af5ee8a5cd"
+  },
+  {
+   "no": 27,
+   "name": "Wood Frame:1/Body1",
+   "id": "578c5340-0566-11ec-9cf5-02af5ee8a5cd:57782f50-0566-11ec-b551-02af5ee8a5cd"
+  },
+  {
+   "no": 28,
+   "name": "Foot:1/Body4",
+   "id": "578db2d8-0566-11ec-882d-02af5ee8a5cd:5779dcda-0566-11ec-8c97-02af5ee8a5cd"
+  },
+  {
+   "no": 29,
+   "name": "Foot:1/Body3",
+   "id": "578db2d8-0566-11ec-882d-02af5ee8a5cd:57798eca-0566-11ec-8891-02af5ee8a5cd"
+  },
+  {
+   "no": 30,
+   "name": "Foot:1/Body2",
+   "id": "578db2d8-0566-11ec-882d-02af5ee8a5cd:5779677e-0566-11ec-a39b-02af5ee8a5cd"
+  },
+  {
+   "no": 31,
+   "name": "Foot:1/Body1",
+   "id": "578db2d8-0566-11ec-882d-02af5ee8a5cd:57791976-0566-11ec-a924-02af5ee8a5cd"
+  }
+ ],
+ "bases": [
+  [
+   23,
+   24
+  ]
+ ]
+}

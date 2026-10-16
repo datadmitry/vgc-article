@@ -1,0 +1,56 @@
+{
+ "assembly": "20737_5249e274",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Capsule v3:4/Body1",
+   "id": "3fd950ca-0553-11ec-ab22-06a0c84d7521:3fa41014-0553-11ec-82c0-06a0c84d7521"
+  },
+  {
+   "no": 2,
+   "name": "Capsule v3:5/Body1",
+   "id": "3fd99eec-0553-11ec-9906-06a0c84d7521:3fa41014-0553-11ec-82c0-06a0c84d7521"
+  },
+  {
+   "no": 3,
+   "name": "Capsule v3:3/Body1",
+   "id": "3fd902ae-0553-11ec-affd-06a0c84d7521:3fa41014-0553-11ec-82c0-06a0c84d7521"
+  },
+  {
+   "no": 4,
+   "name": "Capsule v3:2/Body1",
+   "id": "3fd8db9c-0553-11ec-99f1-06a0c84d7521:3fa41014-0553-11ec-82c0-06a0c84d7521"
+  },
+  {
+   "no": 5,
+   "name": "Capsule v3:1/Body1",
+   "id": "3fd88d7a-0553-11ec-bfde-06a0c84d7521:3fa41014-0553-11ec-82c0-06a0c84d7521"
+  },
+  {
+   "no": 6,
+   "name": "Component8:1/Body1",
+   "id": "3fc52c8c-0553-11ec-a4b8-06a0c84d7521:3fa57000-0553-11ec-8820-06a0c84d7521"
+  },
+  {
+   "no": 7,
+   "name": "SugarPot v6:1/Body23",
+   "id": "3fd6dfd4-0553-11ec-9f0e-06a0c84d7521:3fa45e42-0553-11ec-97e0-06a0c84d7521"
+  },
+  {
+   "no": 8,
+   "name": "Component3:1/Body4",
+   "id": "3fb1cba4-0553-11ec-bde8-06a0c84d7521:3f9f7c4a-0553-11ec-8094-06a0c84d7521"
+  }
+ ],
+ "bases": [
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   8
+  ]
+ ]
+}

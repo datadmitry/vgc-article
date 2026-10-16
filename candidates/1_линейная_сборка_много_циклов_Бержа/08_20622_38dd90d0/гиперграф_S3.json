@@ -1,0 +1,177 @@
+{
+ "parts": [
+  "Adaptive Adapter:1/Lock Hinge 1 (2)",
+  "Adaptive Adapter:1/Lock 1 (1)",
+  "Adaptive Adapter:1/Lock Hinge 1 (1)",
+  "Adaptive Adapter:1/Lock 2 (1)",
+  "Adaptive Adapter:1/Adaptive Adapter",
+  "Adaptive Adapter:1/Blade 14",
+  "Adaptive Adapter:1/Blade 13",
+  "Adaptive Adapter:1/Blade 12",
+  "Adaptive Adapter:1/Blade 11",
+  "Adaptive Adapter:1/Blade 10",
+  "Adaptive Adapter:1/Blade 9",
+  "Adaptive Adapter:1/Blade 8",
+  "Adaptive Adapter:1/Blade 7",
+  "Adaptive Adapter:1/Blade 6",
+  "Adaptive Adapter:1/Blade 4",
+  "Adaptive Adapter:1/Blade 5",
+  "Adaptive Adapter:1/Blade 3",
+  "Adaptive Adapter:1/Blade 2",
+  "Adaptive Adapter:1/Blade 1",
+  "Adaptive Adapter:1/Blade 15",
+  "Main Body:1/3rd Set 4",
+  "Main Body:1/Body8",
+  "Main Body:1/3rd Set 3",
+  "Main Body:1/3rd Set 2",
+  "Main Body:1/3rd Set 1",
+  "Main Body:1/Body1",
+  "2nd Set :4/Body1",
+  "Main Body:1/Body92",
+  "2nd Set :3/Body1",
+  "Main Body:1/Body91",
+  "2nd Set :2/Body1",
+  "Main Body:1/Body93",
+  "2nd Set :1/Body1",
+  "Main Body:1/Body94"
+ ],
+ "bases": [
+  [
+   21,
+   22
+  ],
+  [
+   21,
+   29
+  ],
+  [
+   26,
+   29
+  ],
+  [
+   5,
+   26
+  ],
+  [
+   26,
+   27
+  ],
+  [
+   26,
+   31
+  ],
+  [
+   26,
+   33
+  ],
+  [
+   22,
+   23,
+   31
+  ],
+  [
+   22,
+   24,
+   27
+  ],
+  [
+   22,
+   25,
+   33
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   5,
+   11
+  ],
+  [
+   5,
+   13
+  ],
+  [
+   5,
+   14
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   5,
+   20
+  ],
+  [
+   5,
+   12
+  ],
+  [
+   5,
+   15
+  ],
+  [
+   5,
+   16
+  ],
+  [
+   5,
+   17
+  ],
+  [
+   5,
+   18
+  ],
+  [
+   5,
+   19
+  ],
+  [
+   4,
+   5,
+   26
+  ],
+  [
+   2,
+   5,
+   26
+  ],
+  [
+   27,
+   28
+  ],
+  [
+   33,
+   34
+  ],
+  [
+   29,
+   30
+  ],
+  [
+   31,
+   32
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ]
+ ]
+}

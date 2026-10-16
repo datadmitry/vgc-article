@@ -1,0 +1,94 @@
+{
+ "assembly": "20141_b9376856",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "R shoulder:1/Body1",
+   "id": "43fb5b80-060d-11ec-88ff-065da05e55cf:43d49998-060d-11ec-b2b2-065da05e55cf"
+  },
+  {
+   "no": 2,
+   "name": "R arm:1/Body1",
+   "id": "43fbf7c0-060d-11ec-9910-065da05e55cf:43ef4d8a-060d-11ec-bbf1-065da05e55cf"
+  },
+  {
+   "no": 3,
+   "name": "L shoulder:1/Body1",
+   "id": "43fb0d58-060d-11ec-948c-065da05e55cf:43acc654-060d-11ec-bfe4-065da05e55cf"
+  },
+  {
+   "no": 4,
+   "name": "L arm:1/Body1",
+   "id": "43fba9a4-060d-11ec-b109-065da05e55cf:43b37d24-060d-11ec-abe4-065da05e55cf"
+  },
+  {
+   "no": 5,
+   "name": "torso:1/Body1",
+   "id": "43fa4a06-060d-11ec-8942-065da05e55cf:43c3d0c2-060d-11ec-b067-065da05e55cf"
+  },
+  {
+   "no": 6,
+   "name": "neck:1/Body1",
+   "id": "43fa7114-060d-11ec-a3af-065da05e55cf:43a3c5a8-060d-11ec-b6d6-065da05e55cf"
+  },
+  {
+   "no": 7,
+   "name": "Midsection:1/Body1",
+   "id": "43f84e34-060d-11ec-8a43-065da05e55cf:43e673ec-060d-11ec-8abe-065da05e55cf"
+  },
+  {
+   "no": 8,
+   "name": "Waist:1/Body1",
+   "id": "43f7d930-060d-11ec-b27d-065da05e55cf:43beeed4-060d-11ec-ac83-065da05e55cf"
+  },
+  {
+   "no": 9,
+   "name": "R leg 2:1/Body1",
+   "id": "43f9fbf0-060d-11ec-b881-065da05e55cf:439d5d1e-060d-11ec-9fca-065da05e55cf"
+  },
+  {
+   "no": 10,
+   "name": "L Leg 2:1/Body1",
+   "id": "43f9d4de-060d-11ec-bd1d-065da05e55cf:43e00b62-060d-11ec-a82d-065da05e55cf"
+  }
+ ],
+ "bases": [
+  [
+   5,
+   7
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   4
+  ]
+ ]
+}

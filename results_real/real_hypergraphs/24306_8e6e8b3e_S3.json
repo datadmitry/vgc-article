@@ -1,0 +1,109 @@
+{
+ "assembly": "24306_8e6e8b3e",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Latch:1/Body1",
+   "id": "cee4b31c-0605-11ec-a8d2-0a17b33ae929:ced87e64-0605-11ec-ab29-0a17b33ae929"
+  },
+  {
+   "no": 2,
+   "name": "Chamfered Strain Pan:2/Body1",
+   "id": "cee4da28-0605-11ec-b32e-0a17b33ae929:ced8a538-0605-11ec-b9a8-0a17b33ae929"
+  },
+  {
+   "no": 3,
+   "name": "Axis Rear Support:1/Body1",
+   "id": "cee464fa-0605-11ec-a9a9-0a17b33ae929:cedb6480-0605-11ec-89af-0a17b33ae929"
+  },
+  {
+   "no": 4,
+   "name": "Crank:1/Body1",
+   "id": "cee3efd0-0605-11ec-85cd-0a17b33ae929:ced60d24-0605-11ec-9620-0a17b33ae929"
+  },
+  {
+   "no": 5,
+   "name": "Crank Handle:1/Body1",
+   "id": "cee43df0-0605-11ec-93af-0a17b33ae929:cedb8b90-0605-11ec-ac81-0a17b33ae929"
+  },
+  {
+   "no": 6,
+   "name": "Cradle Supports:2/Body1",
+   "id": "ceeacd9a-0605-11ec-8fda-0a17b33ae929:cedb162c-0605-11ec-970e-0a17b33ae929"
+  },
+  {
+   "no": 7,
+   "name": "Cradle Supports:1/Body1",
+   "id": "cee3a1a8-0605-11ec-a691-0a17b33ae929:cedb162c-0605-11ec-970e-0a17b33ae929"
+  },
+  {
+   "no": 8,
+   "name": "Cradle Base:1/Body1",
+   "id": "cee3538c-0605-11ec-8be1-0a17b33ae929:ced85776-0605-11ec-a929-0a17b33ae929"
+  },
+  {
+   "no": 9,
+   "name": "Chamfered Strain Pan:1/Body1",
+   "id": "cedcc3da-0605-11ec-b3cf-0a17b33ae929:ced8a538-0605-11ec-b9a8-0a17b33ae929"
+  },
+  {
+   "no": 10,
+   "name": "Sliderfree:1/Body1",
+   "id": "cee30568-0605-11ec-a18f-0a17b33ae929:ced808f8-0605-11ec-82e4-0a17b33ae929"
+  },
+  {
+   "no": 11,
+   "name": "Wooden Tray 2:1/Body1",
+   "id": "cedc75ba-0605-11ec-b68f-0a17b33ae929:ced6a980-0605-11ec-a0ae-0a17b33ae929"
+  }
+ ],
+ "bases": [
+  [
+   8,
+   11
+  ],
+  [
+   6,
+   8,
+   11
+  ],
+  [
+   7,
+   8,
+   11
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   4,
+   9
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   2,
+   3,
+   7,
+   9
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   1,
+   2,
+   9
+  ]
+ ]
+}

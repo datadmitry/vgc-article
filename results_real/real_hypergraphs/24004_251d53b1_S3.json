@@ -1,0 +1,164 @@
+{
+ "assembly": "24004_251d53b1",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Handle Retainer:2/Body1",
+   "id": "417c6a10-055e-11ec-bc6e-02c1fc826105:41664a06-055e-11ec-ab1e-02c1fc826105"
+  },
+  {
+   "no": 2,
+   "name": "Handle:2/Body1",
+   "id": "417cb830-055e-11ec-acdf-02c1fc826105:4166984a-055e-11ec-8a5d-02c1fc826105"
+  },
+  {
+   "no": 3,
+   "name": "Washer:2/Body1",
+   "id": "417bf4e2-055e-11ec-800c-02c1fc826105:416d9cfe-055e-11ec-bd80-02c1fc826105"
+  },
+  {
+   "no": 4,
+   "name": "Double Ended Screw:2/Body1",
+   "id": "417ba6c6-055e-11ec-b3b1-02c1fc826105:4166716e-055e-11ec-929a-02c1fc826105"
+  },
+  {
+   "no": 5,
+   "name": "Handle Retainer:1/Body1",
+   "id": "417ae36e-055e-11ec-94d2-02c1fc826105:41664a06-055e-11ec-ab1e-02c1fc826105"
+  },
+  {
+   "no": 6,
+   "name": "Handle:1/Body1",
+   "id": "417b589e-055e-11ec-88ed-02c1fc826105:4166984a-055e-11ec-8a5d-02c1fc826105"
+  },
+  {
+   "no": 7,
+   "name": "Washer:1/Body1",
+   "id": "417a9552-055e-11ec-8f1e-02c1fc826105:416d9cfe-055e-11ec-bd80-02c1fc826105"
+  },
+  {
+   "no": 8,
+   "name": "Double Ended Screw:1/Body1",
+   "id": "417a4736-055e-11ec-b160-02c1fc826105:4166716e-055e-11ec-929a-02c1fc826105"
+  },
+  {
+   "no": 9,
+   "name": "Tommy Bar:1/Body1",
+   "id": "4177880c-055e-11ec-8c52-02c1fc826105:416deb50-055e-11ec-8c89-02c1fc826105"
+  },
+  {
+   "no": 10,
+   "name": "Hand Screw 10mm:1/Body1",
+   "id": "4177d62e-055e-11ec-8c19-02c1fc826105:416e1252-055e-11ec-99f1-02c1fc826105"
+  },
+  {
+   "no": 11,
+   "name": "Clamp:1/Body1",
+   "id": "417712e6-055e-11ec-aa8f-02c1fc826105:41644e8c-055e-11ec-b036-02c1fc826105"
+  },
+  {
+   "no": 12,
+   "name": "Hand Screw 18mm:1/Body1",
+   "id": "417935c0-055e-11ec-9fd7-02c1fc826105:4166e682-055e-11ec-b500-02c1fc826105"
+  },
+  {
+   "no": 13,
+   "name": "Blade:1/Body2",
+   "id": "4176c4d2-055e-11ec-aaec-02c1fc826105:41640052-055e-11ec-ae34-02c1fc826105"
+  },
+  {
+   "no": 14,
+   "name": "Deph Adjuster:1/Body1",
+   "id": "41776100-055e-11ec-a2e2-02c1fc826105:415d97d2-055e-11ec-90c5-02c1fc826105"
+  },
+  {
+   "no": 15,
+   "name": "Base Plate:1/Body1",
+   "id": "4176769f-055e-11ec-b120-02c1fc826105:415ed02e-055e-11ec-b3c8-02c1fc826105"
+  },
+  {
+   "no": 16,
+   "name": "Base Plate:1/Body2",
+   "id": "4176769f-055e-11ec-b120-02c1fc826105:41638ae4-055e-11ec-bf70-02c1fc826105"
+  },
+  {
+   "no": 17,
+   "name": "Base Plate:1/Body3",
+   "id": "4176769f-055e-11ec-b120-02c1fc826105:4163d922-055e-11ec-9c40-02c1fc826105"
+  }
+ ],
+ "bases": [
+  [
+   2,
+   15
+  ],
+  [
+   6,
+   15
+  ],
+  [
+   13,
+   15
+  ],
+  [
+   11,
+   13,
+   15
+  ],
+  [
+   9,
+   15
+  ],
+  [
+   2,
+   4,
+   15
+  ],
+  [
+   6,
+   8,
+   15
+  ],
+  [
+   13,
+   14,
+   15
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   1,
+   2,
+   4
+  ],
+  [
+   5,
+   6,
+   8
+  ],
+  [
+   9,
+   10,
+   15
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   6,
+   7
+  ]
+ ]
+}

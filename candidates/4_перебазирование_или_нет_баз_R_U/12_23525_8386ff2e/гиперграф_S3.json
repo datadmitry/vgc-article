@@ -1,0 +1,81 @@
+{
+ "parts": [
+  "Q11 Bandit In Fusion v6:1/Left Bottom Side",
+  "Q11 Bandit In Fusion v6:1/Center Shelf",
+  "Q11 Bandit In Fusion v6:1/Left Upper Side",
+  "Q11 Bandit In Fusion v6:1/Bottom",
+  "Q11 Bandit In Fusion v6:1/Right Bottom Side",
+  "Q11 Bandit In Fusion v6:1/Right Upper Side",
+  "Q11 Bandit In Fusion v6:1/Right Face",
+  "Q11 Bandit In Fusion v6:1/Left Face",
+  "Center Baffle",
+  "Rear Top",
+  "Front Top",
+  "Top",
+  "Rear Bottom"
+ ],
+ "bases": [
+  [
+   4,
+   5
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   1,
+   2,
+   4
+  ],
+  [
+   1,
+   2,
+   4,
+   13
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   12
+  ],
+  [
+   5,
+   6,
+   12
+  ],
+  [
+   1,
+   2,
+   3,
+   10
+  ],
+  [
+   1,
+   2,
+   3,
+   11
+  ],
+  [
+   2,
+   4,
+   9,
+   13
+  ],
+  [
+   1,
+   2,
+   4,
+   8
+  ],
+  [
+   2,
+   4,
+   5,
+   7
+  ]
+ ]
+}

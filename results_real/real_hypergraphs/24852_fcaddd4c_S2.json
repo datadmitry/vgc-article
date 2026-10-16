@@ -1,0 +1,161 @@
+{
+ "assembly": "24852_fcaddd4c",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "rączka_tworzywo:1/Body1",
+   "id": "eeea4f46-056e-11ec-92c9-02030dc36019:eeacaa50-056e-11ec-b233-02030dc36019"
+  },
+  {
+   "no": 2,
+   "name": "śruba m7 długa:1/Body1",
+   "id": "eeea9d66-056e-11ec-92e6-02030dc36019:eebe8464-056e-11ec-8569-02030dc36019"
+  },
+  {
+   "no": 3,
+   "name": "krętak:1/Body1",
+   "id": "eee98c00-056e-11ec-875f-02030dc36019:eeac3500-056e-11ec-b06d-02030dc36019"
+  },
+  {
+   "no": 4,
+   "name": "kołek:1/Body1",
+   "id": "eeea2838-056e-11ec-b1cf-02030dc36019:eeab23c6-056e-11ec-8985-02030dc36019"
+  },
+  {
+   "no": 5,
+   "name": "śruba dolna m8:1/Body2",
+   "id": "eee916c8-056e-11ec-bd7a-02030dc36019:eea9c3e2-056e-11ec-b1fe-02030dc36019"
+  },
+  {
+   "no": 6,
+   "name": "ściskacz stołu dolny:1/Body1",
+   "id": "eee9da18-056e-11ec-a061-02030dc36019:eed9113a-056e-11ec-aa81-02030dc36019"
+  },
+  {
+   "no": 7,
+   "name": "śruba dolna m8:1/Body1",
+   "id": "eee916c8-056e-11ec-bd7a-02030dc36019:ee798c26-056e-11ec-80f5-02030dc36019"
+  },
+  {
+   "no": 8,
+   "name": "tuleja:1/Body1",
+   "id": "eee8c8a6-056e-11ec-bb81-02030dc36019:eeab4aa8-056e-11ec-a6b0-02030dc36019"
+  },
+  {
+   "no": 9,
+   "name": "tuleja:1/Body4",
+   "id": "eee8c8a6-056e-11ec-bb81-02030dc36019:eeabe708-056e-11ec-93cc-02030dc36019"
+  },
+  {
+   "no": 10,
+   "name": "tuleja:1/Body3",
+   "id": "eee8c8a6-056e-11ec-bb81-02030dc36019:eeabbff0-056e-11ec-941e-02030dc36019"
+  },
+  {
+   "no": 11,
+   "name": "tuleja:1/Body2",
+   "id": "eee8c8a6-056e-11ec-bb81-02030dc36019:eeab98c6-056e-11ec-bab1-02030dc36019"
+  },
+  {
+   "no": 12,
+   "name": "wajcha:1/Body1",
+   "id": "eee87a8a-056e-11ec-80cd-02030dc36019:eeacd15e-056e-11ec-a18c-02030dc36019"
+  },
+  {
+   "no": 13,
+   "name": "śruba m7:1/Body1",
+   "id": "eeeb1298-056e-11ec-a50f-02030dc36019:eead1f9c-056e-11ec-9742-02030dc36019"
+  },
+  {
+   "no": 14,
+   "name": "ostrze:1/Body1",
+   "id": "eee7b73e-056e-11ec-b7be-02030dc36019:eed95f80-056e-11ec-92dc-02030dc36019"
+  },
+  {
+   "no": 15,
+   "name": "matryca:1/Body1",
+   "id": "eee82c68-056e-11ec-8ea9-02030dc36019:eeac5c48-056e-11ec-8487-02030dc36019"
+  },
+  {
+   "no": 16,
+   "name": "wałek:1/Body1",
+   "id": "eee74206-056e-11ec-b7a1-02030dc36019:eed540a8-056e-11ec-9be4-02030dc36019"
+  },
+  {
+   "no": 17,
+   "name": "korpus:1/Body2",
+   "id": "eee67eba-056e-11ec-b418-02030dc36019:eeaad598-056e-11ec-966c-02030dc36019"
+  },
+  {
+   "no": 18,
+   "name": "korpus:1/Body1",
+   "id": "eee67eba-056e-11ec-b418-02030dc36019:eeaa3912-056e-11ec-a72e-02030dc36019"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   12
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   8,
+   18
+  ],
+  [
+   12,
+   13,
+   16
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   15,
+   18
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   17,
+   18
+  ],
+  [
+   7,
+   17
+  ]
+ ]
+}

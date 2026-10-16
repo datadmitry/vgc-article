@@ -1,0 +1,63 @@
+{
+ "parts": [
+  "Nut v1:1/Body1",
+  "Washer v1:1/Body1",
+  "Hand Wheel v1:1/Body1",
+  "Gland Tightening Nut v1:1/Body1",
+  "Gland v1:1/Body1",
+  "Bonnet v1:1/Body1",
+  "Stem v1:1/Body1",
+  "Sleeve v1 (1):1/Body1",
+  "Actuating Screw End v1:1/Body1",
+  "Valve Seat v1:1/Body1",
+  "Screw v1:1/Body1",
+  "Collar v1:1/Body1",
+  "Valve Body v2:1/Body3"
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   5,
+   6,
+   7
+  ],
+  [
+   7,
+   8,
+   9
+  ],
+  [
+   10,
+   11,
+   12
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   8,
+   12
+  ],
+  [
+   6,
+   13
+  ]
+ ]
+}

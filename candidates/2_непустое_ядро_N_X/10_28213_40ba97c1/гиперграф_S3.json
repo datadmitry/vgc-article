@@ -1,0 +1,134 @@
+{
+ "parts": [
+  "Connector:2/Body1",
+  "Fuel pipe:1/Body2",
+  "Fuel Tank:1/Body1",
+  "Fuel Tank:1/Body2",
+  "Connector:1/Body1",
+  "Needle Valve:1/Body1",
+  "Valve Spring:1/Body1",
+  "Prop Driver:1/Body1",
+  "prop v1:1/Body1",
+  "Spinner:1/Body1",
+  "Piston:1/Body1",
+  "Piston:1/Body2",
+  "Compression Screw:1/Body1",
+  "Compression Screw:1/Body2",
+  "Needle Valve Adjustable Sleeve:1/Body1",
+  "Spray Bar:1/Body1",
+  "95130A110:1/Body1",
+  "Crank Case:1/Body1",
+  "Main Bearing:1/Body1",
+  "Crankshaft:1/Body1",
+  "Connecting Rod:1/Body1",
+  "Cylinder Head:1/Body1",
+  "Cylinder Base:1/Body1",
+  "Cylinder:1/Body1",
+  "Contra Piston:1/Body1"
+ ],
+ "bases": [
+  [
+   9,
+   10
+  ],
+  [
+   10,
+   20
+  ],
+  [
+   3,
+   20
+  ],
+  [
+   3,
+   18
+  ],
+  [
+   18,
+   23
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   18,
+   19,
+   20
+  ],
+  [
+   8,
+   9,
+   20
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   22,
+   24
+  ],
+  [
+   11,
+   24
+  ],
+  [
+   13,
+   22
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   2,
+   16
+  ],
+  [
+   24,
+   25
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   6,
+   15,
+   16
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   11,
+   12,
+   24
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   16,
+   17,
+   18
+  ],
+  [
+   6,
+   7,
+   16
+  ]
+ ]
+}

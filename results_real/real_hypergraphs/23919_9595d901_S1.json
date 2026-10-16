@@ -1,0 +1,266 @@
+{
+ "assembly": "23919_9595d901",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Wire Core:1/Body1",
+   "id": "2e08ea6e-0590-11ec-a60e-0ac51587b959:2dbb3f68-0590-11ec-bbe7-0ac51587b959"
+  },
+  {
+   "no": 2,
+   "name": "Protective Rubber Tube:1/Body1",
+   "id": "2e0a22e4-0590-11ec-80c6-0ac51587b959:2d9eb6b4-0590-11ec-9386-0ac51587b959"
+  },
+  {
+   "no": 3,
+   "name": "Component30:1/Body2",
+   "id": "2e07d8f0-0590-11ec-a88d-0ac51587b959:2dc21d66-0590-11ec-80ad-0ac51587b959"
+  },
+  {
+   "no": 4,
+   "name": "Trigger Connector:1/Body2",
+   "id": "2e0d0912-0590-11ec-a52a-0ac51587b959:2dcb6bcc-0590-11ec-8390-0ac51587b959"
+  },
+  {
+   "no": 5,
+   "name": "Component34:1/Body1",
+   "id": "2e117598-0590-11ec-b5a4-0ac51587b959:2dcccb64-0590-11ec-9978-0ac51587b959"
+  },
+  {
+   "no": 6,
+   "name": "Component30:1/Body1",
+   "id": "2e07d8f0-0590-11ec-a88d-0ac51587b959:2dbc9f1c-0590-11ec-8f65-0ac51587b959"
+  },
+  {
+   "no": 7,
+   "name": "Trigger Connector:1/Body1",
+   "id": "2e0d0912-0590-11ec-a52a-0ac51587b959:2dcb1df6-0590-11ec-bce9-0ac51587b959"
+  },
+  {
+   "no": 8,
+   "name": "Component34:1/Body2",
+   "id": "2e117598-0590-11ec-b5a4-0ac51587b959:2dcd1974-0590-11ec-889d-0ac51587b959"
+  },
+  {
+   "no": 9,
+   "name": "Component29:1/Body2",
+   "id": "2e06ee86-0590-11ec-8fb0-0ac51587b959:2d94088a-0590-11ec-bac2-0ac51587b959"
+  },
+  {
+   "no": 10,
+   "name": "Component33:1/Body1",
+   "id": "2e108b2e-0590-11ec-8de4-0ac51587b959:2dcc2f22-0590-11ec-a6e7-0ac51587b959"
+  },
+  {
+   "no": 11,
+   "name": "Component29:1/Body1",
+   "id": "2e06ee86-0590-11ec-8fb0-0ac51587b959:2d905f06-0590-11ec-aa7b-0ac51587b959"
+  },
+  {
+   "no": 12,
+   "name": "Component32:1/Body1",
+   "id": "2e0fc7f0-0590-11ec-8a95-0ac51587b959:2dcc7d30-0590-11ec-a644-0ac51587b959"
+  },
+  {
+   "no": 13,
+   "name": "Component28:1/Body1",
+   "id": "2e065258-0590-11ec-9226-0ac51587b959:2d96a09c-0590-11ec-8f52-0ac51587b959"
+  },
+  {
+   "no": 14,
+   "name": "Component27:1/Body1",
+   "id": "2e05b5c0-0590-11ec-8558-0ac51587b959:2dc8fb46-0590-11ec-94c0-0ac51587b959"
+  },
+  {
+   "no": 15,
+   "name": "Component26:1/Body1",
+   "id": "2e051988-0590-11ec-8853-0ac51587b959:2dc99774-0590-11ec-8ceb-0ac51587b959"
+  },
+  {
+   "no": 16,
+   "name": "Component25:1/Body1",
+   "id": "2e047d40-0590-11ec-8ba1-0ac51587b959:2dcbb9e4-0590-11ec-891f-0ac51587b959"
+  },
+  {
+   "no": 17,
+   "name": "Trigger:1/Body1",
+   "id": "2e036bd8-0590-11ec-a9bf-0ac51587b959:2ddcaa2e-0590-11ec-8c42-0ac51587b959"
+  },
+  {
+   "no": 18,
+   "name": "Front:1/Body1",
+   "id": "2e025a9c-0590-11ec-adbc-0ac51587b959:2dbc509e-0590-11ec-ac79-0ac51587b959"
+  },
+  {
+   "no": 19,
+   "name": "Keeper Plate:1/Body2",
+   "id": "2e02f6b0-0590-11ec-b539-0ac51587b959:2dcdb5d2-0590-11ec-b768-0ac51587b959"
+  },
+  {
+   "no": 20,
+   "name": "Keeper Plate:1/Body1",
+   "id": "2e02f6b0-0590-11ec-b539-0ac51587b959:2dcd6824-0590-11ec-a3b0-0ac51587b959"
+  },
+  {
+   "no": 21,
+   "name": "Back:1/Body1",
+   "id": "2e019728-0590-11ec-97c8-0ac51587b959:2dbbdb78-0590-11ec-b874-0ac51587b959"
+  },
+  {
+   "no": 22,
+   "name": "L Outside Lobe:1/Left Outside",
+   "id": "2dff4d70-0590-11ec-86c9-0ac51587b959:2db1a270-0590-11ec-bfef-0ac51587b959"
+  },
+  {
+   "no": 23,
+   "name": "L Inside Lobe:1/Left Inside",
+   "id": "2dfe8a1c-0590-11ec-8342-0ac51587b959:2daa282c-0590-11ec-a0ae-0ac51587b959"
+  },
+  {
+   "no": 24,
+   "name": "Spring:1/Body3",
+   "id": "2e0037e8-0590-11ec-987a-0ac51587b959:2dcf63e4-0590-11ec-85c5-0ac51587b959"
+  },
+  {
+   "no": 25,
+   "name": "R Outside Lobe:1/Right Outside",
+   "id": "2dfdc6ba-0590-11ec-93d1-0ac51587b959:2da08bae-0590-11ec-a11a-0ac51587b959"
+  },
+  {
+   "no": 26,
+   "name": "R Inside Lobe:1/Right Inside",
+   "id": "2dfd0388-0590-11ec-b2fe-0ac51587b959:2d9763de-0590-11ec-9801-0ac51587b959"
+  },
+  {
+   "no": 27,
+   "name": "Spring:1/Body1",
+   "id": "2e0037e8-0590-11ec-987a-0ac51587b959:2dce03e8-0590-11ec-a720-0ac51587b959"
+  },
+  {
+   "no": 28,
+   "name": "Washer:1/Body2",
+   "id": "2dfbf1a8-0590-11ec-9944-0ac51587b959:2ddc5be6-0590-11ec-a4aa-0ac51587b959"
+  },
+  {
+   "no": 29,
+   "name": "Washer:1/Body1",
+   "id": "2dfbf1a8-0590-11ec-9944-0ac51587b959:2ddc0dc2-0590-11ec-b31b-0ac51587b959"
+  },
+  {
+   "no": 30,
+   "name": "Axle Block:1/Body1",
+   "id": "2dfb7c6e-0590-11ec-b01e-0ac51587b959:2dda3966-0590-11ec-a11f-0ac51587b959"
+  },
+  {
+   "no": 31,
+   "name": "Thumb Loop Connector:1/Body1",
+   "id": "2dfb2e50-0590-11ec-ac83-0ac51587b959:2dd0ea7a-0590-11ec-a544-0ac51587b959"
+  },
+  {
+   "no": 32,
+   "name": "Stem:1/Body2",
+   "id": "2dfab91c-0590-11ec-82f0-0ac51587b959:2df2c9c6-0590-11ec-91ad-0ac51587b959"
+  },
+  {
+   "no": 33,
+   "name": "Stem:1/Body1",
+   "id": "2dfab91c-0590-11ec-82f0-0ac51587b959:2df22db6-0590-11ec-a732-0ac51587b959"
+  },
+  {
+   "no": 34,
+   "name": "Stem Connector:1/Body1",
+   "id": "2dfa4402-0590-11ec-8662-0ac51587b959:2df1b8d4-0590-11ec-8fd1-0ac51587b959"
+  }
+ ],
+ "bases": [
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   3,
+   13
+  ],
+  [
+   5,
+   13
+  ],
+  [
+   9,
+   14
+  ],
+  [
+   9,
+   15
+  ],
+  [
+   10,
+   15
+  ],
+  [
+   3,
+   16
+  ],
+  [
+   4,
+   17
+  ],
+  [
+   18,
+   19
+  ],
+  [
+   19,
+   21
+  ],
+  [
+   16,
+   22
+  ],
+  [
+   21,
+   22
+  ],
+  [
+   15,
+   23
+  ],
+  [
+   18,
+   23
+  ],
+  [
+   13,
+   25
+  ],
+  [
+   21,
+   25
+  ],
+  [
+   14,
+   26
+  ],
+  [
+   18,
+   26
+  ],
+  [
+   28,
+   30
+  ],
+  [
+   17,
+   32
+  ]
+ ]
+}

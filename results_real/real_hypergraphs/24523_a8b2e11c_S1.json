@@ -1,0 +1,67 @@
+{
+ "assembly": "24523_a8b2e11c",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "press bar:1/press bar",
+   "id": "8895e482-059b-11ec-bd73-065da05e55cf:8893e8dc-059b-11ec-ba7b-065da05e55cf"
+  },
+  {
+   "no": 2,
+   "name": "Component12:1/Body1",
+   "id": "8897923e-059b-11ec-a370-065da05e55cf:8892feb6-059b-11ec-8aec-065da05e55cf"
+  },
+  {
+   "no": 3,
+   "name": "press bar guide:1/press bar guide",
+   "id": "88959664-059b-11ec-a461-065da05e55cf:889373c6-059b-11ec-bf20-065da05e55cf"
+  },
+  {
+   "no": 4,
+   "name": "Component7:1/hinge link",
+   "id": "8896a7d8-059b-11ec-b1b4-065da05e55cf:889213fe-059b-11ec-965b-065da05e55cf"
+  },
+  {
+   "no": 5,
+   "name": "press main body:1/press main body",
+   "id": "88954848-059b-11ec-a8dd-065da05e55cf:8892896e-059b-11ec-a651-065da05e55cf"
+  },
+  {
+   "no": 6,
+   "name": "press bar lever:1/lever",
+   "id": "889659be-059b-11ec-991a-065da05e55cf:88912992-059b-11ec-9a99-065da05e55cf"
+  },
+  {
+   "no": 7,
+   "name": "Component9:1/hinge link (1) (1)",
+   "id": "8896f5f6-059b-11ec-b046-065da05e55cf:8893257a-059b-11ec-97dd-065da05e55cf"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   6,
+   7
+  ]
+ ]
+}

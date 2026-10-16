@@ -1,0 +1,157 @@
+{
+ "assembly": "20440_27177360",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "pino v2:5/pino",
+   "id": "c8bc2610-0604-11ec-b64b-0618cdd26ed7:c8b7b98a-0604-11ec-8da5-0618cdd26ed7"
+  },
+  {
+   "no": 2,
+   "name": "tampo v3:1/tampo",
+   "id": "c8bd85a2-0604-11ec-a63e-0618cdd26ed7:c8b74446-0604-11ec-ae80-0618cdd26ed7"
+  },
+  {
+   "no": 3,
+   "name": "pino v2:4/pino",
+   "id": "c8bbd7f4-0604-11ec-855e-0618cdd26ed7:c8b7b98a-0604-11ec-8da5-0618cdd26ed7"
+  },
+  {
+   "no": 4,
+   "name": "pino v2:3/pino",
+   "id": "c8bb89d2-0604-11ec-ba50-0618cdd26ed7:c8b7b98a-0604-11ec-8da5-0618cdd26ed7"
+  },
+  {
+   "no": 5,
+   "name": "pino v2:2/pino",
+   "id": "c8bb3b8c-0604-11ec-bae9-0618cdd26ed7:c8b7b98a-0604-11ec-8da5-0618cdd26ed7"
+  },
+  {
+   "no": 6,
+   "name": "suporte v4:2/suporte",
+   "id": "c8b98dee-0604-11ec-bf2a-0618cdd26ed7:c8b5e476-0604-11ec-a740-0618cdd26ed7"
+  },
+  {
+   "no": 7,
+   "name": "pino v2:6/pino",
+   "id": "c8bc7434-0604-11ec-ba4b-0618cdd26ed7:c8b7b98a-0604-11ec-8da5-0618cdd26ed7"
+  },
+  {
+   "no": 8,
+   "name": "pino v2:7/pino",
+   "id": "c8bcc22c-0604-11ec-83e0-0618cdd26ed7:c8b7b98a-0604-11ec-8da5-0618cdd26ed7"
+  },
+  {
+   "no": 9,
+   "name": "pino v2:8/pino",
+   "id": "c8bd3780-0604-11ec-b7bb-0618cdd26ed7:c8b7b98a-0604-11ec-8da5-0618cdd26ed7"
+  },
+  {
+   "no": 10,
+   "name": "pino v2:1/pino",
+   "id": "c8bb14a2-0604-11ec-b16f-0618cdd26ed7:c8b7b98a-0604-11ec-8da5-0618cdd26ed7"
+  },
+  {
+   "no": 11,
+   "name": "trave v5:2/Body1",
+   "id": "c8b93fe2-0604-11ec-b8fe-0618cdd26ed7:c8b6f5f8-0604-11ec-a563-0618cdd26ed7"
+  },
+  {
+   "no": 12,
+   "name": "cavilha v3:1/cavilha",
+   "id": "c8ba2a40-0604-11ec-a8db-0618cdd26ed7:c8b6cedc-0604-11ec-8273-0618cdd26ed7"
+  },
+  {
+   "no": 13,
+   "name": "cavilha v3:3/cavilha",
+   "id": "c8ba7858-0604-11ec-83b3-0618cdd26ed7:c8b6cedc-0604-11ec-8273-0618cdd26ed7"
+  },
+  {
+   "no": 14,
+   "name": "trave v5:1/Body1",
+   "id": "c8b918be-0604-11ec-9fb1-0618cdd26ed7:c8b6f5f8-0604-11ec-a563-0618cdd26ed7"
+  },
+  {
+   "no": 15,
+   "name": "cavilha v3:2/cavilha",
+   "id": "c8ba5152-0604-11ec-b3a7-0618cdd26ed7:c8b6cedc-0604-11ec-8273-0618cdd26ed7"
+  },
+  {
+   "no": 16,
+   "name": "cavilha v3:5/cavilha",
+   "id": "c8bac680-0604-11ec-95ba-0618cdd26ed7:c8b6cedc-0604-11ec-8273-0618cdd26ed7"
+  },
+  {
+   "no": 17,
+   "name": "suporte v4:1/suporte",
+   "id": "c8b8558c-0604-11ec-b32d-0618cdd26ed7:c8b5e476-0604-11ec-a740-0618cdd26ed7"
+  }
+ ],
+ "bases": [
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   10
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   6,
+   14
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   1,
+   17
+  ],
+  [
+   2,
+   17
+  ],
+  [
+   3,
+   17
+  ],
+  [
+   4,
+   17
+  ],
+  [
+   5,
+   17
+  ],
+  [
+   11,
+   17
+  ],
+  [
+   14,
+   17
+  ]
+ ]
+}

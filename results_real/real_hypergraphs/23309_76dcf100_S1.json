@@ -1,0 +1,82 @@
+{
+ "assembly": "23309_76dcf100",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "G4 v1 (1):1/Body1",
+   "id": "7922eed4-0576-11ec-9226-02af5ee8a5cd:791d49b4-0576-11ec-9cbf-02af5ee8a5cd"
+  },
+  {
+   "no": 2,
+   "name": "Shaft:1/Body1",
+   "id": "7924c38c-0576-11ec-b235-02af5ee8a5cd:791f4582-0576-11ec-8ebe-02af5ee8a5cd"
+  },
+  {
+   "no": 3,
+   "name": "G3 v2 (1):1/Body1",
+   "id": "7921dd64-0576-11ec-835f-02af5ee8a5cd:791ab176-0576-11ec-9f8c-02af5ee8a5cd"
+  },
+  {
+   "no": 4,
+   "name": "G3 v2 (2):1/Body1",
+   "id": "7923d92e-0576-11ec-be8b-02af5ee8a5cd:791bc35c-0576-11ec-9784-02af5ee8a5cd"
+  },
+  {
+   "no": 5,
+   "name": "G2 v1:1/Body1",
+   "id": "79207dcc-0576-11ec-b118-02af5ee8a5cd:791e0d14-0576-11ec-8faa-02af5ee8a5cd"
+  },
+  {
+   "no": 6,
+   "name": "Casing B v3:1/Body1",
+   "id": "79202fb0-0576-11ec-a1d1-02af5ee8a5cd:791cad7e-0576-11ec-9feb-02af5ee8a5cd"
+  },
+  {
+   "no": 7,
+   "name": "Component15:1/Body1",
+   "id": "79255fd0-0576-11ec-be29-02af5ee8a5cd:791c8664-0576-11ec-9c04-02af5ee8a5cd"
+  },
+  {
+   "no": 8,
+   "name": "Casing A v3:1/Body1",
+   "id": "792008a2-0576-11ec-8c8d-02af5ee8a5cd:791ef758-0576-11ec-9813-02af5ee8a5cd"
+  },
+  {
+   "no": 9,
+   "name": "Body1",
+   "id": "root:791de5e8-0576-11ec-8102-02af5ee8a5cd"
+  },
+  {
+   "no": 10,
+   "name": "G1 v1:1/Body1",
+   "id": "792511ae-0576-11ec-962f-02af5ee8a5cd:791cfbb4-0576-11ec-91ae-02af5ee8a5cd"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   8
+  ],
+  [
+   3,
+   8
+  ],
+  [
+   4,
+   8
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   8,
+   10
+  ]
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "assembly": "24477_eaee4e7a",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Protective Torus",
+   "id": "root:5b8c6764-05da-11ec-ba97-0a17b33ae929"
+  },
+  {
+   "no": 2,
+   "name": "Nail(Disregard)",
+   "id": "root:5b8d2ad4-05da-11ec-889d-0a17b33ae929"
+  },
+  {
+   "no": 3,
+   "name": "Nail2",
+   "id": "root:5b8d78da-05da-11ec-b0d3-0a17b33ae929"
+  },
+  {
+   "no": 4,
+   "name": "Nail3",
+   "id": "root:5b8dc70c-05da-11ec-a430-0a17b33ae929"
+  },
+  {
+   "no": 5,
+   "name": "Nail4",
+   "id": "root:5b8e1542-05da-11ec-af77-0a17b33ae929"
+  },
+  {
+   "no": 6,
+   "name": "Whisk4",
+   "id": "root:5b869b02-05da-11ec-a1fe-0a17b33ae929"
+  },
+  {
+   "no": 7,
+   "name": "Whisk5",
+   "id": "root:5b893312-05da-11ec-9072-0a17b33ae929"
+  },
+  {
+   "no": 8,
+   "name": "Whisk3",
+   "id": "root:5b83dbe4-05da-11ec-9be2-0a17b33ae929"
+  },
+  {
+   "no": 9,
+   "name": "Whisk2",
+   "id": "root:5b808094-05da-11ec-a58a-0a17b33ae929"
+  },
+  {
+   "no": 10,
+   "name": "Whisk1",
+   "id": "root:5b7ed2dc-05da-11ec-95b5-0a17b33ae929"
+  },
+  {
+   "no": 11,
+   "name": "Rotating Gear",
+   "id": "root:5b7dc166-05da-11ec-b7e2-0a17b33ae929"
+  },
+  {
+   "no": 12,
+   "name": "Main Body",
+   "id": "root:5b7c6212-05da-11ec-9635-0a17b33ae929"
+  },
+  {
+   "no": 13,
+   "name": "Rotating Rod 2",
+   "id": "root:5b7e36c8-05da-11ec-8471-0a17b33ae929"
+  },
+  {
+   "no": 14,
+   "name": "Rotating Rod",
+   "id": "root:5b7c3ae2-05da-11ec-a960-0a17b33ae929"
+  },
+  {
+   "no": 15,
+   "name": "Protective Body",
+   "id": "root:5b7beca6-05da-11ec-bc96-0a17b33ae929"
+  },
+  {
+   "no": 16,
+   "name": "Whisk Gear",
+   "id": "root:5b6d1fa6-05da-11ec-80b4-0a17b33ae929"
+  }
+ ],
+ "bases": [
+  [
+   11,
+   12
+  ],
+  [
+   12,
+   16
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   12,
+   14,
+   15
+  ],
+  [
+   9,
+   16
+  ],
+  [
+   6,
+   9,
+   16
+  ],
+  [
+   8,
+   9,
+   16
+  ],
+  [
+   8,
+   9,
+   10,
+   16
+  ],
+  [
+   6,
+   7,
+   10,
+   16
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   3,
+   11
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   2,
+   11
+  ],
+  [
+   1,
+   4,
+   11
+  ],
+  [
+   1,
+   5,
+   11
+  ]
+ ]
+}

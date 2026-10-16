@@ -1,0 +1,44 @@
+{
+ "parts": [
+  "Component11:1/LEVEL H20",
+  "Component12:1/WATER",
+  "Component6:1/BISCUIT",
+  "Component8:1/BLACK SPHERE",
+  "Component1:1/BODY",
+  "Component10:1/HOT RING",
+  "Component9:1/BASE",
+  "Component5:1/LID2",
+  "Component7:1/LID1"
+ ],
+ "bases": [
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   2,
+   5
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   5,
+   9
+  ]
+ ]
+}

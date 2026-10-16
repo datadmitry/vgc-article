@@ -1,0 +1,88 @@
+{
+ "assembly": "24805_6500458b",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Tischplatte",
+   "id": "root:c21d5bb6-05fa-11ec-b4d0-06b666d60423"
+  },
+  {
+   "no": 2,
+   "name": "Bein (2)",
+   "id": "root:c21ee24c-05fa-11ec-b141-06b666d60423"
+  },
+  {
+   "no": 3,
+   "name": "Bein (1) (1)",
+   "id": "root:c21e9422-05fa-11ec-bce7-06b666d60423"
+  },
+  {
+   "no": 4,
+   "name": "Bein (1)",
+   "id": "root:c21e6d08-05fa-11ec-85dc-06b666d60423"
+  },
+  {
+   "no": 5,
+   "name": "Bein",
+   "id": "root:c21d82b0-05fa-11ec-aff2-06b666d60423"
+  },
+  {
+   "no": 6,
+   "name": "Boden",
+   "id": "root:c21d0dac-05fa-11ec-af88-06b666d60423"
+  },
+  {
+   "no": 7,
+   "name": "Body2",
+   "id": "root:bef60466-05fa-11ec-be83-06b666d60423"
+  },
+  {
+   "no": 8,
+   "name": "Body3",
+   "id": "root:bef62b3a-05fa-11ec-9c60-06b666d60423"
+  },
+  {
+   "no": 9,
+   "name": "Body1",
+   "id": "root:bef58f18-05fa-11ec-ab33-06b666d60423"
+  }
+ ],
+ "bases": [
+  [
+   6,
+   9
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   2,
+   6
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3,
+   6
+  ],
+  [
+   1,
+   4,
+   6
+  ],
+  [
+   1,
+   5,
+   6
+  ],
+  [
+   7,
+   8
+  ]
+ ]
+}

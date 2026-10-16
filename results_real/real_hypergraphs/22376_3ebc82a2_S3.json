@@ -1,0 +1,120 @@
+{
+ "assembly": "22376_3ebc82a2",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "AngleBraceScrew:1/Body1",
+   "id": "3d3003ae-05cd-11ec-99d5-02d1834e9dbb:3d13a18a-05cd-11ec-81dc-02d1834e9dbb"
+  },
+  {
+   "no": 2,
+   "name": "AngleBrace:1/AngleBracket",
+   "id": "3d324d94-05cd-11ec-998c-02d1834e9dbb:3cebce64-05cd-11ec-a582-02d1834e9dbb"
+  },
+  {
+   "no": 3,
+   "name": "WingNut:1/Body1",
+   "id": "3d2db99c-05cd-11ec-8377-02d1834e9dbb:3cec91a6-05cd-11ec-bf01-02d1834e9dbb"
+  },
+  {
+   "no": 4,
+   "name": "EyeBolt:1/Body2",
+   "id": "3d2ad386-05cd-11ec-8b46-02d1834e9dbb:3cf12568-05cd-11ec-a481-02d1834e9dbb"
+  },
+  {
+   "no": 5,
+   "name": "Lid2",
+   "id": "root:3cd4eaf4-05cd-11ec-88bb-02d1834e9dbb"
+  },
+  {
+   "no": 6,
+   "name": "String at Head",
+   "id": "root:3cddc488-05cd-11ec-be5a-02d1834e9dbb"
+  },
+  {
+   "no": 7,
+   "name": "Bridge Bolt",
+   "id": "root:3cdb2c7a-05cd-11ec-90da-02d1834e9dbb"
+  },
+  {
+   "no": 8,
+   "name": "Tail",
+   "id": "root:3cdba1b8-05cd-11ec-bfdc-02d1834e9dbb"
+  },
+  {
+   "no": 9,
+   "name": "Lid",
+   "id": "root:3cd4c3f0-05cd-11ec-81ea-02d1834e9dbb"
+  },
+  {
+   "no": 10,
+   "name": "Box",
+   "id": "root:3cd475a4-05cd-11ec-822c-02d1834e9dbb"
+  },
+  {
+   "no": 11,
+   "name": "Stick",
+   "id": "root:3cd14158-05cd-11ec-ad93-02d1834e9dbb"
+  },
+  {
+   "no": 12,
+   "name": "F5",
+   "id": "root:3cd5fc68-05cd-11ec-b4d8-02d1834e9dbb"
+  }
+ ],
+ "bases": [
+  [
+   10,
+   11
+  ],
+  [
+   5,
+   10,
+   11
+  ],
+  [
+   9,
+   10,
+   11
+  ],
+  [
+   5,
+   8,
+   9,
+   10
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   3,
+   4
+  ],
+  [
+   5,
+   7,
+   9
+  ],
+  [
+   1,
+   2,
+   11
+  ],
+  [
+   5,
+   6,
+   9
+  ],
+  [
+   11,
+   12
+  ]
+ ]
+}

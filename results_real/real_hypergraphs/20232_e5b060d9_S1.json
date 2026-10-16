@@ -1,0 +1,100 @@
+{
+ "assembly": "20232_e5b060d9",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component9:1/Body2",
+   "id": "22664b1e-055e-11ec-889b-02052889e3af:2260582e-055e-11ec-b866-02052889e3af"
+  },
+  {
+   "no": 2,
+   "name": "Component9:1/Body4",
+   "id": "22664b1e-055e-11ec-889b-02052889e3af:2261b776-055e-11ec-bf17-02052889e3af"
+  },
+  {
+   "no": 3,
+   "name": "Component9:1/Body3",
+   "id": "22664b1e-055e-11ec-889b-02052889e3af:22619048-055e-11ec-81df-02052889e3af"
+  },
+  {
+   "no": 4,
+   "name": "Component9:1/Body1",
+   "id": "22664b1e-055e-11ec-889b-02052889e3af:225f948c-055e-11ec-9132-02052889e3af"
+  },
+  {
+   "no": 5,
+   "name": "ISO 4026 - M5 x 6ISO v1:1/Body1",
+   "id": "2265fcfa-055e-11ec-a50f-02052889e3af:22622ca6-055e-11ec-a824-02052889e3af"
+  },
+  {
+   "no": 6,
+   "name": "Heat Sink:1/Body1",
+   "id": "2265aedc-055e-11ec-a22f-02052889e3af:225ef850-055e-11ec-bc9c-02052889e3af"
+  },
+  {
+   "no": 7,
+   "name": "Component10:1/Body1",
+   "id": "22669942-055e-11ec-bc6e-02052889e3af:22627ac0-055e-11ec-aeeb-02052889e3af"
+  },
+  {
+   "no": 8,
+   "name": "Paek Insulator:1/Body1",
+   "id": "2264eb8c-055e-11ec-9c83-02052889e3af:225de78c-055e-11ec-bf10-02052889e3af"
+  },
+  {
+   "no": 9,
+   "name": "PTFT Liner:1/Body1",
+   "id": "226512a4-055e-11ec-92e8-02052889e3af:225e8338-055e-11ec-8c0a-02052889e3af"
+  },
+  {
+   "no": 10,
+   "name": "J Head:1/Body1",
+   "id": "2264c47a-055e-11ec-9924-02052889e3af:225eaa36-055e-11ec-ab75-02052889e3af"
+  },
+  {
+   "no": 11,
+   "name": "Barrel:1/Body1",
+   "id": "2264765c-055e-11ec-bab6-02052889e3af:225e3576-055e-11ec-81e2-02052889e3af"
+  },
+  {
+   "no": 12,
+   "name": ".35 Tip:1/Body1",
+   "id": "22644f4a-055e-11ec-9397-02052889e3af:22620566-055e-11ec-9754-02052889e3af"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   6
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   6,
+   12
+  ],
+  [
+   11,
+   12
+  ]
+ ]
+}

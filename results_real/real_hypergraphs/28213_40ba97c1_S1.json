@@ -1,0 +1,213 @@
+{
+ "assembly": "28213_40ba97c1",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Connector:2/Body1",
+   "id": "3fe141b4-0540-11ec-908b-0a34f52892d9:3f79cdcc-0540-11ec-a8de-0a34f52892d9"
+  },
+  {
+   "no": 2,
+   "name": "Fuel pipe:1/Body2",
+   "id": "3fe1b6de-0540-11ec-baa2-0a34f52892d9:3fbf8900-0540-11ec-93dc-0a34f52892d9"
+  },
+  {
+   "no": 3,
+   "name": "Fuel Tank:1/Body1",
+   "id": "3fdfbb10-0540-11ec-b45b-0a34f52892d9:3f7141c6-0540-11ec-b110-0a34f52892d9"
+  },
+  {
+   "no": 4,
+   "name": "Fuel Tank:1/Body2",
+   "id": "3fdfbb10-0540-11ec-b45b-0a34f52892d9:3f722c0a-0540-11ec-bb28-0a34f52892d9"
+  },
+  {
+   "no": 5,
+   "name": "Connector:1/Body1",
+   "id": "3fe0a568-0540-11ec-b17b-0a34f52892d9:3f79cdcc-0540-11ec-a8de-0a34f52892d9"
+  },
+  {
+   "no": 6,
+   "name": "Needle Valve:1/Body1",
+   "id": "3fd0edf8-0540-11ec-bf3d-0a34f52892d9:3f77aacc-0540-11ec-ba82-0a34f52892d9"
+  },
+  {
+   "no": 7,
+   "name": "Valve Spring:1/Body1",
+   "id": "3fd1ff68-0540-11ec-9ef4-0a34f52892d9:3fbbb840-0540-11ec-87c1-0a34f52892d9"
+  },
+  {
+   "no": 8,
+   "name": "Prop Driver:1/Body1",
+   "id": "3fd09fd2-0540-11ec-beda-0a34f52892d9:3f77f8d0-0540-11ec-81b5-0a34f52892d9"
+  },
+  {
+   "no": 9,
+   "name": "prop v1:1/Body1",
+   "id": "3fd29ba4-0540-11ec-afde-0a34f52892d9:3f79f4f8-0540-11ec-964a-0a34f52892d9"
+  },
+  {
+   "no": 10,
+   "name": "Spinner:1/Body1",
+   "id": "3fd02aa4-0540-11ec-9786-0a34f52892d9:3f72c86e-0540-11ec-a5d7-0a34f52892d9"
+  },
+  {
+   "no": 11,
+   "name": "Piston:1/Body1",
+   "id": "3fcfb574-0540-11ec-abc5-0a34f52892d9:3f707e64-0540-11ec-9b92-0a34f52892d9"
+  },
+  {
+   "no": 12,
+   "name": "Piston:1/Body2",
+   "id": "3fcfb574-0540-11ec-abc5-0a34f52892d9:3f70f3a4-0540-11ec-addc-0a34f52892d9"
+  },
+  {
+   "no": 13,
+   "name": "Compression Screw:1/Body1",
+   "id": "3fcecb12-0540-11ec-9487-0a34f52892d9:3f75d5ca-0540-11ec-8c26-0a34f52892d9"
+  },
+  {
+   "no": 14,
+   "name": "Compression Screw:1/Body2",
+   "id": "3fcecb12-0540-11ec-9487-0a34f52892d9:3f764ada-0540-11ec-8f1a-0a34f52892d9"
+  },
+  {
+   "no": 15,
+   "name": "Needle Valve Adjustable Sleeve:1/Body1",
+   "id": "3fcd9294-0540-11ec-9968-0a34f52892d9:3fbdb44a-0540-11ec-9368-0a34f52892d9"
+  },
+  {
+   "no": 16,
+   "name": "Spray Bar:1/Body1",
+   "id": "3fcd4474-0540-11ec-91f4-0a34f52892d9:3f6f45e2-0540-11ec-9d6e-0a34f52892d9"
+  },
+  {
+   "no": 17,
+   "name": "95130A110:1/Body1",
+   "id": "3fd16326-0540-11ec-865d-0a34f52892d9:3f782024-0540-11ec-ba2b-0a34f52892d9"
+  },
+  {
+   "no": 18,
+   "name": "Crank Case:1/Body1",
+   "id": "3fcc0bfe-0540-11ec-be8e-0a34f52892d9:3f73b2c0-0540-11ec-a399-0a34f52892d9"
+  },
+  {
+   "no": 19,
+   "name": "Main Bearing:1/Body1",
+   "id": "3fcc3302-0540-11ec-9aef-0a34f52892d9:3f727a50-0540-11ec-8c29-0a34f52892d9"
+  },
+  {
+   "no": 20,
+   "name": "Crankshaft:1/Body1",
+   "id": "3fcb96c0-0540-11ec-b98b-0a34f52892d9:3fbf13c6-0540-11ec-89f7-0a34f52892d9"
+  },
+  {
+   "no": 21,
+   "name": "Connecting Rod:1/Body1",
+   "id": "3fcca836-0540-11ec-92af-0a34f52892d9:3fbd3f12-0540-11ec-9896-0a34f52892d9"
+  },
+  {
+   "no": 22,
+   "name": "Cylinder Head:1/Body1",
+   "id": "3fcb48a4-0540-11ec-8602-0a34f52892d9:3fbcf0c0-0540-11ec-8425-0a34f52892d9"
+  },
+  {
+   "no": 23,
+   "name": "Cylinder Base:1/Body1",
+   "id": "3fc9e918-0540-11ec-8125-0a34f52892d9:3f69a094-0540-11ec-8490-0a34f52892d9"
+  },
+  {
+   "no": 24,
+   "name": "Cylinder:1/Body1",
+   "id": "3fc7c635-0540-11ec-b23e-0a34f52892d9:3f6bea98-0540-11ec-8212-0a34f52892d9"
+  },
+  {
+   "no": 25,
+   "name": "Contra Piston:1/Body1",
+   "id": "3fcf404a-0540-11ec-906f-0a34f52892d9:3fbec5cc-0540-11ec-b7c9-0a34f52892d9"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   6,
+   15
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   7,
+   17
+  ],
+  [
+   3,
+   18
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   18,
+   19
+  ],
+  [
+   8,
+   20
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   12,
+   21
+  ],
+  [
+   13,
+   22
+  ],
+  [
+   18,
+   23
+  ],
+  [
+   11,
+   24
+  ],
+  [
+   22,
+   24
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   24,
+   25
+  ]
+ ]
+}

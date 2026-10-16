@@ -1,0 +1,107 @@
+{
+ "assembly": "20697_d3e106b4",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "1ST FLOOR",
+   "id": "root:6817c2ac-05a6-11ec-9d43-06cb0e3bb9e7"
+  },
+  {
+   "no": 2,
+   "name": "BASE",
+   "id": "root:681bba6e-05a6-11ec-8284-06cb0e3bb9e7"
+  },
+  {
+   "no": 3,
+   "name": "Body34",
+   "id": "root:681b1e1c-05a6-11ec-a594-06cb0e3bb9e7"
+  },
+  {
+   "no": 4,
+   "name": "Body23",
+   "id": "root:6818383a-05a6-11ec-81b3-06cb0e3bb9e7"
+  },
+  {
+   "no": 5,
+   "name": "Body30",
+   "id": "root:6819e570-05a6-11ec-ab47-06cb0e3bb9e7"
+  },
+  {
+   "no": 6,
+   "name": "2ND FLOOR",
+   "id": "root:68174d9a-05a6-11ec-a98d-06cb0e3bb9e7"
+  },
+  {
+   "no": 7,
+   "name": "Body29",
+   "id": "root:68199748-05a6-11ec-aeb0-06cb0e3bb9e7"
+  },
+  {
+   "no": 8,
+   "name": "Body24",
+   "id": "root:68185f06-05a6-11ec-8657-06cb0e3bb9e7"
+  },
+  {
+   "no": 9,
+   "name": "Body25",
+   "id": "root:6818acdc-05a6-11ec-a9cb-06cb0e3bb9e7"
+  },
+  {
+   "no": 10,
+   "name": "3RD FLOOR",
+   "id": "root:6816d84c-05a6-11ec-80d5-06cb0e3bb9e7"
+  },
+  {
+   "no": 11,
+   "name": "TOP",
+   "id": "root:681b6c10-05a6-11ec-a738-06cb0e3bb9e7"
+  },
+  {
+   "no": 12,
+   "name": "ROOF",
+   "id": "root:681662e8-05a6-11ec-bfe8-06cb0e3bb9e7"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   10,
+   11,
+   12
+  ],
+  [
+   1,
+   3,
+   6
+  ],
+  [
+   1,
+   4,
+   6
+  ],
+  [
+   1,
+   5,
+   6
+  ],
+  [
+   6,
+   7,
+   10
+  ],
+  [
+   6,
+   8,
+   10
+  ],
+  [
+   6,
+   9,
+   10
+  ]
+ ]
+}

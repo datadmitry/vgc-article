@@ -1,0 +1,67 @@
+{
+ "assembly": "21511_d07c59c2",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Lower Parts:1/L Body",
+   "id": "a93f08ba-058a-11ec-84f1-02631ee0d5cb:a93014ac-058a-11ec-bd61-02631ee0d5cb"
+  },
+  {
+   "no": 2,
+   "name": "Joiners:1/Body4",
+   "id": "a93f56dc-058a-11ec-a2d4-02631ee0d5cb:a9325e98-058a-11ec-bcb7-02631ee0d5cb"
+  },
+  {
+   "no": 3,
+   "name": "Joiners:1/Body3",
+   "id": "a93f56dc-058a-11ec-a2d4-02631ee0d5cb:a9323792-058a-11ec-9239-02631ee0d5cb"
+  },
+  {
+   "no": 4,
+   "name": "Joiners:1/Body1",
+   "id": "a93f56dc-058a-11ec-a2d4-02631ee0d5cb:a9319b74-058a-11ec-9243-02631ee0d5cb"
+  },
+  {
+   "no": 5,
+   "name": "Joiners:1/Body2",
+   "id": "a93f56dc-058a-11ec-a2d4-02631ee0d5cb:a931e970-058a-11ec-a29a-02631ee0d5cb"
+  },
+  {
+   "no": 6,
+   "name": "Upper Parts:1/U Body",
+   "id": "a93ebaac-058a-11ec-9b52-02631ee0d5cb:a9393c5c-058a-11ec-81bc-02631ee0d5cb"
+  },
+  {
+   "no": 7,
+   "name": "Logo:1/Body1",
+   "id": "a93f2fca-058a-11ec-a22e-02631ee0d5cb:a932acba-058a-11ec-acb4-02631ee0d5cb"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   6
+  ],
+  [
+   1,
+   3,
+   6
+  ],
+  [
+   1,
+   4,
+   6
+  ],
+  [
+   1,
+   5,
+   6
+  ],
+  [
+   6,
+   7
+  ]
+ ]
+}

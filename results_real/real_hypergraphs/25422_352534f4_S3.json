@@ -1,0 +1,117 @@
+{
+ "assembly": "25422_352534f4",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Main Housing:1/Body12",
+   "id": "d425834a-057c-11ec-8d28-067e2be2e287:d41137f4-057c-11ec-8368-067e2be2e287"
+  },
+  {
+   "no": 2,
+   "name": "Main Housing:1/Body24",
+   "id": "d425834a-057c-11ec-8d28-067e2be2e287:d4190068-057c-11ec-b383-067e2be2e287"
+  },
+  {
+   "no": 3,
+   "name": "Main Housing:1/Body20",
+   "id": "d425834a-057c-11ec-8d28-067e2be2e287:d3f39dd4-057c-11ec-b3c1-067e2be2e287"
+  },
+  {
+   "no": 4,
+   "name": "Main Housing:1/Body19",
+   "id": "d425834a-057c-11ec-8d28-067e2be2e287:d3cbf1ba-057c-11ec-b1aa-067e2be2e287"
+  },
+  {
+   "no": 5,
+   "name": "Main Housing:1/Body10",
+   "id": "d425834a-057c-11ec-8d28-067e2be2e287:d3d2cf62-057c-11ec-b84c-067e2be2e287"
+  },
+  {
+   "no": 6,
+   "name": "Main Housing:1/Body18",
+   "id": "d425834a-057c-11ec-8d28-067e2be2e287:d3c8e494-057c-11ec-bb3b-067e2be2e287"
+  },
+  {
+   "no": 7,
+   "name": "Bolt:1/Body1",
+   "id": "d42694b4-057c-11ec-a84e-067e2be2e287:d4211676-057c-11ec-848a-067e2be2e287"
+  },
+  {
+   "no": 8,
+   "name": "Clip:1/Body1",
+   "id": "d4264692-057c-11ec-88ce-067e2be2e287:d3bed282-057c-11ec-809f-067e2be2e287"
+  },
+  {
+   "no": 9,
+   "name": "Knife Blade:1/Body21",
+   "id": "d4227608-057c-11ec-94a8-067e2be2e287:d41d6d34-057c-11ec-b769-067e2be2e287"
+  },
+  {
+   "no": 10,
+   "name": "Blade Stop Detail:1/Body1",
+   "id": "d4255c30-057c-11ec-86ac-067e2be2e287:d3b9f038-057c-11ec-aa2a-067e2be2e287"
+  },
+  {
+   "no": 11,
+   "name": "Thumb:1/Body2",
+   "id": "d424e700-057c-11ec-9277-067e2be2e287:d3be846e-057c-11ec-9f5b-067e2be2e287"
+  },
+  {
+   "no": 12,
+   "name": "Thumb:1/Body1",
+   "id": "d424e700-057c-11ec-9277-067e2be2e287:d3be35fa-057c-11ec-a9a7-067e2be2e287"
+  }
+ ],
+ "bases": [
+  [
+   3,
+   9
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   8
+  ],
+  [
+   4,
+   5,
+   9
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   9,
+   11,
+   12
+  ],
+  [
+   3,
+   5,
+   7
+  ],
+  [
+   1,
+   3,
+   4,
+   6
+  ]
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "assembly": "24364_ea596147",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Pin:1/Body1",
+   "id": "7e91e822-052d-11ec-ad69-0a17b33ae929:7e831b4a-052d-11ec-b1af-0a17b33ae929"
+  },
+  {
+   "no": 2,
+   "name": "Stand:1/Body1",
+   "id": "7e925d54-052d-11ec-8113-0a17b33ae929:7e7d75d0-052d-11ec-a226-0a17b33ae929"
+  },
+  {
+   "no": 3,
+   "name": "Connector 1:2/Body1",
+   "id": "7e90fdc0-052d-11ec-b3ff-0a17b33ae929:7e8405ac-052d-11ec-bd2c-0a17b33ae929"
+  },
+  {
+   "no": 4,
+   "name": "Handhold:1/Body1",
+   "id": "7e9172ee-052d-11ec-a01d-0a17b33ae929:7e82580a-052d-11ec-be2f-0a17b33ae929"
+  },
+  {
+   "no": 5,
+   "name": "Handle Connector:1/Body1",
+   "id": "7e901368-052d-11ec-ae03-0a17b33ae929:7e7cd9e4-052d-11ec-8dbb-0a17b33ae929"
+  },
+  {
+   "no": 6,
+   "name": "Lid:1/Body1",
+   "id": "7e9088b4-052d-11ec-a273-0a17b33ae929:7e7d4ef6-052d-11ec-bc7e-0a17b33ae929"
+  },
+  {
+   "no": 7,
+   "name": "Cross-Rod:1/Body2",
+   "id": "7e8f2906-052d-11ec-9761-0a17b33ae929:7e81468a-052d-11ec-b608-0a17b33ae929"
+  },
+  {
+   "no": 8,
+   "name": "Connector 1:1/Body1",
+   "id": "7e8f9e3a-052d-11ec-8080-0a17b33ae929:7e8405ac-052d-11ec-bd2c-0a17b33ae929"
+  },
+  {
+   "no": 9,
+   "name": "Inverted Gear:1/Body1",
+   "id": "7e8c69e6-052d-11ec-8e4c-0a17b33ae929:7e793018-052d-11ec-8dfa-0a17b33ae929"
+  },
+  {
+   "no": 10,
+   "name": "Ring Piece R:1/Body5",
+   "id": "7e8bcda6-052d-11ec-acd5-0a17b33ae929:7e836952-052d-11ec-b7fa-0a17b33ae929"
+  },
+  {
+   "no": 11,
+   "name": "Ring Piece L:1/Body1",
+   "id": "7e8c1bc0-052d-11ec-88ef-0a17b33ae929:7e8453f0-052d-11ec-a3d3-0a17b33ae929"
+  },
+  {
+   "no": 12,
+   "name": "Center Gear:1/Body1",
+   "id": "7e8b0a5c-052d-11ec-8825-0a17b33ae929:7e8194ba-052d-11ec-bb21-0a17b33ae929"
+  },
+  {
+   "no": 13,
+   "name": "Free Gear:2/Body1",
+   "id": "7e8a6e12-052d-11ec-be0a-0a17b33ae929:7e827ee6-052d-11ec-954a-0a17b33ae929"
+  },
+  {
+   "no": 14,
+   "name": "Mixer:2/Body1",
+   "id": "7e8dc978-052d-11ec-af0c-0a17b33ae929:7e84a1e2-052d-11ec-8210-0a17b33ae929"
+  },
+  {
+   "no": 15,
+   "name": "Free Gear:1/Body1",
+   "id": "7e8a1ff0-052d-11ec-8c5f-0a17b33ae929:7e827ee6-052d-11ec-954a-0a17b33ae929"
+  },
+  {
+   "no": 16,
+   "name": "Mixer:1/Body1",
+   "id": "7e8cb800-052d-11ec-9f55-0a17b33ae929:7e84a1e2-052d-11ec-8210-0a17b33ae929"
+  },
+  {
+   "no": 17,
+   "name": "Planetary Gear:1/Body2",
+   "id": "7e89d1d4-052d-11ec-b48e-0a17b33ae929:7e7a68a8-052d-11ec-b92d-0a17b33ae929"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   9,
+   12
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   12,
+   15
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   1,
+   17
+  ],
+  [
+   6,
+   17
+  ],
+  [
+   10,
+   17
+  ],
+  [
+   11,
+   17
+  ]
+ ]
+}

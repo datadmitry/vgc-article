@@ -1,0 +1,159 @@
+{
+ "assembly": "26261_5deaf75a",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Spline 2:1/Body1",
+   "id": "5d97569a-05e0-11ec-b69c-0a8b801be05d:5d750168-05e0-11ec-b27a-0a8b801be05d"
+  },
+  {
+   "no": 2,
+   "name": "kick back peg:1/Body1",
+   "id": "5d97cba6-05e0-11ec-bcbf-0a8b801be05d:5d6ebfe8-05e0-11ec-b2cd-0a8b801be05d"
+  },
+  {
+   "no": 3,
+   "name": "Hinge rod:1/Body1",
+   "id": "5d966c22-05e0-11ec-a508-0a8b801be05d:5d75286e-05e0-11ec-90b4-0a8b801be05d"
+  },
+  {
+   "no": 4,
+   "name": "Hinge Right 2:1/Body1",
+   "id": "5d96e15a-05e0-11ec-8d81-0a8b801be05d:5d754f98-05e0-11ec-9cc4-0a8b801be05d"
+  },
+  {
+   "no": 5,
+   "name": "Hinge Piece Left:1/Body1",
+   "id": "5d961dfa-05e0-11ec-a756-0a8b801be05d:5d7157de-05e0-11ec-86d9-0a8b801be05d"
+  },
+  {
+   "no": 6,
+   "name": "re:sde component (1):1/Body1",
+   "id": "5d929b94-05e0-11ec-a50c-0a8b801be05d:5d7d174c-05e0-11ec-be20-0a8b801be05d"
+  },
+  {
+   "no": 7,
+   "name": "stretcher:1/Body1",
+   "id": "5d91d848-05e0-11ec-b783-0a8b801be05d:5d7c7b66-05e0-11ec-a0dc-0a8b801be05d"
+  },
+  {
+   "no": 8,
+   "name": "side #2:1/Body1",
+   "id": "5d922668-05e0-11ec-9f04-0a8b801be05d:5d7af4e4-05e0-11ec-b64a-0a8b801be05d"
+  },
+  {
+   "no": 9,
+   "name": "re:sde component:1/Body1",
+   "id": "5d8e2e9c-05e0-11ec-a923-0a8b801be05d:5d717ef6-05e0-11ec-9049-0a8b801be05d"
+  },
+  {
+   "no": 10,
+   "name": "kick back peg 2:1/Body1",
+   "id": "5d9840e4-05e0-11ec-9cdb-0a8b801be05d:5d6e4aae-05e0-11ec-b0c0-0a8b801be05d"
+  },
+  {
+   "no": 11,
+   "name": "Back Of Chair:1/Body1",
+   "id": "5d8be4d8-05e0-11ec-857e-0a8b801be05d:5d78d1ae-05e0-11ec-97b1-0a8b801be05d"
+  },
+  {
+   "no": 12,
+   "name": "Spline:1/Body1",
+   "id": "5d8b96b6-05e0-11ec-b635-0a8b801be05d:5d7130d4-05e0-11ec-b048-0a8b801be05d"
+  },
+  {
+   "no": 13,
+   "name": "Secondary Side Support:1/Body4",
+   "id": "5d8afa6e-05e0-11ec-9dcf-0a8b801be05d:5d70949e-05e0-11ec-b200-0a8b801be05d"
+  },
+  {
+   "no": 14,
+   "name": "Seat:1/Body1",
+   "id": "5d8a1012-05e0-11ec-b1c1-0a8b801be05d:5d7b90a2-05e0-11ec-8d07-0a8b801be05d"
+  },
+  {
+   "no": 15,
+   "name": "1st Step:1/Body1",
+   "id": "5d888924-05e0-11ec-ab70-0a8b801be05d:5d774b36-05e0-11ec-8183-0a8b801be05d"
+  },
+  {
+   "no": 16,
+   "name": "3rd Step:1/Body1",
+   "id": "5d86dbb4-05e0-11ec-bf18-0a8b801be05d:5d759da8-05e0-11ec-90c0-0a8b801be05d"
+  },
+  {
+   "no": 17,
+   "name": "2nd step:1/Body1",
+   "id": "5d85551a-05e0-11ec-b271-0a8b801be05d:5d8072b6-05e0-11ec-9ef9-0a8b801be05d"
+  },
+  {
+   "no": 18,
+   "name": "top step:1/Body1",
+   "id": "5d83a776-05e0-11ec-a5bd-0a8b801be05d:5d6ee6d0-05e0-11ec-acb8-0a8b801be05d"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   6
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   4,
+   14
+  ],
+  [
+   5,
+   17
+  ],
+  [
+   6,
+   18
+  ],
+  [
+   6,
+   14
+  ],
+  [
+   7,
+   13,
+   17
+  ],
+  [
+   7,
+   8,
+   17
+  ],
+  [
+   9,
+   10,
+   12
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   9,
+   14
+  ],
+  [
+   9,
+   16
+  ],
+  [
+   9,
+   18
+  ],
+  [
+   13,
+   15
+  ]
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "assembly": "22251_88fd728c",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body43",
+   "id": "root:f2c10cd4-052a-11ec-b7b5-0a2b8709b52f"
+  },
+  {
+   "no": 2,
+   "name": "Body48",
+   "id": "root:f2c63d62-052a-11ec-b004-0a2b8709b52f"
+  },
+  {
+   "no": 3,
+   "name": "Body15",
+   "id": "root:f2b35134-052a-11ec-b6a3-0a2b8709b52f"
+  },
+  {
+   "no": 4,
+   "name": "Body33",
+   "id": "root:f2ba7d38-052a-11ec-8c05-0a2b8709b52f"
+  },
+  {
+   "no": 5,
+   "name": "Body14",
+   "id": "root:f2b3031e-052a-11ec-8428-0a2b8709b52f"
+  },
+  {
+   "no": 6,
+   "name": "Body13",
+   "id": "root:f2b2b4f4-052a-11ec-b60d-0a2b8709b52f"
+  },
+  {
+   "no": 7,
+   "name": "Body12",
+   "id": "root:f2b266e4-052a-11ec-9b2c-0a2b8709b52f"
+  },
+  {
+   "no": 8,
+   "name": "Body11",
+   "id": "root:f2b218c6-052a-11ec-9cbf-0a2b8709b52f"
+  },
+  {
+   "no": 9,
+   "name": "Body10",
+   "id": "root:f2b1cab4-052a-11ec-93a5-0a2b8709b52f"
+  },
+  {
+   "no": 10,
+   "name": "Body7",
+   "id": "root:f2b12e5c-052a-11ec-befb-0a2b8709b52f"
+  },
+  {
+   "no": 11,
+   "name": "Body6",
+   "id": "root:f2b0e062-052a-11ec-908b-0a2b8709b52f"
+  },
+  {
+   "no": 12,
+   "name": "Body5",
+   "id": "root:f2b0b93a-052a-11ec-ac16-0a2b8709b52f"
+  },
+  {
+   "no": 13,
+   "name": "Body4",
+   "id": "root:f2b06b0c-052a-11ec-9b84-0a2b8709b52f"
+  },
+  {
+   "no": 14,
+   "name": "Body3",
+   "id": "root:f2b043f6-052a-11ec-9512-0a2b8709b52f"
+  },
+  {
+   "no": 15,
+   "name": "Body2",
+   "id": "root:f2aff5e8-052a-11ec-b549-0a2b8709b52f"
+  },
+  {
+   "no": 16,
+   "name": "Body1",
+   "id": "root:f2af808c-052a-11ec-be41-0a2b8709b52f"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   16
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   1,
+   13
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   14
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   1,
+   15
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   6,
+   8
+  ]
+ ]
+}

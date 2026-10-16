@@ -1,0 +1,57 @@
+{
+ "assembly": "28720_ef4be90b",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component5:1/Body1",
+   "id": "b3cc2f7a-05e9-11ec-a22e-0aa144729c8d:b3adf914-05e9-11ec-8bc9-0aa144729c8d"
+  },
+  {
+   "no": 2,
+   "name": "Component9:1/Body3",
+   "id": "b3ccf2d4-05e9-11ec-9e8d-0aa144729c8d:b3a82cb4-05e9-11ec-a0ed-0aa144729c8d"
+  },
+  {
+   "no": 3,
+   "name": "Component4:1/Body1",
+   "id": "b3cc0866-05e9-11ec-af82-0aa144729c8d:b3a98c88-05e9-11ec-8dec-0aa144729c8d"
+  },
+  {
+   "no": 4,
+   "name": "Component6:1/Body1",
+   "id": "b3cc7da2-05e9-11ec-9c9c-0aa144729c8d:b3c7c2b6-05e9-11ec-b286-0aa144729c8d"
+  },
+  {
+   "no": 5,
+   "name": "Component2:1/Body2",
+   "id": "b3c9e586-05e9-11ec-87da-0aa144729c8d:b3641f6e-05e9-11ec-94a3-0aa144729c8d"
+  },
+  {
+   "no": 6,
+   "name": "Component9:1/Body2",
+   "id": "b3ccf2d4-05e9-11ec-9e8d-0aa144729c8d:b3a6cd4a-05e9-11ec-9a87-0aa144729c8d"
+  },
+  {
+   "no": 7,
+   "name": "Component3:1/Body2",
+   "id": "b3cbe152-05e9-11ec-924b-0aa144729c8d:b3c79bb0-05e9-11ec-9123-0aa144729c8d"
+  },
+  {
+   "no": 8,
+   "name": "Component3:1/Body1",
+   "id": "b3cbe152-05e9-11ec-924b-0aa144729c8d:b3c774c6-05e9-11ec-81a5-0aa144729c8d"
+  },
+  {
+   "no": 9,
+   "name": "Component9:1/Body1",
+   "id": "b3ccf2d4-05e9-11ec-9e8d-0aa144729c8d:b3669006-05e9-11ec-b745-0aa144729c8d"
+  }
+ ],
+ "bases": [
+  [
+   5,
+   7
+  ]
+ ]
+}

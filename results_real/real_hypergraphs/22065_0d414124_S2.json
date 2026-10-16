@@ -1,0 +1,124 @@
+{
+ "assembly": "22065_0d414124",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component7:1/Body1",
+   "id": "a0582300-05e8-11ec-8932-0ab656c65e69:a0505afe-05e8-11ec-aeb1-0ab656c65e69"
+  },
+  {
+   "no": 2,
+   "name": "Component13:1/Body1",
+   "id": "a058e650-05e8-11ec-8c96-0ab656c65e69:a051e178-05e8-11ec-9743-0ab656c65e69"
+  },
+  {
+   "no": 3,
+   "name": "Component6:1/Body1",
+   "id": "a057d4de-05e8-11ec-8095-0ab656c65e69:a050a8f8-05e8-11ec-8dbc-0ab656c65e69"
+  },
+  {
+   "no": 4,
+   "name": "Component24:1/Body1",
+   "id": "a05b7e62-05e8-11ec-b703-0ab656c65e69:a0500cc8-05e8-11ec-972a-0ab656c65e69"
+  },
+  {
+   "no": 5,
+   "name": "Component5:1/Body1",
+   "id": "a057add0-05e8-11ec-bdc4-0ab656c65e69:a054eecc-05e8-11ec-89ac-0ab656c65e69"
+  },
+  {
+   "no": 6,
+   "name": "Component3:1/Body2",
+   "id": "a057389e-05e8-11ec-a9b2-0ab656c65e69:a0516c4a-05e8-11ec-a5a7-0ab656c65e69"
+  },
+  {
+   "no": 7,
+   "name": "Component3:1/Body1",
+   "id": "a057389e-05e8-11ec-a9b2-0ab656c65e69:a050f734-05e8-11ec-96d8-0ab656c65e69"
+  },
+  {
+   "no": 8,
+   "name": "Component2:1/Body2",
+   "id": "a057118c-05e8-11ec-b880-0ab656c65e69:a0547998-05e8-11ec-a1fa-0ab656c65e69"
+  },
+  {
+   "no": 9,
+   "name": "Component2:1/Body1",
+   "id": "a057118c-05e8-11ec-b880-0ab656c65e69:a05452b0-05e8-11ec-81cf-0ab656c65e69"
+  },
+  {
+   "no": 10,
+   "name": "Component1:1/Body1",
+   "id": "a056c36e-05e8-11ec-81c4-0ab656c65e69:a0542b68-05e8-11ec-a4b4-0ab656c65e69"
+  },
+  {
+   "no": 11,
+   "name": "Body2",
+   "id": "root:a0531a6e-05e8-11ec-9cf5-0ab656c65e69"
+  },
+  {
+   "no": 12,
+   "name": "Body1",
+   "id": "root:a052089e-05e8-11ec-8d4c-0ab656c65e69"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   5,
+   11
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   8,
+   12
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   9,
+   12
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   10,
+   11
+  ]
+ ]
+}

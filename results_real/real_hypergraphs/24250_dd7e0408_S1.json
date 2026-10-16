@@ -1,0 +1,213 @@
+{
+ "assembly": "24250_dd7e0408",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "cilindro v9:1/Body1",
+   "id": "a7afa242-0530-11ec-b0c0-06fd2e6e9381:a79b7e66-0530-11ec-85a8-06fd2e6e9381"
+  },
+  {
+   "no": 2,
+   "name": "perno 7 v1:1/Body1",
+   "id": "a7b2fd8c-0530-11ec-9ff9-06fd2e6e9381:a79e16ba-0530-11ec-b1cc-06fd2e6e9381"
+  },
+  {
+   "no": 3,
+   "name": "perno 6 v2:1/Body1",
+   "id": "a7b21330-0530-11ec-ad28-06fd2e6e9381:a79cb6f4-0530-11ec-8b2c-06fd2e6e9381"
+  },
+  {
+   "no": 4,
+   "name": "perno 5 v2:1/Body1",
+   "id": "a7b19dfe-0530-11ec-8bf1-06fd2e6e9381:a79e8b5a-0530-11ec-8759-06fd2e6e9381"
+  },
+  {
+   "no": 5,
+   "name": "perno 4 v1:1/Body1",
+   "id": "a7b14fdc-0530-11ec-83ba-06fd2e6e9381:a79def46-0530-11ec-a77d-06fd2e6e9381"
+  },
+  {
+   "no": 6,
+   "name": "perno 3 v1:1/Body1",
+   "id": "a7b0daae-0530-11ec-99f3-06fd2e6e9381:a79c8fa8-0530-11ec-9073-06fd2e6e9381"
+  },
+  {
+   "no": 7,
+   "name": "perno 2 v4:1/Body1",
+   "id": "a7b08c94-0530-11ec-a9ff-06fd2e6e9381:a79e3dae-0530-11ec-9dc1-06fd2e6e9381"
+  },
+  {
+   "no": 8,
+   "name": "perno 1 v4:1/Body1",
+   "id": "a7b0175c-0530-11ec-aaaa-06fd2e6e9381:a79c41a2-0530-11ec-851a-06fd2e6e9381"
+  },
+  {
+   "no": 9,
+   "name": "perno 8 v3:1/Body1",
+   "id": "a7b2885c-0530-11ec-8937-06fd2e6e9381:a79da164-0530-11ec-b64f-06fd2e6e9381"
+  },
+  {
+   "no": 10,
+   "name": "perno superiore v4 (7):8/Body1",
+   "id": "a7af5412-0530-11ec-bcab-06fd2e6e9381:a79eb2ba-0530-11ec-bb2d-06fd2e6e9381"
+  },
+  {
+   "no": 11,
+   "name": "perno superiore v4 (6):7/Body1",
+   "id": "a7af05f4-0530-11ec-8fee-06fd2e6e9381:a79f9ce4-0530-11ec-a59b-06fd2e6e9381"
+  },
+  {
+   "no": 12,
+   "name": "perno superiore v4 (5):6/Body1",
+   "id": "a7aeb7d0-0530-11ec-8a75-06fd2e6e9381:a79f75c6-0530-11ec-994d-06fd2e6e9381"
+  },
+  {
+   "no": 13,
+   "name": "perno superiore v4 (4):5/Body1",
+   "id": "a7ae69ae-0530-11ec-88d3-06fd2e6e9381:a79f4e8a-0530-11ec-9f65-06fd2e6e9381"
+  },
+  {
+   "no": 14,
+   "name": "perno superiore v4 (3):4/Body1",
+   "id": "a7ae1b92-0530-11ec-b5be-06fd2e6e9381:a79f009a-0530-11ec-953d-06fd2e6e9381"
+  },
+  {
+   "no": 15,
+   "name": "perno superiore v4 (2):3/Body1",
+   "id": "a7adcd70-0530-11ec-8398-06fd2e6e9381:a79ed9a4-0530-11ec-acb4-06fd2e6e9381"
+  },
+  {
+   "no": 16,
+   "name": "perno superiore v4 (1):2/Body1",
+   "id": "a7ad7f52-0530-11ec-b503-06fd2e6e9381:a7a9aed8-0530-11ec-b3cd-06fd2e6e9381"
+  },
+  {
+   "no": 17,
+   "name": "perno superiore v4:1/Body1",
+   "id": "a7ad312e-0530-11ec-a002-06fd2e6e9381:a7a9d606-0530-11ec-b131-06fd2e6e9381"
+  },
+  {
+   "no": 18,
+   "name": "block v15:1/Body2",
+   "id": "a7acbbfe-0530-11ec-b176-06fd2e6e9381:a7a0d5be-0530-11ec-acef-06fd2e6e9381"
+  },
+  {
+   "no": 19,
+   "name": "block v15:1/Body1",
+   "id": "a7acbbfe-0530-11ec-b176-06fd2e6e9381:a7a011de-0530-11ec-a6dc-06fd2e6e9381"
+  },
+  {
+   "no": 20,
+   "name": "Component5:1/Body1",
+   "id": "a7ad0a1e-0530-11ec-966e-06fd2e6e9381:a79fc3ca-0530-11ec-a594-06fd2e6e9381"
+  },
+  {
+   "no": 21,
+   "name": "Body19",
+   "id": "root:a7a960ca-0530-11ec-934a-06fd2e6e9381"
+  },
+  {
+   "no": 22,
+   "name": "Body16",
+   "id": "root:a7a8281e-0530-11ec-aa74-06fd2e6e9381"
+  },
+  {
+   "no": 23,
+   "name": "Body15",
+   "id": "root:a7a716ae-0530-11ec-8acf-06fd2e6e9381"
+  },
+  {
+   "no": 24,
+   "name": "Body14",
+   "id": "root:a7a62c50-0530-11ec-b260-06fd2e6e9381"
+  },
+  {
+   "no": 25,
+   "name": "Body13",
+   "id": "root:a7a51b14-0530-11ec-b16f-06fd2e6e9381"
+  },
+  {
+   "no": 26,
+   "name": "Body12",
+   "id": "root:a7a430b6-0530-11ec-b5c5-06fd2e6e9381"
+  },
+  {
+   "no": 27,
+   "name": "Body11",
+   "id": "root:a7a31f18-0530-11ec-b4f0-06fd2e6e9381"
+  },
+  {
+   "no": 28,
+   "name": "Body10",
+   "id": "root:a7a20dde-0530-11ec-be28-06fd2e6e9381"
+  },
+  {
+   "no": 29,
+   "name": "Body9",
+   "id": "root:a7a1239a-0530-11ec-ad2a-06fd2e6e9381"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   19
+  ],
+  [
+   10,
+   19
+  ],
+  [
+   11,
+   19
+  ],
+  [
+   12,
+   19
+  ],
+  [
+   13,
+   19
+  ],
+  [
+   14,
+   19
+  ],
+  [
+   15,
+   19
+  ],
+  [
+   16,
+   19
+  ],
+  [
+   17,
+   19
+  ]
+ ]
+}

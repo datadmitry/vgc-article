@@ -1,0 +1,73 @@
+{
+ "assembly": "22747_3f6faf4c",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Dak:1/Body1",
+   "id": "e294867a-0613-11ec-bd5e-0a8b801be05d:e292b1e4-0613-11ec-a1d3-0a8b801be05d"
+  },
+  {
+   "no": 2,
+   "name": "Dak:1/Body3",
+   "id": "e294867a-0613-11ec-bd5e-0a8b801be05d:e2930012-0613-11ec-a664-0a8b801be05d"
+  },
+  {
+   "no": 3,
+   "name": "Dak:1/Body2",
+   "id": "e294867a-0613-11ec-bd5e-0a8b801be05d:e292d8de-0613-11ec-a28c-0a8b801be05d"
+  },
+  {
+   "no": 4,
+   "name": "Front:1/Body1",
+   "id": "e2945f68-0613-11ec-b11d-0a8b801be05d:e29263a6-0613-11ec-a17d-0a8b801be05d"
+  },
+  {
+   "no": 5,
+   "name": "Component6:1/Body1",
+   "id": "e294d49a-0613-11ec-9d92-0a8b801be05d:e291ee82-0613-11ec-bf03-0a8b801be05d"
+  },
+  {
+   "no": 6,
+   "name": "Achterwand:1/Body1",
+   "id": "e294385c-0613-11ec-8e3a-0a8b801be05d:e29326f6-0613-11ec-8cb0-0a8b801be05d"
+  },
+  {
+   "no": 7,
+   "name": "Zijwand:1/Body2",
+   "id": "e2941152-0613-11ec-a0f0-0a8b801be05d:e2923cd4-0613-11ec-97b1-0a8b801be05d"
+  },
+  {
+   "no": 8,
+   "name": "Zijwand:1/Body1",
+   "id": "e2941152-0613-11ec-a0f0-0a8b801be05d:e29215c2-0613-11ec-8933-0a8b801be05d"
+  },
+  {
+   "no": 9,
+   "name": "Bodem:1/Body1",
+   "id": "e293ea3a-0613-11ec-b736-0a8b801be05d:e291793a-0613-11ec-8044-0a8b801be05d"
+  }
+ ],
+ "bases": [
+  [
+   4,
+   5
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   9
+  ]
+ ]
+}

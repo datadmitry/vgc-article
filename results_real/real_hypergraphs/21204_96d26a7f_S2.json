@@ -1,0 +1,93 @@
+{
+ "assembly": "21204_96d26a7f",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "axis_driven:1/Body2",
+   "id": "67683dba-0543-11ec-97c3-02af5ee8a5cd:67594a12-0543-11ec-b32f-02af5ee8a5cd"
+  },
+  {
+   "no": 2,
+   "name": "blower:1/Body1",
+   "id": "67688c40-0543-11ec-9e67-02af5ee8a5cd:6757ea30-0543-11ec-a983-02af5ee8a5cd"
+  },
+  {
+   "no": 3,
+   "name": "mech_bar:1/Body1",
+   "id": "6767a182-0543-11ec-a16b-02af5ee8a5cd:6758fba2-0543-11ec-89d8-02af5ee8a5cd"
+  },
+  {
+   "no": 4,
+   "name": "bubble_maker:1/Body1",
+   "id": "6767c88c-0543-11ec-899e-02af5ee8a5cd:675970dc-0543-11ec-b9ab-02af5ee8a5cd"
+  },
+  {
+   "no": 5,
+   "name": "mech_disc:1/Body1",
+   "id": "67677a6c-0543-11ec-a618-02af5ee8a5cd:6758ad66-0543-11ec-aaf1-02af5ee8a5cd"
+  },
+  {
+   "no": 6,
+   "name": "axis_driver:1/Body1",
+   "id": "676816ae-0543-11ec-84be-02af5ee8a5cd:675886ac-0543-11ec-b2c3-02af5ee8a5cd"
+  },
+  {
+   "no": 7,
+   "name": "gear_driven:1/Body1",
+   "id": "67672c4c-0543-11ec-8129-02af5ee8a5cd:6756ffca-0543-11ec-bd19-02af5ee8a5cd"
+  },
+  {
+   "no": 8,
+   "name": "gear_driver:1/Body1",
+   "id": "67670546-0543-11ec-9205-02af5ee8a5cd:67635c02-0543-11ec-810f-02af5ee8a5cd"
+  },
+  {
+   "no": 9,
+   "name": "bubble_box_cover:1/Body6",
+   "id": "6766b724-0543-11ec-af9a-02af5ee8a5cd:6762e6dc-0543-11ec-bbfc-02af5ee8a5cd"
+  },
+  {
+   "no": 10,
+   "name": "Body1",
+   "id": "root:67629868-0543-11ec-9e4f-02af5ee8a5cd"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   9
+  ],
+  [
+   1,
+   7,
+   9
+  ],
+  [
+   6,
+   9,
+   10
+  ],
+  [
+   6,
+   8,
+   9
+  ],
+  [
+   7,
+   8,
+   9
+  ],
+  [
+   3,
+   4,
+   10
+  ],
+  [
+   5,
+   6,
+   10
+  ]
+ ]
+}

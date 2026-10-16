@@ -1,0 +1,214 @@
+{
+ "assembly": "20176_a02bde39",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "outer (1) (1):1/Body1",
+   "id": "1c9a5436-0553-11ec-9e0d-02030dc36019:1c7b0ca2-0553-11ec-9062-02030dc36019"
+  },
+  {
+   "no": 2,
+   "name": "inner (1) (1):1/Body1",
+   "id": "1c9b3e94-0553-11ec-bba6-02030dc36019:1c7d5698-0553-11ec-b061-02030dc36019"
+  },
+  {
+   "no": 3,
+   "name": "outer (1) (1) (1):1/Body1",
+   "id": "1c979518-0553-11ec-a33b-02030dc36019:1c7ce13a-0553-11ec-baa1-02030dc36019"
+  },
+  {
+   "no": 4,
+   "name": "inner (1) (1) (2) (1):1/Body1",
+   "id": "1c987f76-0553-11ec-9afc-02030dc36019:1c7d0834-0553-11ec-acf5-02030dc36019"
+  },
+  {
+   "no": 5,
+   "name": "inner (1) (1) (1):1/Body1",
+   "id": "1c94fd06-0553-11ec-9cc9-02030dc36019:1c773bda-0553-11ec-a91b-02030dc36019"
+  },
+  {
+   "no": 6,
+   "name": "outer (1) (1) (1) (1):1/Body1",
+   "id": "1c95e768-0553-11ec-abef-02030dc36019:1c7bcfd2-0553-11ec-a757-02030dc36019"
+  },
+  {
+   "no": 7,
+   "name": "outer:1/Body1",
+   "id": "1c92b31a-0553-11ec-a3c1-02030dc36019:1c778a08-0553-11ec-8fa5-02030dc36019"
+  },
+  {
+   "no": 8,
+   "name": "inner:1/Body1",
+   "id": "1c937664-0553-11ec-80da-02030dc36019:1c76edb8-0553-11ec-b0f7-02030dc36019"
+  },
+  {
+   "no": 9,
+   "name": "misc small pieces:1/Body5",
+   "id": "1c8bae36-0553-11ec-9bb4-02030dc36019:1c762a78-0553-11ec-9015-02030dc36019"
+  },
+  {
+   "no": 10,
+   "name": "misc small pieces:1/washer - bottom (1)",
+   "id": "1c8bae36-0553-11ec-9bb4-02030dc36019:1c76c6c0-0553-11ec-b8b8-02030dc36019"
+  },
+  {
+   "no": 11,
+   "name": "misc small pieces:1/Body1",
+   "id": "1c8bae36-0553-11ec-9bb4-02030dc36019:1c75191c-0553-11ec-953b-02030dc36019"
+  },
+  {
+   "no": 12,
+   "name": "misc small pieces:1/Body4",
+   "id": "1c8bae36-0553-11ec-9bb4-02030dc36019:1c75dc8a-0553-11ec-998e-02030dc36019"
+  },
+  {
+   "no": 13,
+   "name": "misc small pieces:1/Body3",
+   "id": "1c8bae36-0553-11ec-9bb4-02030dc36019:1c758e5c-0553-11ec-8b12-02030dc36019"
+  },
+  {
+   "no": 14,
+   "name": "motor mount:1/motor mount",
+   "id": "1c8fa5d4-0553-11ec-ac16-02030dc36019:1c7b8198-0553-11ec-b823-02030dc36019"
+  },
+  {
+   "no": 15,
+   "name": "misc small pieces:1/Body2",
+   "id": "1c8bae36-0553-11ec-9bb4-02030dc36019:1c756728-0553-11ec-85cc-02030dc36019"
+  },
+  {
+   "no": 16,
+   "name": "motor:1/motor",
+   "id": "1c8e6d58-0553-11ec-9d26-02030dc36019:1c7c44f0-0553-11ec-bc07-02030dc36019"
+  },
+  {
+   "no": 17,
+   "name": "motor shaft:1/motor shaft",
+   "id": "1c8f0992-0553-11ec-966c-02030dc36019:1c7abe48-0553-11ec-b7b4-02030dc36019"
+  },
+  {
+   "no": 18,
+   "name": "actuator base:1/actuator base",
+   "id": "1c8d34dc-0553-11ec-8749-02030dc36019:1c7a9752-0553-11ec-897c-02030dc36019"
+  },
+  {
+   "no": 19,
+   "name": "actuator arm:1/Body1",
+   "id": "1c906928-0553-11ec-9c89-02030dc36019:1c7c1dee-0553-11ec-8ca2-02030dc36019"
+  },
+  {
+   "no": 20,
+   "name": "actuator nut:1/actuator nut",
+   "id": "1c8c989a-0553-11ec-bd10-02030dc36019:1c7e67f6-0553-11ec-ae0f-02030dc36019"
+  },
+  {
+   "no": 21,
+   "name": "top of lower section:1/Body3",
+   "id": "1c8b11f6-0553-11ec-b431-02030dc36019:1c77ff3a-0553-11ec-a4b5-02030dc36019"
+  },
+  {
+   "no": 22,
+   "name": "misc small pieces:1/washer - top",
+   "id": "1c8bae36-0553-11ec-9bb4-02030dc36019:1c76789a-0553-11ec-a02a-02030dc36019"
+  },
+  {
+   "no": 23,
+   "name": "right:1/Body3",
+   "id": "1c8a9ccc-0553-11ec-91c7-02030dc36019:1c74a3c6-0553-11ec-83d7-02030dc36019"
+  },
+  {
+   "no": 24,
+   "name": "back:1/Body2",
+   "id": "1c8a0088-0553-11ec-99a6-02030dc36019:1c7910d2-0553-11ec-832d-02030dc36019"
+  },
+  {
+   "no": 25,
+   "name": "left:1/Body1",
+   "id": "1c898b5a-0553-11ec-927c-02030dc36019:1c78c290-0553-11ec-9ac7-02030dc36019"
+  },
+  {
+   "no": 26,
+   "name": "main top surface:1/Body6",
+   "id": "1c882bc8-0553-11ec-afa0-02030dc36019:1c7985fa-0553-11ec-a890-02030dc36019"
+  },
+  {
+   "no": 27,
+   "name": "front edge:1/Body1",
+   "id": "1c87b69c-0553-11ec-bcc2-02030dc36019:1c79d3fe-0553-11ec-beec-02030dc36019"
+  },
+  {
+   "no": 28,
+   "name": "left side:1/Body1",
+   "id": "1c86cc36-0553-11ec-9609-02030dc36019:1c79faf4-0553-11ec-9c26-02030dc36019"
+  },
+  {
+   "no": 29,
+   "name": "righ side:1/Body2",
+   "id": "1c865706-0553-11ec-8e76-02030dc36019:1c7a4938-0553-11ec-85c8-02030dc36019"
+  },
+  {
+   "no": 30,
+   "name": "back piece:1/Body1",
+   "id": "1c8608ee-0553-11ec-ba3a-02030dc36019:1c795eca-0553-11ec-8e8f-02030dc36019"
+  },
+  {
+   "no": 31,
+   "name": "Component36:1/Body1",
+   "id": "1c851e88-0553-11ec-8256-02030dc36019:1c7b5a9c-0553-11ec-be66-02030dc36019"
+  },
+  {
+   "no": 32,
+   "name": "Component35:1/Body1",
+   "id": "1c84d07a-0553-11ec-9625-02030dc36019:1c77b106-0553-11ec-9418-02030dc36019"
+  },
+  {
+   "no": 33,
+   "name": "Component34:1/Body1",
+   "id": "1c84824c-0553-11ec-837f-02030dc36019:1c789b70-0553-11ec-b669-02030dc36019"
+  },
+  {
+   "no": 34,
+   "name": "threaded rod:1/Threaded Rod",
+   "id": "1c8dd118-0553-11ec-858e-02030dc36019:1c7c931c-0553-11ec-b151-02030dc36019"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   20,
+   34
+  ],
+  [
+   1,
+   23
+  ],
+  [
+   7,
+   23
+  ],
+  [
+   3,
+   25
+  ],
+  [
+   6,
+   25
+  ],
+  [
+   8,
+   26
+  ],
+  [
+   17,
+   34
+  ]
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "assembly": "25560_7660b86f",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "przegub (1):1/Body1",
+   "id": "3b135180-05d3-11ec-b4f5-02631ee0d5cb:3a6361da-05d3-11ec-983c-02631ee0d5cb"
+  },
+  {
+   "no": 2,
+   "name": "podpora (1):1/Body1",
+   "id": "3b1414da-05d3-11ec-a427-02631ee0d5cb:3a5f4340-05d3-11ec-a103-02631ee0d5cb"
+  },
+  {
+   "no": 3,
+   "name": "przedramie_p:1/Body1",
+   "id": "3b0e2174-05d3-11ec-a3fa-02631ee0d5cb:3aa0440c-05d3-11ec-bd35-02631ee0d5cb"
+  },
+  {
+   "no": 4,
+   "name": "dlon_p:1/Body1",
+   "id": "3b0fcf24-05d3-11ec-8a58-02631ee0d5cb:3a9b3ab0-05d3-11ec-a200-02631ee0d5cb"
+  },
+  {
+   "no": 5,
+   "name": "bark_p:1/Body1",
+   "id": "3b09dbd2-05d3-11ec-92bf-02631ee0d5cb:3a53f900-05d3-11ec-98e4-02631ee0d5cb"
+  },
+  {
+   "no": 6,
+   "name": "ramie_p:1/Body1",
+   "id": "3b0dac2c-05d3-11ec-aa68-02631ee0d5cb:3a7192cc-05d3-11ec-a2c2-02631ee0d5cb"
+  },
+  {
+   "no": 7,
+   "name": "przedramie_l:1/Body1",
+   "id": "3afb5cd4-05d3-11ec-832f-02631ee0d5cb:3aa1f1a4-05d3-11ec-957e-02631ee0d5cb"
+  },
+  {
+   "no": 8,
+   "name": "dlon_l:1/Body1",
+   "id": "3b071ca6-05d3-11ec-94b9-02631ee0d5cb:3aef00e2-05d3-11ec-bed4-02631ee0d5cb"
+  },
+  {
+   "no": 9,
+   "name": "ramie_l:1/Body1",
+   "id": "3afae7cc-05d3-11ec-8cf9-02631ee0d5cb:3a6f96e8-05d3-11ec-8b56-02631ee0d5cb"
+  },
+  {
+   "no": 10,
+   "name": "pod_barkiem_l:1/Body1",
+   "id": "3af9884a-05d3-11ec-9667-02631ee0d5cb:3a81711e-05d3-11ec-a2b2-02631ee0d5cb"
+  },
+  {
+   "no": 11,
+   "name": "bark:1/Body1",
+   "id": "3af764fa-05d3-11ec-91cd-02631ee0d5cb:3a67cea8-05d3-11ec-8f6f-02631ee0d5cb"
+  },
+  {
+   "no": 12,
+   "name": "korpus:1/Body1",
+   "id": "3af62cca-05d3-11ec-b850-02631ee0d5cb:3a76ea90-05d3-11ec-b271-02631ee0d5cb"
+  },
+  {
+   "no": 13,
+   "name": "glowa:1/Body1",
+   "id": "3b12b554-05d3-11ec-944e-02631ee0d5cb:3a71e108-05d3-11ec-b2c8-02631ee0d5cb"
+  },
+  {
+   "no": 14,
+   "name": "biodra:1/Body1",
+   "id": "3af5dea4-05d3-11ec-a7af-02631ee0d5cb:3a73408c-05d3-11ec-9d51-02631ee0d5cb"
+  },
+  {
+   "no": 15,
+   "name": "podpora:1/Body1",
+   "id": "3af59070-05d3-11ec-a250-02631ee0d5cb:3a63b064-05d3-11ec-909b-02631ee0d5cb"
+  },
+  {
+   "no": 16,
+   "name": "przegub:1/Body1",
+   "id": "3af56976-05d3-11ec-ae22-02631ee0d5cb:3a72cb54-05d3-11ec-aa76-02631ee0d5cb"
+  },
+  {
+   "no": 17,
+   "name": "podstawa:1/Body1",
+   "id": "3af51b52-05d3-11ec-a60e-02631ee0d5cb:3a5ef542-05d3-11ec-b1ea-02631ee0d5cb"
+  },
+  {
+   "no": 18,
+   "name": "kolo_podst:1/Body1",
+   "id": "3af4cd34-05d3-11ec-a94e-02631ee0d5cb:3a5335d8-05d3-11ec-8faa-02631ee0d5cb"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   5,
+   12
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   12,
+   14
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   1,
+   17
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   17,
+   18
+  ]
+ ]
+}

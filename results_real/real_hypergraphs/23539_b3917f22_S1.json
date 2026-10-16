@@ -1,0 +1,205 @@
+{
+ "assembly": "23539_b3917f22",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Luft_Deckel v0:1/Body1",
+   "id": "04746b68-057e-11ec-8651-02ef91e90f5f:044e9430-057e-11ec-bbef-02ef91e90f5f"
+  },
+  {
+   "no": 2,
+   "name": "Ventilkappe v0:1/Body1",
+   "id": "04761942-057e-11ec-9ad5-02ef91e90f5f:044f305e-057e-11ec-9020-02ef91e90f5f"
+  },
+  {
+   "no": 3,
+   "name": "Shim_Druck v0:1/Body3",
+   "id": "047332fa-057e-11ec-9065-02ef91e90f5f:044e1ee8-057e-11ec-9590-02ef91e90f5f"
+  },
+  {
+   "no": 4,
+   "name": "Shim_Druck v0:1/Body4",
+   "id": "047332fa-057e-11ec-9065-02ef91e90f5f:044e6cf6-057e-11ec-a2f5-02ef91e90f5f"
+  },
+  {
+   "no": 5,
+   "name": "Shim_Druck v0:1/Body2",
+   "id": "047332fa-057e-11ec-9065-02ef91e90f5f:044df7cc-057e-11ec-9ba2-02ef91e90f5f"
+  },
+  {
+   "no": 6,
+   "name": "Shim_Druck v0:1/Body1",
+   "id": "047332fa-057e-11ec-9065-02ef91e90f5f:044da9be-057e-11ec-8fb7-02ef91e90f5f"
+  },
+  {
+   "no": 7,
+   "name": "DämpferKolben v0:1/Body1",
+   "id": "0472bdc0-057e-11ec-b83e-02ef91e90f5f:044ce654-057e-11ec-9cdc-02ef91e90f5f"
+  },
+  {
+   "no": 8,
+   "name": "Shim_Zug v0:1/Body2",
+   "id": "0473f64a-057e-11ec-b39e-02ef91e90f5f:044d8290-057e-11ec-823e-02ef91e90f5f"
+  },
+  {
+   "no": 9,
+   "name": "Shim_Zug v0:1/Body1",
+   "id": "0473f64a-057e-11ec-b39e-02ef91e90f5f:044d34c8-057e-11ec-9b7e-02ef91e90f5f"
+  },
+  {
+   "no": 10,
+   "name": "Gleitlager_Oben v0 (1):2/Body1",
+   "id": "0471ac50-057e-11ec-b18d-02ef91e90f5f:044c22fe-057e-11ec-9129-02ef91e90f5f"
+  },
+  {
+   "no": 11,
+   "name": "Dichtung_Oben v0 (1):2/Body1",
+   "id": "0472488c-057e-11ec-a973-02ef91e90f5f:044c982c-057e-11ec-aef3-02ef91e90f5f"
+  },
+  {
+   "no": 12,
+   "name": "Gleitlager_Oben v0:1/Body1",
+   "id": "04715e36-057e-11ec-8d1a-02ef91e90f5f:044bfbe6-057e-11ec-b096-02ef91e90f5f"
+  },
+  {
+   "no": 13,
+   "name": "Dichtung_Oben v0:1/Body1",
+   "id": "0471fa70-057e-11ec-b641-02ef91e90f5f:044c711a-057e-11ec-b809-02ef91e90f5f"
+  },
+  {
+   "no": 14,
+   "name": "Tauchrohre v0:1/Body2",
+   "id": "0454ae58-057e-11ec-8d74-02ef91e90f5f:042cdb3e-057e-11ec-8683-02ef91e90f5f"
+  },
+  {
+   "no": 15,
+   "name": "Luftkolben v0:1/Body1",
+   "id": "047025ae-057e-11ec-bd1b-02ef91e90f5f:044b86ac-057e-11ec-9d24-02ef91e90f5f"
+  },
+  {
+   "no": 16,
+   "name": "Achse v0:1/Body1",
+   "id": "0477519c-057e-11ec-b570-02ef91e90f5f:044fcc92-057e-11ec-9794-02ef91e90f5f"
+  },
+  {
+   "no": 17,
+   "name": "Gleitlager_Unten v0 (1):2/Body1",
+   "id": "0470e900-057e-11ec-9137-02ef91e90f5f:044bd4f8-057e-11ec-b92e-02ef91e90f5f"
+  },
+  {
+   "no": 18,
+   "name": "Tauchrohre v0:1/Body1",
+   "id": "0454ae58-057e-11ec-8d74-02ef91e90f5f:041cd5ae-057e-11ec-9f46-02ef91e90f5f"
+  },
+  {
+   "no": 19,
+   "name": "Gleitlager_Unten v0:1/Body1",
+   "id": "04709ade-057e-11ec-a096-02ef91e90f5f:044b5fc2-057e-11ec-959e-02ef91e90f5f"
+  },
+  {
+   "no": 20,
+   "name": "Standrohr_Dämpfung v0:1/Body1",
+   "id": "0454603a-057e-11ec-8f06-02ef91e90f5f:044a7528-057e-11ec-a3e8-02ef91e90f5f"
+  },
+  {
+   "no": 21,
+   "name": "Dämpfung_Deckel v0:1/Body1",
+   "id": "047555d2-057e-11ec-a29d-02ef91e90f5f:044ac3a4-057e-11ec-9c1e-02ef91e90f5f"
+  },
+  {
+   "no": 22,
+   "name": "Standrohr_Luft v0:1/Body1",
+   "id": "0454121a-057e-11ec-8ba0-02ef91e90f5f:041c8786-057e-11ec-837b-02ef91e90f5f"
+  },
+  {
+   "no": 23,
+   "name": "Gabelbrücke v0:1/Body3",
+   "id": "0451a11c-057e-11ec-8a52-02ef91e90f5f:041a1668-057e-11ec-b8ef-02ef91e90f5f"
+  },
+  {
+   "no": 24,
+   "name": "Steuerrohr v0:1/Body1",
+   "id": "0453c3fa-057e-11ec-aeb5-02ef91e90f5f:041c398a-057e-11ec-bc4b-02ef91e90f5f"
+  },
+  {
+   "no": 25,
+   "name": "Gabelbrücke v0:1/Body1",
+   "id": "0451a11c-057e-11ec-8a52-02ef91e90f5f:04177e5c-057e-11ec-8b7c-02ef91e90f5f"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   10,
+   14
+  ],
+  [
+   11,
+   14
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   7,
+   18
+  ],
+  [
+   12,
+   18
+  ],
+  [
+   13,
+   18
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   19,
+   20
+  ],
+  [
+   14,
+   22
+  ],
+  [
+   17,
+   22
+  ],
+  [
+   20,
+   23
+  ],
+  [
+   21,
+   23
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   1,
+   25
+  ],
+  [
+   22,
+   25
+  ]
+ ]
+}

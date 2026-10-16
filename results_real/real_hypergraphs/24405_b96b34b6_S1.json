@@ -1,0 +1,178 @@
+{
+ "assembly": "24405_b96b34b6",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Pieza 10 (Tapa 2):1/Body3",
+   "id": "e8a6db3e-0567-11ec-8be8-0acddec473cb:e89bdee4-0567-11ec-b691-0acddec473cb"
+  },
+  {
+   "no": 2,
+   "name": "Pieza 10 (Tapa 2):1/Body4",
+   "id": "e8a6db3e-0567-11ec-8be8-0acddec473cb:e89d6562-0567-11ec-9b28-0acddec473cb"
+  },
+  {
+   "no": 3,
+   "name": "Pieza 7 = Pieza 1:1/Body1",
+   "id": "e8a5f0da-0567-11ec-9558-0acddec473cb:e89bb7d2-0567-11ec-8e56-0acddec473cb"
+  },
+  {
+   "no": 4,
+   "name": "PASANTES:1/Body1",
+   "id": "e8a75070-0567-11ec-ada0-0acddec473cb:e89db3c2-0567-11ec-a05d-0acddec473cb"
+  },
+  {
+   "no": 5,
+   "name": "PASANTES:1/Body3",
+   "id": "e8a75070-0567-11ec-ada0-0acddec473cb:e89e01a2-0567-11ec-ad33-0acddec473cb"
+  },
+  {
+   "no": 6,
+   "name": "PASANTES:1/Body2",
+   "id": "e8a75070-0567-11ec-ada0-0acddec473cb:e89dda9e-0567-11ec-a3ac-0acddec473cb"
+  },
+  {
+   "no": 7,
+   "name": "PASANTES:1/Body4",
+   "id": "e8a75070-0567-11ec-ada0-0acddec473cb:e89e4fc2-0567-11ec-83be-0acddec473cb"
+  },
+  {
+   "no": 8,
+   "name": "Pieza 6.2:1/Body2",
+   "id": "e8a5a2b8-0567-11ec-ac75-0acddec473cb:e8985c8c-0567-11ec-9d01-0acddec473cb"
+  },
+  {
+   "no": 9,
+   "name": "Pieza 6.1:1/Body3",
+   "id": "e8a5549c-0567-11ec-97d7-0acddec473cb:e89acdfa-0567-11ec-bcf5-0acddec473cb"
+  },
+  {
+   "no": 10,
+   "name": "Pieza 6 = Pieza 4:1/Body2",
+   "id": "e8a5067a-0567-11ec-ae94-0acddec473cb:e8991fb0-0567-11ec-8bee-0acddec473cb"
+  },
+  {
+   "no": 11,
+   "name": "Pieza 5:1/Body2",
+   "id": "e8a4b85e-0567-11ec-ae36-0acddec473cb:e89a5830-0567-11ec-8a1d-0acddec473cb"
+  },
+  {
+   "no": 12,
+   "name": "Pieza 4.3:1/Body2",
+   "id": "e8a4914c-0567-11ec-b538-0acddec473cb:e89aa698-0567-11ec-9993-0acddec473cb"
+  },
+  {
+   "no": 13,
+   "name": "Pieza 4.1:1/Body3",
+   "id": "e8a3f50a-0567-11ec-b538-0acddec473cb:e899e324-0567-11ec-aa25-0acddec473cb"
+  },
+  {
+   "no": 14,
+   "name": "Pieza 4.2:1/Body2",
+   "id": "e8a4432e-0567-11ec-b03d-0acddec473cb:e89a3136-0567-11ec-bd81-0acddec473cb"
+  },
+  {
+   "no": 15,
+   "name": "Pieza 4.1:1/Body2",
+   "id": "e8a3f50a-0567-11ec-b538-0acddec473cb:e89994e4-0567-11ec-a488-0acddec473cb"
+  },
+  {
+   "no": 16,
+   "name": "Pieza 4:1/Body3",
+   "id": "e8a3cdfa-0567-11ec-8171-0acddec473cb:e898f8a8-0567-11ec-80fd-0acddec473cb"
+  },
+  {
+   "no": 17,
+   "name": "Pieza 3:1/Body2",
+   "id": "e8a3a6e8-0567-11ec-bbf2-0acddec473cb:e89b1b92-0567-11ec-a327-0acddec473cb"
+  },
+  {
+   "no": 18,
+   "name": "Pieza 2.3:1/Body2",
+   "id": "e8a358cc-0567-11ec-aa69-0acddec473cb:e8996de6-0567-11ec-936d-0acddec473cb"
+  },
+  {
+   "no": 19,
+   "name": "Pieza 2.2:1/Body2",
+   "id": "e8a331ba-0567-11ec-bbd1-0acddec473cb:e89b42d4-0567-11ec-98c3-0acddec473cb"
+  },
+  {
+   "no": 20,
+   "name": "Pieza 2.1:1/Body2",
+   "id": "e8a30aac-0567-11ec-b5d4-0acddec473cb:e89a0a30-0567-11ec-bf98-0acddec473cb"
+  },
+  {
+   "no": 21,
+   "name": "Pieza 2:1/Body2",
+   "id": "e8a2e39c-0567-11ec-aa7c-0acddec473cb:e898d1b0-0567-11ec-aead-0acddec473cb"
+  },
+  {
+   "no": 22,
+   "name": "Pieza 1:1/Body3",
+   "id": "e8a2957b-0567-11ec-bc7f-0acddec473cb:e89b69ae-0567-11ec-8e2c-0acddec473cb"
+  }
+ ],
+ "bases": [
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   8
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   4,
+   10
+  ],
+  [
+   4,
+   11
+  ],
+  [
+   4,
+   12
+  ],
+  [
+   4,
+   13
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   4,
+   16
+  ],
+  [
+   4,
+   17
+  ],
+  [
+   4,
+   18
+  ],
+  [
+   4,
+   19
+  ],
+  [
+   4,
+   20
+  ],
+  [
+   4,
+   21
+  ],
+  [
+   4,
+   22
+  ]
+ ]
+}

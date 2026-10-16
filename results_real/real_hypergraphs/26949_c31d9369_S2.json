@@ -1,0 +1,127 @@
+{
+ "assembly": "26949_c31d9369",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Guide Bar:2/Body1",
+   "id": "3280b08a-05c4-11ec-911e-0a34f52892d9:327a4836-05c4-11ec-ae06-0a34f52892d9"
+  },
+  {
+   "no": 2,
+   "name": "Guide Bar Nut:4/Body1",
+   "id": "3281c1f6-05c4-11ec-8adf-0a34f52892d9:327a9628-05c4-11ec-a665-0a34f52892d9"
+  },
+  {
+   "no": 3,
+   "name": "Vise Screw:1/Body1",
+   "id": "327eb4b6-05c4-11ec-9c93-0a34f52892d9:32739158-05c4-11ec-83c5-0a34f52892d9"
+  },
+  {
+   "no": 4,
+   "name": "Movable Jaw Plate:1/Body1",
+   "id": "32801442-05c4-11ec-a31f-0a34f52892d9:3277d6e2-05c4-11ec-a4c0-0a34f52892d9"
+  },
+  {
+   "no": 5,
+   "name": "Elastic Stop Nut:1/Body1",
+   "id": "327f50f6-05c4-11ec-a254-0a34f52892d9:32734314-05c4-11ec-86a9-0a34f52892d9"
+  },
+  {
+   "no": 6,
+   "name": "Movable Jaw:1/Body1",
+   "id": "327e6694-05c4-11ec-aaeb-0a34f52892d9:3279851c-05c4-11ec-a450-0a34f52892d9"
+  },
+  {
+   "no": 7,
+   "name": "Screw Block:1/Body1",
+   "id": "327e3f82-05c4-11ec-8726-0a34f52892d9:327abd58-05c4-11ec-943a-0a34f52892d9"
+  },
+  {
+   "no": 8,
+   "name": "Guide Bar Nut:3/Body1",
+   "id": "328173d0-05c4-11ec-9fc3-0a34f52892d9:327a9628-05c4-11ec-a665-0a34f52892d9"
+  },
+  {
+   "no": 9,
+   "name": "Guide Bar Nut:1/Body1",
+   "id": "327df1c8-05c4-11ec-bdac-0a34f52892d9:327a9628-05c4-11ec-a665-0a34f52892d9"
+  },
+  {
+   "no": 10,
+   "name": "Guide Bar:1/Body1",
+   "id": "327dca66-05c4-11ec-8224-0a34f52892d9:327a4836-05c4-11ec-ae06-0a34f52892d9"
+  },
+  {
+   "no": 11,
+   "name": "Guide Bar Nut:2/Body1",
+   "id": "3280fea2-05c4-11ec-9a0b-0a34f52892d9:327a9628-05c4-11ec-a665-0a34f52892d9"
+  },
+  {
+   "no": 12,
+   "name": "Stationary Jaw:1/Body1",
+   "id": "327d7c58-05c4-11ec-af0d-0a34f52892d9:3279fa00-05c4-11ec-a3f0-0a34f52892d9"
+  },
+  {
+   "no": 13,
+   "name": "Stationary Jaw Plate:1/Body1",
+   "id": "327f9f10-05c4-11ec-926c-0a34f52892d9:32736a40-05c4-11ec-9167-0a34f52892d9"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   3,
+   4,
+   6
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   7,
+   8,
+   10
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   10,
+   12
+  ],
+  [
+   6,
+   10
+  ],
+  [
+   12,
+   13
+  ]
+ ]
+}

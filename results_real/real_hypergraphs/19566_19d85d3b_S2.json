@@ -1,0 +1,128 @@
+{
+ "assembly": "19566_19d85d3b",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "N64_Controller:1/ShellTop (1)",
+   "id": "e94f6f30-0556-11ec-b7dd-0ac51587b959:e8c66914-0556-11ec-8ac0-0ac51587b959"
+  },
+  {
+   "no": 2,
+   "name": "N64_Controller:1/AButton (1)",
+   "id": "e94f6f30-0556-11ec-b7dd-0ac51587b959:e94de93a-0556-11ec-877b-0ac51587b959"
+  },
+  {
+   "no": 3,
+   "name": "N64_Controller:1/Body27",
+   "id": "e94f6f30-0556-11ec-b7dd-0ac51587b959:e8b81136-0556-11ec-809f-0ac51587b959"
+  },
+  {
+   "no": 4,
+   "name": "N64_Controller:1/ShellBottom",
+   "id": "e94f6f30-0556-11ec-b7dd-0ac51587b959:e82bd700-0556-11ec-b7e1-0ac51587b959"
+  },
+  {
+   "no": 5,
+   "name": "N64_Controller:1/PakReleaseButton",
+   "id": "e94f6f30-0556-11ec-b7dd-0ac51587b959:e8b4b5d8-0556-11ec-98b9-0ac51587b959"
+  },
+  {
+   "no": 6,
+   "name": "N64_Controller:1/ZButton",
+   "id": "e94f6f30-0556-11ec-b7dd-0ac51587b959:e82a773a-0556-11ec-92cb-0ac51587b959"
+  },
+  {
+   "no": 7,
+   "name": "N64_Controller:1/LButton",
+   "id": "e94f6f30-0556-11ec-b7dd-0ac51587b959:e81a98d8-0556-11ec-a568-0ac51587b959"
+  },
+  {
+   "no": 8,
+   "name": "N64_Controller:1/RButton",
+   "id": "e94f6f30-0556-11ec-b7dd-0ac51587b959:e80710c0-0556-11ec-8505-0ac51587b959"
+  },
+  {
+   "no": 9,
+   "name": "N64_Controller:1/StickSupport",
+   "id": "e94f6f30-0556-11ec-b7dd-0ac51587b959:e8034074-0556-11ec-bb9b-0ac51587b959"
+  },
+  {
+   "no": 10,
+   "name": "N64_Controller:1/CUpButton",
+   "id": "e94f6f30-0556-11ec-b7dd-0ac51587b959:e801b9cc-0556-11ec-a939-0ac51587b959"
+  },
+  {
+   "no": 11,
+   "name": "N64_Controller:1/CLeftButton",
+   "id": "e94f6f30-0556-11ec-b7dd-0ac51587b959:e80032fa-0556-11ec-8bbb-0ac51587b959"
+  },
+  {
+   "no": 12,
+   "name": "N64_Controller:1/CRightButton",
+   "id": "e94f6f30-0556-11ec-b7dd-0ac51587b959:e7fed364-0556-11ec-8781-0ac51587b959"
+  },
+  {
+   "no": 13,
+   "name": "N64_Controller:1/CDownButton",
+   "id": "e94f6f30-0556-11ec-b7dd-0ac51587b959:e7fd4cc0-0556-11ec-87d9-0ac51587b959"
+  },
+  {
+   "no": 14,
+   "name": "N64_Controller:1/StartButton",
+   "id": "e94f6f30-0556-11ec-b7dd-0ac51587b959:e7f891da-0556-11ec-b4cb-0ac51587b959"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   4,
+   7
+  ],
+  [
+   1,
+   4,
+   8
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   1,
+   13
+  ],
+  [
+   1,
+   14
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   6
+  ]
+ ]
+}

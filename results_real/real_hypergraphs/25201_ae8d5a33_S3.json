@@ -1,0 +1,124 @@
+{
+ "assembly": "25201_ae8d5a33",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component15:1/gear2",
+   "id": "a1a21a30-05a1-11ec-b78e-0a2b8709b52f:a16d27a8-05a1-11ec-a478-0a2b8709b52f"
+  },
+  {
+   "no": 2,
+   "name": "washer:1/washer",
+   "id": "a1a7237a-05a1-11ec-91fd-0a2b8709b52f:a16c3d58-05a1-11ec-8a22-0a2b8709b52f"
+  },
+  {
+   "no": 3,
+   "name": "top2:1/Body1",
+   "id": "a1a093cc-05a1-11ec-9b5e-0a2b8709b52f:a178994a-05a1-11ec-bf20-0a2b8709b52f"
+  },
+  {
+   "no": 4,
+   "name": "top1:1/Body1",
+   "id": "a1a17e2e-05a1-11ec-ae6d-0a2b8709b52f:a16c8b68-05a1-11ec-b6ea-0a2b8709b52f"
+  },
+  {
+   "no": 5,
+   "name": "s2:1/h3",
+   "id": "a19d8624-05a1-11ec-98fb-0a2b8709b52f:a0ebc2dc-05a1-11ec-b4d8-0a2b8709b52f"
+  },
+  {
+   "no": 6,
+   "name": "s3:1/h2",
+   "id": "a19ce9f8-05a1-11ec-8bfb-0a2b8709b52f:a16b04ca-05a1-11ec-bbd6-0a2b8709b52f"
+  },
+  {
+   "no": 7,
+   "name": "s1:1/h1",
+   "id": "a19bff8a-05a1-11ec-be9a-0a2b8709b52f:a1697e2e-05a1-11ec-8b66-0a2b8709b52f"
+  },
+  {
+   "no": 8,
+   "name": "Component6:1/Body1",
+   "id": "a19b1578-05a1-11ec-818c-0a2b8709b52f:a0a3e45a-05a1-11ec-abef-0a2b8709b52f"
+  },
+  {
+   "no": 9,
+   "name": "Component5:1/left",
+   "id": "a1851c5e-05a1-11ec-835c-0a2b8709b52f:a0a62e46-05a1-11ec-8887-0a2b8709b52f"
+  },
+  {
+   "no": 10,
+   "name": "Component3:1/ss",
+   "id": "a183e3e2-05a1-11ec-9807-0a2b8709b52f:a0eaff9a-05a1-11ec-9966-0a2b8709b52f"
+  },
+  {
+   "no": 11,
+   "name": "Component4:1/handle",
+   "id": "a184804a-05a1-11ec-be9e-0a2b8709b52f:a15e3342-05a1-11ec-8d73-0a2b8709b52f"
+  },
+  {
+   "no": 12,
+   "name": "Component2:1/right",
+   "id": "a18347ba-05a1-11ec-9f83-0a2b8709b52f:a05b699e-05a1-11ec-93e4-0a2b8709b52f"
+  },
+  {
+   "no": 13,
+   "name": "Component1:1/gear",
+   "id": "a1803a80-05a1-11ec-9fab-0a2b8709b52f:a15ecfe8-05a1-11ec-a789-0a2b8709b52f"
+  }
+ ],
+ "bases": [
+  [
+   9,
+   12
+  ],
+  [
+   9,
+   12,
+   13
+  ],
+  [
+   1,
+   9,
+   12
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   3,
+   8
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   4,
+   7
+  ],
+  [
+   2,
+   4,
+   5,
+   7
+  ],
+  [
+   2,
+   4,
+   5,
+   6
+  ],
+  [
+   10,
+   11
+  ]
+ ]
+}

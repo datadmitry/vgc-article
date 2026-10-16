@@ -1,0 +1,67 @@
+{
+ "assembly": "23184_731e5af0",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "wheel02",
+   "id": "root:9f8fb97a-05e7-11ec-9037-06f4bdc1466b"
+  },
+  {
+   "no": 2,
+   "name": "gear01",
+   "id": "root:9f902eb4-05e7-11ec-b019-06f4bdc1466b"
+  },
+  {
+   "no": 3,
+   "name": "wheel00+body",
+   "id": "root:9f8f9250-05e7-11ec-8eb5-06f4bdc1466b"
+  },
+  {
+   "no": 4,
+   "name": "Battery Case",
+   "id": "root:9f90554c-05e7-11ec-b572-06f4bdc1466b"
+  },
+  {
+   "no": 5,
+   "name": "wheel03",
+   "id": "root:9f90074a-05e7-11ec-9633-06f4bdc1466b"
+  },
+  {
+   "no": 6,
+   "name": "Body11",
+   "id": "root:9f90a342-05e7-11ec-8d88-06f4bdc1466b"
+  },
+  {
+   "no": 7,
+   "name": "wheel01",
+   "id": "root:9f8f1d00-05e7-11ec-8c4b-06f4bdc1466b"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   3,
+   7
+  ]
+ ]
+}

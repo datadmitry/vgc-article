@@ -1,0 +1,106 @@
+{
+ "assembly": "24885_55e20ddf",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Crank:1/Body2",
+   "id": "1e22a5fe-056f-11ec-a2ae-020a4e46e3ef:1e1bef70-056f-11ec-be1c-020a4e46e3ef"
+  },
+  {
+   "no": 2,
+   "name": "Crank:1/Body3",
+   "id": "1e22a5fe-056f-11ec-a2ae-020a4e46e3ef:1e1d00e2-056f-11ec-b4c2-020a4e46e3ef"
+  },
+  {
+   "no": 3,
+   "name": "Crank:1/Body1",
+   "id": "1e22a5fe-056f-11ec-a2ae-020a4e46e3ef:1e1addcc-056f-11ec-babc-020a4e46e3ef"
+  },
+  {
+   "no": 4,
+   "name": "Cutterscrew:1/Body1",
+   "id": "1e2209c0-056f-11ec-8843-020a4e46e3ef:1e1f23a8-056f-11ec-b442-020a4e46e3ef"
+  },
+  {
+   "no": 5,
+   "name": "Screw:1/Body1",
+   "id": "1e21bbac-056f-11ec-9e6d-020a4e46e3ef:1e1e6080-056f-11ec-9dc0-020a4e46e3ef"
+  },
+  {
+   "no": 6,
+   "name": "Palette:1/Body1",
+   "id": "1e219490-056f-11ec-85af-020a4e46e3ef:1e1d765a-056f-11ec-9485-020a4e46e3ef"
+  },
+  {
+   "no": 7,
+   "name": "Palette:1/Body2",
+   "id": "1e219490-056f-11ec-85af-020a4e46e3ef:1e1dc438-056f-11ec-8486-020a4e46e3ef"
+  },
+  {
+   "no": 8,
+   "name": "Palette:1/Body5",
+   "id": "1e219490-056f-11ec-85af-020a4e46e3ef:1e1e1266-056f-11ec-97a2-020a4e46e3ef"
+  },
+  {
+   "no": 9,
+   "name": "mainscrew:1/Body1",
+   "id": "1e251700-056f-11ec-8501-020a4e46e3ef:1e1f9910-056f-11ec-bde6-020a4e46e3ef"
+  },
+  {
+   "no": 10,
+   "name": "Palette:1/Body3",
+   "id": "1e219490-056f-11ec-85af-020a4e46e3ef:1e1deb54-056f-11ec-abd2-020a4e46e3ef"
+  },
+  {
+   "no": 11,
+   "name": "Moving Handle:1/Body1",
+   "id": "1e20f84e-056f-11ec-916e-020a4e46e3ef:1e1fbff0-056f-11ec-a592-020a4e46e3ef"
+  }
+ ],
+ "bases": [
+  [
+   6,
+   11
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   4,
+   11
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   5,
+   11
+  ],
+  [
+   6,
+   10
+  ],
+  [
+   6,
+   9,
+   11
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   2,
+   3,
+   6
+  ],
+  [
+   1,
+   2
+  ]
+ ]
+}

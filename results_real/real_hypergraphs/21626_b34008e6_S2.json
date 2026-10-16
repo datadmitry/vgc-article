@@ -1,0 +1,155 @@
+{
+ "assembly": "21626_b34008e6",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Piston v2 (3):1/Body1",
+   "id": "b9380d68-0583-11ec-934f-02c1fc826105:b930e1a6-0583-11ec-b9aa-02c1fc826105"
+  },
+  {
+   "no": 2,
+   "name": "M5 Socket Head Screw v2:2/Body1",
+   "id": "b93a0936-0583-11ec-8d11-02c1fc826105:b92fa8fa-0583-11ec-a1d9-02c1fc826105"
+  },
+  {
+   "no": 3,
+   "name": "Piston v2 (2):1/Body1",
+   "id": "b9379836-0583-11ec-88f2-02c1fc826105:b92b3c62-0583-11ec-a8d8-02c1fc826105"
+  },
+  {
+   "no": 4,
+   "name": "Piston v2:1/Body1",
+   "id": "b9374a18-0583-11ec-ad93-02c1fc826105:b92dfb7e-0583-11ec-87b0-02c1fc826105"
+  },
+  {
+   "no": 5,
+   "name": "Horizontal Cylinder v1:1/Body1",
+   "id": "b936d4e6-0583-11ec-a480-02c1fc826105:b9306c9e-0583-11ec-99cf-02c1fc826105"
+  },
+  {
+   "no": 6,
+   "name": "Flywheel Web v2:1/Body1",
+   "id": "b93638a8-0583-11ec-ab21-02c1fc826105:b92dad2c-0583-11ec-893b-02c1fc826105"
+  },
+  {
+   "no": 7,
+   "name": "Flywheel Rim v1:1/Body1",
+   "id": "b93686c6-0583-11ec-b664-02c1fc826105:b9328f28-0583-11ec-8070-02c1fc826105"
+  },
+  {
+   "no": 8,
+   "name": "Flywheel Post v1 (1):1/Body1",
+   "id": "b935c376-0583-11ec-bdd0-02c1fc826105:b92ff764-0583-11ec-82ad-02c1fc826105"
+  },
+  {
+   "no": 9,
+   "name": "M5 x 8mm Socket Head Cap Screw v2:1/Body1",
+   "id": "b9385b88-0583-11ec-b6fa-02c1fc826105:b930ba94-0583-11ec-9d5e-02c1fc826105"
+  },
+  {
+   "no": 10,
+   "name": "M5 x 8mm Socket Head Cap Screw v2:4/Body1",
+   "id": "b939bb1c-0583-11ec-a072-02c1fc826105:b930ba94-0583-11ec-9d5e-02c1fc826105"
+  },
+  {
+   "no": 11,
+   "name": "M5 Socket Head Screw v2:1/Body1",
+   "id": "b935755a-0583-11ec-9efc-02c1fc826105:b92fa8fa-0583-11ec-a1d9-02c1fc826105"
+  },
+  {
+   "no": 12,
+   "name": "Cylinder Vert v3:1/Body1",
+   "id": "b935273a-0583-11ec-9a1a-02c1fc826105:b93045a2-0583-11ec-bd1f-02c1fc826105"
+  },
+  {
+   "no": 13,
+   "name": "Valve Port Block v1:1/Body1",
+   "id": "b934d91c-0583-11ec-b539-02c1fc826105:b92ac6fa-0583-11ec-ae18-02c1fc826105"
+  },
+  {
+   "no": 14,
+   "name": "M5 x 8mm Socket Head Cap Screw v2:2/Body1",
+   "id": "b938d0b6-0583-11ec-bb49-02c1fc826105:b930ba94-0583-11ec-9d5e-02c1fc826105"
+  },
+  {
+   "no": 15,
+   "name": "M5 x 8mm Socket Head Cap Screw v2:3/Body1",
+   "id": "b93945e4-0583-11ec-9edb-02c1fc826105:b930ba94-0583-11ec-9d5e-02c1fc826105"
+  },
+  {
+   "no": 16,
+   "name": "Base v1:1/Body1",
+   "id": "b9348afb-0583-11ec-9056-02c1fc826105:b932b67a-0583-11ec-917d-02c1fc826105"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   5
+  ],
+  [
+   2,
+   3,
+   5
+  ],
+  [
+   2,
+   4,
+   5
+  ],
+  [
+   2,
+   5,
+   8
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   8,
+   9,
+   16
+  ],
+  [
+   8,
+   10,
+   16
+  ],
+  [
+   1,
+   11,
+   12
+  ],
+  [
+   3,
+   11,
+   12
+  ],
+  [
+   4,
+   11,
+   12
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   13,
+   14,
+   16
+  ],
+  [
+   13,
+   15,
+   16
+  ]
+ ]
+}

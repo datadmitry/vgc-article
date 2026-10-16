@@ -1,0 +1,118 @@
+{
+ "assembly": "19051_26735260",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "COLLAR:1/Body1",
+   "id": "650d671a-0556-11ec-b0ef-0ae0e5d97f29:64f9b842-0556-11ec-8ab1-0ae0e5d97f29"
+  },
+  {
+   "no": 2,
+   "name": "ISO 4766 - M5 x 5ISO:1/Body1",
+   "id": "650eedbe-0556-11ec-b469-0ae0e5d97f29:64f28c24-0556-11ec-9c4d-0ae0e5d97f29"
+  },
+  {
+   "no": 3,
+   "name": "TABLE PLATE:1/Body1",
+   "id": "650c55b8-0556-11ec-a524-0ae0e5d97f29:64fd88b8-0556-11ec-b53b-0ae0e5d97f29"
+  },
+  {
+   "no": 4,
+   "name": "GROOVE PIN:1/Body1",
+   "id": "650e035e-0556-11ec-93a1-0ae0e5d97f29:64f942f4-0556-11ec-86c6-0ae0e5d97f29"
+  },
+  {
+   "no": 5,
+   "name": "PINION SHAFT:1/Body1",
+   "id": "6506fe80-0556-11ec-b9cb-0ae0e5d97f29:64fa2d4a-0556-11ec-9926-0ae0e5d97f29"
+  },
+  {
+   "no": 6,
+   "name": "THUMB SCREW:1/Body1",
+   "id": "650c0798-0556-11ec-92ba-0ae0e5d97f29:64fdd6f6-0556-11ec-9bbe-0ae0e5d97f29"
+  },
+  {
+   "no": 7,
+   "name": "Arbor_Frame:1/Body1",
+   "id": "65006ecc-0556-11ec-af00-0ae0e5d97f29:64f30176-0556-11ec-85c0-0ae0e5d97f29"
+  },
+  {
+   "no": 8,
+   "name": "ANSI B18.3 - 1_4-20 UNC - 0:4/Body1",
+   "id": "6510745a-0556-11ec-b144-0ae0e5d97f29:64f96a34-0556-11ec-b488-0ae0e5d97f29"
+  },
+  {
+   "no": 9,
+   "name": "ANSI B18.3 - 1_4-20 UNC - 0:3/Body1",
+   "id": "650fff2c-0556-11ec-9001-0ae0e5d97f29:64f96a34-0556-11ec-b488-0ae0e5d97f29"
+  },
+  {
+   "no": 10,
+   "name": "ANSI B18.3 - 1_4-20 UNC - 0:2/Body1",
+   "id": "650f89fa-0556-11ec-b259-0ae0e5d97f29:64f96a34-0556-11ec-b488-0ae0e5d97f29"
+  },
+  {
+   "no": 11,
+   "name": "ANSI B18.3 - 1_4-20 UNC - 0:1/Body1",
+   "id": "650e517a-0556-11ec-8b9f-0ae0e5d97f29:64f96a34-0556-11ec-b488-0ae0e5d97f29"
+  },
+  {
+   "no": 12,
+   "name": "ISO 4026 - M5 x 16ISO:3/Body1",
+   "id": "651137ac-0556-11ec-9164-0ae0e5d97f29:64ff0f46-0556-11ec-89c8-0ae0e5d97f29"
+  },
+  {
+   "no": 13,
+   "name": "ISO 4026 - M5 x 16ISO:4/Body1",
+   "id": "6511acda-0556-11ec-844e-0ae0e5d97f29:64ff0f46-0556-11ec-89c8-0ae0e5d97f29"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   1,
+   5,
+   7
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   7,
+   11
+  ],
+  [
+   7,
+   12
+  ],
+  [
+   7,
+   13
+  ]
+ ]
+}

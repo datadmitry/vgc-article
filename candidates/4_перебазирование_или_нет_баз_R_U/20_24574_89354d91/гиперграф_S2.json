@@ -1,0 +1,80 @@
+{
+ "parts": [
+  "MKAA3MM0408 (1):1/Body1",
+  "Piston Rod:1/Piston Rod (1)",
+  "Flywheel:1/Flywheel",
+  "MD0471MQB004_Copied:1/Body1",
+  "Displacer Piston:1/Displacer Piston",
+  "Piston Pin",
+  "MD0471MQB004_Copied:5/Body1",
+  "Piston",
+  "Base:1/Base",
+  "Shaft",
+  "Displacer Crank",
+  "Component4:1/Body1",
+  "Crank Bearing Upright",
+  "Bearing (1)",
+  "Bearing",
+  "Displacer Con Rod",
+  "Pin"
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   10
+  ],
+  [
+   4,
+   5,
+   17
+  ],
+  [
+   5,
+   16,
+   17
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   2,
+   6,
+   8
+  ],
+  [
+   6,
+   7,
+   8
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   11,
+   12,
+   16
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   13,
+   15
+  ]
+ ]
+}

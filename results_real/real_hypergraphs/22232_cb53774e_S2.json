@@ -1,0 +1,152 @@
+{
+ "assembly": "22232_cb53774e",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "BOLT:2/Body1",
+   "id": "dfb20062-05ce-11ec-a355-0ac51587b959:dfac5b3e-05ce-11ec-a21f-0ac51587b959"
+  },
+  {
+   "no": 2,
+   "name": "NUT:2/Body1",
+   "id": "dfb24e88-05ce-11ec-8ff7-0ac51587b959:dfac341c-05ce-11ec-8afc-0ac51587b959"
+  },
+  {
+   "no": 3,
+   "name": "Wheel-Part2_2015:2/Body1",
+   "id": "dfb0ef1e-05ce-11ec-9413-0ac51587b959:dfabe642-05ce-11ec-a01b-0ac51587b959"
+  },
+  {
+   "no": 4,
+   "name": "Wheel-Part3_2015:2/Body1",
+   "id": "dfb1b246-05ce-11ec-b759-0ac51587b959:dfa68eb4-05ce-11ec-9797-0ac51587b959"
+  },
+  {
+   "no": 5,
+   "name": "Wheel-Part1_2015:2/Body1",
+   "id": "dfb16422-05ce-11ec-b594-0ac51587b959:dfa6dcfa-05ce-11ec-b249-0ac51587b959"
+  },
+  {
+   "no": 6,
+   "name": "NUT:1/Body1",
+   "id": "dfb052b4-05ce-11ec-802a-0ac51587b959:dfac341c-05ce-11ec-8afc-0ac51587b959"
+  },
+  {
+   "no": 7,
+   "name": "BOLT:1/Body1",
+   "id": "dfb02ba4-05ce-11ec-ace7-0ac51587b959:dfac5b3e-05ce-11ec-a21f-0ac51587b959"
+  },
+  {
+   "no": 8,
+   "name": "Steering Rod part _2015:1/Body1",
+   "id": "dfaf6852-05ce-11ec-90a4-0ac51587b959:dfaafb9c-05ce-11ec-b785-0ac51587b959"
+  },
+  {
+   "no": 9,
+   "name": "Grips:2/Body1",
+   "id": "dfb2c3b4-05ce-11ec-9ea1-0ac51587b959:dfa75206-05ce-11ec-9ba2-0ac51587b959"
+  },
+  {
+   "no": 10,
+   "name": "Grips:1/Body1",
+   "id": "dfb0a0d4-05ce-11ec-8f99-0ac51587b959:dfa75206-05ce-11ec-9ba2-0ac51587b959"
+  },
+  {
+   "no": 11,
+   "name": "Wheel-Part1_2015:1/Body1",
+   "id": "dfaef322-05ce-11ec-be63-0ac51587b959:dfa6dcfa-05ce-11ec-b249-0ac51587b959"
+  },
+  {
+   "no": 12,
+   "name": "Wheel-Part2_2015:1/Body1",
+   "id": "dfaea500-05ce-11ec-ac14-0ac51587b959:dfabe642-05ce-11ec-a01b-0ac51587b959"
+  },
+  {
+   "no": 13,
+   "name": "Wheel-Part3_2015:1/Body1",
+   "id": "dfaf1a34-05ce-11ec-b348-0ac51587b959:dfa68eb4-05ce-11ec-9797-0ac51587b959"
+  },
+  {
+   "no": 14,
+   "name": "Front Wheel Support-Part9_2015:1/Body1",
+   "id": "dfae56e4-05ce-11ec-af9a-0ac51587b959:dfabbf06-05ce-11ec-894c-0ac51587b959"
+  },
+  {
+   "no": 15,
+   "name": "Steering Rod Angled Support _2015:1/Body1",
+   "id": "dfae08ca-05ce-11ec-88b1-0ac51587b959:dfa7a034-05ce-11ec-b82b-0ac51587b959"
+  },
+  {
+   "no": 16,
+   "name": "Rear Wheel Support-Part7_2015:1/Body1",
+   "id": "dfade1b0-05ce-11ec-8ef2-0ac51587b959:dfab70be-05ce-11ec-8d2c-0ac51587b959"
+  },
+  {
+   "no": 17,
+   "name": "Foot Support-Part5_2015:1/Body1",
+   "id": "dfad9398-05ce-11ec-89d5-0ac51587b959:dfa72b18-05ce-11ec-bd70-0ac51587b959"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   16
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   5,
+   6,
+   7
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   6,
+   7,
+   14
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   8,
+   14
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   15,
+   17
+  ]
+ ]
+}

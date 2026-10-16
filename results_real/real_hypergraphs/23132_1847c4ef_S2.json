@@ -1,0 +1,214 @@
+{
+ "assembly": "23132_1847c4ef",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Bolt 2 v1:1/Body1",
+   "id": "038a6e06-05ef-11ec-becf-02760d6896bd:037f4a82-05ef-11ec-a0d5-02760d6896bd"
+  },
+  {
+   "no": 2,
+   "name": "Nut v1:1/Body1",
+   "id": "038ae334-05ef-11ec-b70c-02760d6896bd:037f71b6-05ef-11ec-84b5-02760d6896bd"
+  },
+  {
+   "no": 3,
+   "name": "handhold v3:2/Body1",
+   "id": "038787da-05ef-11ec-a9d9-02760d6896bd:037d27ba-05ef-11ec-bc08-02760d6896bd"
+  },
+  {
+   "no": 4,
+   "name": "Return hose v2 (1):2/Body1",
+   "id": "03884b22-05ef-11ec-b006-02760d6896bd:037deb46-05ef-11ec-bb03-02760d6896bd"
+  },
+  {
+   "no": 5,
+   "name": "Return hose v2:1/Body1",
+   "id": "0387d5f4-05ef-11ec-85a5-02760d6896bd:037e8734-05ef-11ec-94c7-02760d6896bd"
+  },
+  {
+   "no": 6,
+   "name": "Blade v13 (1):2/Body1",
+   "id": "038712ac-05ef-11ec-89d8-02760d6896bd:037bef52-05ef-11ec-91c2-02760d6896bd"
+  },
+  {
+   "no": 7,
+   "name": "Bolt v1:1/Body1",
+   "id": "0388c052-05ef-11ec-99b8-02760d6896bd:03781ed0-05ef-11ec-ae6b-02760d6896bd"
+  },
+  {
+   "no": 8,
+   "name": "Blade v13:1/Body1",
+   "id": "03869d76-05ef-11ec-a47f-02760d6896bd:037b7a26-05ef-11ec-8e25-02760d6896bd"
+  },
+  {
+   "no": 9,
+   "name": "Bolt v1 (3):4/Body1",
+   "id": "0389f8d2-05ef-11ec-ad81-02760d6896bd:037efc5a-05ef-11ec-85bb-02760d6896bd"
+  },
+  {
+   "no": 10,
+   "name": "link v5:2/Body2",
+   "id": "03862840-05ef-11ec-bb53-02760d6896bd:0378940c-05ef-11ec-b96a-02760d6896bd"
+  },
+  {
+   "no": 11,
+   "name": "Bolt v1 (2):3/Body1",
+   "id": "038983a2-05ef-11ec-a0da-02760d6896bd:037fbff4-05ef-11ec-92a2-02760d6896bd"
+  },
+  {
+   "no": 12,
+   "name": "link v5:2/Body1",
+   "id": "03862840-05ef-11ec-bb53-02760d6896bd:03786cc6-05ef-11ec-8d56-02760d6896bd"
+  },
+  {
+   "no": 13,
+   "name": "link v5 (1):1/Body2",
+   "id": "038564ee-05ef-11ec-8aa0-02760d6896bd:0377f79a-05ef-11ec-83ff-02760d6896bd"
+  },
+  {
+   "no": 14,
+   "name": "Bolt v1 (1):2/Body1",
+   "id": "03890e74-05ef-11ec-953e-02760d6896bd:037cd992-05ef-11ec-b20c-02760d6896bd"
+  },
+  {
+   "no": 15,
+   "name": "link v5 (1):1/Body1",
+   "id": "038564ee-05ef-11ec-8aa0-02760d6896bd:0377a986-05ef-11ec-bbf8-02760d6896bd"
+  },
+  {
+   "no": 16,
+   "name": "Handle v2:1/Body1",
+   "id": "0384efc0-05ef-11ec-a541-02760d6896bd:037d4ee4-05ef-11ec-af97-02760d6896bd"
+  },
+  {
+   "no": 17,
+   "name": "Handle v2:1/Body2",
+   "id": "0384efc0-05ef-11ec-a541-02760d6896bd:037d9cca-05ef-11ec-bc9e-02760d6896bd"
+  },
+  {
+   "no": 18,
+   "name": "SHAFT v5:1/Body2",
+   "id": "0384a19e-05ef-11ec-9bde-02760d6896bd:037c6488-05ef-11ec-9e17-02760d6896bd"
+  },
+  {
+   "no": 19,
+   "name": "Ring v1:1/Body1",
+   "id": "0385da1e-05ef-11ec-8f62-02760d6896bd:03775b3a-05ef-11ec-9cc4-02760d6896bd"
+  },
+  {
+   "no": 20,
+   "name": "Star grip v1:1/Body1",
+   "id": "0382a5d0-05ef-11ec-93eb-02760d6896bd:0379cc58-05ef-11ec-867e-02760d6896bd"
+  },
+  {
+   "no": 21,
+   "name": "Coupling male v3:1/Body1",
+   "id": "038257ae-05ef-11ec-b446-02760d6896bd:03795740-05ef-11ec-aad1-02760d6896bd"
+  },
+  {
+   "no": 22,
+   "name": "Frame v8:1/Body1",
+   "id": "0381e280-05ef-11ec-bc1c-02760d6896bd:0378bac8-05ef-11ec-9ca4-02760d6896bd"
+  },
+  {
+   "no": 23,
+   "name": "Control valve v1:1/Body1",
+   "id": "0381945e-05ef-11ec-b211-02760d6896bd:0379a558-05ef-11ec-b844-02760d6896bd"
+  }
+ ],
+ "bases": [
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   20
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   4,
+   21
+  ],
+  [
+   5,
+   21
+  ],
+  [
+   6,
+   7,
+   13,
+   15
+  ],
+  [
+   8,
+   9,
+   10,
+   12
+  ],
+  [
+   10,
+   11,
+   12,
+   18
+  ],
+  [
+   13,
+   14,
+   15,
+   18
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   18,
+   19
+  ],
+  [
+   20,
+   23
+  ],
+  [
+   1,
+   2,
+   22
+  ],
+  [
+   1,
+   6,
+   8,
+   22
+  ],
+  [
+   6,
+   13,
+   15,
+   22
+  ],
+  [
+   8,
+   10,
+   12,
+   22
+  ],
+  [
+   16,
+   22
+  ],
+  [
+   19,
+   22
+  ],
+  [
+   22,
+   23
+  ]
+ ]
+}

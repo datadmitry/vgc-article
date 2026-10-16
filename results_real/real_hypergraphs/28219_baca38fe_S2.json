@@ -1,0 +1,149 @@
+{
+ "assembly": "28219_baca38fe",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Cylinder:1/Body1",
+   "id": "7e6a3af6-054a-11ec-a396-0ae0e5d97f29:7e55c83e-054a-11ec-8b1e-0ae0e5d97f29"
+  },
+  {
+   "no": 2,
+   "name": "Okucie uda:1/Body1",
+   "id": "7e6d2122-054a-11ec-8c0b-0ae0e5d97f29:7e630f1c-054a-11ec-ae51-0ae0e5d97f29"
+  },
+  {
+   "no": 3,
+   "name": "Tlok:1/Body1",
+   "id": "7e69505e-054a-11ec-8ab1-0ae0e5d97f29:7e537e7e-054a-11ec-ae18-0ae0e5d97f29"
+  },
+  {
+   "no": 4,
+   "name": "Mocowanie:1/Body1",
+   "id": "7e688d40-054a-11ec-91f1-0ae0e5d97f29:7e616186-054a-11ec-866b-0ae0e5d97f29"
+  },
+  {
+   "no": 5,
+   "name": "Okucie biodra:1/Body1",
+   "id": "7e6c0fb0-054a-11ec-be9f-0ae0e5d97f29:7e5f8c00-054a-11ec-a202-0ae0e5d97f29"
+  },
+  {
+   "no": 6,
+   "name": "Mocowanie dodatkowe:1/Body1",
+   "id": "7e6e0b64-054a-11ec-9e89-0ae0e5d97f29:7e62e7e4-054a-11ec-9664-0ae0e5d97f29"
+  },
+  {
+   "no": 7,
+   "name": "Biodro:1/Body1",
+   "id": "7e6ab012-054a-11ec-a891-0ae0e5d97f29:7e56646e-054a-11ec-9f31-0ae0e5d97f29"
+  },
+  {
+   "no": 8,
+   "name": "Cylinder 2:1/Body1",
+   "id": "7e67f0e2-054a-11ec-8b76-0ae0e5d97f29:7e624ba4-054a-11ec-b577-0ae0e5d97f29"
+  },
+  {
+   "no": 9,
+   "name": "Kolano:1/Body1",
+   "id": "7e66b81c-054a-11ec-a197-0ae0e5d97f29:7e521ec2-054a-11ec-abe8-0ae0e5d97f29"
+  },
+  {
+   "no": 10,
+   "name": "Tlok 2:1/Body1",
+   "id": "7e677bd8-054a-11ec-8d5e-0ae0e5d97f29:7e60ec42-054a-11ec-a06e-0ae0e5d97f29"
+  },
+  {
+   "no": 11,
+   "name": "Segment nogi 2:1/Body1",
+   "id": "7e661c36-054a-11ec-b8f5-0ae0e5d97f29:7e530924-054a-11ec-ad34-0ae0e5d97f29"
+  },
+  {
+   "no": 12,
+   "name": "Okucie lydki:1/Body1",
+   "id": "7e6b9a80-054a-11ec-a92c-0ae0e5d97f29:7e515b36-054a-11ec-85e0-0ae0e5d97f29"
+  },
+  {
+   "no": 13,
+   "name": "Segment nogi 1:1/Body1",
+   "id": "7e657fca-054a-11ec-8fb0-0ae0e5d97f29:7e5fda90-054a-11ec-992a-0ae0e5d97f29"
+  },
+  {
+   "no": 14,
+   "name": "Stopa:1/Body1",
+   "id": "7e650acc-054a-11ec-9cb6-0ae0e5d97f29:7e5579de-054a-11ec-aab6-0ae0e5d97f29"
+  },
+  {
+   "no": 15,
+   "name": "Okucie stopy:1/Body1",
+   "id": "7e6afe24-054a-11ec-8a4f-0ae0e5d97f29:7e56b290-054a-11ec-9b82-0ae0e5d97f29"
+  },
+  {
+   "no": 16,
+   "name": "Kolczatka:1/Body1",
+   "id": "7e6cabf4-054a-11ec-9c74-0ae0e5d97f29:7e61fd6e-054a-11ec-80f3-0ae0e5d97f29"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   9,
+   13
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   4,
+   8
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   11,
+   14
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   14,
+   16
+  ]
+ ]
+}

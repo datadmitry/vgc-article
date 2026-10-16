@@ -1,0 +1,106 @@
+{
+ "parts": [
+  "Body19",
+  "Body20",
+  "Power Screw",
+  "Body18",
+  "Handle Bar",
+  "Handle Bar Ring (1)",
+  "Handle Bar Ring",
+  "Dowel Pin Lock (1)",
+  "Dowel Pin (1)",
+  "Dowel Pin Lock",
+  "Dowel Pin",
+  "Adjuster Holder",
+  "Bracket (1)",
+  "Clamper Mount",
+  "Body21",
+  "Mount Support",
+  "Bracket",
+  "Wood3",
+  "Wood2",
+  "Wood"
+ ],
+ "bases": [
+  [
+   19,
+   20
+  ],
+  [
+   18,
+   19
+  ],
+  [
+   9,
+   18,
+   19,
+   20
+  ],
+  [
+   9,
+   17
+  ],
+  [
+   11,
+   18,
+   19,
+   20
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   3,
+   12
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   5,
+   6
+  ]
+ ]
+}

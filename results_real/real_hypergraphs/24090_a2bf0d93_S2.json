@@ -1,0 +1,125 @@
+{
+ "assembly": "24090_a2bf0d93",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Brazo v2 (1):2/Body1",
+   "id": "a27b5ec2-0587-11ec-b39c-063ccfae095b:a26ba764-0587-11ec-8415-063ccfae095b"
+  },
+  {
+   "no": 2,
+   "name": "Placa de la mano v4 (1):2/Body1",
+   "id": "a27c2218-0587-11ec-8bf1-063ccfae095b:a2767cf6-0587-11ec-9cb7-063ccfae095b"
+  },
+  {
+   "no": 3,
+   "name": "Brazo v2:1/Body1",
+   "id": "a27ae994-0587-11ec-a513-063ccfae095b:a2762ec6-0587-11ec-9059-063ccfae095b"
+  },
+  {
+   "no": 4,
+   "name": "Placa de la mano v4:1/Body1",
+   "id": "a27bd3f4-0587-11ec-882f-063ccfae095b:a26abd34-0587-11ec-ab49-063ccfae095b"
+  },
+  {
+   "no": 5,
+   "name": "DIN 660 v1 (1):2/Body2",
+   "id": "a27a9b74-0587-11ec-be01-063ccfae095b:a26c91be-0587-11ec-bf62-063ccfae095b"
+  },
+  {
+   "no": 6,
+   "name": "DIN 660 v1 (1):2/Body1",
+   "id": "a27a9b74-0587-11ec-be01-063ccfae095b:a26c6ad8-0587-11ec-8d7b-063ccfae095b"
+  },
+  {
+   "no": 7,
+   "name": "DIN 660 v1:1/Body2",
+   "id": "a27a4d52-0587-11ec-90c0-063ccfae095b:a26edbde-0587-11ec-8cb6-063ccfae095b"
+  },
+  {
+   "no": 8,
+   "name": "DIN 660 v1:1/Body1",
+   "id": "a27a4d52-0587-11ec-90c0-063ccfae095b:a26eb4b4-0587-11ec-8bb5-063ccfae095b"
+  },
+  {
+   "no": 9,
+   "name": "Eje Tirabuzon v4:1/Body1",
+   "id": "a27914d2-0587-11ec-96d4-063ccfae095b:a274cf52-0587-11ec-8415-063ccfae095b"
+  },
+  {
+   "no": 10,
+   "name": "Passador 2x12 v2:1/Body1",
+   "id": "a2798a02-0587-11ec-b717-063ccfae095b:a27607cc-0587-11ec-aedf-063ccfae095b"
+  },
+  {
+   "no": 11,
+   "name": "Tapon Rotatorio v2:1/Body1",
+   "id": "a278c6b4-0587-11ec-b874-063ccfae095b:a26cb8c8-0587-11ec-8f2b-063ccfae095b"
+  },
+  {
+   "no": 12,
+   "name": "Passador 2x12 v2 (1):2/Body1",
+   "id": "a279d824-0587-11ec-8cfd-063ccfae095b:a26c43cc-0587-11ec-916e-063ccfae095b"
+  },
+  {
+   "no": 13,
+   "name": "Eje Cremallera v2:1/Body1",
+   "id": "a2785182-0587-11ec-8132-063ccfae095b:a27432d2-0587-11ec-9c4f-063ccfae095b"
+  },
+  {
+   "no": 14,
+   "name": "Cuerpo v4:1/Body1",
+   "id": "a2782a74-0587-11ec-ba5e-063ccfae095b:a26f0370-0587-11ec-8829-063ccfae095b"
+  },
+  {
+   "no": 15,
+   "name": "Tapon de goma v4:1/Body1",
+   "id": "a279ff36-0587-11ec-b00c-063ccfae095b:a26bf5d8-0587-11ec-bc90-063ccfae095b"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   7,
+   8
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5,
+   6
+  ],
+  [
+   9,
+   10,
+   13
+  ],
+  [
+   11,
+   12,
+   13
+  ],
+  [
+   5,
+   6,
+   14
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   7,
+   8,
+   14
+  ]
+ ]
+}

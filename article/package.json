@@ -1,0 +1,4 @@
+{ "name": "vgc-article", "private": true, "version": "1.0.0",
+  "description": "Сборка статьи «Верификация гиперграфовых моделей сборки» в .docx",
+  "scripts": { "build": "node build_article.js out/article.docx" },
+  "dependencies": { "docx": "9.6.1" } }

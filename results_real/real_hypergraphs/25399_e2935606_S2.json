@@ -1,0 +1,56 @@
+{
+ "assembly": "25399_e2935606",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Left:1/Body1",
+   "id": "956a0f06-05bb-11ec-bc3c-02af5ee8a5cd:952d7b34-05bb-11ec-b2d3-02af5ee8a5cd"
+  },
+  {
+   "no": 2,
+   "name": "Grip 1:1/Body1",
+   "id": "956a3614-05bb-11ec-a5b2-02af5ee8a5cd:94effd3a-05bb-11ec-ba8c-02af5ee8a5cd"
+  },
+  {
+   "no": 3,
+   "name": "Grip 2:1/Body1",
+   "id": "956a5d2c-05bb-11ec-9818-02af5ee8a5cd:95260124-05bb-11ec-a960-02af5ee8a5cd"
+  },
+  {
+   "no": 4,
+   "name": "Right:1/Body1",
+   "id": "9569c0e8-05bb-11ec-9a0f-02af5ee8a5cd:954c9c14-05bb-11ec-ac90-02af5ee8a5cd"
+  },
+  {
+   "no": 5,
+   "name": "Blade Cradle:1/Body7",
+   "id": "956999d8-05bb-11ec-9850-02af5ee8a5cd:9567c514-05bb-11ec-b128-02af5ee8a5cd"
+  },
+  {
+   "no": 6,
+   "name": "Blade:1/Body1",
+   "id": "956972c6-05bb-11ec-adb5-02af5ee8a5cd:94efaee8-05bb-11ec-a889-02af5ee8a5cd"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   4
+  ],
+  [
+   1,
+   3,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   5,
+   6
+  ]
+ ]
+}

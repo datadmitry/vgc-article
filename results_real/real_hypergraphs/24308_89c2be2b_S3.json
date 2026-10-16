@@ -1,0 +1,273 @@
+{
+ "assembly": "24308_89c2be2b",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "pick-up elbow:1/Body1",
+   "id": "1cc2f850-05c5-11ec-a331-02af3d83c7bf:1bf76b12-05c5-11ec-a50d-02af3d83c7bf"
+  },
+  {
+   "no": 2,
+   "name": "pick-up:1/Body1",
+   "id": "1cc39494-05c5-11ec-8ad8-02af3d83c7bf:1c21fd92-05c5-11ec-821f-02af3d83c7bf"
+  },
+  {
+   "no": 3,
+   "name": "reservoir:1/Body1",
+   "id": "1cc1bfd4-05c5-11ec-b117-02af3d83c7bf:1bf6f5e4-05c5-11ec-b506-02af3d83c7bf"
+  },
+  {
+   "no": 4,
+   "name": "Component31:1/Body1",
+   "id": "1ccf545a-05c5-11ec-841e-02af3d83c7bf:1cb3dd50-05c5-11ec-8098-02af3d83c7bf"
+  },
+  {
+   "no": 5,
+   "name": "91247A605:1/Body1",
+   "id": "1ccce35a-05c5-11ec-95a6-02af3d83c7bf:1c4e64c6-05c5-11ec-abc9-02af3d83c7bf"
+  },
+  {
+   "no": 6,
+   "name": "o-ring:1/Body1",
+   "id": "1cc0ae64-05c5-11ec-b8aa-02af3d83c7bf:1bf7b924-05c5-11ec-aa08-02af3d83c7bf"
+  },
+  {
+   "no": 7,
+   "name": "pick-up pipe:1/Body1",
+   "id": "1cc0392c-05c5-11ec-a8cd-02af3d83c7bf:1c810d7a-05c5-11ec-95d4-02af3d83c7bf"
+  },
+  {
+   "no": 8,
+   "name": "drive gear:1/Body1",
+   "id": "1cbdef42-05c5-11ec-9489-02af3d83c7bf:1c4abb10-05c5-11ec-b7d2-02af3d83c7bf"
+  },
+  {
+   "no": 9,
+   "name": "snapring:1/Body1",
+   "id": "1cc12392-05c5-11ec-92bd-02af3d83c7bf:1c21d662-05c5-11ec-8f20-02af3d83c7bf"
+  },
+  {
+   "no": 10,
+   "name": "Component15:1/Body1",
+   "id": "1cbd7a0c-05c5-11ec-bc4b-02af3d83c7bf:1c807106-05c5-11ec-a49b-02af3d83c7bf"
+  },
+  {
+   "no": 11,
+   "name": "main shaft:1/Body1",
+   "id": "1cbc689c-05c5-11ec-aac6-02af3d83c7bf:1c809828-05c5-11ec-8e9b-02af3d83c7bf"
+  },
+  {
+   "no": 12,
+   "name": "rubber bushing:1/Body1",
+   "id": "1cbd04dc-05c5-11ec-96ed-02af3d83c7bf:1c21888c-05c5-11ec-bf4a-02af3d83c7bf"
+  },
+  {
+   "no": 13,
+   "name": "rubber gasket:1/Body1",
+   "id": "1cba6cca-05c5-11ec-a9cb-02af3d83c7bf:1bf01800-05c5-11ec-a980-02af3d83c7bf"
+  },
+  {
+   "no": 14,
+   "name": "spacer:1/Body1",
+   "id": "1cbb0914-05c5-11ec-816e-02af3d83c7bf:1bf6a78c-05c5-11ec-aa4b-02af3d83c7bf"
+  },
+  {
+   "no": 15,
+   "name": "Component4:1/Body1",
+   "id": "1cb822dc-05c5-11ec-b570-02af3d83c7bf:1bf39a52-05c5-11ec-8d58-02af3d83c7bf"
+  },
+  {
+   "no": 16,
+   "name": "Component5:2/Body1",
+   "id": "1cba1eb4-05c5-11ec-9a59-02af3d83c7bf:1befa302-05c5-11ec-9f4c-02af3d83c7bf"
+  },
+  {
+   "no": 17,
+   "name": "Component5:1/Body1",
+   "id": "1cb93450-05c5-11ec-865f-02af3d83c7bf:1befa302-05c5-11ec-9f4c-02af3d83c7bf"
+  },
+  {
+   "no": 18,
+   "name": "gasket:1/Body1",
+   "id": "1cbf9ce6-05c5-11ec-9800-02af3d83c7bf:1c213a00-05c5-11ec-9242-02af3d83c7bf"
+  },
+  {
+   "no": 19,
+   "name": "90044A144 (3):1/Body1",
+   "id": "1ccdf4ca-05c5-11ec-afc6-02af3d83c7bf:1c813466-05c5-11ec-9050-02af3d83c7bf"
+  },
+  {
+   "no": 20,
+   "name": "90044A144 (1):1/Body1",
+   "id": "1cc6efec-05c5-11ec-aeb9-02af3d83c7bf:1bf7e014-05c5-11ec-8b76-02af3d83c7bf"
+  },
+  {
+   "no": 21,
+   "name": "oil return:1/Body1",
+   "id": "1cc25c0a-05c5-11ec-bb5c-02af3d83c7bf:1c7f3886-05c5-11ec-a9c8-02af3d83c7bf"
+  },
+  {
+   "no": 22,
+   "name": "secondary shaft:1/Body2",
+   "id": "1cbb572e-05c5-11ec-b6db-02af3d83c7bf:1beeb894-05c5-11ec-b2a1-02af3d83c7bf"
+  },
+  {
+   "no": 23,
+   "name": "Component2:1/Body9",
+   "id": "1cb6c34c-05c5-11ec-9127-02af3d83c7bf:1bf0db5a-05c5-11ec-b388-02af3d83c7bf"
+  },
+  {
+   "no": 24,
+   "name": "90044A144 (2):1/Body1",
+   "id": "1cc987fa-05c5-11ec-b6e4-02af3d83c7bf:1c224bd0-05c5-11ec-8ab7-02af3d83c7bf"
+  },
+  {
+   "no": 25,
+   "name": "90044A144:1/Body1",
+   "id": "1cc430d0-05c5-11ec-b1c0-02af3d83c7bf:1c5df502-05c5-11ec-a6e1-02af3d83c7bf"
+  },
+  {
+   "no": 26,
+   "name": "Component2:1/Body3",
+   "id": "1cb6c34c-05c5-11ec-9127-02af3d83c7bf:1bf03f1e-05c5-11ec-b48a-02af3d83c7bf"
+  },
+  {
+   "no": 27,
+   "name": "o-ring (1):1/Body1",
+   "id": "1cb98270-05c5-11ec-b64d-02af3d83c7bf:1befca12-05c5-11ec-be10-02af3d83c7bf"
+  },
+  {
+   "no": 28,
+   "name": "Component1:1/Body1",
+   "id": "1cb64e26-05c5-11ec-876e-02af3d83c7bf:1bef067a-05c5-11ec-a367-02af3d83c7bf"
+  }
+ ],
+ "bases": [
+  [
+   3,
+   15
+  ],
+  [
+   15,
+   28
+  ],
+  [
+   26,
+   28
+  ],
+  [
+   23,
+   26
+  ],
+  [
+   15,
+   21
+  ],
+  [
+   11,
+   15,
+   23,
+   26
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   7,
+   15
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   15,
+   22,
+   26
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   13,
+   26
+  ],
+  [
+   3,
+   6,
+   15
+  ],
+  [
+   15,
+   20,
+   23
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   23,
+   25
+  ],
+  [
+   13,
+   14,
+   26,
+   28
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   11,
+   12,
+   23
+  ],
+  [
+   15,
+   16,
+   26,
+   28
+  ],
+  [
+   15,
+   17,
+   26,
+   28
+  ],
+  [
+   15,
+   18,
+   28
+  ],
+  [
+   8,
+   10,
+   11
+  ],
+  [
+   26,
+   27,
+   28
+  ],
+  [
+   8,
+   9,
+   11
+  ],
+  [
+   15,
+   19,
+   23
+  ]
+ ]
+}

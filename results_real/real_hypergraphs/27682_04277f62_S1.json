@@ -1,0 +1,204 @@
+{
+ "assembly": "27682_04277f62",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "aro posterior (1):1/Body2",
+   "id": "c5c05818-05c7-11ec-93cf-0690942d3ea3:c5afb670-05c7-11ec-9f56-0690942d3ea3"
+  },
+  {
+   "no": 2,
+   "name": "aro posterior (1):1/Body11",
+   "id": "c5c05818-05c7-11ec-93cf-0690942d3ea3:c5b02be2-05c7-11ec-ae66-0690942d3ea3"
+  },
+  {
+   "no": 3,
+   "name": "tapon2 (1):1/Body1",
+   "id": "c5bf1f98-05c7-11ec-a627-0690942d3ea3:c5af8f74-05c7-11ec-9977-0690942d3ea3"
+  },
+  {
+   "no": 4,
+   "name": "CONECTOR DE TIMON:2/Body1",
+   "id": "c5bf94c6-05c7-11ec-b2e3-0690942d3ea3:c59ccad8-05c7-11ec-a328-0690942d3ea3"
+  },
+  {
+   "no": 5,
+   "name": "llanta posterior:1/Body1",
+   "id": "c5beaa68-05c7-11ec-9755-0690942d3ea3:c5af1a1e-05c7-11ec-97f5-0690942d3ea3"
+  },
+  {
+   "no": 6,
+   "name": "mango:1/Body2",
+   "id": "c5b75768-05c7-11ec-8b09-0690942d3ea3:c5a025f4-05c7-11ec-ac97-0690942d3ea3"
+  },
+  {
+   "no": 7,
+   "name": "manguito:1/Body1",
+   "id": "c5b88fe6-05c7-11ec-b21d-0690942d3ea3:c5a1acc0-05c7-11ec-9eb4-0690942d3ea3"
+  },
+  {
+   "no": 8,
+   "name": "pasa eje:1/Body3",
+   "id": "c5b7f3a8-05c7-11ec-a4d3-0690942d3ea3:c5a1376c-05c7-11ec-b83d-0690942d3ea3"
+  },
+  {
+   "no": 9,
+   "name": "mango:1/Body1",
+   "id": "c5b75768-05c7-11ec-8b09-0690942d3ea3:c59f89e8-05c7-11ec-8f40-0690942d3ea3"
+  },
+  {
+   "no": 10,
+   "name": "manguito:1/Body2",
+   "id": "c5b88fe6-05c7-11ec-b21d-0690942d3ea3:c5a6b636-05c7-11ec-82f5-0690942d3ea3"
+  },
+  {
+   "no": 11,
+   "name": "pasa eje:1/Body1",
+   "id": "c5b7f3a8-05c7-11ec-a4d3-0690942d3ea3:c5a09b5c-05c7-11ec-a17c-0690942d3ea3"
+  },
+  {
+   "no": 12,
+   "name": "tapones:1/Body1",
+   "id": "c5b5d0ca-05c7-11ec-bb0c-0690942d3ea3:c5ae08ba-05c7-11ec-a265-0690942d3ea3"
+  },
+  {
+   "no": 13,
+   "name": "esqueleto principal:1/Body3",
+   "id": "c5b55b9a-05c7-11ec-8530-0690942d3ea3:c59db502-05c7-11ec-8a20-0690942d3ea3"
+  },
+  {
+   "no": 14,
+   "name": "pin asiento:1/Body1",
+   "id": "c5b61ee6-05c7-11ec-b1d1-0690942d3ea3:c59e2a40-05c7-11ec-9907-0690942d3ea3"
+  },
+  {
+   "no": 15,
+   "name": "esqueleto principal:1/Body2",
+   "id": "c5b55b9a-05c7-11ec-8530-0690942d3ea3:c59d3ffe-05c7-11ec-a6d3-0690942d3ea3"
+  },
+  {
+   "no": 16,
+   "name": "esqueleto principal:1/Body1",
+   "id": "c5b55b9a-05c7-11ec-8530-0690942d3ea3:c59d192c-05c7-11ec-8f83-0690942d3ea3"
+  },
+  {
+   "no": 17,
+   "name": "tapones (1):1/Body1",
+   "id": "c5c009f6-05c7-11ec-a994-0690942d3ea3:c5aea4dc-05c7-11ec-8e48-0690942d3ea3"
+  },
+  {
+   "no": 18,
+   "name": "tapon2:1/Body1",
+   "id": "c5b5a9b6-05c7-11ec-8a67-0690942d3ea3:c5acd052-05c7-11ec-b551-0690942d3ea3"
+  },
+  {
+   "no": 19,
+   "name": "eje union:1/Body1",
+   "id": "c5b50d82-05c7-11ec-98bf-0690942d3ea3:c5ade1c0-05c7-11ec-bfcb-0690942d3ea3"
+  },
+  {
+   "no": 20,
+   "name": "CONECTOR DE TIMON:1/Body1",
+   "id": "c5b4231c-05c7-11ec-b48e-0690942d3ea3:c59ccad8-05c7-11ec-a328-0690942d3ea3"
+  },
+  {
+   "no": 21,
+   "name": "aro posterior:1/Body11",
+   "id": "c5b386e4-05c7-11ec-8da1-0690942d3ea3:c5ad93f0-05c7-11ec-86c2-0690942d3ea3"
+  },
+  {
+   "no": 22,
+   "name": "llanta posterior (1):1/Body1",
+   "id": "c5c11b66-05c7-11ec-9962-0690942d3ea3:c5b079e6-05c7-11ec-937d-0690942d3ea3"
+  },
+  {
+   "no": 23,
+   "name": "aro posterior:1/Body2",
+   "id": "c5b386e4-05c7-11ec-8da1-0690942d3ea3:c5ad1e58-05c7-11ec-aec3-0690942d3ea3"
+  },
+  {
+   "no": 24,
+   "name": "aro delantero:1/Body10",
+   "id": "c5b2ea98-05c7-11ec-ba1a-0690942d3ea3:c59bb9a8-05c7-11ec-8b8a-0690942d3ea3"
+  },
+  {
+   "no": 25,
+   "name": "llanta delantera:1/Body1",
+   "id": "c5be0e28-05c7-11ec-ad21-0690942d3ea3:c5b0ef00-05c7-11ec-8f94-0690942d3ea3"
+  },
+  {
+   "no": 26,
+   "name": "pedal:1/Body3",
+   "id": "c5b66d08-05c7-11ec-a40c-0690942d3ea3:c59eed9e-05c7-11ec-81e4-0690942d3ea3"
+  },
+  {
+   "no": 27,
+   "name": "pedal:1/Body2",
+   "id": "c5b66d08-05c7-11ec-a40c-0690942d3ea3:c59e5140-05c7-11ec-b1cd-0690942d3ea3"
+  },
+  {
+   "no": 28,
+   "name": "ASIENTO:1/Body2",
+   "id": "c5b44a2e-05c7-11ec-ab07-0690942d3ea3:c5abe63e-05c7-11ec-9c76-0690942d3ea3"
+  }
+ ],
+ "bases": [
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   3,
+   16
+  ],
+  [
+   12,
+   16
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   18,
+   20
+  ],
+  [
+   17,
+   23
+  ],
+  [
+   22,
+   23
+  ],
+  [
+   8,
+   24
+  ],
+  [
+   24,
+   25
+  ],
+  [
+   13,
+   28
+  ],
+  [
+   14,
+   28
+  ]
+ ]
+}

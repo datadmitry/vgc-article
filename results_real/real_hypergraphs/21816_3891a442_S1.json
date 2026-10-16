@@ -1,0 +1,180 @@
+{
+ "assembly": "21816_3891a442",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "M5 Shoulder Screw v2 v1 (1):1/Body2",
+   "id": "2323be14-05d6-11ec-ad3b-0a0f9bde129b:230d9e14-05d6-11ec-a1c9-0a0f9bde129b"
+  },
+  {
+   "no": 2,
+   "name": "Piston v1:3/Body1",
+   "id": "2324cf78-05d6-11ec-b74f-0a0f9bde129b:230ed682-05d6-11ec-954b-0a0f9bde129b"
+  },
+  {
+   "no": 3,
+   "name": "Piston v1:2/Body1",
+   "id": "23248164-05d6-11ec-bfa9-0a0f9bde129b:230ed682-05d6-11ec-954b-0a0f9bde129b"
+  },
+  {
+   "no": 4,
+   "name": "Piston v1:1/Body1",
+   "id": "2324333a-05d6-11ec-ab6e-0a0f9bde129b:230ed682-05d6-11ec-954b-0a0f9bde129b"
+  },
+  {
+   "no": 5,
+   "name": "M5 Shoulder Screw v2 v1 (1):1/Body1",
+   "id": "2323be14-05d6-11ec-ad3b-0a0f9bde129b:230d4fe4-05d6-11ec-ae0e-0a0f9bde129b"
+  },
+  {
+   "no": 6,
+   "name": "M5 Shoulder Screw v2 v1 (1):1/Body3",
+   "id": "2323be14-05d6-11ec-ad3b-0a0f9bde129b:230dec38-05d6-11ec-9055-0a0f9bde129b"
+  },
+  {
+   "no": 7,
+   "name": "Cylinder - Horizontal v1:1/Body1",
+   "id": "232348de-05d6-11ec-8e17-0a0f9bde129b:231da3ca-05d6-11ec-9e9e-0a0f9bde129b"
+  },
+  {
+   "no": 8,
+   "name": "Flywheel Web v1:1/Body1",
+   "id": "2322fac6-05d6-11ec-ba0a-0a0f9bde129b:230f24ba-05d6-11ec-967c-0a0f9bde129b"
+  },
+  {
+   "no": 9,
+   "name": "Flywheel Rim v1 v1:1/Body1",
+   "id": "2322ac9a-05d6-11ec-8371-0a0f9bde129b:230efdc0-05d6-11ec-ba0a-0a0f9bde129b"
+  },
+  {
+   "no": 10,
+   "name": "Flywheel Post v1:1/Body1",
+   "id": "23223768-05d6-11ec-ae25-0a0f9bde129b:231d55c2-05d6-11ec-a3c2-0a0f9bde129b"
+  },
+  {
+   "no": 11,
+   "name": "M5 Shoulder Screw v2 v1:1/Body2",
+   "id": "231fc66e-05d6-11ec-9570-0a0f9bde129b:231b59c2-05d6-11ec-b440-0a0f9bde129b"
+  },
+  {
+   "no": 12,
+   "name": "M5 Shoulder Screw v2 v1:1/Body1",
+   "id": "231fc66e-05d6-11ec-9570-0a0f9bde129b:231b32b0-05d6-11ec-a5fc-0a0f9bde129b"
+  },
+  {
+   "no": 13,
+   "name": "M5 Shoulder Screw v2 v1:1/Body3",
+   "id": "231fc66e-05d6-11ec-9570-0a0f9bde129b:231b80b6-05d6-11ec-9cf3-0a0f9bde129b"
+  },
+  {
+   "no": 14,
+   "name": "Cylinder - Vertical v1:1/Body1",
+   "id": "231f784c-05d6-11ec-a72c-0a0f9bde129b:231dcab0-05d6-11ec-9d06-0a0f9bde129b"
+  },
+  {
+   "no": 15,
+   "name": "Valve Port Block v1:1/Body1",
+   "id": "231f2a2c-05d6-11ec-b6d0-0a0f9bde129b:231c4400-05d6-11ec-9194-0a0f9bde129b"
+  },
+  {
+   "no": 16,
+   "name": "Base v1:1/Body1",
+   "id": "231edc0a-05d6-11ec-824c-0a0f9bde129b:231c6b34-05d6-11ec-99d8-0a0f9bde129b"
+  },
+  {
+   "no": 17,
+   "name": "90128A232 v1:2/Body1",
+   "id": "2320b0d0-05d6-11ec-8c27-0a0f9bde129b:230f731a-05d6-11ec-a9ee-0a0f9bde129b"
+  },
+  {
+   "no": 18,
+   "name": "90128A232 v1:3/Body1",
+   "id": "232125fe-05d6-11ec-b532-0a0f9bde129b:230f731a-05d6-11ec-a9ee-0a0f9bde129b"
+  },
+  {
+   "no": 19,
+   "name": "90128A232 v1:4/Body1",
+   "id": "2321c23a-05d6-11ec-9743-0a0f9bde129b:230f731a-05d6-11ec-a9ee-0a0f9bde129b"
+  },
+  {
+   "no": 20,
+   "name": "90128A232 v1:1/Body1",
+   "id": "2320148c-05d6-11ec-b91a-0a0f9bde129b:230f731a-05d6-11ec-a9ee-0a0f9bde129b"
+  }
+ ],
+ "bases": [
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   6,
+   10
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   2,
+   14
+  ],
+  [
+   3,
+   14
+  ],
+  [
+   4,
+   14
+  ],
+  [
+   12,
+   15
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   10,
+   16
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   16,
+   19
+  ],
+  [
+   16,
+   20
+  ]
+ ]
+}

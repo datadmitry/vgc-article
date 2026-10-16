@@ -1,0 +1,119 @@
+{
+ "parts": [
+  "Tank Top",
+  "Mouthpiece",
+  "Tank Glass Case",
+  "Airflow Chambers",
+  "Juice absorber",
+  "Tank Stem",
+  "atomizer",
+  "atomizer2",
+  "atomizer1",
+  "atomizer air flow",
+  "atomizer casing",
+  "connector",
+  "Tank/Battery Adapter",
+  "Case Lock 4",
+  "Casing (1)",
+  "Case Lock 3",
+  "Case Lock 2",
+  "Case Lock 1",
+  "Screen",
+  "Battery",
+  "battery",
+  "Main Body",
+  "Button"
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   11
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   7,
+   13
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   13,
+   22
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   15,
+   18
+  ],
+  [
+   15,
+   19
+  ],
+  [
+   15,
+   20,
+   22
+  ],
+  [
+   15,
+   21,
+   22
+  ],
+  [
+   22,
+   23
+  ]
+ ]
+}

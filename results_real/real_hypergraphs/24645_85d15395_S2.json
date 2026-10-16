@@ -1,0 +1,83 @@
+{
+ "assembly": "24645_85d15395",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Hook",
+   "id": "root:7ea2e852-05c8-11ec-8dce-06368d9f66a5"
+  },
+  {
+   "no": 2,
+   "name": "Adjustable Knot",
+   "id": "root:7ea57f98-05c8-11ec-9b4f-06368d9f66a5"
+  },
+  {
+   "no": 3,
+   "name": "Knot",
+   "id": "root:7ea50a12-05c8-11ec-82fe-06368d9f66a5"
+  },
+  {
+   "no": 4,
+   "name": "Axel 1",
+   "id": "root:7ea187b4-05c8-11ec-95b7-06368d9f66a5"
+  },
+  {
+   "no": 5,
+   "name": "Stand L",
+   "id": "root:7ea1d67a-05c8-11ec-9ffb-06368d9f66a5"
+  },
+  {
+   "no": 6,
+   "name": "Stand R",
+   "id": "root:7ea81776-05c8-11ec-97e9-06368d9f66a5"
+  },
+  {
+   "no": 7,
+   "name": "Axel 2",
+   "id": "root:7ea0eb8c-05c8-11ec-bba9-06368d9f66a5"
+  },
+  {
+   "no": 8,
+   "name": "Fork L",
+   "id": "root:7ea09d70-05c8-11ec-8876-06368d9f66a5"
+  },
+  {
+   "no": 9,
+   "name": "Fork R",
+   "id": "root:7ea02898-05c8-11ec-8290-06368d9f66a5"
+  }
+ ],
+ "bases": [
+  [
+   4,
+   6,
+   9
+  ],
+  [
+   4,
+   8,
+   9
+  ],
+  [
+   4,
+   5,
+   8
+  ],
+  [
+   1,
+   2,
+   7
+  ],
+  [
+   1,
+   3,
+   7
+  ],
+  [
+   7,
+   8,
+   9
+  ]
+ ]
+}

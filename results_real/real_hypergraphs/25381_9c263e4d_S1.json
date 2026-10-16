@@ -1,0 +1,99 @@
+{
+ "assembly": "25381_9c263e4d",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Part17_MeatGrinder v1:1/Body1",
+   "id": "7dcdc064-0538-11ec-89ea-0aa144729c8d:7d86f39a-0538-11ec-ae9b-0aa144729c8d"
+  },
+  {
+   "no": 2,
+   "name": "Part11_MeatGrinder v1:1/Body1",
+   "id": "7dcfe348-0538-11ec-8ed6-0aa144729c8d:7dc3fccc-0538-11ec-8995-0aa144729c8d"
+  },
+  {
+   "no": 3,
+   "name": "Part16_MeatGrinder v1:1/Body1",
+   "id": "7dcf1ff8-0538-11ec-a509-0aa144729c8d:7db99c66-0538-11ec-8249-0aa144729c8d"
+  },
+  {
+   "no": 4,
+   "name": "Part14_MeatGrinder v1:1/Body1",
+   "id": "7dcbc498-0538-11ec-9cf7-0aa144729c8d:7da79b92-0538-11ec-a60d-0aa144729c8d"
+  },
+  {
+   "no": 5,
+   "name": "Part15_MeatGrinder v1:1/Body1",
+   "id": "7dcd7248-0538-11ec-9397-0aa144729c8d:7db6682e-0538-11ec-9fdc-0aa144729c8d"
+  },
+  {
+   "no": 6,
+   "name": "Part13_MeatGrinder v1:1/Body1",
+   "id": "7dccfd22-0538-11ec-a595-0aa144729c8d:7db5a4fa-0538-11ec-887e-0aa144729c8d"
+  },
+  {
+   "no": 7,
+   "name": "Component6:1/Body1",
+   "id": "7dc89046-0538-11ec-b677-0aa144729c8d:7dc4c078-0538-11ec-b39c-0aa144729c8d"
+  },
+  {
+   "no": 8,
+   "name": "Part12_MeatGrinder v1:1/Body1",
+   "id": "7dc90576-0538-11ec-801a-0aa144729c8d:7dba38f4-0538-11ec-ba24-0aa144729c8d"
+  },
+  {
+   "no": 9,
+   "name": "Component3:1/Body1",
+   "id": "7dc757c8-0538-11ec-afee-0aa144729c8d:7db68fe4-0538-11ec-a178-0aa144729c8d"
+  },
+  {
+   "no": 10,
+   "name": "Part10_MeatGrinder v1:1/Body1",
+   "id": "7dd07f8a-0538-11ec-923e-0aa144729c8d:7dba11f0-0538-11ec-9cf4-0aa144729c8d"
+  },
+  {
+   "no": 11,
+   "name": "Component1:1/Body1",
+   "id": "7dc5f875-0538-11ec-84ed-0aa144729c8d:7da97014-0538-11ec-85a7-0aa144729c8d"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   4,
+   11
+  ],
+  [
+   7,
+   11
+  ],
+  [
+   8,
+   11
+  ]
+ ]
+}

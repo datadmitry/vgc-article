@@ -1,0 +1,76 @@
+{
+ "assembly": "27438_0501e5dc",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "stand (1):1/Body1",
+   "id": "fee91f70-0568-11ec-832a-0ad1b0555297:fede718a-0568-11ec-ba4e-0ad1b0555297"
+  },
+  {
+   "no": 2,
+   "name": "pin1:2/Body1",
+   "id": "feea09d8-0568-11ec-bbc8-0ad1b0555297:feddfbdc-0568-11ec-8bed-0ad1b0555297"
+  },
+  {
+   "no": 3,
+   "name": "pin1:1/Body1",
+   "id": "feea30e8-0568-11ec-9349-0ad1b0555297:feddfbdc-0568-11ec-8bed-0ad1b0555297"
+  },
+  {
+   "no": 4,
+   "name": "pin1:3/Body1",
+   "id": "fee8f85c-0568-11ec-9d57-0ad1b0555297:feddfbdc-0568-11ec-8bed-0ad1b0555297"
+  },
+  {
+   "no": 5,
+   "name": "screw:2/Body1",
+   "id": "fee6fca4-0568-11ec-a58b-0ad1b0555297:fee0e24c-0568-11ec-a960-0ad1b0555297"
+  },
+  {
+   "no": 6,
+   "name": "stand base:1/Body1",
+   "id": "fee3ef5e-0568-11ec-9439-0ad1b0555297:fee2900a-0568-11ec-91e0-0ad1b0555297"
+  },
+  {
+   "no": 7,
+   "name": "stand camera:1/Body1",
+   "id": "fee43d6e-0568-11ec-a831-0ad1b0555297:fee1307e-0568-11ec-ba83-0ad1b0555297"
+  },
+  {
+   "no": 8,
+   "name": "wing screw:1/Body1",
+   "id": "fee723a2-0568-11ec-826e-0ad1b0555297:fedf0da8-0568-11ec-9a67-0ad1b0555297"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   8
+  ]
+ ]
+}

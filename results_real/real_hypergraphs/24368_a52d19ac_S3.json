@@ -1,0 +1,237 @@
+{
+ "assembly": "24368_a52d19ac",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "book in",
+   "id": "root:16d96534-0568-11ec-a764-02052889e3af"
+  },
+  {
+   "no": 2,
+   "name": "book cover",
+   "id": "root:16da016c-0568-11ec-a99d-02052889e3af"
+  },
+  {
+   "no": 3,
+   "name": "eraser head",
+   "id": "root:16d853da-0568-11ec-931b-02052889e3af"
+  },
+  {
+   "no": 4,
+   "name": "eraser body",
+   "id": "root:16d8effa-0568-11ec-96d4-02052889e3af"
+  },
+  {
+   "no": 5,
+   "name": "penfront",
+   "id": "root:16d3e6ee-0568-11ec-b6aa-02052889e3af"
+  },
+  {
+   "no": 6,
+   "name": "penhead",
+   "id": "root:16d45c22-0568-11ec-b38c-02052889e3af"
+  },
+  {
+   "no": 7,
+   "name": "penbody",
+   "id": "root:16d371c0-0568-11ec-8745-02052889e3af"
+  },
+  {
+   "no": 8,
+   "name": "penend",
+   "id": "root:16d4d146-0568-11ec-9ec2-02052889e3af"
+  },
+  {
+   "no": 9,
+   "name": "base middle",
+   "id": "root:16d2ae86-0568-11ec-b048-02052889e3af"
+  },
+  {
+   "no": 10,
+   "name": "sticker",
+   "id": "root:16d79068-0568-11ec-8585-02052889e3af"
+  },
+  {
+   "no": 11,
+   "name": "base back",
+   "id": "root:16d1eb2e-0568-11ec-9d2c-02052889e3af"
+  },
+  {
+   "no": 12,
+   "name": "base front",
+   "id": "root:16d14eee-0568-11ec-898b-02052889e3af"
+  },
+  {
+   "no": 13,
+   "name": "middle right",
+   "id": "root:16cf7a14-0568-11ec-8763-02052889e3af"
+  },
+  {
+   "no": 14,
+   "name": "middle left",
+   "id": "root:16c0fb28-0568-11ec-a8b5-02052889e3af"
+  },
+  {
+   "no": 15,
+   "name": "st 4",
+   "id": "root:16c08612-0568-11ec-ad17-02052889e3af"
+  },
+  {
+   "no": 16,
+   "name": "st 5",
+   "id": "root:16c010d2-0568-11ec-a8c7-02052889e3af"
+  },
+  {
+   "no": 17,
+   "name": "st 3",
+   "id": "root:16bfc2b6-0568-11ec-8e20-02052889e3af"
+  },
+  {
+   "no": 18,
+   "name": "st 6",
+   "id": "root:16bf749e-0568-11ec-972b-02052889e3af"
+  },
+  {
+   "no": 19,
+   "name": "st 1",
+   "id": "root:16beff76-0568-11ec-a440-02052889e3af"
+  },
+  {
+   "no": 20,
+   "name": "st 2",
+   "id": "root:16beb14c-0568-11ec-81c9-02052889e3af"
+  },
+  {
+   "no": 21,
+   "name": "side left",
+   "id": "root:16be6334-0568-11ec-b41f-02052889e3af"
+  },
+  {
+   "no": 22,
+   "name": "side right",
+   "id": "root:16be14f6-0568-11ec-8142-02052889e3af"
+  },
+  {
+   "no": 23,
+   "name": "stading right",
+   "id": "root:16b0cea8-0568-11ec-a5e8-02052889e3af"
+  },
+  {
+   "no": 24,
+   "name": "scisor1",
+   "id": "root:16da9dba-0568-11ec-9c6b-02052889e3af"
+  },
+  {
+   "no": 25,
+   "name": "stading left",
+   "id": "root:16af9654-0568-11ec-9338-02052889e3af"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   9
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   2,
+   9,
+   12
+  ],
+  [
+   2,
+   9,
+   11
+  ],
+  [
+   2,
+   9,
+   11,
+   25
+  ],
+  [
+   9,
+   11,
+   12,
+   23
+  ],
+  [
+   9,
+   18
+  ],
+  [
+   9,
+   19
+  ],
+  [
+   9,
+   20
+  ],
+  [
+   9,
+   16
+  ],
+  [
+   9,
+   17
+  ],
+  [
+   9,
+   15
+  ],
+  [
+   9,
+   22
+  ],
+  [
+   2,
+   9,
+   21
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   9,
+   14
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   5,
+   7,
+   25
+  ],
+  [
+   5,
+   6
+  ]
+ ]
+}

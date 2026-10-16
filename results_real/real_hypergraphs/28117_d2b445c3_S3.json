@@ -1,0 +1,267 @@
+{
+ "assembly": "28117_d2b445c3",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Chincheta (1) (2)",
+   "id": "root:765c6d28-060d-11ec-a48c-0ac00e04190b"
+  },
+  {
+   "no": 2,
+   "name": "Body30",
+   "id": "root:765cbb4a-060d-11ec-a924-0ac00e04190b"
+  },
+  {
+   "no": 3,
+   "name": "Chincheta (1)",
+   "id": "root:765abf76-060d-11ec-8706-0ac00e04190b"
+  },
+  {
+   "no": 4,
+   "name": "Body20",
+   "id": "root:7659600c-060d-11ec-8ac5-0ac00e04190b"
+  },
+  {
+   "no": 5,
+   "name": "Body23",
+   "id": "root:7659fc54-060d-11ec-9102-0ac00e04190b"
+  },
+  {
+   "no": 6,
+   "name": "Chincheta",
+   "id": "root:7659ae4c-060d-11ec-a52a-0ac00e04190b"
+  },
+  {
+   "no": 7,
+   "name": "Pieza 3 (1)",
+   "id": "root:7658eade-060d-11ec-adf2-0ac00e04190b"
+  },
+  {
+   "no": 8,
+   "name": "Chincheta (1) (1) (1)",
+   "id": "root:765bf7f6-060d-11ec-868c-0ac00e04190b"
+  },
+  {
+   "no": 9,
+   "name": "Pieza 3",
+   "id": "root:76589cb6-060d-11ec-b5b3-0ac00e04190b"
+  },
+  {
+   "no": 10,
+   "name": "Chincheta (1) (1)",
+   "id": "root:765b34a2-060d-11ec-815d-0ac00e04190b"
+  },
+  {
+   "no": 11,
+   "name": "Pieza 2 (1)",
+   "id": "root:76582798-060d-11ec-9628-0ac00e04190b"
+  },
+  {
+   "no": 12,
+   "name": "Pieza 1 (1)",
+   "id": "root:7657d95a-060d-11ec-a04b-0ac00e04190b"
+  },
+  {
+   "no": 13,
+   "name": "Body24",
+   "id": "root:765a7162-060d-11ec-96d5-0ac00e04190b"
+  },
+  {
+   "no": 14,
+   "name": "Body14",
+   "id": "root:76573d0c-060d-11ec-823d-0ac00e04190b"
+  },
+  {
+   "no": 15,
+   "name": "Body15",
+   "id": "root:76578b2c-060d-11ec-8031-0ac00e04190b"
+  },
+  {
+   "no": 16,
+   "name": "Body12",
+   "id": "root:7656a0f4-060d-11ec-8c05-0ac00e04190b"
+  },
+  {
+   "no": 17,
+   "name": "Body13",
+   "id": "root:7656eee4-060d-11ec-8faa-0ac00e04190b"
+  },
+  {
+   "no": 18,
+   "name": "Tuerca (1)",
+   "id": "root:765652a4-060d-11ec-b8a9-0ac00e04190b"
+  },
+  {
+   "no": 19,
+   "name": "Tuerca",
+   "id": "root:76562bba-060d-11ec-8a7b-0ac00e04190b"
+  },
+  {
+   "no": 20,
+   "name": "Pieza 4 abrazaderas (1)",
+   "id": "root:7655b688-060d-11ec-8f55-0ac00e04190b"
+  },
+  {
+   "no": 21,
+   "name": "Pieza 4 abrazaderas",
+   "id": "root:76554152-060d-11ec-833a-0ac00e04190b"
+  },
+  {
+   "no": 22,
+   "name": "Pieza 4 (1)",
+   "id": "root:76551a3a-060d-11ec-8c33-0ac00e04190b"
+  },
+  {
+   "no": 23,
+   "name": "Pieza 4 cabeza",
+   "id": "root:7654cbfe-060d-11ec-a515-0ac00e04190b"
+  },
+  {
+   "no": 24,
+   "name": "Pieza 4",
+   "id": "root:765197dc-060d-11ec-b646-0ac00e04190b"
+  },
+  {
+   "no": 25,
+   "name": "Pieza 1",
+   "id": "root:765170da-060d-11ec-906a-0ac00e04190b"
+  },
+  {
+   "no": 26,
+   "name": "Chinchetaa",
+   "id": "root:765b82ca-060d-11ec-9579-0ac00e04190b"
+  },
+  {
+   "no": 27,
+   "name": "Pieza 2",
+   "id": "root:7650fb70-060d-11ec-9f81-0ac00e04190b"
+  }
+ ],
+ "bases": [
+  [
+   12,
+   22
+  ],
+  [
+   22,
+   24
+  ],
+  [
+   24,
+   25
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   11,
+   25,
+   27
+  ],
+  [
+   7,
+   24,
+   27
+  ],
+  [
+   9,
+   11,
+   22
+  ],
+  [
+   16,
+   22,
+   24
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   22,
+   23,
+   24
+  ],
+  [
+   16,
+   20,
+   22,
+   24
+  ],
+  [
+   16,
+   21,
+   22,
+   24
+  ],
+  [
+   4,
+   7,
+   9,
+   11
+  ],
+  [
+   16,
+   18,
+   21
+  ],
+  [
+   16,
+   17,
+   19,
+   20
+  ],
+  [
+   2,
+   11,
+   12,
+   25
+  ],
+  [
+   4,
+   6,
+   11
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   2,
+   3,
+   11
+  ],
+  [
+   25,
+   26
+  ],
+  [
+   1,
+   2,
+   27
+  ],
+  [
+   4,
+   5,
+   27
+  ],
+  [
+   7,
+   8
+  ]
+ ]
+}

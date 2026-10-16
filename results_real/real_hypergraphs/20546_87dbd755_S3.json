@@ -1,0 +1,355 @@
+{
+ "assembly": "20546_87dbd755",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "socket:10/Body1",
+   "id": "5b0bd88a-058e-11ec-b789-061e4e83ef1b:5a5496e2-058e-11ec-8c48-061e4e83ef1b"
+  },
+  {
+   "no": 2,
+   "name": "Sholder:2/Body1",
+   "id": "5b0dd474-058e-11ec-bd63-061e4e83ef1b:5a4de012-058e-11ec-93be-061e4e83ef1b"
+  },
+  {
+   "no": 3,
+   "name": "socket:9/Body1",
+   "id": "5b060c2e-058e-11ec-9d66-061e4e83ef1b:5a5496e2-058e-11ec-8c48-061e4e83ef1b"
+  },
+  {
+   "no": 4,
+   "name": "weapon-end:2/Body1",
+   "id": "5b07e0f0-058e-11ec-a192-061e4e83ef1b:5a6bc80c-058e-11ec-aa14-061e4e83ef1b"
+  },
+  {
+   "no": 5,
+   "name": "socket:6/Body1",
+   "id": "5afc4828-058e-11ec-ae0d-061e4e83ef1b:5a5496e2-058e-11ec-8c48-061e4e83ef1b"
+  },
+  {
+   "no": 6,
+   "name": "foot:2/Body1",
+   "id": "5b019f5c-058e-11ec-bce7-061e4e83ef1b:5a6f2362-058e-11ec-bdab-061e4e83ef1b"
+  },
+  {
+   "no": 7,
+   "name": "leg v1:2/Body1",
+   "id": "5b106c6c-058e-11ec-9f8a-061e4e83ef1b:5a5903b6-058e-11ec-ab17-061e4e83ef1b"
+  },
+  {
+   "no": 8,
+   "name": "pin-925:2/Body1",
+   "id": "5af78d36-058e-11ec-ba8f-061e4e83ef1b:5a74a19c-058e-11ec-97bc-061e4e83ef1b"
+  },
+  {
+   "no": 9,
+   "name": "socket:8/Body1",
+   "id": "5affca98-058e-11ec-be5f-061e4e83ef1b:5a5496e2-058e-11ec-8c48-061e4e83ef1b"
+  },
+  {
+   "no": 10,
+   "name": "socket:4/Body1",
+   "id": "5af5dfa6-058e-11ec-b388-061e4e83ef1b:5a5496e2-058e-11ec-8c48-061e4e83ef1b"
+  },
+  {
+   "no": 11,
+   "name": "leg v1:1/Body1",
+   "id": "5aeeb394-058e-11ec-ba20-061e4e83ef1b:5a5903b6-058e-11ec-ab17-061e4e83ef1b"
+  },
+  {
+   "no": 12,
+   "name": "socket:7/Body1",
+   "id": "5afe1d02-058e-11ec-8174-061e4e83ef1b:5a5496e2-058e-11ec-8c48-061e4e83ef1b"
+  },
+  {
+   "no": 13,
+   "name": "socket:2/Body1",
+   "id": "5aed2cf8-058e-11ec-9fcc-061e4e83ef1b:5a5496e2-058e-11ec-8c48-061e4e83ef1b"
+  },
+  {
+   "no": 14,
+   "name": "pin:2/Body1",
+   "id": "5aeb7f46-058e-11ec-a66c-061e4e83ef1b:5a4f8e0c-058e-11ec-80e9-061e4e83ef1b"
+  },
+  {
+   "no": 15,
+   "name": "Thigh:2/Body1",
+   "id": "5ae9d19c-058e-11ec-91b1-061e4e83ef1b:5a681e86-058e-11ec-b6c6-061e4e83ef1b"
+  },
+  {
+   "no": 16,
+   "name": "foot:1/Body1",
+   "id": "5ae1bb58-058e-11ec-bfc4-061e4e83ef1b:5a6f2362-058e-11ec-bdab-061e4e83ef1b"
+  },
+  {
+   "no": 17,
+   "name": "socket:1/Body1",
+   "id": "5ae034ac-058e-11ec-9d68-061e4e83ef1b:5a5496e2-058e-11ec-8c48-061e4e83ef1b"
+  },
+  {
+   "no": 18,
+   "name": "pin:1/Body1",
+   "id": "5ade5fde-058e-11ec-8b77-061e4e83ef1b:5a4f8e0c-058e-11ec-80e9-061e4e83ef1b"
+  },
+  {
+   "no": 19,
+   "name": "Thigh:1/Body1",
+   "id": "5adcd958-058e-11ec-b5de-061e4e83ef1b:5a681e86-058e-11ec-b6c6-061e4e83ef1b"
+  },
+  {
+   "no": 20,
+   "name": "weapon-end:1/Body1",
+   "id": "5ad5ad5a-058e-11ec-8f22-061e4e83ef1b:5a6bc80c-058e-11ec-aa14-061e4e83ef1b"
+  },
+  {
+   "no": 21,
+   "name": "socket:5/Body1",
+   "id": "5af87798-058e-11ec-b6a8-061e4e83ef1b:5a5496e2-058e-11ec-8c48-061e4e83ef1b"
+  },
+  {
+   "no": 22,
+   "name": "Face:1/Body1",
+   "id": "5acde558-058e-11ec-8619-061e4e83ef1b:5a89b03e-058e-11ec-a3cc-061e4e83ef1b"
+  },
+  {
+   "no": 23,
+   "name": "head:1/Body1",
+   "id": "5ad42734-058e-11ec-b961-061e4e83ef1b:5a558128-058e-11ec-98ab-061e4e83ef1b"
+  },
+  {
+   "no": 24,
+   "name": "upper-neck:1/Body1",
+   "id": "5accd3ac-058e-11ec-8bfa-061e4e83ef1b:5a588e24-058e-11ec-8ca2-061e4e83ef1b"
+  },
+  {
+   "no": 25,
+   "name": "top-head1-2:1/Body1",
+   "id": "5aca62cc-058e-11ec-b623-061e4e83ef1b:5a566b70-058e-11ec-b9af-061e4e83ef1b"
+  },
+  {
+   "no": 26,
+   "name": "spike:1/Body1",
+   "id": "5ad203d2-058e-11ec-b27b-061e4e83ef1b:5a9744be-058e-11ec-8cc9-061e4e83ef1b"
+  },
+  {
+   "no": 27,
+   "name": "pin-925:3/Body1",
+   "id": "5afb5dd2-058e-11ec-8db7-061e4e83ef1b:5a74a19c-058e-11ec-97bc-061e4e83ef1b"
+  },
+  {
+   "no": 28,
+   "name": "neck:1/Body1",
+   "id": "5ac7a38a-058e-11ec-9a69-061e4e83ef1b:5a529b36-058e-11ec-8cfb-061e4e83ef1b"
+  },
+  {
+   "no": 29,
+   "name": "pin:4/Body1",
+   "id": "5afa2546-058e-11ec-967a-061e4e83ef1b:5a4f8e0c-058e-11ec-80e9-061e4e83ef1b"
+  },
+  {
+   "no": 30,
+   "name": "weapon:1/Body1",
+   "id": "5abb959c-058e-11ec-955a-061e4e83ef1b:5a50ed26-058e-11ec-ad30-061e4e83ef1b"
+  },
+  {
+   "no": 31,
+   "name": "Sholder:1/Body1",
+   "id": "5ab8fd86-058e-11ec-b611-061e4e83ef1b:5a4de012-058e-11ec-93be-061e4e83ef1b"
+  },
+  {
+   "no": 32,
+   "name": "socket:3/Body1",
+   "id": "5ab7ec14-058e-11ec-acf2-061e4e83ef1b:5a5496e2-058e-11ec-8c48-061e4e83ef1b"
+  },
+  {
+   "no": 33,
+   "name": "upper-body:1/Body1",
+   "id": "5ab3f480-058e-11ec-98df-061e4e83ef1b:5a86f112-058e-11ec-8307-061e4e83ef1b"
+  },
+  {
+   "no": 34,
+   "name": "pin:3/Body1",
+   "id": "5abad24a-058e-11ec-ae89-061e4e83ef1b:5a4f8e0c-058e-11ec-80e9-061e4e83ef1b"
+  },
+  {
+   "no": 35,
+   "name": "Gear:1/Body1",
+   "id": "5a9c74de-058e-11ec-bd49-061e4e83ef1b:5a764f46-058e-11ec-bd42-061e4e83ef1b"
+  },
+  {
+   "no": 36,
+   "name": "pin-925:1/Body1",
+   "id": "5a9c26c0-058e-11ec-bf21-061e4e83ef1b:5a74a19c-058e-11ec-97bc-061e4e83ef1b"
+  },
+  {
+   "no": 37,
+   "name": "ribbed_coupler:1/Body1",
+   "id": "5aa0bab0-058e-11ec-b4af-061e4e83ef1b:5a79d1f6-058e-11ec-b12b-061e4e83ef1b"
+  },
+  {
+   "no": 38,
+   "name": "body:1/Body1",
+   "id": "5a9bd8a4-058e-11ec-ae39-061e4e83ef1b:5a78e762-058e-11ec-8303-061e4e83ef1b"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   33
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   32,
+   33
+  ],
+  [
+   31,
+   32
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   30
+  ],
+  [
+   21,
+   30,
+   31
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   33,
+   35
+  ],
+  [
+   35,
+   36
+  ],
+  [
+   36,
+   38
+  ],
+  [
+   36,
+   37
+  ],
+  [
+   8,
+   38
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   9,
+   15
+  ],
+  [
+   7,
+   15
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   10,
+   19
+  ],
+  [
+   11,
+   19
+  ],
+  [
+   7,
+   13,
+   15
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   11,
+   17,
+   19
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   12,
+   16
+  ],
+  [
+   29,
+   33
+  ],
+  [
+   28,
+   29
+  ],
+  [
+   25,
+   28
+  ],
+  [
+   24,
+   25,
+   28
+  ],
+  [
+   25,
+   26
+  ],
+  [
+   22,
+   24
+  ],
+  [
+   22,
+   23,
+   24
+  ],
+  [
+   25,
+   27,
+   28
+  ],
+  [
+   33,
+   34,
+   38
+  ],
+  [
+   13,
+   14,
+   15
+  ],
+  [
+   17,
+   18,
+   19
+  ]
+ ]
+}

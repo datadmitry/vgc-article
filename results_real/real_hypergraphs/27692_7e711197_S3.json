@@ -1,0 +1,77 @@
+{
+ "assembly": "27692_7e711197",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Main Pack:1/Body1",
+   "id": "2be4da92-052d-11ec-b253-0226f5980261:2bc91526-052d-11ec-b89c-0226f5980261"
+  },
+  {
+   "no": 2,
+   "name": "Walkie Talkie (Main):1/Body1",
+   "id": "2be5c4e8-052d-11ec-a323-0226f5980261:2b8b96f8-052d-11ec-abe1-0226f5980261"
+  },
+  {
+   "no": 3,
+   "name": "Belt Snap Top:1/Belt Snap",
+   "id": "2be5019a-052d-11ec-b2c3-0226f5980261:2b9ef7ec-052d-11ec-bdb5-0226f5980261"
+  },
+  {
+   "no": 4,
+   "name": "Belt Snap Bottom:1/Body2",
+   "id": "2be54fbe-052d-11ec-8fbd-0226f5980261:2bad76fe-052d-11ec-ae63-0226f5980261"
+  },
+  {
+   "no": 5,
+   "name": "Belt Snap Bottom:1/Belt Snap (2)",
+   "id": "2be54fbe-052d-11ec-8fbd-0226f5980261:2bad28b8-052d-11ec-90fb-0226f5980261"
+  },
+  {
+   "no": 6,
+   "name": "Walkie Talkie Pocket:1/Body1",
+   "id": "2be4b37a-052d-11ec-88b1-0226f5980261:2bad9e22-052d-11ec-b771-0226f5980261"
+  },
+  {
+   "no": 7,
+   "name": "Water Bottle Pocket:1/Body1",
+   "id": "2be48c6e-052d-11ec-9d04-0226f5980261:2b9f6d4c-052d-11ec-bf09-0226f5980261"
+  },
+  {
+   "no": 8,
+   "name": "Shoulder Strap:1/Body1",
+   "id": "2be43e52-052d-11ec-ae18-0226f5980261:2bbb8098-052d-11ec-90c8-0226f5980261"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   1,
+   2,
+   6
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   5
+  ]
+ ]
+}

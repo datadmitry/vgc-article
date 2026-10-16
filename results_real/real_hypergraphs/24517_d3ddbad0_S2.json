@@ -1,0 +1,67 @@
+{
+ "assembly": "24517_d3ddbad0",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "center Bracket: :1/Body1",
+   "id": "69cb139c-0590-11ec-a9c3-02b45a41c5bd:69b4f312-0590-11ec-afb4-02b45a41c5bd"
+  },
+  {
+   "no": 2,
+   "name": "Streeing Wheel:1/Body1",
+   "id": "69cbfdcc-0590-11ec-af6d-02b45a41c5bd:69ab567a-0590-11ec-95e8-02b45a41c5bd"
+  },
+  {
+   "no": 3,
+   "name": "91251A537:5/Body1",
+   "id": "69d154a4-0590-11ec-9ea2-02b45a41c5bd:69bb34f0-0590-11ec-b3bc-02b45a41c5bd"
+  },
+  {
+   "no": 4,
+   "name": "91251A537:4/Body1",
+   "id": "69d0dfae-0590-11ec-ac72-02b45a41c5bd:69bb34f0-0590-11ec-b3bc-02b45a41c5bd"
+  },
+  {
+   "no": 5,
+   "name": "91251A537:3/Body1",
+   "id": "69d06a74-0590-11ec-8f66-02b45a41c5bd:69bb34f0-0590-11ec-b3bc-02b45a41c5bd"
+  },
+  {
+   "no": 6,
+   "name": "91251A537:2/Body1",
+   "id": "69cfcdf6-0590-11ec-8dec-02b45a41c5bd:69bb34f0-0590-11ec-b3bc-02b45a41c5bd"
+  },
+  {
+   "no": 7,
+   "name": "91251A537:1/Body1",
+   "id": "69cf5936-0590-11ec-8eb2-02b45a41c5bd:69bb34f0-0590-11ec-b3bc-02b45a41c5bd"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   7
+  ]
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "assembly": "20622_38dd90d0",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Adaptive Adapter:1/Lock Hinge 1 (2)",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d5c44e8-05a1-11ec-973b-0a2ba9429539"
+  },
+  {
+   "no": 2,
+   "name": "Adaptive Adapter:1/Lock 1 (1)",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d5c9314-05a1-11ec-95bb-0a2ba9429539"
+  },
+  {
+   "no": 3,
+   "name": "Adaptive Adapter:1/Lock Hinge 1 (1)",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d3b2878-05a1-11ec-9edd-0a2ba9429539"
+  },
+  {
+   "no": 4,
+   "name": "Adaptive Adapter:1/Lock 2 (1)",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d3b7680-05a1-11ec-bf9c-0a2ba9429539"
+  },
+  {
+   "no": 5,
+   "name": "Adaptive Adapter:1/Adaptive Adapter",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d33122c-05a1-11ec-bde1-0a2ba9429539"
+  },
+  {
+   "no": 6,
+   "name": "Adaptive Adapter:1/Blade 14",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d3ab348-05a1-11ec-a305-0a2ba9429539"
+  },
+  {
+   "no": 7,
+   "name": "Adaptive Adapter:1/Blade 13",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d3a6534-05a1-11ec-b04b-0a2ba9429539"
+  },
+  {
+   "no": 8,
+   "name": "Adaptive Adapter:1/Blade 12",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d39effa-05a1-11ec-831f-0a2ba9429539"
+  },
+  {
+   "no": 9,
+   "name": "Adaptive Adapter:1/Blade 11",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d39a1dc-05a1-11ec-b927-0a2ba9429539"
+  },
+  {
+   "no": 10,
+   "name": "Adaptive Adapter:1/Blade 10",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d3953c2-05a1-11ec-a782-0a2ba9429539"
+  },
+  {
+   "no": 11,
+   "name": "Adaptive Adapter:1/Blade 9",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d39059e-05a1-11ec-b13c-0a2ba9429539"
+  },
+  {
+   "no": 12,
+   "name": "Adaptive Adapter:1/Blade 8",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d38b778-05a1-11ec-b6b9-0a2ba9429539"
+  },
+  {
+   "no": 13,
+   "name": "Adaptive Adapter:1/Blade 7",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d38695c-05a1-11ec-a282-0a2ba9429539"
+  },
+  {
+   "no": 14,
+   "name": "Adaptive Adapter:1/Blade 6",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d381b42-05a1-11ec-a686-0a2ba9429539"
+  },
+  {
+   "no": 15,
+   "name": "Adaptive Adapter:1/Blade 4",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d37cd24-05a1-11ec-961f-0a2ba9429539"
+  },
+  {
+   "no": 16,
+   "name": "Adaptive Adapter:1/Blade 5",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d377f02-05a1-11ec-859d-0a2ba9429539"
+  },
+  {
+   "no": 17,
+   "name": "Adaptive Adapter:1/Blade 3",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d3730ee-05a1-11ec-963c-0a2ba9429539"
+  },
+  {
+   "no": 18,
+   "name": "Adaptive Adapter:1/Blade 2",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d36e2c0-05a1-11ec-aa53-0a2ba9429539"
+  },
+  {
+   "no": 19,
+   "name": "Adaptive Adapter:1/Blade 1",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d36bbb6-05a1-11ec-979b-0a2ba9429539"
+  },
+  {
+   "no": 20,
+   "name": "Adaptive Adapter:1/Blade 15",
+   "id": "7d81591c-05a1-11ec-bbbc-0a2ba9429539:7d366d68-05a1-11ec-b2e7-0a2ba9429539"
+  },
+  {
+   "no": 21,
+   "name": "Main Body:1/3rd Set 4",
+   "id": "7d7e99f8-05a1-11ec-b4fd-0a2ba9429539:7cddc642-05a1-11ec-9120-0a2ba9429539"
+  },
+  {
+   "no": 22,
+   "name": "Main Body:1/Body8",
+   "id": "7d7e99f8-05a1-11ec-b4fd-0a2ba9429539:7cdded5a-05a1-11ec-906d-0a2ba9429539"
+  },
+  {
+   "no": 23,
+   "name": "Main Body:1/3rd Set 3",
+   "id": "7d7e99f8-05a1-11ec-b4fd-0a2ba9429539:7cdd7822-05a1-11ec-a968-0a2ba9429539"
+  },
+  {
+   "no": 24,
+   "name": "Main Body:1/3rd Set 2",
+   "id": "7d7e99f8-05a1-11ec-b4fd-0a2ba9429539:7cdd5130-05a1-11ec-ac30-0a2ba9429539"
+  },
+  {
+   "no": 25,
+   "name": "Main Body:1/3rd Set 1",
+   "id": "7d7e99f8-05a1-11ec-b4fd-0a2ba9429539:7cdd02da-05a1-11ec-bcbe-0a2ba9429539"
+  },
+  {
+   "no": 26,
+   "name": "Main Body:1/Body1",
+   "id": "7d7e99f8-05a1-11ec-b4fd-0a2ba9429539:7889d586-05a1-11ec-be7f-0a2ba9429539"
+  },
+  {
+   "no": 27,
+   "name": "2nd Set :4/Body1",
+   "id": "7d7ff986-05a1-11ec-a962-0a2ba9429539:7d32c3ee-05a1-11ec-84ab-0a2ba9429539"
+  },
+  {
+   "no": 28,
+   "name": "Main Body:1/Body92",
+   "id": "7d7e99f8-05a1-11ec-b4fd-0a2ba9429539:7ce6eddc-05a1-11ec-882c-0a2ba9429539"
+  },
+  {
+   "no": 29,
+   "name": "2nd Set :3/Body1",
+   "id": "7d7fd278-05a1-11ec-b566-0a2ba9429539:7d32c3ee-05a1-11ec-84ab-0a2ba9429539"
+  },
+  {
+   "no": 30,
+   "name": "Main Body:1/Body91",
+   "id": "7d7e99f8-05a1-11ec-b4fd-0a2ba9429539:7ce5dc80-05a1-11ec-a2e2-0a2ba9429539"
+  },
+  {
+   "no": 31,
+   "name": "2nd Set :2/Body1",
+   "id": "7d7f8458-05a1-11ec-9c5e-0a2ba9429539:7d32c3ee-05a1-11ec-84ab-0a2ba9429539"
+  },
+  {
+   "no": 32,
+   "name": "Main Body:1/Body93",
+   "id": "7d7e99f8-05a1-11ec-b4fd-0a2ba9429539:7ce8265a-05a1-11ec-b211-0a2ba9429539"
+  },
+  {
+   "no": 33,
+   "name": "2nd Set :1/Body1",
+   "id": "7d7f5d46-05a1-11ec-8f23-0a2ba9429539:7d32c3ee-05a1-11ec-84ab-0a2ba9429539"
+  },
+  {
+   "no": 34,
+   "name": "Main Body:1/Body94",
+   "id": "7d7e99f8-05a1-11ec-b4fd-0a2ba9429539:7ce95eda-05a1-11ec-8e9a-0a2ba9429539"
+  }
+ ],
+ "bases": [
+  [
+   21,
+   22
+  ],
+  [
+   21,
+   29
+  ],
+  [
+   26,
+   29
+  ],
+  [
+   5,
+   26
+  ],
+  [
+   26,
+   27
+  ],
+  [
+   26,
+   31
+  ],
+  [
+   26,
+   33
+  ],
+  [
+   22,
+   23,
+   31
+  ],
+  [
+   22,
+   24,
+   27
+  ],
+  [
+   22,
+   25,
+   33
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   5,
+   11
+  ],
+  [
+   5,
+   13
+  ],
+  [
+   5,
+   14
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   5,
+   20
+  ],
+  [
+   5,
+   12
+  ],
+  [
+   5,
+   15
+  ],
+  [
+   5,
+   16
+  ],
+  [
+   5,
+   17
+  ],
+  [
+   5,
+   18
+  ],
+  [
+   5,
+   19
+  ],
+  [
+   4,
+   5,
+   26
+  ],
+  [
+   2,
+   5,
+   26
+  ],
+  [
+   27,
+   28
+  ],
+  [
+   33,
+   34
+  ],
+  [
+   29,
+   30
+  ],
+  [
+   31,
+   32
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ]
+ ]
+}

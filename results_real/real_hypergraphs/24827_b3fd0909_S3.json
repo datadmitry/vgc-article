@@ -1,0 +1,174 @@
+{
+ "assembly": "24827_b3fd0909",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Clamp Tee",
+   "id": "root:75bd0930-0581-11ec-92c4-06921d46248d"
+  },
+  {
+   "no": 2,
+   "name": "Body50",
+   "id": "root:75bd57b8-0581-11ec-a390-06921d46248d"
+  },
+  {
+   "no": 3,
+   "name": "Clamp Foot Pin2",
+   "id": "root:75bb0d74-0581-11ec-88ac-06921d46248d"
+  },
+  {
+   "no": 4,
+   "name": "Body55",
+   "id": "root:75beb700-0581-11ec-ae56-06921d46248d"
+  },
+  {
+   "no": 5,
+   "name": "Clamp Foot2",
+   "id": "root:75bbd0d0-0581-11ec-ba5a-06921d46248d"
+  },
+  {
+   "no": 6,
+   "name": "Clamp Foot Pin1",
+   "id": "root:75bae670-0581-11ec-9da8-06921d46248d"
+  },
+  {
+   "no": 7,
+   "name": "Body53",
+   "id": "root:75bdf3c6-0581-11ec-a51e-06921d46248d"
+  },
+  {
+   "no": 8,
+   "name": "Clamp Foot1",
+   "id": "root:75bb5ba8-0581-11ec-91f4-06921d46248d"
+  },
+  {
+   "no": 9,
+   "name": "Clamp Base Support2",
+   "id": "root:75ba989a-0581-11ec-98bf-06921d46248d"
+  },
+  {
+   "no": 10,
+   "name": "Body54",
+   "id": "root:75be41f6-0581-11ec-a1a8-06921d46248d"
+  },
+  {
+   "no": 11,
+   "name": "Clamp Base Support1",
+   "id": "root:75ba4a3e-0581-11ec-a1d7-06921d46248d"
+  },
+  {
+   "no": 12,
+   "name": "Body56",
+   "id": "root:75bf051a-0581-11ec-8582-06921d46248d"
+  },
+  {
+   "no": 13,
+   "name": "Clamp Base Spacer",
+   "id": "root:75b9d52e-0581-11ec-991e-06921d46248d"
+  },
+  {
+   "no": 14,
+   "name": "Elbow Left",
+   "id": "root:75b9874a-0581-11ec-aebf-06921d46248d"
+  },
+  {
+   "no": 15,
+   "name": "Clamp hinge",
+   "id": "root:75bc1f06-0581-11ec-a8ff-06921d46248d"
+  },
+  {
+   "no": 16,
+   "name": "Elbow Right",
+   "id": "root:75b938f8-0581-11ec-a431-06921d46248d"
+  },
+  {
+   "no": 17,
+   "name": "Clamp Base2",
+   "id": "root:75b911ca-0581-11ec-83d4-06921d46248d"
+  },
+  {
+   "no": 18,
+   "name": "Clamp Base1",
+   "id": "root:75b89cba-0581-11ec-bf4a-06921d46248d"
+  }
+ ],
+ "bases": [
+  [
+   2,
+   13
+  ],
+  [
+   13,
+   17
+  ],
+  [
+   13,
+   18
+  ],
+  [
+   14,
+   18
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   14,
+   15,
+   17,
+   18
+  ],
+  [
+   1,
+   2,
+   14,
+   16
+  ],
+  [
+   4,
+   14,
+   16
+  ],
+  [
+   7,
+   17,
+   18
+  ],
+  [
+   10,
+   17,
+   18
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   12,
+   17,
+   18
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   8
+  ]
+ ]
+}

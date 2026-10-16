@@ -1,0 +1,67 @@
+{
+ "assembly": "21176_b5c72bfb",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "shelf:1/Body1",
+   "id": "b2130866-056e-11ec-aa35-067e2be2e287:b210978c-056e-11ec-bf02-067e2be2e287"
+  },
+  {
+   "no": 2,
+   "name": "shelf-lip:1/Body1",
+   "id": "b2135688-056e-11ec-822e-067e2be2e287:b210e5ca-056e-11ec-982b-067e2be2e287"
+  },
+  {
+   "no": 3,
+   "name": "end-cap:2/Body1",
+   "id": "b212e15c-056e-11ec-9609-067e2be2e287:b2110ca4-056e-11ec-8d9c-067e2be2e287"
+  },
+  {
+   "no": 4,
+   "name": "end-cap:1/Body1",
+   "id": "b212ba46-056e-11ec-8030-067e2be2e287:b2110ca4-056e-11ec-8d9c-067e2be2e287"
+  },
+  {
+   "no": 5,
+   "name": "clamp-anti-tip:1/Body1",
+   "id": "b2129336-056e-11ec-84a8-067e2be2e287:b210be9e-056e-11ec-a3e9-067e2be2e287"
+  },
+  {
+   "no": 6,
+   "name": "back-panel:1/Body1",
+   "id": "b2126c24-056e-11ec-b5ae-067e2be2e287:b2107092-056e-11ec-8f54-067e2be2e287"
+  },
+  {
+   "no": 7,
+   "name": "clamp-plane:1/Body1",
+   "id": "b211a8db-056e-11ec-ae76-067e2be2e287:b20fd422-056e-11ec-b069-067e2be2e287"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   6,
+   7
+  ]
+ ]
+}

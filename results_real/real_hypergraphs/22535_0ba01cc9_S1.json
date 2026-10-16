@@ -1,0 +1,260 @@
+{
+ "assembly": "22535_0ba01cc9",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "PART 7 v1:2/Body1",
+   "id": "b27fe4ae-057f-11ec-b9f4-026936bafcd9:b26d2038-057f-11ec-b15b-026936bafcd9"
+  },
+  {
+   "no": 2,
+   "name": "PART 7 v1:2/Body2",
+   "id": "b27fe4ae-057f-11ec-b9f4-026936bafcd9:b26d6e46-057f-11ec-a1d8-026936bafcd9"
+  },
+  {
+   "no": 3,
+   "name": "Gear v2:2/Body3",
+   "id": "b28080ec-057f-11ec-a2e1-026936bafcd9:b26aaf24-057f-11ec-b174-026936bafcd9"
+  },
+  {
+   "no": 4,
+   "name": "Penion SS v1:1/Body1",
+   "id": "b27b29be-057f-11ec-a34f-026936bafcd9:b258fbe2-057f-11ec-bab1-026936bafcd9"
+  },
+  {
+   "no": 5,
+   "name": "ANSI B18.1.1 - 1_16 x 1_8 x 0.054(6) v1:1/Body1",
+   "id": "b27c141e-057f-11ec-8df8-026936bafcd9:b26d953a-057f-11ec-8029-026936bafcd9"
+  },
+  {
+   "no": 6,
+   "name": "Penion v2:1/Body1",
+   "id": "b27a3f64-057f-11ec-8964-026936bafcd9:b269ebbe-057f-11ec-b360-026936bafcd9"
+  },
+  {
+   "no": 7,
+   "name": "ANSI B18.6.3 - 10 - 24 x 5_8 - 0.625(52) v1 (1):2/Body1",
+   "id": "b279a322-057f-11ec-9b24-026936bafcd9:b258ada4-057f-11ec-94a0-026936bafcd9"
+  },
+  {
+   "no": 8,
+   "name": "ANSI B18.6.3 - 10 - 24 x 1 3_4 - 1.75(52) v1:1/Body1",
+   "id": "b278438c-057f-11ec-854a-026936bafcd9:b26de36e-057f-11ec-b58b-026936bafcd9"
+  },
+  {
+   "no": 9,
+   "name": "ANSI B18.6.3 - 10 - 24(2) v1:1/Body1",
+   "id": "b278b8c2-057f-11ec-ae3a-026936bafcd9:b25a827e-057f-11ec-98cc-026936bafcd9"
+  },
+  {
+   "no": 10,
+   "name": "PART 5 v1:1/Body1",
+   "id": "b277ce62-057f-11ec-8c5a-026936bafcd9:b25a345a-057f-11ec-8660-026936bafcd9"
+  },
+  {
+   "no": 11,
+   "name": "PART 3 v1:1/Body1",
+   "id": "b277592e-057f-11ec-8dbe-026936bafcd9:b25a0d3e-057f-11ec-87db-026936bafcd9"
+  },
+  {
+   "no": 12,
+   "name": "PART 2 v4 (1):5/Body1",
+   "id": "b27695e2-057f-11ec-925d-026936bafcd9:b259bf74-057f-11ec-8312-026936bafcd9"
+  },
+  {
+   "no": 13,
+   "name": "PART 2 v4 (2):6/Body1",
+   "id": "b276e3fe-057f-11ec-93f6-026936bafcd9:b26a8854-057f-11ec-b210-026936bafcd9"
+  },
+  {
+   "no": 14,
+   "name": "PART 2 v4:4/Body1",
+   "id": "b27620ba-057f-11ec-899d-026936bafcd9:b269c49e-057f-11ec-94b2-026936bafcd9"
+  },
+  {
+   "no": 15,
+   "name": "PART 1 v3:1/Body1",
+   "id": "b275364c-057f-11ec-bd7d-026936bafcd9:b255797a-057f-11ec-ba2a-026936bafcd9"
+  },
+  {
+   "no": 16,
+   "name": "PART 4 v1:1/Body1",
+   "id": "b27472fa-057f-11ec-b64b-026936bafcd9:b255528c-057f-11ec-b5f8-026936bafcd9"
+  },
+  {
+   "no": 17,
+   "name": "Spindle v1:1/Body1",
+   "id": "b27424e4-057f-11ec-91e5-026936bafcd9:b26cf8fa-057f-11ec-9540-026936bafcd9"
+  },
+  {
+   "no": 18,
+   "name": "PART 9 v1:1/Body1",
+   "id": "b27388a2-057f-11ec-88c5-026936bafcd9:b2548f12-057f-11ec-990c-026936bafcd9"
+  },
+  {
+   "no": 19,
+   "name": "PART 6 v1:1/Body1",
+   "id": "b273d6c0-057f-11ec-b988-026936bafcd9:b256d8d8-057f-11ec-bf66-026936bafcd9"
+  },
+  {
+   "no": 20,
+   "name": "Drill Machine Frame v1:1/Body26",
+   "id": "b271daf0-057f-11ec-bf5c-026936bafcd9:b26690b6-057f-11ec-ab90-026936bafcd9"
+  },
+  {
+   "no": 21,
+   "name": "Drill Machine Frame v1:1/Body30",
+   "id": "b271daf0-057f-11ec-bf5c-026936bafcd9:b2692862-057f-11ec-8164-026936bafcd9"
+  },
+  {
+   "no": 22,
+   "name": "Drill Machine Frame v1:1/Body29",
+   "id": "b271daf0-057f-11ec-bf5c-026936bafcd9:b2686514-057f-11ec-99ff-026936bafcd9"
+  },
+  {
+   "no": 23,
+   "name": "Drill Machine Frame v1:1/Body10",
+   "id": "b271daf0-057f-11ec-bf5c-026936bafcd9:b25ca586-057f-11ec-9d24-026936bafcd9"
+  },
+  {
+   "no": 24,
+   "name": "Drill Machine Frame v1:1/Body24",
+   "id": "b271daf0-057f-11ec-bf5c-026936bafcd9:b264e32e-057f-11ec-87a8-026936bafcd9"
+  },
+  {
+   "no": 25,
+   "name": "Drill Machine Frame v1:1/Body23",
+   "id": "b271daf0-057f-11ec-bf5c-026936bafcd9:b263d1d8-057f-11ec-b007-026936bafcd9"
+  },
+  {
+   "no": 26,
+   "name": "Drill Machine Frame v1:1/Body7",
+   "id": "b271daf0-057f-11ec-bf5c-026936bafcd9:b25c7e5a-057f-11ec-9ba1-026936bafcd9"
+  },
+  {
+   "no": 27,
+   "name": "Drill Machine Frame v1:1/Body13",
+   "id": "b271daf0-057f-11ec-bf5c-026936bafcd9:b25d8fa8-057f-11ec-a016-026936bafcd9"
+  },
+  {
+   "no": 28,
+   "name": "Drill Machine Frame v1:1/Body20",
+   "id": "b271daf0-057f-11ec-bf5c-026936bafcd9:b26075ca-057f-11ec-9f05-026936bafcd9"
+  },
+  {
+   "no": 29,
+   "name": "Drill Machine Frame v1:1/Body19",
+   "id": "b271daf0-057f-11ec-bf5c-026936bafcd9:b25eefca-057f-11ec-8f84-026936bafcd9"
+  },
+  {
+   "no": 30,
+   "name": "Drill Machine Frame v1:1/Body6",
+   "id": "b271daf0-057f-11ec-bf5c-026936bafcd9:b25c3034-057f-11ec-87a2-026936bafcd9"
+  },
+  {
+   "no": 31,
+   "name": "Drill Machine Frame v1:1/Body5",
+   "id": "b271daf0-057f-11ec-bf5c-026936bafcd9:b25be246-057f-11ec-8144-026936bafcd9"
+  },
+  {
+   "no": 32,
+   "name": "Drill Machine Frame v1:1/Body2",
+   "id": "b271daf0-057f-11ec-bf5c-026936bafcd9:b25b1ec0-057f-11ec-aa32-026936bafcd9"
+  },
+  {
+   "no": 33,
+   "name": "Part11 v4:1/Body1",
+   "id": "b274c122-057f-11ec-aa7d-026936bafcd9:b257271e-057f-11ec-9910-026936bafcd9"
+  },
+  {
+   "no": 34,
+   "name": "Drill Machine Frame v1:1/Body1",
+   "id": "b271daf0-057f-11ec-bf5c-026936bafcd9:b25af7cc-057f-11ec-82fd-026936bafcd9"
+  },
+  {
+   "no": 35,
+   "name": "ANSI B18.6.3 - 10 - 24 x 5_8 - 0.625(52) v1:1/Body1",
+   "id": "b2792dee-057f-11ec-b726-026936bafcd9:b25ad0b4-057f-11ec-ba5a-026936bafcd9"
+  },
+  {
+   "no": 36,
+   "name": "part 12 v1:1/Body1",
+   "id": "b27165c0-057f-11ec-9f01-026936bafcd9:b255047e-057f-11ec-b4cf-026936bafcd9"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   3
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   7,
+   16
+  ],
+  [
+   11,
+   16
+  ],
+  [
+   4,
+   17
+  ],
+  [
+   6,
+   20
+  ],
+  [
+   16,
+   23
+  ],
+  [
+   18,
+   23
+  ],
+  [
+   19,
+   23
+  ],
+  [
+   15,
+   34
+  ],
+  [
+   17,
+   34
+  ],
+  [
+   32,
+   36
+  ],
+  [
+   33,
+   36
+  ]
+ ]
+}

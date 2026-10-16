@@ -1,0 +1,195 @@
+{
+ "assembly": "23525_8386ff2e",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Q11 Bandit In Fusion v6:1/Left Bottom Side",
+   "id": "f1bafd70-05c8-11ec-9ee8-0ace72c19443:f1b41fc0-05c8-11ec-a191-0ace72c19443"
+  },
+  {
+   "no": 2,
+   "name": "Q11 Bandit In Fusion v6:1/Center Shelf",
+   "id": "f1bafd70-05c8-11ec-9ee8-0ace72c19443:f1b46e10-05c8-11ec-88de-0ace72c19443"
+  },
+  {
+   "no": 3,
+   "name": "Q11 Bandit In Fusion v6:1/Left Upper Side",
+   "id": "f1bafd70-05c8-11ec-9ee8-0ace72c19443:f1b50a24-05c8-11ec-8f83-0ace72c19443"
+  },
+  {
+   "no": 4,
+   "name": "Q11 Bandit In Fusion v6:1/Bottom",
+   "id": "f1bafd70-05c8-11ec-9ee8-0ace72c19443:f1b3d1a4-05c8-11ec-b02f-0ace72c19443"
+  },
+  {
+   "no": 5,
+   "name": "Q11 Bandit In Fusion v6:1/Right Bottom Side",
+   "id": "f1bafd70-05c8-11ec-9ee8-0ace72c19443:f1b3839e-05c8-11ec-9f35-0ace72c19443"
+  },
+  {
+   "no": 6,
+   "name": "Q11 Bandit In Fusion v6:1/Right Upper Side",
+   "id": "f1bafd70-05c8-11ec-9ee8-0ace72c19443:f1b4bc12-05c8-11ec-9dfa-0ace72c19443"
+  },
+  {
+   "no": 7,
+   "name": "Q11 Bandit In Fusion v6:1/Right Face",
+   "id": "f1bafd70-05c8-11ec-9ee8-0ace72c19443:f1b30e68-05c8-11ec-9e75-0ace72c19443"
+  },
+  {
+   "no": 8,
+   "name": "Q11 Bandit In Fusion v6:1/Left Face",
+   "id": "f1bafd70-05c8-11ec-9ee8-0ace72c19443:f1b2e73a-05c8-11ec-83f1-0ace72c19443"
+  },
+  {
+   "no": 9,
+   "name": "Center Baffle",
+   "id": "root:f1b1aebe-05c8-11ec-9797-0ace72c19443"
+  },
+  {
+   "no": 10,
+   "name": "Rear Top",
+   "id": "root:f1a1346e-05c8-11ec-81c8-0ace72c19443"
+  },
+  {
+   "no": 11,
+   "name": "Front Top",
+   "id": "root:f1a0e676-05c8-11ec-8470-0ace72c19443"
+  },
+  {
+   "no": 12,
+   "name": "Top",
+   "id": "root:f1a09854-05c8-11ec-8e7c-0ace72c19443"
+  },
+  {
+   "no": 13,
+   "name": "Rear Bottom",
+   "id": "root:f19f86dc-05c8-11ec-b65c-0ace72c19443"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   10,
+   13
+  ],
+  [
+   1,
+   2,
+   11
+  ],
+  [
+   1,
+   2,
+   8
+  ],
+  [
+   2,
+   9,
+   13
+  ],
+  [
+   2,
+   8,
+   9
+  ],
+  [
+   2,
+   5,
+   10,
+   13
+  ],
+  [
+   2,
+   5,
+   11
+  ],
+  [
+   2,
+   5,
+   7
+  ],
+  [
+   2,
+   7,
+   8
+  ],
+  [
+   1,
+   3,
+   10
+  ],
+  [
+   1,
+   3,
+   11
+  ],
+  [
+   3,
+   10,
+   12
+  ],
+  [
+   3,
+   11,
+   12
+  ],
+  [
+   4,
+   5,
+   13
+  ],
+  [
+   4,
+   5,
+   7
+  ],
+  [
+   1,
+   4,
+   13
+  ],
+  [
+   4,
+   9,
+   13
+  ],
+  [
+   1,
+   4,
+   8
+  ],
+  [
+   4,
+   8,
+   9
+  ],
+  [
+   4,
+   7,
+   8
+  ],
+  [
+   6,
+   10,
+   12
+  ],
+  [
+   5,
+   6,
+   10
+  ],
+  [
+   6,
+   11,
+   12
+  ],
+  [
+   5,
+   6,
+   11
+  ]
+ ]
+}

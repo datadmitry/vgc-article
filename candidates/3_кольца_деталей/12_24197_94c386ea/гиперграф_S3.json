@@ -1,0 +1,33 @@
+{
+ "parts": [
+  "Cover :1/Body1",
+  "Cover:1/Body15",
+  "Ring v1:1/Body6",
+  "Ring2:1/Body25",
+  "Cup Rim:1/Body24",
+  "Body:1/Body23"
+ ],
+ "bases": [
+  [
+   4,
+   6
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   5,
+   6
+  ]
+ ]
+}

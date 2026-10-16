@@ -1,0 +1,58 @@
+{
+ "assembly": "21843_effbd24d",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body14",
+   "id": "root:bbb8fd2c-0587-11ec-a596-0a4d7f7b7031"
+  },
+  {
+   "no": 2,
+   "name": "DesignDream_Core_Case v1:1/Body1",
+   "id": "bbb9bfd8-0587-11ec-a3c8-0a4d7f7b7031:bbb35700-0587-11ec-9631-0a4d7f7b7031"
+  },
+  {
+   "no": 3,
+   "name": "Body13",
+   "id": "root:bbb8ae9e-0587-11ec-8a54-0a4d7f7b7031"
+  },
+  {
+   "no": 4,
+   "name": "Body12",
+   "id": "root:bbb5c83e-0587-11ec-9a3e-0a4d7f7b7031"
+  },
+  {
+   "no": 5,
+   "name": "Body11",
+   "id": "root:bbb5538c-0587-11ec-aaf9-0a4d7f7b7031"
+  },
+  {
+   "no": 6,
+   "name": "Body8",
+   "id": "root:bbb504d4-0587-11ec-95a9-0a4d7f7b7031"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   6
+  ]
+ ]
+}

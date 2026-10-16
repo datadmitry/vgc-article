@@ -1,0 +1,108 @@
+{
+ "assembly": "22417_4a15d62e",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "USB_Female:1/Body9",
+   "id": "6aabdc1c-0552-11ec-a2ec-023259ce419f:6aaa076c-0552-11ec-8fca-023259ce419f"
+  },
+  {
+   "no": 2,
+   "name": "Pit01:3/Body1",
+   "id": "6aaf377e-0552-11ec-8468-023259ce419f:6aab18fe-0552-11ec-9762-023259ce419f"
+  },
+  {
+   "no": 3,
+   "name": "Pit01:5/Body1",
+   "id": "6aafd3ba-0552-11ec-a567-023259ce419f:6aab18fe-0552-11ec-9762-023259ce419f"
+  },
+  {
+   "no": 4,
+   "name": "Pit01:4/Body1",
+   "id": "6aaf859c-0552-11ec-8502-023259ce419f:6aab18fe-0552-11ec-9762-023259ce419f"
+  },
+  {
+   "no": 5,
+   "name": "Pit01:6/Body1",
+   "id": "6aaffaca-0552-11ec-a795-023259ce419f:6aab18fe-0552-11ec-9762-023259ce419f"
+  },
+  {
+   "no": 6,
+   "name": "Pit01:2/Body1",
+   "id": "6aaf1068-0552-11ec-8fcd-023259ce419f:6aab18fe-0552-11ec-9762-023259ce419f"
+  },
+  {
+   "no": 7,
+   "name": "Pit01:1/Body1",
+   "id": "6aaee958-0552-11ec-8093-023259ce419f:6aab18fe-0552-11ec-9762-023259ce419f"
+  },
+  {
+   "no": 8,
+   "name": "USB_Female:1/Body4",
+   "id": "6aabdc1c-0552-11ec-a2ec-023259ce419f:6aa8cf08-0552-11ec-be32-023259ce419f"
+  },
+  {
+   "no": 9,
+   "name": "USB_Female:1/Body3",
+   "id": "6aabdc1c-0552-11ec-a2ec-023259ce419f:6aa85a18-0552-11ec-ab75-023259ce419f"
+  },
+  {
+   "no": 10,
+   "name": "USB_Female:1/Body2",
+   "id": "6aabdc1c-0552-11ec-a2ec-023259ce419f:6aa80b98-0552-11ec-a117-023259ce419f"
+  },
+  {
+   "no": 11,
+   "name": "USB_Female:1/Body1",
+   "id": "6aabdc1c-0552-11ec-a2ec-023259ce419f:6aa79654-0552-11ec-b6bb-023259ce419f"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   8,
+   11
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   6,
+   10
+  ],
+  [
+   8,
+   10
+  ]
+ ]
+}

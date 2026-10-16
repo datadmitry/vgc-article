@@ -1,0 +1,98 @@
+{
+ "parts": [
+  "Spline 2:1/Body1",
+  "kick back peg:1/Body1",
+  "Hinge rod:1/Body1",
+  "Hinge Right 2:1/Body1",
+  "Hinge Piece Left:1/Body1",
+  "re:sde component (1):1/Body1",
+  "stretcher:1/Body1",
+  "side #2:1/Body1",
+  "re:sde component:1/Body1",
+  "kick back peg 2:1/Body1",
+  "Back Of Chair:1/Body1",
+  "Spline:1/Body1",
+  "Secondary Side Support:1/Body4",
+  "Seat:1/Body1",
+  "1st Step:1/Body1",
+  "3rd Step:1/Body1",
+  "2nd step:1/Body1",
+  "top step:1/Body1"
+ ],
+ "bases": [
+  [
+   9,
+   14
+  ],
+  [
+   6,
+   14
+  ],
+  [
+   6,
+   9,
+   18
+  ],
+  [
+   9,
+   16
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   9,
+   12
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   4,
+   14
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   17
+  ],
+  [
+   13,
+   17
+  ],
+  [
+   8,
+   17
+  ],
+  [
+   13,
+   15
+  ],
+  [
+   7,
+   8,
+   13,
+   17
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   1,
+   2,
+   6
+  ],
+  [
+   9,
+   10,
+   12
+  ]
+ ]
+}

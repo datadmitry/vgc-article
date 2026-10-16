@@ -1,0 +1,380 @@
+{
+ "assembly": "25156_78e996ae",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "DIN part v2 (3):4/Body2",
+   "id": "671e9194-05f9-11ec-a4e5-02af5ee8a5cd:670f9d8a-05f9-11ec-b318-02af5ee8a5cd"
+  },
+  {
+   "no": 2,
+   "name": "DIN part v2 (3):4/Body7",
+   "id": "671e9194-05f9-11ec-a4e5-02af5ee8a5cd:6710aef6-05f9-11ec-b7b3-02af5ee8a5cd"
+  },
+  {
+   "no": 3,
+   "name": "DIN part v2 (3):4/Body6",
+   "id": "671e9194-05f9-11ec-a4e5-02af5ee8a5cd:671087e2-05f9-11ec-b2b6-02af5ee8a5cd"
+  },
+  {
+   "no": 4,
+   "name": "DIN part v2 (3):4/Body5",
+   "id": "671e9194-05f9-11ec-a4e5-02af5ee8a5cd:671039ae-05f9-11ec-84e0-02af5ee8a5cd"
+  },
+  {
+   "no": 5,
+   "name": "DIN part v2 (3):4/Body4",
+   "id": "671e9194-05f9-11ec-a4e5-02af5ee8a5cd:6710129c-05f9-11ec-9d5e-02af5ee8a5cd"
+  },
+  {
+   "no": 6,
+   "name": "DIN part v2 (3):4/Body3",
+   "id": "671e9194-05f9-11ec-a4e5-02af5ee8a5cd:670feba4-05f9-11ec-8683-02af5ee8a5cd"
+  },
+  {
+   "no": 7,
+   "name": "DIN part v2 (3):4/Body1",
+   "id": "671e9194-05f9-11ec-a4e5-02af5ee8a5cd:670f4f46-05f9-11ec-bb5f-02af5ee8a5cd"
+  },
+  {
+   "no": 8,
+   "name": "roller v2:1/Body1",
+   "id": "671f2dc6-05f9-11ec-be03-02af5ee8a5cd:6703b6cc-05f9-11ec-81c7-02af5ee8a5cd"
+  },
+  {
+   "no": 9,
+   "name": "DIN part v2 (2):3/Body2",
+   "id": "671df546-05f9-11ec-bc89-02af5ee8a5cd:6707601a-05f9-11ec-bd13-02af5ee8a5cd"
+  },
+  {
+   "no": 10,
+   "name": "DIN part v2 (2):3/Body7",
+   "id": "671df546-05f9-11ec-bc89-02af5ee8a5cd:67087188-05f9-11ec-815d-02af5ee8a5cd"
+  },
+  {
+   "no": 11,
+   "name": "DIN part v2 (2):3/Body6",
+   "id": "671df546-05f9-11ec-bc89-02af5ee8a5cd:67082352-05f9-11ec-88a2-02af5ee8a5cd"
+  },
+  {
+   "no": 12,
+   "name": "DIN part v2 (2):3/Body5",
+   "id": "671df546-05f9-11ec-bc89-02af5ee8a5cd:6707fc42-05f9-11ec-adda-02af5ee8a5cd"
+  },
+  {
+   "no": 13,
+   "name": "DIN part v2 (2):3/Body4",
+   "id": "671df546-05f9-11ec-bc89-02af5ee8a5cd:6707d536-05f9-11ec-96ee-02af5ee8a5cd"
+  },
+  {
+   "no": 14,
+   "name": "DIN part v2 (2):3/Body3",
+   "id": "671df546-05f9-11ec-bc89-02af5ee8a5cd:6707ae48-05f9-11ec-86b3-02af5ee8a5cd"
+  },
+  {
+   "no": 15,
+   "name": "DIN part v2 (2):3/Body1",
+   "id": "671df546-05f9-11ec-bc89-02af5ee8a5cd:670711e8-05f9-11ec-87c0-02af5ee8a5cd"
+  },
+  {
+   "no": 16,
+   "name": "roller v2 (1):2/Body1",
+   "id": "671f7bec-05f9-11ec-a46b-02af5ee8a5cd:67036874-05f9-11ec-9c0c-02af5ee8a5cd"
+  },
+  {
+   "no": 17,
+   "name": "DIN part v2 (1):2/Body2",
+   "id": "671d590c-05f9-11ec-b2c7-02af5ee8a5cd:6711244a-05f9-11ec-a156-02af5ee8a5cd"
+  },
+  {
+   "no": 18,
+   "name": "DIN part v2 (1):2/Body7",
+   "id": "671d590c-05f9-11ec-b2c7-02af5ee8a5cd:6712357a-05f9-11ec-9ea3-02af5ee8a5cd"
+  },
+  {
+   "no": 19,
+   "name": "DIN part v2 (1):2/Body6",
+   "id": "671d590c-05f9-11ec-b2c7-02af5ee8a5cd:67120e6c-05f9-11ec-a87e-02af5ee8a5cd"
+  },
+  {
+   "no": 20,
+   "name": "DIN part v2 (1):2/Body5",
+   "id": "671d590c-05f9-11ec-b2c7-02af5ee8a5cd:6711c04a-05f9-11ec-9997-02af5ee8a5cd"
+  },
+  {
+   "no": 21,
+   "name": "DIN part v2 (1):2/Body4",
+   "id": "671d590c-05f9-11ec-b2c7-02af5ee8a5cd:67119962-05f9-11ec-b894-02af5ee8a5cd"
+  },
+  {
+   "no": 22,
+   "name": "DIN part v2 (1):2/Body3",
+   "id": "671d590c-05f9-11ec-b2c7-02af5ee8a5cd:6711726c-05f9-11ec-ae3f-02af5ee8a5cd"
+  },
+  {
+   "no": 23,
+   "name": "DIN part v2 (1):2/Body1",
+   "id": "671d590c-05f9-11ec-b2c7-02af5ee8a5cd:6710d5fe-05f9-11ec-813d-02af5ee8a5cd"
+  },
+  {
+   "no": 24,
+   "name": "DIN part v2:1/Body2",
+   "id": "671cbcca-05f9-11ec-86f8-02af5ee8a5cd:6708e6ca-05f9-11ec-8fac-02af5ee8a5cd"
+  },
+  {
+   "no": 25,
+   "name": "DIN part v2:1/Body7",
+   "id": "671cbcca-05f9-11ec-86f8-02af5ee8a5cd:6709d106-05f9-11ec-a21e-02af5ee8a5cd"
+  },
+  {
+   "no": 26,
+   "name": "DIN part v2:1/Body6",
+   "id": "671cbcca-05f9-11ec-86f8-02af5ee8a5cd:6709a9fa-05f9-11ec-aaea-02af5ee8a5cd"
+  },
+  {
+   "no": 27,
+   "name": "DIN part v2:1/Body5",
+   "id": "671cbcca-05f9-11ec-86f8-02af5ee8a5cd:67095bde-05f9-11ec-816d-02af5ee8a5cd"
+  },
+  {
+   "no": 28,
+   "name": "DIN part v2:1/Body4",
+   "id": "671cbcca-05f9-11ec-86f8-02af5ee8a5cd:670934ec-05f9-11ec-9870-02af5ee8a5cd"
+  },
+  {
+   "no": 29,
+   "name": "DIN part v2:1/Body3",
+   "id": "671cbcca-05f9-11ec-86f8-02af5ee8a5cd:67090dca-05f9-11ec-a15e-02af5ee8a5cd"
+  },
+  {
+   "no": 30,
+   "name": "DIN part v2:1/Body1",
+   "id": "671cbcca-05f9-11ec-86f8-02af5ee8a5cd:67089892-05f9-11ec-a670-02af5ee8a5cd"
+  },
+  {
+   "no": 31,
+   "name": "Wing Right v2:1/Body1",
+   "id": "671a24b8-05f9-11ec-a6bb-02af5ee8a5cd:6704a138-05f9-11ec-958e-02af5ee8a5cd"
+  },
+  {
+   "no": 32,
+   "name": "Wing Left v2:1/Body1",
+   "id": "6716f06e-05f9-11ec-b2b6-02af5ee8a5cd:66ff9846-05f9-11ec-86b4-02af5ee8a5cd"
+  },
+  {
+   "no": 33,
+   "name": "Axle v2:1/Body1",
+   "id": "67167b40-05f9-11ec-98c4-02af5ee8a5cd:670404da-05f9-11ec-bf4b-02af5ee8a5cd"
+  },
+  {
+   "no": 34,
+   "name": "Pedestal v4:1/Body1",
+   "id": "67140a3a-05f9-11ec-9ffd-02af5ee8a5cd:6709f81c-05f9-11ec-983b-02af5ee8a5cd"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   31
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   8,
+   30
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   9,
+   12
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   9,
+   14
+  ],
+  [
+   9,
+   32
+  ],
+  [
+   10,
+   15
+  ],
+  [
+   11,
+   15
+  ],
+  [
+   12,
+   15
+  ],
+  [
+   13,
+   15
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   16,
+   23
+  ],
+  [
+   17,
+   18
+  ],
+  [
+   17,
+   19
+  ],
+  [
+   17,
+   20
+  ],
+  [
+   17,
+   21
+  ],
+  [
+   17,
+   22
+  ],
+  [
+   17,
+   32
+  ],
+  [
+   18,
+   23
+  ],
+  [
+   19,
+   23
+  ],
+  [
+   20,
+   23
+  ],
+  [
+   21,
+   23
+  ],
+  [
+   22,
+   23
+  ],
+  [
+   24,
+   25
+  ],
+  [
+   24,
+   26
+  ],
+  [
+   24,
+   27
+  ],
+  [
+   24,
+   28
+  ],
+  [
+   24,
+   29
+  ],
+  [
+   24,
+   31
+  ],
+  [
+   25,
+   30
+  ],
+  [
+   26,
+   30
+  ],
+  [
+   27,
+   30
+  ],
+  [
+   28,
+   30
+  ],
+  [
+   29,
+   30
+  ],
+  [
+   31,
+   32,
+   33
+  ],
+  [
+   31,
+   33,
+   34
+  ]
+ ]
+}

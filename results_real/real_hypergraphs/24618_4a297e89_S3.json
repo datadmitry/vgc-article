@@ -1,0 +1,188 @@
+{
+ "assembly": "24618_4a297e89",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body19",
+   "id": "root:c897c8be-05da-11ec-8113-0a8cb97d1be9"
+  },
+  {
+   "no": 2,
+   "name": "Body20",
+   "id": "root:c8983e4c-05da-11ec-b74b-0a8cb97d1be9"
+  },
+  {
+   "no": 3,
+   "name": "Power Screw",
+   "id": "root:c89557fa-05da-11ec-b922-0a8cb97d1be9"
+  },
+  {
+   "no": 4,
+   "name": "Body18",
+   "id": "root:c896b752-05da-11ec-a5dd-0a8cb97d1be9"
+  },
+  {
+   "no": 5,
+   "name": "Handle Bar",
+   "id": "root:c8944652-05da-11ec-a67f-0a8cb97d1be9"
+  },
+  {
+   "no": 6,
+   "name": "Handle Bar Ring (1)",
+   "id": "root:c89509c2-05da-11ec-8b61-0a8cb97d1be9"
+  },
+  {
+   "no": 7,
+   "name": "Handle Bar Ring",
+   "id": "root:c894bb9e-05da-11ec-868a-0a8cb97d1be9"
+  },
+  {
+   "no": 8,
+   "name": "Dowel Pin Lock (1)",
+   "id": "root:c87e4d6e-05da-11ec-b75d-0a8cb97d1be9"
+  },
+  {
+   "no": 9,
+   "name": "Dowel Pin (1)",
+   "id": "root:c88cf36c-05da-11ec-9cf9-0a8cb97d1be9"
+  },
+  {
+   "no": 10,
+   "name": "Dowel Pin Lock",
+   "id": "root:c864d202-05da-11ec-83c4-0a8cb97d1be9"
+  },
+  {
+   "no": 11,
+   "name": "Dowel Pin",
+   "id": "root:c876ac5a-05da-11ec-8868-0a8cb97d1be9"
+  },
+  {
+   "no": 12,
+   "name": "Adjuster Holder",
+   "id": "root:c86483ee-05da-11ec-9fe0-0a8cb97d1be9"
+  },
+  {
+   "no": 13,
+   "name": "Bracket (1)",
+   "id": "root:c86435f6-05da-11ec-bb29-0a8cb97d1be9"
+  },
+  {
+   "no": 14,
+   "name": "Clamper Mount",
+   "id": "root:c863e79c-05da-11ec-a594-0a8cb97d1be9"
+  },
+  {
+   "no": 15,
+   "name": "Body21",
+   "id": "root:c898b37a-05da-11ec-856f-0a8cb97d1be9"
+  },
+  {
+   "no": 16,
+   "name": "Mount Support",
+   "id": "root:c863c09e-05da-11ec-b075-0a8cb97d1be9"
+  },
+  {
+   "no": 17,
+   "name": "Bracket",
+   "id": "root:c86372a8-05da-11ec-8dd6-0a8cb97d1be9"
+  },
+  {
+   "no": 18,
+   "name": "Wood3",
+   "id": "root:c8632454-05da-11ec-b845-0a8cb97d1be9"
+  },
+  {
+   "no": 19,
+   "name": "Wood2",
+   "id": "root:c862fd4a-05da-11ec-ab69-0a8cb97d1be9"
+  },
+  {
+   "no": 20,
+   "name": "Wood",
+   "id": "root:c86260de-05da-11ec-b5be-0a8cb97d1be9"
+  }
+ ],
+ "bases": [
+  [
+   19,
+   20
+  ],
+  [
+   18,
+   19
+  ],
+  [
+   9,
+   18,
+   19,
+   20
+  ],
+  [
+   9,
+   17
+  ],
+  [
+   11,
+   18,
+   19,
+   20
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   3,
+   12
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   5,
+   6
+  ]
+ ]
+}

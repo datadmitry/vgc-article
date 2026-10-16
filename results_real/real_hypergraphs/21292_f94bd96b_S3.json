@@ -1,0 +1,58 @@
+{
+ "assembly": "21292_f94bd96b",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "TEM1:2/Body1",
+   "id": "27f7c492-05b5-11ec-912d-0621f375c677:27f553dc-05b5-11ec-b3cd-0621f375c677"
+  },
+  {
+   "no": 2,
+   "name": "Heat Sink:2/Body1",
+   "id": "27f812b4-05b5-11ec-9d33-0621f375c677:27f46930-05b5-11ec-8af6-0621f375c677"
+  },
+  {
+   "no": 3,
+   "name": "TEM1:1/Body1",
+   "id": "27f68bfa-05b5-11ec-bf77-0621f375c677:27f553dc-05b5-11ec-b3cd-0621f375c677"
+  },
+  {
+   "no": 4,
+   "name": "Heat Sink:1/Body1",
+   "id": "27f6b324-05b5-11ec-9af2-0621f375c677:27f46930-05b5-11ec-8af6-0621f375c677"
+  },
+  {
+   "no": 5,
+   "name": "clamp on hot shoe:1/Body2",
+   "id": "27f616e5-05b5-11ec-a006-0621f375c677:27f52c76-05b5-11ec-9a4f-0621f375c677"
+  },
+  {
+   "no": 6,
+   "name": "clamp on hot shoe:1/Body1",
+   "id": "27f616e5-05b5-11ec-a006-0621f375c677:27f4de70-05b5-11ec-acf0-0621f375c677"
+  }
+ ],
+ "bases": [
+  [
+   5,
+   6
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   3,
+   4
+  ]
+ ]
+}

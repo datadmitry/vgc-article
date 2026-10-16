@@ -1,0 +1,369 @@
+{
+ "assembly": "25210_0816d83f",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "8560K226 (3):1/Body1",
+   "id": "4e892bae-0525-11ec-9590-06cb0e3bb9e7:4e54fae6-0525-11ec-b200-06cb0e3bb9e7"
+  },
+  {
+   "no": 2,
+   "name": "1661A400:1/Body1",
+   "id": "4e8cd550-0525-11ec-9729-06cb0e3bb9e7:4e44a67e-0525-11ec-b6cb-06cb0e3bb9e7"
+  },
+  {
+   "no": 3,
+   "name": "LeftTopHinge:2/Body5",
+   "id": "4e76b48c-0525-11ec-bcd6-06cb0e3bb9e7:4e20067a-0525-11ec-b75d-06cb0e3bb9e7"
+  },
+  {
+   "no": 4,
+   "name": "8560K224 (1):2/Body1",
+   "id": "4e8b0080-0525-11ec-b74a-06cb0e3bb9e7:4e4fca5c-0525-11ec-9048-06cb0e3bb9e7"
+  },
+  {
+   "no": 5,
+   "name": "LeftTopHinge:2/Body4",
+   "id": "4e76b48c-0525-11ec-bcd6-06cb0e3bb9e7:4e1fb858-0525-11ec-bc1f-06cb0e3bb9e7"
+  },
+  {
+   "no": 6,
+   "name": "LeftTopHinge:2/Body3",
+   "id": "4e76b48c-0525-11ec-bcd6-06cb0e3bb9e7:4e1f6a24-0525-11ec-aa57-06cb0e3bb9e7"
+  },
+  {
+   "no": 7,
+   "name": "LeftTopHinge:2/Body2",
+   "id": "4e76b48c-0525-11ec-bcd6-06cb0e3bb9e7:4e1f431e-0525-11ec-949b-06cb0e3bb9e7"
+  },
+  {
+   "no": 8,
+   "name": "8560K224 (2):1/Body1",
+   "id": "4e8beae6-0525-11ec-af35-06cb0e3bb9e7:4e447f8a-0525-11ec-b88c-06cb0e3bb9e7"
+  },
+  {
+   "no": 9,
+   "name": "LeftTopHinge:2/Body1",
+   "id": "4e76b48c-0525-11ec-bcd6-06cb0e3bb9e7:4e1ef506-0525-11ec-a223-06cb0e3bb9e7"
+  },
+  {
+   "no": 10,
+   "name": "LeftTopHinge:1/Body5",
+   "id": "4e6cc9b8-0525-11ec-8166-06cb0e3bb9e7:4e20067a-0525-11ec-b75d-06cb0e3bb9e7"
+  },
+  {
+   "no": 11,
+   "name": "8560K224 (1):1/Body1",
+   "id": "4e8a161e-0525-11ec-a1ab-06cb0e3bb9e7:4e4fca5c-0525-11ec-9048-06cb0e3bb9e7"
+  },
+  {
+   "no": 12,
+   "name": "LeftTopHinge:1/Body4",
+   "id": "4e6cc9b8-0525-11ec-8166-06cb0e3bb9e7:4e1fb858-0525-11ec-bc1f-06cb0e3bb9e7"
+  },
+  {
+   "no": 13,
+   "name": "LeftTopHinge:1/Body3",
+   "id": "4e6cc9b8-0525-11ec-8166-06cb0e3bb9e7:4e1f6a24-0525-11ec-aa57-06cb0e3bb9e7"
+  },
+  {
+   "no": 14,
+   "name": "LeftTopHinge:1/Body2",
+   "id": "4e6cc9b8-0525-11ec-8166-06cb0e3bb9e7:4e1f431e-0525-11ec-949b-06cb0e3bb9e7"
+  },
+  {
+   "no": 15,
+   "name": "LeftTopHinge:1/Body1",
+   "id": "4e6cc9b8-0525-11ec-8166-06cb0e3bb9e7:4e1ef506-0525-11ec-a223-06cb0e3bb9e7"
+  },
+  {
+   "no": 16,
+   "name": "5537T105 (1):1/Body1",
+   "id": "4e6bdf3e-0525-11ec-9c05-06cb0e3bb9e7:4e523bc0-0525-11ec-9742-06cb0e3bb9e7"
+  },
+  {
+   "no": 17,
+   "name": "8560K226 (2):1/Body1",
+   "id": "4e88685c-0525-11ec-b20c-06cb0e3bb9e7:4e543766-0525-11ec-a90b-06cb0e3bb9e7"
+  },
+  {
+   "no": 18,
+   "name": "5537T105:1/Body1",
+   "id": "4e6b1bf8-0525-11ec-bce2-06cb0e3bb9e7:4e55be30-0525-11ec-acb2-06cb0e3bb9e7"
+  },
+  {
+   "no": 19,
+   "name": "5537T108 v1 (9):1/Body1",
+   "id": "4e6a0a76-0525-11ec-9ef9-06cb0e3bb9e7:4e51c66e-0525-11ec-93de-06cb0e3bb9e7"
+  },
+  {
+   "no": 20,
+   "name": "Cap:5/Body1",
+   "id": "4e83d452-0525-11ec-9ed7-06cb0e3bb9e7:4e52b0ec-0525-11ec-8d90-06cb0e3bb9e7"
+  },
+  {
+   "no": 21,
+   "name": "5537T108 v1 (8):1/Body1",
+   "id": "4e68f8b8-0525-11ec-ab43-06cb0e3bb9e7:4e5521c0-0525-11ec-b6b2-06cb0e3bb9e7"
+  },
+  {
+   "no": 22,
+   "name": "Cap:6/Body1",
+   "id": "4e84e5d0-0525-11ec-8411-06cb0e3bb9e7:4e52b0ec-0525-11ec-8d90-06cb0e3bb9e7"
+  },
+  {
+   "no": 23,
+   "name": "5537T108 v1 (7):1/Body1",
+   "id": "4e680e9e-0525-11ec-8570-06cb0e3bb9e7:4e512a40-0525-11ec-a3cf-06cb0e3bb9e7"
+  },
+  {
+   "no": 24,
+   "name": "5537T108 v1 (6):1/Body1",
+   "id": "4e66fcdc-0525-11ec-b025-06cb0e3bb9e7:4e548586-0525-11ec-8f4e-06cb0e3bb9e7"
+  },
+  {
+   "no": 25,
+   "name": "5537T108 v1 (5):1/Body1",
+   "id": "4e6612a4-0525-11ec-a3a2-06cb0e3bb9e7:4e50b4ec-0525-11ec-8f40-06cb0e3bb9e7"
+  },
+  {
+   "no": 26,
+   "name": "5537T108 v1 (4):1/Body1",
+   "id": "4e652850-0525-11ec-805e-06cb0e3bb9e7:4e4ff170-0525-11ec-b3c3-06cb0e3bb9e7"
+  },
+  {
+   "no": 27,
+   "name": "Cap:2/Body1",
+   "id": "4e80ee12-0525-11ec-ad19-06cb0e3bb9e7:4e52b0ec-0525-11ec-8d90-06cb0e3bb9e7"
+  },
+  {
+   "no": 28,
+   "name": "8560K226 (1):1/Body1",
+   "id": "4e877df4-0525-11ec-86ac-06cb0e3bb9e7:4e508de8-0525-11ec-bc65-06cb0e3bb9e7"
+  },
+  {
+   "no": 29,
+   "name": "5537T108 v1 (3):1/Body1",
+   "id": "4e643df0-0525-11ec-8a69-06cb0e3bb9e7:4e1c35cc-0525-11ec-b51b-06cb0e3bb9e7"
+  },
+  {
+   "no": 30,
+   "name": "Component11:1/Body1",
+   "id": "4e617eb4-0525-11ec-bf48-06cb0e3bb9e7:4e1dbc9c-0525-11ec-a21b-06cb0e3bb9e7"
+  },
+  {
+   "no": 31,
+   "name": "8560K226:1/Body1",
+   "id": "4e86ba9e-0525-11ec-bac3-06cb0e3bb9e7:4e54109a-0525-11ec-9473-06cb0e3bb9e7"
+  },
+  {
+   "no": 32,
+   "name": "Cap:3/Body1",
+   "id": "4e81d874-0525-11ec-a93f-06cb0e3bb9e7:4e52b0ec-0525-11ec-8d90-06cb0e3bb9e7"
+  },
+  {
+   "no": 33,
+   "name": "Component9:1/Body1",
+   "id": "4e5fd0f8-0525-11ec-bfbd-06cb0e3bb9e7:4e15308a-0525-11ec-afed-06cb0e3bb9e7"
+  },
+  {
+   "no": 34,
+   "name": "8560K224:1/Body1",
+   "id": "4e85f74a-0525-11ec-8ef5-06cb0e3bb9e7:4e445852-0525-11ec-ab28-06cb0e3bb9e7"
+  },
+  {
+   "no": 35,
+   "name": "5537T108 v1 (2):1/Body1",
+   "id": "4e5e231c-0525-11ec-8a50-06cb0e3bb9e7:4e1b9958-0525-11ec-b592-06cb0e3bb9e7"
+  },
+  {
+   "no": 36,
+   "name": "Component13:1/Body1",
+   "id": "4e63537a-0525-11ec-9efd-06cb0e3bb9e7:4e1e58f0-0525-11ec-ab2c-06cb0e3bb9e7"
+  },
+  {
+   "no": 37,
+   "name": "Cap:1/Body1",
+   "id": "4e7fdc94-0525-11ec-8906-06cb0e3bb9e7:4e52b0ec-0525-11ec-8d90-06cb0e3bb9e7"
+  },
+  {
+   "no": 38,
+   "name": "Cap:4/Body1",
+   "id": "4e82e9ee-0525-11ec-ac39-06cb0e3bb9e7:4e52b0ec-0525-11ec-8d90-06cb0e3bb9e7"
+  },
+  {
+   "no": 39,
+   "name": "5537T108 v1 (1):1/Body1",
+   "id": "4e5c9c7a-0525-11ec-8ddb-06cb0e3bb9e7:4e1d474a-0525-11ec-9067-06cb0e3bb9e7"
+  }
+ ],
+ "bases": [
+  [
+   34,
+   39
+  ],
+  [
+   33,
+   34
+  ],
+  [
+   26,
+   33
+  ],
+  [
+   25,
+   26
+  ],
+  [
+   23,
+   25,
+   26
+  ],
+  [
+   1,
+   23
+  ],
+  [
+   4,
+   23
+  ],
+  [
+   26,
+   28
+  ],
+  [
+   3,
+   4,
+   23
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   11,
+   21
+  ],
+  [
+   10,
+   11,
+   24
+  ],
+  [
+   24,
+   29
+  ],
+  [
+   29,
+   35
+  ],
+  [
+   35,
+   36
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   7,
+   16
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   17,
+   18
+  ],
+  [
+   17,
+   18,
+   19
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   10,
+   12,
+   16
+  ],
+  [
+   10,
+   14,
+   21,
+   24
+  ],
+  [
+   26,
+   27,
+   33
+  ],
+  [
+   32,
+   33
+  ],
+  [
+   30,
+   32
+  ],
+  [
+   30,
+   31
+  ],
+  [
+   21,
+   22
+  ],
+  [
+   35,
+   37
+  ],
+  [
+   35,
+   38
+  ],
+  [
+   19,
+   20,
+   30
+  ],
+  [
+   3,
+   5,
+   6
+  ],
+  [
+   10,
+   12,
+   13
+  ],
+  [
+   3,
+   7,
+   8,
+   9
+  ],
+  [
+   10,
+   14,
+   15
+  ]
+ ]
+}

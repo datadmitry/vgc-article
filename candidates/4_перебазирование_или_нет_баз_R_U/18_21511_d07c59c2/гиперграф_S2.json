@@ -1,0 +1,37 @@
+{
+ "parts": [
+  "Lower Parts:1/L Body",
+  "Joiners:1/Body4",
+  "Joiners:1/Body3",
+  "Joiners:1/Body1",
+  "Joiners:1/Body2",
+  "Upper Parts:1/U Body",
+  "Logo:1/Body1"
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   6
+  ],
+  [
+   1,
+   3,
+   6
+  ],
+  [
+   1,
+   4,
+   6
+  ],
+  [
+   1,
+   5,
+   6
+  ],
+  [
+   6,
+   7
+  ]
+ ]
+}

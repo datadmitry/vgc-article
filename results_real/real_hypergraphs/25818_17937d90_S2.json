@@ -1,0 +1,169 @@
+{
+ "assembly": "25818_17937d90",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "picket3 (1)",
+   "id": "root:f2456964-05ce-11ec-9302-06921d46248d"
+  },
+  {
+   "no": 2,
+   "name": "rail-1 (2) (1)",
+   "id": "root:f2476522-05ce-11ec-be62-06921d46248d"
+  },
+  {
+   "no": 3,
+   "name": "picket6 (1)",
+   "id": "root:f24605a6-05ce-11ec-a6a4-06921d46248d"
+  },
+  {
+   "no": 4,
+   "name": "picket5 (1)",
+   "id": "root:f244cd1a-05ce-11ec-8dc3-06921d46248d"
+  },
+  {
+   "no": 5,
+   "name": "picket2 (2)",
+   "id": "root:f248016e-05ce-11ec-aa4d-06921d46248d"
+  },
+  {
+   "no": 6,
+   "name": "picket4 (1)",
+   "id": "root:f24430d4-05ce-11ec-bf83-06921d46248d"
+  },
+  {
+   "no": 7,
+   "name": "picket8 (1)",
+   "id": "root:f24ac086-05ce-11ec-9501-06921d46248d"
+  },
+  {
+   "no": 8,
+   "name": "rail-1 (1) (1) (1) (2)",
+   "id": "root:f2439492-05ce-11ec-8ca9-06921d46248d"
+  },
+  {
+   "no": 9,
+   "name": "rail-1 (1) (1) (1) (1) (1)",
+   "id": "root:f242f86c-05ce-11ec-aaad-06921d46248d"
+  },
+  {
+   "no": 10,
+   "name": "picket1 (3)",
+   "id": "root:f241e6dc-05ce-11ec-854f-06921d46248d"
+  },
+  {
+   "no": 11,
+   "name": "picket7 (1)",
+   "id": "root:f24960f4-05ce-11ec-82d1-06921d46248d"
+  },
+  {
+   "no": 12,
+   "name": "picket4",
+   "id": "root:f23a6d0a-05ce-11ec-aeda-06921d46248d"
+  },
+  {
+   "no": 13,
+   "name": "picket8",
+   "id": "root:f23b574a-05ce-11ec-af3e-06921d46248d"
+  },
+  {
+   "no": 14,
+   "name": "picket3",
+   "id": "root:f23a1eb8-05ce-11ec-8329-06921d46248d"
+  },
+  {
+   "no": 15,
+   "name": "picket6",
+   "id": "root:f23bcc76-05ce-11ec-9eee-06921d46248d"
+  },
+  {
+   "no": 16,
+   "name": "picket2",
+   "id": "root:f239a97a-05ce-11ec-8909-06921d46248d"
+  },
+  {
+   "no": 17,
+   "name": "picket5",
+   "id": "root:f23c41a8-05ce-11ec-86c7-06921d46248d"
+  },
+  {
+   "no": 18,
+   "name": "picket1",
+   "id": "root:f2393462-05ce-11ec-986d-06921d46248d"
+  },
+  {
+   "no": 19,
+   "name": "picket7",
+   "id": "root:f23ae20c-05ce-11ec-9b18-06921d46248d"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   6
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   16
+  ],
+  [
+   5,
+   9,
+   10
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   7,
+   12
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   11,
+   18
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   3,
+   14
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   18,
+   19
+  ]
+ ]
+}

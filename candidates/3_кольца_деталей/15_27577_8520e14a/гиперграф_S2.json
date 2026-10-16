@@ -1,0 +1,101 @@
+{
+ "parts": [
+  "Ladder Horizontal Wood:1/Body2",
+  "Ladder Vertical Wood Thick:1/Body2",
+  "Ladder Vertical Wood Thin:1/Body2",
+  "Ladder Horizontal Wood:1/Body1",
+  "Ladder Vertical Wood Thin:1/Body1",
+  "Thick Horizontal Pole:1/Body2",
+  "Pole Endcap:1/Body4",
+  "Pole Midcap:1/Body3",
+  "Thick Horizontal Pole:1/Body1",
+  "Pole Endcap:1/Body3",
+  "Vertical Pole:1/Body3",
+  "Thin Horizontal Pole:1/Body2",
+  "Thin Horizontal Pole:1/Body1",
+  "Vertical Pole:1/Body2",
+  "Platform:1/Body1",
+  "Ladder Vertical Wood Thick:1/Body3",
+  "Ladder Vertical Wood Thick:1/Body1",
+  "Thin Horizontal Pole:1/Body4",
+  "Vertical Pole:1/Body1"
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   8,
+   14
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   3,
+   15
+  ],
+  [
+   5,
+   15
+  ],
+  [
+   11,
+   15
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   15,
+   18
+  ],
+  [
+   15,
+   19
+  ]
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "assembly": "28280_212120bd",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body41",
+   "id": "root:b7be9df8-05ef-11ec-b8c7-06921d46248d"
+  },
+  {
+   "no": 2,
+   "name": "Dowel Pin 4x30 (1) (1) (1)",
+   "id": "root:b7c18442-05ef-11ec-b8be-06921d46248d"
+  },
+  {
+   "no": 3,
+   "name": "Body36",
+   "id": "root:b7be28e2-05ef-11ec-8407-06921d46248d"
+  },
+  {
+   "no": 4,
+   "name": "Body34",
+   "id": "root:b7bdda8a-05ef-11ec-97df-06921d46248d"
+  },
+  {
+   "no": 5,
+   "name": "Body33",
+   "id": "root:b7bd65a2-05ef-11ec-b10b-06921d46248d"
+  },
+  {
+   "no": 6,
+   "name": "Body32",
+   "id": "root:b7bd1748-05ef-11ec-9810-06921d46248d"
+  },
+  {
+   "no": 7,
+   "name": "Shaft",
+   "id": "root:b7bbdeda-05ef-11ec-ad02-06921d46248d"
+  },
+  {
+   "no": 8,
+   "name": "Dowel Pin 4x30 (2)",
+   "id": "root:b7bca206-05ef-11ec-8860-06921d46248d"
+  },
+  {
+   "no": 9,
+   "name": "Body25",
+   "id": "root:b7baa654-05ef-11ec-a9cd-06921d46248d"
+  },
+  {
+   "no": 10,
+   "name": "Body21",
+   "id": "root:b7ba5846-05ef-11ec-bbf4-06921d46248d"
+  },
+  {
+   "no": 11,
+   "name": "Body20",
+   "id": "root:b7ba09fe-05ef-11ec-9542-06921d46248d"
+  },
+  {
+   "no": 12,
+   "name": "Guide Cross",
+   "id": "root:b7b8d148-05ef-11ec-b592-06921d46248d"
+  },
+  {
+   "no": 13,
+   "name": "Wheel",
+   "id": "root:b7b30564-05ef-11ec-89a4-06921d46248d"
+  },
+  {
+   "no": 14,
+   "name": "Body11",
+   "id": "root:b7b1cca2-05ef-11ec-a47c-06921d46248d"
+  },
+  {
+   "no": 15,
+   "name": "Body10",
+   "id": "root:b7b17e86-05ef-11ec-9980-06921d46248d"
+  },
+  {
+   "no": 16,
+   "name": "Body9",
+   "id": "root:b7b06d02-05ef-11ec-a2ed-06921d46248d"
+  },
+  {
+   "no": 17,
+   "name": "Bolt (3)",
+   "id": "root:b7ae49e4-05ef-11ec-ba8c-06921d46248d"
+  },
+  {
+   "no": 18,
+   "name": "Bolt (2)",
+   "id": "root:b7ac758c-05ef-11ec-ab6b-06921d46248d"
+  },
+  {
+   "no": 19,
+   "name": "Bolt (1)",
+   "id": "root:b7aa525c-05ef-11ec-b739-06921d46248d"
+  },
+  {
+   "no": 20,
+   "name": "Bolt",
+   "id": "root:b7a82f9a-05ef-11ec-be8a-06921d46248d"
+  },
+  {
+   "no": 21,
+   "name": "Base Plate",
+   "id": "root:b7a5490a-05ef-11ec-9740-06921d46248d"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   3,
+   5
+  ],
+  [
+   1,
+   4,
+   6
+  ],
+  [
+   1,
+   2,
+   7
+  ],
+  [
+   1,
+   7,
+   16
+  ],
+  [
+   7,
+   8,
+   9
+  ],
+  [
+   9,
+   10,
+   11
+  ],
+  [
+   7,
+   9,
+   16
+  ],
+  [
+   3,
+   12
+  ],
+  [
+   12,
+   13,
+   14
+  ],
+  [
+   12,
+   14,
+   15
+  ],
+  [
+   14,
+   17
+  ],
+  [
+   14,
+   19
+  ],
+  [
+   14,
+   21
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   16,
+   20
+  ],
+  [
+   16,
+   21
+  ]
+ ]
+}

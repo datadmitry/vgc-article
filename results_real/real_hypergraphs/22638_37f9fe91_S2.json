@@ -1,0 +1,161 @@
+{
+ "assembly": "22638_37f9fe91",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Left:1/Body1",
+   "id": "317382a2-0610-11ec-a717-0adcfe058e47:3156d2ba-0610-11ec-9094-0adcfe058e47"
+  },
+  {
+   "no": 2,
+   "name": "Canopy:1/Body1",
+   "id": "3178651c-0610-11ec-8d6e-0adcfe058e47:315ffa7e-0610-11ec-baeb-0adcfe058e47"
+  },
+  {
+   "no": 3,
+   "name": "Seat:1/Body1",
+   "id": "3172e6c6-0610-11ec-bb6f-0adcfe058e47:315d1418-0610-11ec-84b7-0adcfe058e47"
+  },
+  {
+   "no": 4,
+   "name": "Axel (1):1/Axel (1)",
+   "id": "3172233a-0610-11ec-83f6-0adcfe058e47:31591ce8-0610-11ec-a7f9-0adcfe058e47"
+  },
+  {
+   "no": 5,
+   "name": "Wheel:4/Body1",
+   "id": "31770534-0610-11ec-a122-0adcfe058e47:3157962c-0610-11ec-a657-0adcfe058e47"
+  },
+  {
+   "no": 6,
+   "name": "Wheel:2/Body1",
+   "id": "31750946-0610-11ec-aef4-0adcfe058e47:3157962c-0610-11ec-a657-0adcfe058e47"
+  },
+  {
+   "no": 7,
+   "name": "Bottom:1/Body1",
+   "id": "31718706-0610-11ec-87ab-0adcfe058e47:315e25ca-0610-11ec-ba6c-0adcfe058e47"
+  },
+  {
+   "no": 8,
+   "name": "Back:1/Body1",
+   "id": "317111d8-0610-11ec-bdca-0adcfe058e47:31599182-0610-11ec-8b1d-0adcfe058e47"
+  },
+  {
+   "no": 9,
+   "name": "Seat-Back:1/Body1",
+   "id": "3170c338-0610-11ec-bb09-0adcfe058e47:315dd774-0610-11ec-af87-0adcfe058e47"
+  },
+  {
+   "no": 10,
+   "name": "Right:1/Body1",
+   "id": "31704e52-0610-11ec-9f58-0adcfe058e47:315c9eba-0610-11ec-9fd2-0adcfe058e47"
+  },
+  {
+   "no": 11,
+   "name": "Front:1/Body1",
+   "id": "3170003a-0610-11ec-a46d-0adcfe058e47:315c299e-0610-11ec-8915-0adcfe058e47"
+  },
+  {
+   "no": 12,
+   "name": "Feet Rest:1/Body1",
+   "id": "3177c89e-0610-11ec-bc13-0adcfe058e47:315bdbd2-0610-11ec-b836-0adcfe058e47"
+  },
+  {
+   "no": 13,
+   "name": "Axel:1/Axel",
+   "id": "316f8afe-0610-11ec-a2bb-0adcfe058e47:315d6224-0610-11ec-9484-0adcfe058e47"
+  },
+  {
+   "no": 14,
+   "name": "Wheel:3/Body1",
+   "id": "31761ac6-0610-11ec-8252-0adcfe058e47:3157962c-0610-11ec-a657-0adcfe058e47"
+  },
+  {
+   "no": 15,
+   "name": "Wheel:1/Body1",
+   "id": "31741ed0-0610-11ec-a7ab-0adcfe058e47:3157962c-0610-11ec-a657-0adcfe058e47"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3,
+   11
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   7,
+   11
+  ],
+  [
+   1,
+   7,
+   8
+  ],
+  [
+   1,
+   13
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   2,
+   10
+  ],
+  [
+   3,
+   10,
+   11
+  ],
+  [
+   4,
+   10
+  ],
+  [
+   7,
+   10,
+   11
+  ],
+  [
+   7,
+   8,
+   10
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   13,
+   15
+  ]
+ ]
+}

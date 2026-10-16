@@ -1,0 +1,166 @@
+{
+ "assembly": "23233_ac09e2e5",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Poten:1/Body3",
+   "id": "adfb09b6-058d-11ec-b9ba-02b442954c3d:adf7fcb4-058d-11ec-bcdb-02b442954c3d"
+  },
+  {
+   "no": 2,
+   "name": "Ondersteplaattandwiel:1/Body1",
+   "id": "adfb5828-058d-11ec-9b41-02b442954c3d:adec15a8-058d-11ec-873f-02b442954c3d"
+  },
+  {
+   "no": 3,
+   "name": "Poten:1/Body2",
+   "id": "adfb09b6-058d-11ec-b9ba-02b442954c3d:adf7d58c-058d-11ec-89cc-02b442954c3d"
+  },
+  {
+   "no": 4,
+   "name": "Poten:1/Body1",
+   "id": "adfb09b6-058d-11ec-b9ba-02b442954c3d:adf7876c-058d-11ec-88fe-02b442954c3d"
+  },
+  {
+   "no": 5,
+   "name": "Pootbo:1/Body3",
+   "id": "adfa9488-058d-11ec-8e7f-02b442954c3d:adf64ee2-058d-11ec-b93a-02b442954c3d"
+  },
+  {
+   "no": 6,
+   "name": "Bovenplaat:1/Body1",
+   "id": "adfae2a6-058d-11ec-9898-02b442954c3d:adf76046-058d-11ec-85c1-02b442954c3d"
+  },
+  {
+   "no": 7,
+   "name": "Pootbo:1/Body2",
+   "id": "adfa9488-058d-11ec-8e7f-02b442954c3d:adf600b8-058d-11ec-b809-02b442954c3d"
+  },
+  {
+   "no": 8,
+   "name": "Pootbo:1/Body1",
+   "id": "adfa9488-058d-11ec-8e7f-02b442954c3d:adf5d9ca-058d-11ec-a57c-02b442954c3d"
+  },
+  {
+   "no": 9,
+   "name": "Pooton:1/Body5",
+   "id": "adfa4668-058d-11ec-a199-02b442954c3d:adf71262-058d-11ec-9915-02b442954c3d"
+  },
+  {
+   "no": 10,
+   "name": "Pooton:1/Body4",
+   "id": "adfa4668-058d-11ec-a199-02b442954c3d:adf6eb52-058d-11ec-9816-02b442954c3d"
+  },
+  {
+   "no": 11,
+   "name": "Pooton:1/Body1",
+   "id": "adfa4668-058d-11ec-a199-02b442954c3d:adf6c424-058d-11ec-b6fc-02b442954c3d"
+  },
+  {
+   "no": 12,
+   "name": "Teahouder:1/Body1",
+   "id": "adf9d140-058d-11ec-bcc5-02b442954c3d:adef4a54-058d-11ec-ad27-02b442954c3d"
+  },
+  {
+   "no": 13,
+   "name": "Teainfuser:1/Body1",
+   "id": "adfa1f58-058d-11ec-8e81-02b442954c3d:adef9876-058d-11ec-8163-02b442954c3d"
+  },
+  {
+   "no": 14,
+   "name": "Middenplaatmidden:1/Body1",
+   "id": "adf9aa28-058d-11ec-95a2-02b442954c3d:adf58b78-058d-11ec-8811-02b442954c3d"
+  },
+  {
+   "no": 15,
+   "name": "Onderplaat:1/Body1",
+   "id": "adf98318-058d-11ec-bd31-02b442954c3d:adeefc00-058d-11ec-bd3d-02b442954c3d"
+  },
+  {
+   "no": 16,
+   "name": "Bovenplaatonder:1/Body1",
+   "id": "adf95c08-058d-11ec-ad2a-02b442954c3d:adeeaddc-058d-11ec-9bda-02b442954c3d"
+  },
+  {
+   "no": 17,
+   "name": "Middenplaat onder:1/Body1",
+   "id": "adf90de6-058d-11ec-a96d-02b442954c3d:adf67624-058d-11ec-ae15-02b442954c3d"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   10,
+   15
+  ],
+  [
+   10,
+   17
+  ],
+  [
+   10,
+   14
+  ],
+  [
+   10,
+   16
+  ],
+  [
+   11,
+   14,
+   15,
+   16
+  ],
+  [
+   9,
+   14,
+   15,
+   16
+  ],
+  [
+   5,
+   14
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   6,
+   8,
+   14
+  ],
+  [
+   8,
+   12
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   6,
+   7,
+   14
+  ],
+  [
+   2,
+   3,
+   9
+  ],
+  [
+   2,
+   4,
+   11,
+   15
+  ]
+ ]
+}

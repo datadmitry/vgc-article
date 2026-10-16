@@ -1,0 +1,26 @@
+{
+ "parts": [
+  "Component4:1/Body1",
+  "Component5:1/Cam 1 (1)",
+  "Component2:1/Camshaft",
+  "Component6:1/Shaft",
+  "Component3:1/Body1",
+  "Component1:1/Cam 1"
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5,
+   6
+  ]
+ ]
+}

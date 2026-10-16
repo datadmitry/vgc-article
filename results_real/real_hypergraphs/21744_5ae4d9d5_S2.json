@@ -1,0 +1,76 @@
+{
+ "assembly": "21744_5ae4d9d5",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body22",
+   "id": "root:d632f366-05f9-11ec-b42b-02e31e77bdb1"
+  },
+  {
+   "no": 2,
+   "name": "Body26",
+   "id": "root:d663eecc-05f9-11ec-b17a-02e31e77bdb1"
+  },
+  {
+   "no": 3,
+   "name": "Body25",
+   "id": "root:d663a080-05f9-11ec-851f-02e31e77bdb1"
+  },
+  {
+   "no": 4,
+   "name": "black panel",
+   "id": "root:d627a946-05f9-11ec-8515-02e31e77bdb1"
+  },
+  {
+   "no": 5,
+   "name": "Button",
+   "id": "root:d6275b1c-05f9-11ec-8f6c-02e31e77bdb1"
+  },
+  {
+   "no": 6,
+   "name": "glass interior",
+   "id": "root:d62649a6-05f9-11ec-b127-02e31e77bdb1"
+  },
+  {
+   "no": 7,
+   "name": "side button",
+   "id": "root:d61f6be2-05f9-11ec-a864-02e31e77bdb1"
+  },
+  {
+   "no": 8,
+   "name": "lenz",
+   "id": "root:d61ecfa8-05f9-11ec-93a3-02e31e77bdb1"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   2,
+   6
+  ]
+ ]
+}

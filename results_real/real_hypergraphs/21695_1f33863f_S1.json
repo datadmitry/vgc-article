@@ -1,0 +1,94 @@
+{
+ "assembly": "21695_1f33863f",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "6. Washer v1:1/Body1",
+   "id": "16abfb5c-053e-11ec-8c99-065185b4953b:16a56c3a-053e-11ec-8b76-065185b4953b"
+  },
+  {
+   "no": 2,
+   "name": "5. Spring v1:1/Body1",
+   "id": "16ac497a-053e-11ec-b4d3-065185b4953b:16a5ba12-053e-11ec-88c2-065185b4953b"
+  },
+  {
+   "no": 3,
+   "name": "8. Catalyst v1:1/Body1",
+   "id": "16abad3e-053e-11ec-bff8-065185b4953b:16a76792-053e-11ec-9971-065185b4953b"
+  },
+  {
+   "no": 4,
+   "name": "12. Lamp Lens v1:1/Body1",
+   "id": "16ab381c-053e-11ec-a9fa-065185b4953b:16a78eca-053e-11ec-9bdb-065185b4953b"
+  },
+  {
+   "no": 5,
+   "name": "13. Fiber Optic Holder v8:1/Body1",
+   "id": "16af089e-053e-11ec-89be-065185b4953b:16a43346-053e-11ec-888f-065185b4953b"
+  },
+  {
+   "no": 6,
+   "name": "3. Parker O-Ring v1:1/Body1",
+   "id": "16ad33de-053e-11ec-88a1-065185b4953b:16a6cb40-053e-11ec-9240-065185b4953b"
+  },
+  {
+   "no": 7,
+   "name": "9. Bulb Casing v1:1/Body1",
+   "id": "16aac2dc-053e-11ec-b0ff-065185b4953b:16a3be1c-053e-11ec-b35b-065185b4953b"
+  },
+  {
+   "no": 8,
+   "name": "10. Lamp Module v2:1/Body1",
+   "id": "16ae9374-053e-11ec-8135-065185b4953b:16a6f250-053e-11ec-99de-065185b4953b"
+  },
+  {
+   "no": 9,
+   "name": "7. Plug v2:1/Body1",
+   "id": "16ae4552-053e-11ec-ad36-065185b4953b:16a40c4a-053e-11ec-a505-065185b4953b"
+  },
+  {
+   "no": 10,
+   "name": "11. Lamp v1:1/Body1",
+   "id": "16ab10fa-053e-11ec-8fb0-065185b4953b:16a3e546-053e-11ec-bb93-065185b4953b"
+  },
+  {
+   "no": 11,
+   "name": "2.1 Main Body v2:1/Body1",
+   "id": "16a9ff90-053e-11ec-bae5-065185b4953b:16a25e6c-053e-11ec-873a-065185b4953b"
+  },
+  {
+   "no": 12,
+   "name": "2.2 Half Body v3:1/Body5",
+   "id": "16aa4db0-053e-11ec-9c7c-065185b4953b:16a321e4-053e-11ec-a624-065185b4953b"
+  },
+  {
+   "no": 13,
+   "name": "4. Prong v3:1/Body2",
+   "id": "16acbeae-053e-11ec-84d5-065185b4953b:16a4f6cc-053e-11ec-af95-065185b4953b"
+  },
+  {
+   "no": 14,
+   "name": "1. Magnet v1:1/Body1",
+   "id": "16ad81fa-053e-11ec-866b-065185b4953b:16a48198-053e-11ec-961b-065185b4953b"
+  }
+ ],
+ "bases": [
+  [
+   2,
+   7
+  ],
+  [
+   4,
+   11
+  ],
+  [
+   6,
+   11
+  ],
+  [
+   11,
+   14
+  ]
+ ]
+}

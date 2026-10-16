@@ -1,0 +1,143 @@
+{
+ "assembly": "27029_3fd2328f",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Letter Opener v2:1/Body1",
+   "id": "7e9d3e1c-0535-11ec-aa11-02af5ee8a5cd:7e937a1c-0535-11ec-9a83-02af5ee8a5cd"
+  },
+  {
+   "no": 2,
+   "name": "Hook v4:1/Body1",
+   "id": "7e9db34a-0535-11ec-bda4-02af5ee8a5cd:7e8e4a28-0535-11ec-9ac0-02af5ee8a5cd"
+  },
+  {
+   "no": 3,
+   "name": "Moving:1/Body1",
+   "id": "7e9c7aca-0535-11ec-b86b-02af5ee8a5cd:7e8dfc24-0535-11ec-ad6a-02af5ee8a5cd"
+  },
+  {
+   "no": 4,
+   "name": "Main:1/Body1",
+   "id": "7e9cc8f0-0535-11ec-acd9-02af5ee8a5cd:7e943dc2-0535-11ec-b0e2-02af5ee8a5cd"
+  },
+  {
+   "no": 5,
+   "name": "Corkscrew v4:1/Body1",
+   "id": "7e9b1b52-0535-11ec-b134-02af5ee8a5cd:7e90941a-0535-11ec-b266-02af5ee8a5cd"
+  },
+  {
+   "no": 6,
+   "name": "ScrewDriver Holder v4 (1):2/Body1",
+   "id": "7e9a57f0-0535-11ec-a994-02af5ee8a5cd:7e941676-0535-11ec-b57b-02af5ee8a5cd"
+  },
+  {
+   "no": 7,
+   "name": "Phillips:1/Body1",
+   "id": "7e9aa612-0535-11ec-b5f1-02af5ee8a5cd:7e904612-0535-11ec-abeb-02af5ee8a5cd"
+  },
+  {
+   "no": 8,
+   "name": "ScrewDriver Holder v4:1/Body1",
+   "id": "7e99bbb4-0535-11ec-bedf-02af5ee8a5cd:7e901ee4-0535-11ec-86bb-02af5ee8a5cd"
+  },
+  {
+   "no": 9,
+   "name": "Flathead:1/Body1",
+   "id": "7e9a09d0-0535-11ec-a3c9-02af5ee8a5cd:7e8f0d7e-0535-11ec-8ccc-02af5ee8a5cd"
+  },
+  {
+   "no": 10,
+   "name": "Saw v3:1/Body1",
+   "id": "7e994680-0535-11ec-a100-02af5ee8a5cd:7e8ee666-0535-11ec-9a2e-02af5ee8a5cd"
+  },
+  {
+   "no": 11,
+   "name": "Bottle Opener v2:1/Body1",
+   "id": "7e98f85e-0535-11ec-98ee-02af5ee8a5cd:7e8d86ac-0535-11ec-831a-02af5ee8a5cd"
+  },
+  {
+   "no": 12,
+   "name": "File v4:1/Body1",
+   "id": "7e97239e-0535-11ec-aefd-02af5ee8a5cd:7e8f5b8a-0535-11ec-b7a6-02af5ee8a5cd"
+  },
+  {
+   "no": 13,
+   "name": "Knife:1/Body1",
+   "id": "7e96d57e-0535-11ec-b93d-02af5ee8a5cd:7e948be6-0535-11ec-92b3-02af5ee8a5cd"
+  },
+  {
+   "no": 14,
+   "name": "Body:1/Body1",
+   "id": "7e96393b-0535-11ec-895a-02af5ee8a5cd:7e8e7134-0535-11ec-96ee-02af5ee8a5cd"
+  },
+  {
+   "no": 15,
+   "name": "Toothpick:1/Body1",
+   "id": "7e9bb77a-0535-11ec-9d64-02af5ee8a5cd:7e94d9d8-0535-11ec-8c9a-02af5ee8a5cd"
+  },
+  {
+   "no": 16,
+   "name": "Tweezers v2:1/Body1",
+   "id": "7e9e287a-0535-11ec-a157-02af5ee8a5cd:7e93c862-0535-11ec-82b7-02af5ee8a5cd"
+  }
+ ],
+ "bases": [
+  [
+   8,
+   9
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   2,
+   14
+  ],
+  [
+   1,
+   5,
+   14
+  ],
+  [
+   4,
+   10,
+   14
+  ],
+  [
+   4,
+   6,
+   14
+  ],
+  [
+   8,
+   11,
+   14
+  ],
+  [
+   5,
+   12,
+   14
+  ],
+  [
+   12,
+   13,
+   14
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   6,
+   7
+  ]
+ ]
+}

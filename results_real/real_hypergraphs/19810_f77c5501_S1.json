@@ -1,0 +1,94 @@
+{
+ "assembly": "19810_f77c5501",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Stock:1/Body6",
+   "id": "e1c330b4-059f-11ec-87f4-0a4d7f7b7031:e192d200-059f-11ec-af7b-0a4d7f7b7031"
+  },
+  {
+   "no": 2,
+   "name": "Wing_nut:2/Body1",
+   "id": "e1c4b752-059f-11ec-9656-0a4d7f7b7031:e181bae4-059f-11ec-a4f3-0a4d7f7b7031"
+  },
+  {
+   "no": 3,
+   "name": "Wing_nut:3/Body1",
+   "id": "e1c52c86-059f-11ec-a453-0a4d7f7b7031:e181bae4-059f-11ec-a4f3-0a4d7f7b7031"
+  },
+  {
+   "no": 4,
+   "name": "Wing_nut:1/Body1",
+   "id": "e1c41b14-059f-11ec-9626-0a4d7f7b7031:e181bae4-059f-11ec-a4f3-0a4d7f7b7031"
+  },
+  {
+   "no": 5,
+   "name": "Chasis:1/Body1",
+   "id": "e1c2bbe2-059f-11ec-972b-0a4d7f7b7031:e1834182-059f-11ec-9df5-0a4d7f7b7031"
+  },
+  {
+   "no": 6,
+   "name": "Wing_nut:4/Body1",
+   "id": "e1c44222-059f-11ec-8299-0a4d7f7b7031:e181bae4-059f-11ec-a4f3-0a4d7f7b7031"
+  },
+  {
+   "no": 7,
+   "name": "Stock:1/Body1",
+   "id": "e1c330b4-059f-11ec-87f4-0a4d7f7b7031:e191725a-059f-11ec-aa00-0a4d7f7b7031"
+  },
+  {
+   "no": 8,
+   "name": "Trigger:1/Body1",
+   "id": "e1c2e2a4-059f-11ec-affe-0a4d7f7b7031:e1873950-059f-11ec-99d6-0a4d7f7b7031"
+  },
+  {
+   "no": 9,
+   "name": "Handle:1/Body8",
+   "id": "e1c2946c-059f-11ec-94de-0a4d7f7b7031:e1808286-059f-11ec-915c-0a4d7f7b7031"
+  },
+  {
+   "no": 10,
+   "name": "Wing_nut:5/Body1",
+   "id": "e1c57a9c-059f-11ec-940c-0a4d7f7b7031:e181bae4-059f-11ec-a4f3-0a4d7f7b7031"
+  },
+  {
+   "no": 11,
+   "name": "Handle:1/Body5",
+   "id": "e1c2946c-059f-11ec-94de-0a4d7f7b7031:e17f22d2-059f-11ec-bc9e-0a4d7f7b7031"
+  },
+  {
+   "no": 12,
+   "name": "Barrel:1/Body1",
+   "id": "e1c1f834-059f-11ec-a043-0a4d7f7b7031:e186c40a-059f-11ec-95f1-0a4d7f7b7031"
+  },
+  {
+   "no": 13,
+   "name": "Intensity_Ring:1/Body1",
+   "id": "e1c24650-059f-11ec-8ae2-0a4d7f7b7031:e183901e-059f-11ec-b4be-0a4d7f7b7031"
+  },
+  {
+   "no": 14,
+   "name": "Muzzle:1/Body2",
+   "id": "e1c21f46-059f-11ec-a9fe-0a4d7f7b7031:e187fc98-059f-11ec-92ad-0a4d7f7b7031"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   9,
+   10
+  ]
+ ]
+}

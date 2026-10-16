@@ -1,0 +1,144 @@
+{
+ "assembly": "22017_6d3be48d",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Part 8 Bush v1:1/Body1",
+   "id": "8e5569c2-0565-11ec-9142-0aa144729c8d:8e31dc24-0565-11ec-ad30-0aa144729c8d"
+  },
+  {
+   "no": 2,
+   "name": "Key,Gear and Shaft Part 5 v2:1/Body1",
+   "id": "8e517210-0565-11ec-860a-0aa144729c8d:8e39cb6e-0565-11ec-abd9-0aa144729c8d"
+  },
+  {
+   "no": 3,
+   "name": "Key Gear 1 Part 6  v1 (1):1/Body1",
+   "id": "8e525c78-0565-11ec-b193-0aa144729c8d:8e32787e-0565-11ec-bc92-0aa144729c8d"
+  },
+  {
+   "no": 4,
+   "name": "Gear Part 6  v1 (1):1/Body19",
+   "id": "8e5346d8-0565-11ec-aad2-0aa144729c8d:8e3892f0-0565-11ec-a510-0aa144729c8d"
+  },
+  {
+   "no": 5,
+   "name": "Gear Part 6  v1:1/Body17",
+   "id": "8e4f011a-0565-11ec-a39e-0aa144729c8d:8e3e5f4c-0565-11ec-a84f-0aa144729c8d"
+  },
+  {
+   "no": 6,
+   "name": "Part 4 Rubber Gasket v6 (2):1/Body2",
+   "id": "8e50d5da-0565-11ec-b533-0aa144729c8d:8e405b28-0565-11ec-ad57-0aa144729c8d"
+  },
+  {
+   "no": 7,
+   "name": "Part 2 Pump Body v2:1/Body2",
+   "id": "8e4d5368-0565-11ec-87f0-0aa144729c8d:8e42a53a-0565-11ec-86f6-0aa144729c8d"
+  },
+  {
+   "no": 8,
+   "name": "Gear Part 6  v1:1/Body21",
+   "id": "8e4f011a-0565-11ec-a39e-0aa144729c8d:8e400cfe-0565-11ec-b8ff-0aa144729c8d"
+  },
+  {
+   "no": 9,
+   "name": "Gear Part 6  v1:1/Body14",
+   "id": "8e4f011a-0565-11ec-a39e-0aa144729c8d:8e3d74fa-0565-11ec-93c9-0aa144729c8d"
+  },
+  {
+   "no": 10,
+   "name": "Part 4 Rubber Gasket v6 (1):1/Body2",
+   "id": "8e4cb730-0565-11ec-a1fc-0aa144729c8d:8e422fd4-0565-11ec-909f-0aa144729c8d"
+  },
+  {
+   "no": 11,
+   "name": "Part 9 Packing v2 (2):1/Body1",
+   "id": "8e4c1ae6-0565-11ec-ad23-0aa144729c8d:8e39a452-0565-11ec-87c7-0aa144729c8d"
+  },
+  {
+   "no": 12,
+   "name": "Part 9 Packing v2 (1):1/Body1",
+   "id": "8e4bccc6-0565-11ec-99a1-0aa144729c8d:8e32eda4-0565-11ec-acd7-0aa144729c8d"
+  },
+  {
+   "no": 13,
+   "name": "Part 1 Mounting Bracket  v12:1/Body3",
+   "id": "8e4a944c-0565-11ec-b18c-0aa144729c8d:8e434158-0565-11ec-acc2-0aa144729c8d"
+  },
+  {
+   "no": 14,
+   "name": "Part 3 Body v0 v11:1/Body1",
+   "id": "8e4934b6-0565-11ec-a44b-0aa144729c8d:8e40d066-0565-11ec-a2a2-0aa144729c8d"
+  },
+  {
+   "no": 15,
+   "name": "Part 8 Bush v1 (1):1/Body1",
+   "id": "8e55b7d2-0565-11ec-b648-0aa144729c8d:8e322a4c-0565-11ec-861e-0aa144729c8d"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   14
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   2,
+   12
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   7,
+   10,
+   14
+  ],
+  [
+   7,
+   13
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   14,
+   15
+  ]
+ ]
+}

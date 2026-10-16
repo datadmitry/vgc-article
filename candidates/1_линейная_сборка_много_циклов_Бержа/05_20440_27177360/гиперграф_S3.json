@@ -1,0 +1,93 @@
+{
+ "parts": [
+  "pino v2:5/pino",
+  "tampo v3:1/tampo",
+  "pino v2:4/pino",
+  "pino v2:3/pino",
+  "pino v2:2/pino",
+  "suporte v4:2/suporte",
+  "pino v2:6/pino",
+  "pino v2:7/pino",
+  "pino v2:8/pino",
+  "pino v2:1/pino",
+  "trave v5:2/Body1",
+  "cavilha v3:1/cavilha",
+  "cavilha v3:3/cavilha",
+  "trave v5:1/Body1",
+  "cavilha v3:2/cavilha",
+  "cavilha v3:5/cavilha",
+  "suporte v4:1/suporte"
+ ],
+ "bases": [
+  [
+   2,
+   6
+  ],
+  [
+   2,
+   17
+  ],
+  [
+   6,
+   11,
+   17
+  ],
+  [
+   6,
+   14,
+   17
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   1,
+   2,
+   17
+  ],
+  [
+   2,
+   3,
+   17
+  ],
+  [
+   2,
+   4,
+   17
+  ],
+  [
+   2,
+   5,
+   17
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   10
+  ]
+ ]
+}

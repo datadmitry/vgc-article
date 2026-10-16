@@ -1,0 +1,134 @@
+{
+ "assembly": "23130_7417d5b3",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "scheibe backe",
+   "id": "root:fe00b664-0535-11ec-9d31-02e31e77bdb1"
+  },
+  {
+   "no": 2,
+   "name": "Ventil bremsanlage",
+   "id": "root:fe06f7ca-0535-11ec-bd15-02e31e77bdb1"
+  },
+  {
+   "no": 3,
+   "name": "scheibe schlauch",
+   "id": "root:fe060d68-0535-11ec-8cca-02e31e77bdb1"
+  },
+  {
+   "no": 4,
+   "name": "Ventil bremsanlage (1)",
+   "id": "root:fe074600-0535-11ec-8cd4-02e31e77bdb1"
+  },
+  {
+   "no": 5,
+   "name": "scheibe schlauch2",
+   "id": "root:fe054a18-0535-11ec-b1e9-02e31e77bdb1"
+  },
+  {
+   "no": 6,
+   "name": "scheibe 1",
+   "id": "root:fe004136-0535-11ec-9d69-02e31e77bdb1"
+  },
+  {
+   "no": 7,
+   "name": "scheibe mitte",
+   "id": "root:fdff7dee-0535-11ec-a8a0-02e31e77bdb1"
+  },
+  {
+   "no": 8,
+   "name": "scheibe vorne",
+   "id": "root:fdfeba92-0535-11ec-ac41-02e31e77bdb1"
+  },
+  {
+   "no": 9,
+   "name": "scheibe ",
+   "id": "root:fdff3002-0535-11ec-9f37-02e31e77bdb1"
+  },
+  {
+   "no": 10,
+   "name": "Body12",
+   "id": "root:fdfe4598-0535-11ec-b75d-02e31e77bdb1"
+  },
+  {
+   "no": 11,
+   "name": "Body11",
+   "id": "root:fdfdf734-0535-11ec-bdd2-02e31e77bdb1"
+  },
+  {
+   "no": 12,
+   "name": "Body14",
+   "id": "root:fdfe9376-0535-11ec-b2fd-02e31e77bdb1"
+  },
+  {
+   "no": 13,
+   "name": "Body2",
+   "id": "root:fdd4c45c-0535-11ec-ab4a-02e31e77bdb1"
+  },
+  {
+   "no": 14,
+   "name": "Body6",
+   "id": "root:fdfd5b12-0535-11ec-907a-02e31e77bdb1"
+  }
+ ],
+ "bases": [
+  [
+   11,
+   13
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   6,
+   7,
+   8
+  ],
+  [
+   8,
+   9,
+   11
+  ],
+  [
+   9,
+   10,
+   13
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   3
+  ]
+ ]
+}

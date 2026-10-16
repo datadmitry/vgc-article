@@ -1,0 +1,70 @@
+{
+ "assembly": "21739_57582b8f",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Filter Holder",
+   "id": "root:2c406468-055f-11ec-9f07-06cb0e3bb9e7"
+  },
+  {
+   "no": 2,
+   "name": "Back body",
+   "id": "root:30aa741c-055f-11ec-afdc-06cb0e3bb9e7"
+  },
+  {
+   "no": 3,
+   "name": "Top Button",
+   "id": "root:2c1f20d0-055f-11ec-a35d-06cb0e3bb9e7"
+  },
+  {
+   "no": 4,
+   "name": "Button top base",
+   "id": "root:2c1cfde2-055f-11ec-ad83-06cb0e3bb9e7"
+  },
+  {
+   "no": 5,
+   "name": "Side button",
+   "id": "root:2c1cafae-055f-11ec-9c79-06cb0e3bb9e7"
+  },
+  {
+   "no": 6,
+   "name": "button cover",
+   "id": "root:2c169524-055f-11ec-bb3a-06cb0e3bb9e7"
+  },
+  {
+   "no": 7,
+   "name": "front body",
+   "id": "root:2b81f6e2-055f-11ec-9fad-06cb0e3bb9e7"
+  }
+ ],
+ "bases": [
+  [
+   2,
+   7
+  ],
+  [
+   1,
+   2,
+   7
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   6
+  ],
+  [
+   2,
+   3,
+   4,
+   6
+  ]
+ ]
+}

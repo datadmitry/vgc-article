@@ -1,0 +1,176 @@
+{
+ "assembly": "28796_810887dd",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "left button (1)",
+   "id": "root:14ebf5a8-0587-11ec-aca1-063ccfae095b"
+  },
+  {
+   "no": 2,
+   "name": "Body25",
+   "id": "root:14edf188-0587-11ec-ad12-063ccfae095b"
+  },
+  {
+   "no": 3,
+   "name": "right button (1)",
+   "id": "root:14eba79c-0587-11ec-99e6-063ccfae095b"
+  },
+  {
+   "no": 4,
+   "name": "Body26",
+   "id": "root:14ee3fa4-0587-11ec-b628-063ccfae095b"
+  },
+  {
+   "no": 5,
+   "name": "bass",
+   "id": "root:14e95d90-0587-11ec-883e-063ccfae095b"
+  },
+  {
+   "no": 6,
+   "name": "fabric (1)",
+   "id": "root:14ed7c78-0587-11ec-8a28-063ccfae095b"
+  },
+  {
+   "no": 7,
+   "name": "plastic",
+   "id": "root:14e71418-0587-11ec-be24-063ccfae095b"
+  },
+  {
+   "no": 8,
+   "name": "bumper (2)",
+   "id": "root:14ed2e3a-0587-11ec-abe5-063ccfae095b"
+  },
+  {
+   "no": 9,
+   "name": "bumper (1) (1)",
+   "id": "root:14ece002-0587-11ec-9204-063ccfae095b"
+  },
+  {
+   "no": 10,
+   "name": "bumper (1)",
+   "id": "root:14ec91e4-0587-11ec-ac09-063ccfae095b"
+  },
+  {
+   "no": 11,
+   "name": "bumper",
+   "id": "root:14ec43e2-0587-11ec-a399-063ccfae095b"
+  },
+  {
+   "no": 12,
+   "name": "fabric",
+   "id": "root:14e6c5e4-0587-11ec-a3cf-063ccfae095b"
+  },
+  {
+   "no": 13,
+   "name": "panel",
+   "id": "root:14e53ee2-0587-11ec-89ee-063ccfae095b"
+  },
+  {
+   "no": 14,
+   "name": "small button (2) (1)",
+   "id": "root:14eb5974-0587-11ec-8a12-063ccfae095b"
+  },
+  {
+   "no": 15,
+   "name": "small button (1) (1)",
+   "id": "root:14eb0b42-0587-11ec-a14d-063ccfae095b"
+  },
+  {
+   "no": 16,
+   "name": "small button (3)",
+   "id": "root:14eabd28-0587-11ec-83fc-063ccfae095b"
+  },
+  {
+   "no": 17,
+   "name": "small button (2)",
+   "id": "root:14ea6f00-0587-11ec-a526-063ccfae095b"
+  },
+  {
+   "no": 18,
+   "name": "small button (1)",
+   "id": "root:14ea47fa-0587-11ec-8346-063ccfae095b"
+  },
+  {
+   "no": 19,
+   "name": "small button",
+   "id": "root:14e9f9d8-0587-11ec-9961-063ccfae095b"
+  }
+ ],
+ "bases": [
+  [
+   6,
+   7
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   6,
+   7,
+   13
+  ],
+  [
+   6,
+   12
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   7,
+   11
+  ],
+  [
+   2,
+   13
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   4,
+   13
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   13,
+   15
+  ],
+  [
+   13,
+   17
+  ],
+  [
+   13,
+   18
+  ],
+  [
+   13,
+   16
+  ],
+  [
+   13,
+   19
+  ]
+ ]
+}

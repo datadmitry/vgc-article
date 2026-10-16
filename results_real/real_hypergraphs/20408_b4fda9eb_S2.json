@@ -1,0 +1,67 @@
+{
+ "assembly": "20408_b4fda9eb",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Glass body",
+   "id": "root:d848e554-0586-11ec-8e78-0690f2e5563f"
+  },
+  {
+   "no": 2,
+   "name": "Crystal Display (1)",
+   "id": "root:d854cc66-0586-11ec-8c54-0690f2e5563f"
+  },
+  {
+   "no": 3,
+   "name": "Crystal Display",
+   "id": "root:d8536c92-0586-11ec-ab56-0690f2e5563f"
+  },
+  {
+   "no": 4,
+   "name": "Camera",
+   "id": "root:d853baf6-0586-11ec-9f4d-0690f2e5563f"
+  },
+  {
+   "no": 5,
+   "name": "nyam",
+   "id": "root:d853e1ca-0586-11ec-816a-0690f2e5563f"
+  },
+  {
+   "no": 6,
+   "name": "Camera (1)",
+   "id": "root:d8547e3a-0586-11ec-bf7c-0690f2e5563f"
+  },
+  {
+   "no": 7,
+   "name": "nyam (1)",
+   "id": "root:d854301a-0586-11ec-8bd3-0690f2e5563f"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   7
+  ]
+ ]
+}

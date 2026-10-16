@@ -1,0 +1,148 @@
+{
+ "assembly": "22778_7d85debd",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Work Piece:1/Work piece",
+   "id": "9eea56e6-0607-11ec-9076-02ef91e90f5f:9ee2b5b6-0607-11ec-b94b-02ef91e90f5f"
+  },
+  {
+   "no": 2,
+   "name": "5. Rotating Pin:1/5. Rotating pin",
+   "id": "9eeaf30c-0607-11ec-910d-02ef91e90f5f:9ede6f74-0607-11ec-a34a-02ef91e90f5f"
+  },
+  {
+   "no": 3,
+   "name": "8. C washer:1/8. C washer",
+   "id": "9ee91e36-0607-11ec-af88-02ef91e90f5f:9e9224e2-0607-11ec-b4b5-02ef91e90f5f"
+  },
+  {
+   "no": 4,
+   "name": "6. Clamp:1/6. Clamp",
+   "id": "9ee881b4-0607-11ec-a7de-02ef91e90f5f:9edb1498-0607-11ec-ad0a-02ef91e90f5f"
+  },
+  {
+   "no": 5,
+   "name": "4. Locking screw:1/4. Locking Screw",
+   "id": "9ee80c98-0607-11ec-9755-02ef91e90f5f:9ed8ca5c-0607-11ec-a1f4-02ef91e90f5f"
+  },
+  {
+   "no": 6,
+   "name": "3. Indexing lever:1/3. Indexing Lever",
+   "id": "9ee77090-0607-11ec-8971-02ef91e90f5f:9e942092-0607-11ec-a91c-02ef91e90f5f"
+  },
+  {
+   "no": 7,
+   "name": "indexing lever pin:1/Indexing lever pin",
+   "id": "9eeb8f2c-0607-11ec-a1fd-02ef91e90f5f:9eddfa92-0607-11ec-9c45-02ef91e90f5f"
+  },
+  {
+   "no": 8,
+   "name": "1. Jig Body",
+   "id": "root:9e9cd312-0607-11ec-9e1b-02ef91e90f5f"
+  },
+  {
+   "no": 9,
+   "name": "9. Locating pin:2/Body1",
+   "id": "9ee5e9c2-0607-11ec-9fa4-02ef91e90f5f:9ebd5382-0607-11ec-a4b1-02ef91e90f5f"
+  },
+  {
+   "no": 10,
+   "name": "10. dowel pin:1/Body1",
+   "id": "9ee57494-0607-11ec-bed5-02ef91e90f5f:9e93ab74-0607-11ec-bd3e-02ef91e90f5f"
+  },
+  {
+   "no": 11,
+   "name": "9. Locating pin:1/Body1",
+   "id": "9ee43c74-0607-11ec-ae0d-02ef91e90f5f:9ebd5382-0607-11ec-a4b1-02ef91e90f5f"
+  },
+  {
+   "no": 12,
+   "name": "10. dowel pin:2/Body1",
+   "id": "9ee72222-0607-11ec-8c47-02ef91e90f5f:9e93ab74-0607-11ec-bd3e-02ef91e90f5f"
+  },
+  {
+   "no": 13,
+   "name": "2. Bush Plate",
+   "id": "root:9e94bc6e-0607-11ec-9d20-02ef91e90f5f"
+  },
+  {
+   "no": 14,
+   "name": "7. Drill bush:1/7. Drill bush",
+   "id": "9ee9baa4-0607-11ec-bc8d-02ef91e90f5f:9ee240a4-0607-11ec-a160-02ef91e90f5f"
+  },
+  {
+   "no": 15,
+   "name": "Outershell",
+   "id": "root:9e946e3e-0607-11ec-8771-02ef91e90f5f"
+  }
+ ],
+ "bases": [
+  [
+   8,
+   13
+  ],
+  [
+   8,
+   15
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   5,
+   15
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   1,
+   2,
+   3,
+   4
+  ],
+  [
+   2,
+   6,
+   8
+  ],
+  [
+   8,
+   9,
+   13
+  ],
+  [
+   8,
+   11,
+   13
+  ],
+  [
+   6,
+   7,
+   8
+  ],
+  [
+   8,
+   10,
+   13
+  ],
+  [
+   8,
+   12,
+   13
+  ]
+ ]
+}

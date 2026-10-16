@@ -1,0 +1,162 @@
+{
+ "assembly": "22126_e1cca10f",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Handle:1/Body1",
+   "id": "0e22cbd8-055a-11ec-8815-023259ce419f:0d83a612-055a-11ec-9d74-023259ce419f"
+  },
+  {
+   "no": 2,
+   "name": "Knob:1/Body1",
+   "id": "0e2340fe-055a-11ec-a10e-023259ce419f:0d83f3e8-055a-11ec-af3c-023259ce419f"
+  },
+  {
+   "no": 3,
+   "name": "Clamping Nut:1/Body1",
+   "id": "0e227db0-055a-11ec-9b90-023259ce419f:0e166fbe-055a-11ec-b767-023259ce419f"
+  },
+  {
+   "no": 4,
+   "name": "ToolHolder:1/Body1",
+   "id": "0e1f224c-055a-11ec-b6ae-023259ce419f:0e1892b8-055a-11ec-87ea-023259ce419f"
+  },
+  {
+   "no": 5,
+   "name": "Set Screw (2):1/Body1",
+   "id": "0e2033c6-055a-11ec-ad23-023259ce419f:0e1ab57e-055a-11ec-adff-023259ce419f"
+  },
+  {
+   "no": 6,
+   "name": "Set Screw (6):1/Body1",
+   "id": "0e21ba62-055a-11ec-9935-023259ce419f:0e1c153e-055a-11ec-b27e-023259ce419f"
+  },
+  {
+   "no": 7,
+   "name": "Set Screw (4):1/Body1",
+   "id": "0e20f722-055a-11ec-abdf-023259ce419f:0e1b51e4-055a-11ec-95f1-023259ce419f"
+  },
+  {
+   "no": 8,
+   "name": "Set Screw (3):1/Body1",
+   "id": "0e2081e2-055a-11ec-8a47-023259ce419f:0e1b0406-055a-11ec-952f-023259ce419f"
+  },
+  {
+   "no": 9,
+   "name": "Set Screw (7):1/Body1",
+   "id": "0e22087e-055a-11ec-bc46-023259ce419f:0e1bc728-055a-11ec-856c-023259ce419f"
+  },
+  {
+   "no": 10,
+   "name": "Set Screw (1):1/Body1",
+   "id": "0e1fe59e-055a-11ec-a215-023259ce419f:0e17cfc0-055a-11ec-8f7b-023259ce419f"
+  },
+  {
+   "no": 11,
+   "name": "Set Screw (5):1/Body1",
+   "id": "0e214536-055a-11ec-a59c-023259ce419f:0e1b78fa-055a-11ec-9d20-023259ce419f"
+  },
+  {
+   "no": 12,
+   "name": "Set Screw:1/Body1",
+   "id": "0e1f9780-055a-11ec-bdcd-023259ce419f:0e178150-055a-11ec-ba1c-023259ce419f"
+  },
+  {
+   "no": 13,
+   "name": "Base Plate:1/Body1",
+   "id": "0e1dc2be-055a-11ec-90bb-023259ce419f:0e181d9a-055a-11ec-a86a-023259ce419f"
+  },
+  {
+   "no": 14,
+   "name": "Grub Screw (2):1/Body1",
+   "id": "0e1ead22-055a-11ec-b5de-023259ce419f:0e175a38-055a-11ec-9d95-023259ce419f"
+  },
+  {
+   "no": 15,
+   "name": "Grub Screw (1):1/Body1",
+   "id": "0e1e5f00-055a-11ec-8af0-023259ce419f:0e170c08-055a-11ec-8c6c-023259ce419f"
+  },
+  {
+   "no": 16,
+   "name": "Grub Screw (3):1/Body1",
+   "id": "0e1efb40-055a-11ec-9af7-023259ce419f:0e18449e-055a-11ec-a4e4-023259ce419f"
+  },
+  {
+   "no": 17,
+   "name": "Grub Screw:1/Body1",
+   "id": "0e1e37f6-055a-11ec-a5a9-023259ce419f:0e16e53a-055a-11ec-ac22-023259ce419f"
+  },
+  {
+   "no": 18,
+   "name": "Stud:1/Body1",
+   "id": "0eb547da-055a-11ec-81f6-023259ce419f:0d833088-055a-11ec-8c0a-023259ce419f"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   4,
+   8
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   4,
+   10
+  ],
+  [
+   4,
+   11
+  ],
+  [
+   4,
+   12
+  ],
+  [
+   4,
+   13
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   13,
+   15
+  ],
+  [
+   13,
+   16
+  ],
+  [
+   13,
+   17
+  ]
+ ]
+}

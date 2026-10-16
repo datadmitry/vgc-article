@@ -1,0 +1,323 @@
+{
+ "assembly": "22666_bdaa1303",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "PropNut v3:1/Body1",
+   "id": "3ccf9206-05d1-11ec-8747-0a2ba9429539:3cb52c3a-05d1-11ec-8d32-0a2ba9429539"
+  },
+  {
+   "no": 2,
+   "name": "PropWasher v1:1/Body1",
+   "id": "3cd0a36e-05d1-11ec-840c-0a2ba9429539:3cacef1e-05d1-11ec-88d4-0a2ba9429539"
+  },
+  {
+   "no": 3,
+   "name": "CompressionAdjustScrew v2 (1):2/Body1",
+   "id": "3ccbc16e-05d1-11ec-adab-0a2ba9429539:3caf5fd0-05d1-11ec-b124-0a2ba9429539"
+  },
+  {
+   "no": 4,
+   "name": "ContraPiston v2 (1):2/Body1",
+   "id": "3cccd2de-05d1-11ec-8e75-0a2ba9429539:3cb4de58-05d1-11ec-9d92-0a2ba9429539"
+  },
+  {
+   "no": 5,
+   "name": "CompressionLimiter v2 (1):2/Body1",
+   "id": "3ccafe24-05d1-11ec-a2dd-0a2ba9429539:3cb5a188-05d1-11ec-be6b-0a2ba9429539"
+  },
+  {
+   "no": 6,
+   "name": "CylinderHead v2 (1):2/Body1",
+   "id": "3cca13c0-05d1-11ec-88ee-0a2ba9429539:3cb55352-05d1-11ec-8c12-0a2ba9429539"
+  },
+  {
+   "no": 7,
+   "name": "Cylinder v9 (1):2/Body1",
+   "id": "3cc9024c-05d1-11ec-897a-0a2ba9429539:3cadd98a-05d1-11ec-8618-0a2ba9429539"
+  },
+  {
+   "no": 8,
+   "name": "WristPin v1 (1):2/Body1",
+   "id": "3cc77be4-05d1-11ec-ac18-0a2ba9429539:3cb5c89a-05d1-11ec-b4e5-0a2ba9429539"
+  },
+  {
+   "no": 9,
+   "name": "ConnectingRod v2 (1):2/Body1",
+   "id": "3cc83efe-05d1-11ec-83da-0a2ba9429539:3cacc7cc-05d1-11ec-a5bd-0a2ba9429539"
+  },
+  {
+   "no": 10,
+   "name": "Piston v3 (1):2/Body1",
+   "id": "3cc6b85a-05d1-11ec-b739-0a2ba9429539:3ca044ba-05d1-11ec-b5bc-0a2ba9429539"
+  },
+  {
+   "no": 11,
+   "name": "CompressionAdjustScrew v2:1/Body1",
+   "id": "3cc50aae-05d1-11ec-9042-0a2ba9429539:3ca6d474-05d1-11ec-bf78-0a2ba9429539"
+  },
+  {
+   "no": 12,
+   "name": "CompressionLimiter v2:1/Body1",
+   "id": "3cc5f50c-05d1-11ec-860f-0a2ba9429539:3cac79be-05d1-11ec-9a46-0a2ba9429539"
+  },
+  {
+   "no": 13,
+   "name": "ContraPiston v2:1/Body1",
+   "id": "3cc46e6e-05d1-11ec-ba02-0a2ba9429539:3ca6ad5a-05d1-11ec-b7a4-0a2ba9429539"
+  },
+  {
+   "no": 14,
+   "name": "CylinderHead v2:1/Body1",
+   "id": "3cc3ab1c-05d1-11ec-91ca-0a2ba9429539:3ca68658-05d1-11ec-9d81-0a2ba9429539"
+  },
+  {
+   "no": 15,
+   "name": "Cylinder v9:1/Body1",
+   "id": "3cc2247e-05d1-11ec-80b2-0a2ba9429539:3ca28eda-05d1-11ec-885e-0a2ba9429539"
+  },
+  {
+   "no": 16,
+   "name": "Piston v3:1/Body1",
+   "id": "3cc30ede-05d1-11ec-a36a-0a2ba9429539:3ca41530-05d1-11ec-8d00-0a2ba9429539"
+  },
+  {
+   "no": 17,
+   "name": "WristPin v1:1/Body1",
+   "id": "3cc18840-05d1-11ec-87ab-0a2ba9429539:3ca10822-05d1-11ec-9815-0a2ba9429539"
+  },
+  {
+   "no": 18,
+   "name": "ConnectingRod v2:1/Body1",
+   "id": "3cc0ec00-05d1-11ec-b555-0a2ba9429539:3ca63822-05d1-11ec-8acf-0a2ba9429539"
+  },
+  {
+   "no": 19,
+   "name": "CenterCrankshaftRear v1:1/Body1",
+   "id": "3cc04fc6-05d1-11ec-8dc4-0a2ba9429539:3ca6112e-05d1-11ec-9211-0a2ba9429539"
+  },
+  {
+   "no": 20,
+   "name": "CenterCrankshaftFront v1:1/Body1",
+   "id": "3cbfb37e-05d1-11ec-a4d8-0a2ba9429539:3ca267d2-05d1-11ec-8be6-0a2ba9429539"
+  },
+  {
+   "no": 21,
+   "name": "CenterBearing v2:1/Body1",
+   "id": "3cd18dcc-05d1-11ec-a016-0a2ba9429539:3cad15fa-05d1-11ec-a873-0a2ba9429539"
+  },
+  {
+   "no": 22,
+   "name": "CenterBearingHousing v2:1/Body1",
+   "id": "3cbf173a-05d1-11ec-9632-0a2ba9429539:3ca1a452-05d1-11ec-b0e0-0a2ba9429539"
+  },
+  {
+   "no": 23,
+   "name": "FrontCrankshaft v2:1/Body1",
+   "id": "3cbe7b00-05d1-11ec-b2c7-0a2ba9429539:3ca21986-05d1-11ec-9d68-0a2ba9429539"
+  },
+  {
+   "no": 24,
+   "name": "FrontBearing v2:1/Body1",
+   "id": "3cd29f46-05d1-11ec-a0af-0a2ba9429539:3cad642e-05d1-11ec-8849-0a2ba9429539"
+  },
+  {
+   "no": 25,
+   "name": "FrontBearingHousing v2:1/Body1",
+   "id": "3cbe05dc-05d1-11ec-a1f0-0a2ba9429539:3ca0b9ec-05d1-11ec-8f1c-0a2ba9429539"
+  },
+  {
+   "no": 26,
+   "name": "PropDriver v2:1/Body1",
+   "id": "3cbd698c-05d1-11ec-ae1b-0a2ba9429539:3ca5e9f0-05d1-11ec-81ca-0a2ba9429539"
+  },
+  {
+   "no": 27,
+   "name": "Crankcase v14:1/Body1",
+   "id": "3cbca63e-05d1-11ec-b812-0a2ba9429539:3ca4d8a8-05d1-11ec-8c05-0a2ba9429539"
+  },
+  {
+   "no": 28,
+   "name": "RearCover v2:1/Body1",
+   "id": "3ccdbd40-05d1-11ec-b161-0a2ba9429539:3cad8b2e-05d1-11ec-9893-0a2ba9429539"
+  },
+  {
+   "no": 29,
+   "name": "Plug v2:1/Body1",
+   "id": "3ccea79c-05d1-11ec-9b5c-0a2ba9429539:3cb5efac-05d1-11ec-96e8-0a2ba9429539"
+  },
+  {
+   "no": 30,
+   "name": "Barrel v2:1/Body1",
+   "id": "3cbbbbe6-05d1-11ec-995e-0a2ba9429539:3ca4b16e-05d1-11ec-bd87-0a2ba9429539"
+  },
+  {
+   "no": 31,
+   "name": "Needle v4:1/Body1",
+   "id": "3cbc310c-05d1-11ec-a0d6-0a2ba9429539:3ca12f0c-05d1-11ec-b4cb-0a2ba9429539"
+  },
+  {
+   "no": 32,
+   "name": "Nut1-4-40 v2:1/Body1",
+   "id": "3cbaaa6e-05d1-11ec-a331-0a2ba9429539:3c9fcfa6-05d1-11ec-8585-0a2ba9429539"
+  },
+  {
+   "no": 33,
+   "name": "Nut5-40 v2:1/Body1",
+   "id": "3cba3548-05d1-11ec-a243-0a2ba9429539:3c9ff6ac-05d1-11ec-b14a-0a2ba9429539"
+  },
+  {
+   "no": 34,
+   "name": "SprayBar v6:1/Body1",
+   "id": "3cb9c010-05d1-11ec-af02-0a2ba9429539:3c9dfaae-05d1-11ec-83e5-0a2ba9429539"
+  },
+  {
+   "no": 35,
+   "name": "Venturi v3:1/Body1",
+   "id": "3cb94adc-05d1-11ec-9ad2-0a2ba9429539:3c9d104c-05d1-11ec-8b4d-0a2ba9429539"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   23
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5,
+   6
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   7,
+   8,
+   10
+  ],
+  [
+   9,
+   19
+  ],
+  [
+   11,
+   12,
+   14
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   13,
+   15
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   15,
+   16,
+   17
+  ],
+  [
+   17,
+   18
+  ],
+  [
+   18,
+   20
+  ],
+  [
+   19,
+   20
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   20,
+   23
+  ],
+  [
+   21,
+   22
+  ],
+  [
+   23,
+   26
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   24,
+   25
+  ],
+  [
+   27,
+   32,
+   35
+  ],
+  [
+   7,
+   27
+  ],
+  [
+   15,
+   27
+  ],
+  [
+   22,
+   27
+  ],
+  [
+   25,
+   27
+  ],
+  [
+   27,
+   28
+  ],
+  [
+   27,
+   29
+  ],
+  [
+   30,
+   33,
+   34
+  ],
+  [
+   30,
+   31,
+   34
+  ],
+  [
+   33,
+   34,
+   35
+  ]
+ ]
+}

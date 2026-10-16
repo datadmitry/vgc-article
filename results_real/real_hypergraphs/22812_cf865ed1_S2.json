@@ -1,0 +1,58 @@
+{
+ "assembly": "22812_cf865ed1",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body1",
+   "id": "root:6fb06570-05dc-11ec-9e84-0a23aa40f633"
+  },
+  {
+   "no": 2,
+   "name": "96817A787:1/Body1",
+   "id": "6fc5c248-05dc-11ec-a373-0a23aa40f633:6fb2fdfe-05dc-11ec-9bed-0a23aa40f633"
+  },
+  {
+   "no": 3,
+   "name": "96817A787:4/Body1",
+   "id": "6fc8333a-05dc-11ec-a69d-0a23aa40f633:6fb2fdfe-05dc-11ec-9bed-0a23aa40f633"
+  },
+  {
+   "no": 4,
+   "name": "96817A787:3/Body1",
+   "id": "6fc76fe8-05dc-11ec-9cfa-0a23aa40f633:6fb2fdfe-05dc-11ec-9bed-0a23aa40f633"
+  },
+  {
+   "no": 5,
+   "name": "96817A787:2/Body1",
+   "id": "6fc6ac94-05dc-11ec-851a-0a23aa40f633:6fb2fdfe-05dc-11ec-9bed-0a23aa40f633"
+  },
+  {
+   "no": 6,
+   "name": "Body2",
+   "id": "root:6fb28878-05dc-11ec-b924-0a23aa40f633"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   6
+  ]
+ ]
+}

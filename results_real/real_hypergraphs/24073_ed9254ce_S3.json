@@ -1,0 +1,239 @@
+{
+ "assembly": "24073_ed9254ce",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Lever Nut:1/Body1",
+   "id": "d87ee8c8-0568-11ec-9860-0a2b8709b52f:d86ebca6-0568-11ec-976a-0a2b8709b52f"
+  },
+  {
+   "no": 2,
+   "name": "Rubber:1/Body1",
+   "id": "d87f5df6-0568-11ec-87aa-0a2b8709b52f:d8739e54-0568-11ec-a805-0a2b8709b52f"
+  },
+  {
+   "no": 3,
+   "name": "Lever:1/Body1",
+   "id": "d87dd764-0568-11ec-a4ba-0a2b8709b52f:d8723ef0-0568-11ec-8254-0a2b8709b52f"
+  },
+  {
+   "no": 4,
+   "name": "Handle:1/Body1",
+   "id": "d87e73a4-0568-11ec-a916-0a2b8709b52f:d86f31fa-0568-11ec-9cb9-0a2b8709b52f"
+  },
+  {
+   "no": 5,
+   "name": "Cap Nut:2/Body1",
+   "id": "d87cecf4-0568-11ec-a489-0a2b8709b52f:d8717b92-0568-11ec-bbfe-0a2b8709b52f"
+  },
+  {
+   "no": 6,
+   "name": "Cap:2/Body1",
+   "id": "d87d893e-0568-11ec-91b8-0a2b8709b52f:d871c9a2-0568-11ec-9d40-0a2b8709b52f"
+  },
+  {
+   "no": 7,
+   "name": "Cap Nut:1/Body1",
+   "id": "d87c0298-0568-11ec-aaba-0a2b8709b52f:d8717b92-0568-11ec-bbfe-0a2b8709b52f"
+  },
+  {
+   "no": 8,
+   "name": "Cap:1/Body1",
+   "id": "d87c9ee2-0568-11ec-a023-0a2b8709b52f:d871c9a2-0568-11ec-9d40-0a2b8709b52f"
+  },
+  {
+   "no": 9,
+   "name": "Tube Nut:3/Body1",
+   "id": "d87aca18-0568-11ec-b525-0a2b8709b52f:d871f092-0568-11ec-ba24-0a2b8709b52f"
+  },
+  {
+   "no": 10,
+   "name": "Tube Neck:3/Body1",
+   "id": "d87bb476-0568-11ec-abba-0a2b8709b52f:d8712d52-0568-11ec-bec4-0a2b8709b52f"
+  },
+  {
+   "no": 11,
+   "name": "Tube Neck:2/Body1",
+   "id": "d87a7bf6-0568-11ec-9fe0-0a2b8709b52f:d8712d52-0568-11ec-bec4-0a2b8709b52f"
+  },
+  {
+   "no": 12,
+   "name": "Tube Connector:3/Body1",
+   "id": "d87b3f46-0568-11ec-a8ec-0a2b8709b52f:d87265c6-0568-11ec-be62-0a2b8709b52f"
+  },
+  {
+   "no": 13,
+   "name": "Tube Connector:2/Body1",
+   "id": "d87a2dda-0568-11ec-bf05-0a2b8709b52f:d87265c6-0568-11ec-be62-0a2b8709b52f"
+  },
+  {
+   "no": 14,
+   "name": "Tube Nut:2/Body1",
+   "id": "d879b8a6-0568-11ec-b718-0a2b8709b52f:d871f092-0568-11ec-ba24-0a2b8709b52f"
+  },
+  {
+   "no": 15,
+   "name": "Tube Neck:1/Body1",
+   "id": "d878f552-0568-11ec-bf5f-0a2b8709b52f:d8712d52-0568-11ec-bec4-0a2b8709b52f"
+  },
+  {
+   "no": 16,
+   "name": "Tube Connector:1/Body1",
+   "id": "d8796a86-0568-11ec-88bd-0a2b8709b52f:d87265c6-0568-11ec-be62-0a2b8709b52f"
+  },
+  {
+   "no": 17,
+   "name": "Tube Nut:1/Body1",
+   "id": "d878a73a-0568-11ec-bca9-0a2b8709b52f:d871f092-0568-11ec-ba24-0a2b8709b52f"
+  },
+  {
+   "no": 18,
+   "name": "Rear End:1/Body1",
+   "id": "d8785914-0568-11ec-8204-0a2b8709b52f:d870df94-0568-11ec-8470-0a2b8709b52f"
+  },
+  {
+   "no": 19,
+   "name": "Screw HX-SHCS 0.125-40:1/Body1",
+   "id": "d87fd328-0568-11ec-8879-0a2b8709b52f:d8735038-0568-11ec-9422-0a2b8709b52f"
+  },
+  {
+   "no": 20,
+   "name": "Screw HX-SHCS 0.125-40:2/Body1",
+   "id": "d8806f66-0568-11ec-947d-0a2b8709b52f:d8735038-0568-11ec-9422-0a2b8709b52f"
+  },
+  {
+   "no": 21,
+   "name": "Front End:1/Body1",
+   "id": "d8783208-0568-11ec-b537-0a2b8709b52f:d87069f6-0568-11ec-8b8e-0a2b8709b52f"
+  },
+  {
+   "no": 22,
+   "name": "Screw HX-SHCS 0.125-40:3/Body1",
+   "id": "d8810ba4-0568-11ec-b079-0a2b8709b52f:d8735038-0568-11ec-9422-0a2b8709b52f"
+  },
+  {
+   "no": 23,
+   "name": "Screw HX-SHCS 0.125-40:4/Body1",
+   "id": "d881a7e6-0568-11ec-99b4-0a2b8709b52f:d8735038-0568-11ec-9422-0a2b8709b52f"
+  },
+  {
+   "no": 24,
+   "name": "Screw SSOVALSLT 0.138-40:2/Body1",
+   "id": "d882e068-0568-11ec-b31c-0a2b8709b52f:d8732934-0568-11ec-a9ca-0a2b8709b52f"
+  },
+  {
+   "no": 25,
+   "name": "Screw SSOVALSLT 0.138-40:1/Body1",
+   "id": "d8824424-0568-11ec-9bba-0a2b8709b52f:d8732934-0568-11ec-a9ca-0a2b8709b52f"
+  },
+  {
+   "no": 26,
+   "name": "Base:1/Body1",
+   "id": "d877e3e7-0568-11ec-9946-0a2b8709b52f:d86fa69e-0568-11ec-b325-0a2b8709b52f"
+  }
+ ],
+ "bases": [
+  [
+   21,
+   26
+  ],
+  [
+   18,
+   26
+  ],
+  [
+   3,
+   21
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   21
+  ],
+  [
+   9,
+   26
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   14,
+   26
+  ],
+  [
+   11,
+   14
+  ],
+  [
+   17,
+   26
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   5,
+   26
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   7,
+   26
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   21,
+   22
+  ],
+  [
+   21,
+   23
+  ],
+  [
+   18,
+   19
+  ],
+  [
+   18,
+   20
+  ],
+  [
+   21,
+   24
+  ],
+  [
+   21,
+   25
+  ]
+ ]
+}

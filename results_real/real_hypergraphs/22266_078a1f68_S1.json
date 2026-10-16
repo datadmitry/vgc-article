@@ -1,0 +1,195 @@
+{
+ "assembly": "22266_078a1f68",
+ "strategy": "S1",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component22:1/Body1",
+   "id": "da03c412-0568-11ec-8c1b-02ef91e90f5f:d9eb812e-0568-11ec-b096-02ef91e90f5f"
+  },
+  {
+   "no": 2,
+   "name": "Pin Connector:2/Body1",
+   "id": "da0598d4-0568-11ec-a3b4-02ef91e90f5f:d9ec92d2-0568-11ec-9a94-02ef91e90f5f"
+  },
+  {
+   "no": 3,
+   "name": "Component21:1/Body1",
+   "id": "da0300c6-0568-11ec-8e08-02ef91e90f5f:d9ec6ba2-0568-11ec-82c5-02ef91e90f5f"
+  },
+  {
+   "no": 4,
+   "name": "Component20:1/Body1",
+   "id": "da023d74-0568-11ec-b48a-02ef91e90f5f:d9eae586-0568-11ec-8eec-02ef91e90f5f"
+  },
+  {
+   "no": 5,
+   "name": "Pin Connector:1/Body1",
+   "id": "da04ae70-0568-11ec-b190-02ef91e90f5f:d9ec92d2-0568-11ec-9a94-02ef91e90f5f"
+  },
+  {
+   "no": 6,
+   "name": "Component19:1/Body1",
+   "id": "da017a24-0568-11ec-9cc6-02ef91e90f5f:d9eabdf4-0568-11ec-9b60-02ef91e90f5f"
+  },
+  {
+   "no": 7,
+   "name": "Component17:2/Body1",
+   "id": "da00b6d2-0568-11ec-af98-02ef91e90f5f:d9ece0d8-0568-11ec-bd7b-02ef91e90f5f"
+  },
+  {
+   "no": 8,
+   "name": "Component17:1/Body1",
+   "id": "d9fff386-0568-11ec-868d-02ef91e90f5f:d9ece0d8-0568-11ec-bd7b-02ef91e90f5f"
+  },
+  {
+   "no": 9,
+   "name": "Hinge Male:3/Body1",
+   "id": "d9ff3036-0568-11ec-af08-02ef91e90f5f:d9ea6fda-0568-11ec-bca8-02ef91e90f5f"
+  },
+  {
+   "no": 10,
+   "name": "Hinge Male:1/Body1",
+   "id": "d9fdd09e-0568-11ec-b524-02ef91e90f5f:d9ea6fda-0568-11ec-bca8-02ef91e90f5f"
+  },
+  {
+   "no": 11,
+   "name": "Back Plate:1/Body1",
+   "id": "d9fd0d4c-0568-11ec-9756-02ef91e90f5f:d9ed7d0a-0568-11ec-b32f-02ef91e90f5f"
+  },
+  {
+   "no": 12,
+   "name": "Component16:1/Body1",
+   "id": "d9fe6ce4-0568-11ec-8d8c-02ef91e90f5f:d9ebf65e-0568-11ec-8e06-02ef91e90f5f"
+  },
+  {
+   "no": 13,
+   "name": "Component2:1/Body1",
+   "id": "d9f3705e-0568-11ec-88ba-02ef91e90f5f:d9ee4068-0568-11ec-8f93-02ef91e90f5f"
+  },
+  {
+   "no": 14,
+   "name": "Component12:3/Body1",
+   "id": "d9f98adc-0568-11ec-838a-02ef91e90f5f:d9eb5a46-0568-11ec-8347-02ef91e90f5f"
+  },
+  {
+   "no": 15,
+   "name": "Component12:2/Body1",
+   "id": "d9f915ae-0568-11ec-8212-02ef91e90f5f:d9eb5a46-0568-11ec-8347-02ef91e90f5f"
+  },
+  {
+   "no": 16,
+   "name": "Component12:4/Body1",
+   "id": "d9fa0012-0568-11ec-8258-02ef91e90f5f:d9eb5a46-0568-11ec-8347-02ef91e90f5f"
+  },
+  {
+   "no": 17,
+   "name": "Component12:1/Body1",
+   "id": "d9f8a082-0568-11ec-84b1-02ef91e90f5f:d9eb5a46-0568-11ec-8347-02ef91e90f5f"
+  },
+  {
+   "no": 18,
+   "name": "Component13:4/Body1",
+   "id": "d9fc7110-0568-11ec-b174-02ef91e90f5f:d9e9ac64-0568-11ec-8f9b-02ef91e90f5f"
+  },
+  {
+   "no": 19,
+   "name": "Component13:3/Body1",
+   "id": "d9fbd4cc-0568-11ec-b6b2-02ef91e90f5f:d9e9ac64-0568-11ec-8f9b-02ef91e90f5f"
+  },
+  {
+   "no": 20,
+   "name": "Top Handle:1/Body1",
+   "id": "d9f4cfee-0568-11ec-9031-02ef91e90f5f:d9efee12-0568-11ec-8c47-02ef91e90f5f"
+  },
+  {
+   "no": 21,
+   "name": "Component13:2/Body1",
+   "id": "d9fb117e-0568-11ec-a0e2-02ef91e90f5f:d9e9ac64-0568-11ec-8f9b-02ef91e90f5f"
+  },
+  {
+   "no": 22,
+   "name": "Component13:1/Body1",
+   "id": "d9fa753a-0568-11ec-a88d-02ef91e90f5f:d9e9ac64-0568-11ec-8f9b-02ef91e90f5f"
+  },
+  {
+   "no": 23,
+   "name": "Component24:1/Body1",
+   "id": "da068334-0568-11ec-ab15-02ef91e90f5f:d9edcb34-0568-11ec-a286-02ef91e90f5f"
+  },
+  {
+   "no": 24,
+   "name": "Component3:2/Body1",
+   "id": "d9f481cc-0568-11ec-9bab-02ef91e90f5f:d9ef9fd2-0568-11ec-b1f8-02ef91e90f5f"
+  },
+  {
+   "no": 25,
+   "name": "Component3:1/Body1",
+   "id": "d9f40c9c-0568-11ec-b10f-02ef91e90f5f:d9ef9fd2-0568-11ec-b1f8-02ef91e90f5f"
+  },
+  {
+   "no": 26,
+   "name": "Speaker:1/Body1",
+   "id": "d9f51e0c-0568-11ec-b61f-02ef91e90f5f:d9edf252-0568-11ec-b9a5-02ef91e90f5f"
+  },
+  {
+   "no": 27,
+   "name": "Speaker (1) (1):1/Body1",
+   "id": "d9f6f2ca-0568-11ec-b0e1-02ef91e90f5f:d9ed0800-0568-11ec-9c33-02ef91e90f5f"
+  }
+ ],
+ "bases": [
+  [
+   5,
+   6
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   13,
+   15
+  ],
+  [
+   13,
+   16
+  ],
+  [
+   13,
+   17
+  ],
+  [
+   13,
+   22
+  ],
+  [
+   13,
+   23
+  ],
+  [
+   13,
+   25
+  ],
+  [
+   13,
+   26
+  ],
+  [
+   13,
+   27
+  ]
+ ]
+}

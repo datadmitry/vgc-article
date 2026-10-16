@@ -1,0 +1,122 @@
+{
+ "assembly": "20701_6dcbc975",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "plaque coté gauche:1/Body1",
+   "id": "9bdb9198-057c-11ec-b658-02d1834e9dbb:9bc91b46-057c-11ec-a892-02d1834e9dbb"
+  },
+  {
+   "no": 2,
+   "name": "plaque back + i/o:1/i/o",
+   "id": "9bdd1840-057c-11ec-9361-02d1834e9dbb:9bc9b778-057c-11ec-8e48-02d1834e9dbb"
+  },
+  {
+   "no": 3,
+   "name": "Plaque haut:1/Support bas",
+   "id": "9bda591c-057c-11ec-9d80-02d1834e9dbb:9bca2cd0-057c-11ec-b558-02d1834e9dbb"
+  },
+  {
+   "no": 4,
+   "name": "Plaque front:1/Body1",
+   "id": "9bd74bd8-057c-11ec-b768-02d1834e9dbb:9bc8cd00-057c-11ec-9d04-02d1834e9dbb"
+  },
+  {
+   "no": 5,
+   "name": "Plaque bas:1/Support bas",
+   "id": "9bd3a25c-057c-11ec-bc3b-02d1834e9dbb:9bc65c06-057c-11ec-ba21-02d1834e9dbb"
+  },
+  {
+   "no": 6,
+   "name": "Plaque coté droit:1/Body17",
+   "id": "9bd32d24-057c-11ec-a3b2-02d1834e9dbb:9bbc7106-057c-11ec-a057-02d1834e9dbb"
+  },
+  {
+   "no": 7,
+   "name": "Pied (3):1/Pied CM (3)",
+   "id": "9bd242ca-057c-11ec-9b2d-02d1834e9dbb:9bbda9ac-057c-11ec-8cb9-02d1834e9dbb"
+  },
+  {
+   "no": 8,
+   "name": "Carte mère:1/Carte mere",
+   "id": "9bd2b7f4-057c-11ec-aa0e-02d1834e9dbb:9bcd60da-057c-11ec-b98b-02d1834e9dbb"
+  },
+  {
+   "no": 9,
+   "name": "Pied (2):1/Pied CM (2)",
+   "id": "9bd1cdac-057c-11ec-8332-02d1834e9dbb:9bbd5b4a-057c-11ec-bfbd-02d1834e9dbb"
+  },
+  {
+   "no": 10,
+   "name": "Pied (1):1/Pied CM",
+   "id": "9bd17f80-057c-11ec-ac56-02d1834e9dbb:9bbd3492-057c-11ec-86dc-02d1834e9dbb"
+  },
+  {
+   "no": 11,
+   "name": "Pied:1/Pied CM (1)",
+   "id": "9bd0e33e-057c-11ec-85cb-02d1834e9dbb:9bc63524-057c-11ec-a4cb-02d1834e9dbb"
+  },
+  {
+   "no": 12,
+   "name": "Ventilo",
+   "id": "root:9bc571ae-057c-11ec-8812-02d1834e9dbb"
+  }
+ ],
+ "bases": [
+  [
+   3,
+   12
+  ],
+  [
+   8,
+   12
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   1,
+   3,
+   4,
+   5
+  ],
+  [
+   3,
+   4,
+   5,
+   6
+  ],
+  [
+   1,
+   2,
+   3,
+   5
+  ],
+  [
+   5,
+   8,
+   10
+  ],
+  [
+   5,
+   8,
+   9
+  ],
+  [
+   5,
+   8,
+   11
+  ],
+  [
+   5,
+   7,
+   8
+  ]
+ ]
+}

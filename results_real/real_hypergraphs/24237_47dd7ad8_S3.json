@@ -1,0 +1,72 @@
+{
+ "assembly": "24237_47dd7ad8",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Body2",
+   "id": "root:c1fb9be4-05a3-11ec-9e3a-0a4d7f7b7031"
+  },
+  {
+   "no": 2,
+   "name": "clamp4 v2:1/Body1",
+   "id": "c1fecfb6-05a3-11ec-9b89-0a4d7f7b7031:c1fdbe40-05a3-11ec-ad59-0a4d7f7b7031"
+  },
+  {
+   "no": 3,
+   "name": "Body1",
+   "id": "root:c1f92aca-05a3-11ec-868c-0a4d7f7b7031"
+  },
+  {
+   "no": 4,
+   "name": "Body3",
+   "id": "root:c1fc10ba-05a3-11ec-bfbc-0a4d7f7b7031"
+  },
+  {
+   "no": 5,
+   "name": "Specify screw v1 (1):2/Body1",
+   "id": "c1ff44e2-05a3-11ec-9fbe-0a4d7f7b7031:c1f84090-05a3-11ec-8798-0a4d7f7b7031"
+  },
+  {
+   "no": 6,
+   "name": "Specify screw v1:1/Body1",
+   "id": "c1fef6c0-05a3-11ec-ba72-0a4d7f7b7031:c1fde54c-05a3-11ec-b227-0a4d7f7b7031"
+  },
+  {
+   "no": 7,
+   "name": "Specify screw v1 (2):3/Body1",
+   "id": "c1ff6bf4-05a3-11ec-876f-0a4d7f7b7031:c1f8b55c-05a3-11ec-be3a-0a4d7f7b7031"
+  },
+  {
+   "no": 8,
+   "name": "Specify screw v1 (3):4/Body1",
+   "id": "c1ffba14-05a3-11ec-acaa-0a4d7f7b7031:c1f8dc90-05a3-11ec-86ce-0a4d7f7b7031"
+  }
+ ],
+ "bases": [
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   3,
+   8
+  ],
+  [
+   1,
+   2
+  ]
+ ]
+}

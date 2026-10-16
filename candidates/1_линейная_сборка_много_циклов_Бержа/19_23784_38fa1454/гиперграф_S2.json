@@ -1,0 +1,131 @@
+{
+ "parts": [
+  "Control valve:1/Control Valve",
+  "Frame:1/Frame",
+  "Star grip:1/Star grip",
+  "Ring:1/Ring",
+  "Shaft:1/Shaft",
+  "Link:1/Body1",
+  "Coupling male:1/Coupling male",
+  "Return Hose:1/Pressure hose",
+  "Pressure Hose:1/Return hose",
+  "Handhold:1/Handhold",
+  "Link (1):1/Body1",
+  "Blade:1/Body1",
+  "Component24:1/Body1",
+  "Blade (1):1/Body1",
+  "Component25:1/Body1",
+  "ISO 2341:1/Body1",
+  "ISO 2341 (1):1/Body1",
+  "ISO 2340 (2):1/Body1",
+  "ISO 4032:1/Body1",
+  "ISO 2340 (3):1/Body1",
+  "ISO 2340:1/Body1",
+  "ISO 2340 (1):1/Body1",
+  "Handle:1/Body1",
+  "ISO 4032 (1):1/Body1"
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   4,
+   5
+  ],
+  [
+   2,
+   12,
+   17
+  ],
+  [
+   2,
+   12,
+   18
+  ],
+  [
+   2,
+   14,
+   20
+  ],
+  [
+   2,
+   14,
+   16
+  ],
+  [
+   2,
+   19,
+   23
+  ],
+  [
+   2,
+   23,
+   24
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   10
+  ],
+  [
+   6,
+   12,
+   18
+  ],
+  [
+   6,
+   12,
+   21
+  ],
+  [
+   5,
+   6,
+   21
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   11,
+   14,
+   20
+  ],
+  [
+   5,
+   11,
+   22
+  ],
+  [
+   11,
+   14,
+   22
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   14,
+   15
+  ]
+ ]
+}

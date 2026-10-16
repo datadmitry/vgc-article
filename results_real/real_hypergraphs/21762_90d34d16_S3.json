@@ -1,0 +1,60 @@
+{
+ "assembly": "21762_90d34d16",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component4:1/Body1",
+   "id": "29197986-05fe-11ec-a151-02631ee0d5cb:28e8a59e-05fe-11ec-9ddf-02631ee0d5cb"
+  },
+  {
+   "no": 2,
+   "name": "Component5:1/Cam 1 (1)",
+   "id": "291cd508-05fe-11ec-90ce-02631ee0d5cb:28f1a634-05fe-11ec-9632-02631ee0d5cb"
+  },
+  {
+   "no": 3,
+   "name": "Component2:1/Camshaft",
+   "id": "2915d006-05fe-11ec-87ef-02631ee0d5cb:290ad386-05fe-11ec-a405-02631ee0d5cb"
+  },
+  {
+   "no": 4,
+   "name": "Component6:1/Shaft",
+   "id": "291cfbf0-05fe-11ec-8b3a-02631ee0d5cb:28facdf4-05fe-11ec-92f4-02631ee0d5cb"
+  },
+  {
+   "no": 5,
+   "name": "Component3:1/Body1",
+   "id": "2915f712-05fe-11ec-824e-02631ee0d5cb:28e01a1a-05fe-11ec-9f89-02631ee0d5cb"
+  },
+  {
+   "no": 6,
+   "name": "Component1:1/Cam 1",
+   "id": "291581e6-05fe-11ec-a5ba-02631ee0d5cb:2901f9e4-05fe-11ec-94ce-02631ee0d5cb"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   3,
+   5,
+   6
+  ],
+  [
+   3,
+   4
+  ]
+ ]
+}

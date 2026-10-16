@@ -1,0 +1,86 @@
+{
+ "assembly": "22894_5f7c276d",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "LENS:1/Body2",
+   "id": "9495734a-056f-11ec-87ce-0ad8e3c9254f:94430dc0-056f-11ec-8d61-0ad8e3c9254f"
+  },
+  {
+   "no": 2,
+   "name": "PLASTIC_FRAME:1/Body1",
+   "id": "9496d2d4-056f-11ec-8fa9-0ad8e3c9254f:94239eee-056f-11ec-bcfd-0ad8e3c9254f"
+  },
+  {
+   "no": 3,
+   "name": "LENS:1/Body1",
+   "id": "9495734a-056f-11ec-87ce-0ad8e3c9254f:943ccc38-056f-11ec-b517-0ad8e3c9254f"
+  },
+  {
+   "no": 4,
+   "name": "METAL_FRAMES:1/Body1",
+   "id": "9488a212-056f-11ec-8a12-0ad8e3c9254f:944a1298-056f-11ec-b6c3-0ad8e3c9254f"
+  },
+  {
+   "no": 5,
+   "name": "91800A079:1/Body1",
+   "id": "94960f88-056f-11ec-adf7-0ad8e3c9254f:9409127e-056f-11ec-8a7b-0ad8e3c9254f"
+  },
+  {
+   "no": 6,
+   "name": "91800A079:1/Body2",
+   "id": "94960f88-056f-11ec-adf7-0ad8e3c9254f:9416a6a4-056f-11ec-b5a9-0ad8e3c9254f"
+  },
+  {
+   "no": 7,
+   "name": "TEMPLE_STEEL:1/Body2",
+   "id": "94954c38-056f-11ec-8aac-0ad8e3c9254f:9473ba90-056f-11ec-be06-0ad8e3c9254f"
+  },
+  {
+   "no": 8,
+   "name": "TEMPLE_PLASTIC:1/Body2",
+   "id": "94a307d0-056f-11ec-84a9-0ad8e3c9254f:94814f18-056f-11ec-bf53-0ad8e3c9254f"
+  },
+  {
+   "no": 9,
+   "name": "TEMPLE_STEEL:1/Body1",
+   "id": "94954c38-056f-11ec-8aac-0ad8e3c9254f:94690c34-056f-11ec-bdf2-0ad8e3c9254f"
+  },
+  {
+   "no": 10,
+   "name": "TEMPLE_PLASTIC:1/Body1",
+   "id": "94a307d0-056f-11ec-84a9-0ad8e3c9254f:947a7146-056f-11ec-bcab-0ad8e3c9254f"
+  }
+ ],
+ "bases": [
+  [
+   9,
+   10
+  ],
+  [
+   1,
+   2,
+   4
+  ],
+  [
+   2,
+   3,
+   4
+  ],
+  [
+   4,
+   5,
+   9
+  ],
+  [
+   4,
+   6,
+   7
+  ],
+  [
+   7,
+   8
+  ]
+ ]
+}

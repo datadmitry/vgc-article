@@ -1,0 +1,230 @@
+{
+ "assembly": "25183_8282c43d",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Drawer:1/Body4",
+   "id": "79b78878-058d-11ec-880c-020dc2b44123:79b3b7ee-058d-11ec-baac-020dc2b44123"
+  },
+  {
+   "no": 2,
+   "name": "Drawer:1/Body5",
+   "id": "79b78878-058d-11ec-880c-020dc2b44123:79b405f6-058d-11ec-abb0-020dc2b44123"
+  },
+  {
+   "no": 3,
+   "name": "Drawer:1/Body3",
+   "id": "79b78878-058d-11ec-880c-020dc2b44123:79b390d8-058d-11ec-b87b-020dc2b44123"
+  },
+  {
+   "no": 4,
+   "name": "Drawer:1/Body2",
+   "id": "79b78878-058d-11ec-880c-020dc2b44123:79b369be-058d-11ec-be1a-020dc2b44123"
+  },
+  {
+   "no": 5,
+   "name": "Drawer:1/Body1",
+   "id": "79b78878-058d-11ec-880c-020dc2b44123:79b31b86-058d-11ec-8910-020dc2b44123"
+  },
+  {
+   "no": 6,
+   "name": "Left Front Leg:1/Body3",
+   "id": "79b6ec34-058d-11ec-91dd-020dc2b44123:79b2cd68-058d-11ec-91c8-020dc2b44123"
+  },
+  {
+   "no": 7,
+   "name": "Bottom Shelf:1/Bottom Shelf",
+   "id": "79b76152-058d-11ec-bb00-020dc2b44123:79b194fe-058d-11ec-9c4b-020dc2b44123"
+  },
+  {
+   "no": 8,
+   "name": "Left Front Leg:1/Body2",
+   "id": "79b6ec34-058d-11ec-91dd-020dc2b44123:79b27ee8-058d-11ec-996a-020dc2b44123"
+  },
+  {
+   "no": 9,
+   "name": "Left Front Leg:1/Body1",
+   "id": "79b6ec34-058d-11ec-91dd-020dc2b44123:79b1bc08-058d-11ec-ac15-020dc2b44123"
+  },
+  {
+   "no": 10,
+   "name": "Right Rear Leg:1/Body2",
+   "id": "79b69e18-058d-11ec-9e78-020dc2b44123:79af993a-058d-11ec-b8b7-020dc2b44123"
+  },
+  {
+   "no": 11,
+   "name": "Right Rear Leg:1/Body3",
+   "id": "79b69e18-058d-11ec-9e78-020dc2b44123:79afc01c-058d-11ec-86bd-020dc2b44123"
+  },
+  {
+   "no": 12,
+   "name": "Right Rear Leg:1/Body1",
+   "id": "79b69e18-058d-11ec-9e78-020dc2b44123:79af23ec-058d-11ec-b1b6-020dc2b44123"
+  },
+  {
+   "no": 13,
+   "name": "Left Rear Leg:1/Body1",
+   "id": "79b628e8-058d-11ec-aac1-020dc2b44123:79b42cf6-058d-11ec-af27-020dc2b44123"
+  },
+  {
+   "no": 14,
+   "name": "Left Rear Leg:1/Body3",
+   "id": "79b628e8-058d-11ec-aac1-020dc2b44123:79b4a230-058d-11ec-91ff-020dc2b44123"
+  },
+  {
+   "no": 15,
+   "name": "Left Rear Leg:1/Body2",
+   "id": "79b628e8-058d-11ec-aac1-020dc2b44123:79b47b2e-058d-11ec-b2b8-020dc2b44123"
+  },
+  {
+   "no": 16,
+   "name": "Right Front Leg:1/Body2",
+   "id": "79b601f4-058d-11ec-a364-020dc2b44123:79b11fd0-058d-11ec-8260-020dc2b44123"
+  },
+  {
+   "no": 17,
+   "name": "Right Front Leg:1/Body3",
+   "id": "79b601f4-058d-11ec-a364-020dc2b44123:79b146da-058d-11ec-81f1-020dc2b44123"
+  },
+  {
+   "no": 18,
+   "name": "Right Front Leg:1/Body1",
+   "id": "79b601f4-058d-11ec-a364-020dc2b44123:79b0f8b4-058d-11ec-9211-020dc2b44123"
+  },
+  {
+   "no": 19,
+   "name": "Top Box:1/Right",
+   "id": "79b5b3b6-058d-11ec-8493-020dc2b44123:79b08386-058d-11ec-a816-020dc2b44123"
+  },
+  {
+   "no": 20,
+   "name": "Top Box:1/Back",
+   "id": "79b5b3b6-058d-11ec-8493-020dc2b44123:79b0d1ba-058d-11ec-a745-020dc2b44123"
+  },
+  {
+   "no": 21,
+   "name": "Top Box:1/Bottom",
+   "id": "79b5b3b6-058d-11ec-8493-020dc2b44123:79b05c6e-058d-11ec-9c91-020dc2b44123"
+  },
+  {
+   "no": 22,
+   "name": "Top Box:1/Top",
+   "id": "79b5b3b6-058d-11ec-8493-020dc2b44123:79b0356e-058d-11ec-8b5e-020dc2b44123"
+  },
+  {
+   "no": 23,
+   "name": "Top Box:1/Left",
+   "id": "79b5b3b6-058d-11ec-8493-020dc2b44123:79afe764-058d-11ec-a0c9-020dc2b44123"
+  }
+ ],
+ "bases": [
+  [
+   7,
+   16
+  ],
+  [
+   16,
+   21
+  ],
+  [
+   13,
+   21
+  ],
+  [
+   16,
+   17,
+   21
+  ],
+  [
+   11,
+   21
+  ],
+  [
+   8,
+   21
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   20,
+   22
+  ],
+  [
+   8,
+   13,
+   20,
+   23
+  ],
+  [
+   11,
+   16,
+   17,
+   19
+  ],
+  [
+   6,
+   7,
+   21,
+   23
+  ],
+  [
+   11,
+   12,
+   19,
+   21
+  ],
+  [
+   13,
+   15,
+   21,
+   23
+  ],
+  [
+   17,
+   18,
+   19,
+   21
+  ],
+  [
+   10,
+   11,
+   19,
+   21
+  ],
+  [
+   13,
+   14,
+   21,
+   23
+  ],
+  [
+   8,
+   9,
+   21,
+   23
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3,
+   4
+  ],
+  [
+   1,
+   2,
+   3,
+   5
+  ]
+ ]
+}

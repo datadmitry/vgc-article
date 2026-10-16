@@ -1,0 +1,115 @@
+{
+ "assembly": "23210_f535bfd2",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Axle:1/Body1",
+   "id": "f140a3b8-060f-11ec-a410-0621f375c677:f13b7406-060f-11ec-add2-0621f375c677"
+  },
+  {
+   "no": 2,
+   "name": "pin 1/8 x 7/8:1/Body1",
+   "id": "f140cad2-060f-11ec-8eec-0621f375c677:f13ad7dc-060f-11ec-ab09-0621f375c677"
+  },
+  {
+   "no": 3,
+   "name": "Rocker Shaft:1/Body1",
+   "id": "f1405598-060f-11ec-a00c-0621f375c677:f139c5ec-060f-11ec-8e30-0621f375c677"
+  },
+  {
+   "no": 4,
+   "name": "pin 1/8 x 7/8:2/Body1",
+   "id": "f14118ec-060f-11ec-a5e7-0621f375c677:f13ad7dc-060f-11ec-ab09-0621f375c677"
+  },
+  {
+   "no": 5,
+   "name": "Actuating Rod:1/Body1",
+   "id": "f140077a-060f-11ec-a588-0621f375c677:f13de4b8-060f-11ec-a16e-0621f375c677"
+  },
+  {
+   "no": 6,
+   "name": "Eccentric Strap:1/Body1",
+   "id": "f13fe07a-060f-11ec-a075-0621f375c677:f13cd324-060f-11ec-bd07-0621f375c677"
+  },
+  {
+   "no": 7,
+   "name": "Eccentric:1/Body1",
+   "id": "f13f9248-060f-11ec-8fec-0621f375c677:f13aff0a-060f-11ec-b146-0621f375c677"
+  },
+  {
+   "no": 8,
+   "name": "Crank Handle:1/Body1",
+   "id": "f1416708-060f-11ec-acf8-0621f375c677:f13d6f82-060f-11ec-be6b-0621f375c677"
+  },
+  {
+   "no": 9,
+   "name": "Basaplate v3:1/Body1",
+   "id": "f13f1d14-060f-11ec-a008-0621f375c677:f13d486c-060f-11ec-84a3-0621f375c677"
+  },
+  {
+   "no": 10,
+   "name": "Dowel Pin:1/Body1",
+   "id": "f13f6b34-060f-11ec-b086-0621f375c677:f13dbd8c-060f-11ec-8ed7-0621f375c677"
+  },
+  {
+   "no": 11,
+   "name": "Dowel Pin:1/Body1",
+   "id": "f13f4422-060f-11ec-b80d-0621f375c677:f13dbd8c-060f-11ec-8ed7-0621f375c677"
+  },
+  {
+   "no": 12,
+   "name": "Baclpllate:1/Body1",
+   "id": "f13ecef4-060f-11ec-ba4e-0621f375c677:f13be926-060f-11ec-954a-0621f375c677"
+  }
+ ],
+ "bases": [
+  [
+   9,
+   12
+  ],
+  [
+   7,
+   12
+  ],
+  [
+   6,
+   7,
+   12
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   9,
+   10,
+   12
+  ],
+  [
+   9,
+   11,
+   12
+  ]
+ ]
+}

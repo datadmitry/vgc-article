@@ -1,0 +1,189 @@
+{
+ "assembly": "24040_f02e7ce1",
+ "strategy": "S3",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Tapeta interior v2:1/Body1",
+   "id": "3f055294-05e5-11ec-a0ef-02e31e77bdb1:3eff5f4c-05e5-11ec-989d-02e31e77bdb1"
+  },
+  {
+   "no": 2,
+   "name": "91502A163 (3):1/Body1",
+   "id": "3f0a3492-05e5-11ec-958b-02e31e77bdb1:3ebf221e-05e5-11ec-b671-02e31e77bdb1"
+  },
+  {
+   "no": 3,
+   "name": "91502A163 (2):1/Body1",
+   "id": "3f097140-05e5-11ec-9cd2-02e31e77bdb1:3ee87bdc-05e5-11ec-9a45-02e31e77bdb1"
+  },
+  {
+   "no": 4,
+   "name": "91502A163 (1):1/Body1",
+   "id": "3f08adf0-05e5-11ec-a98d-02e31e77bdb1:3edae76e-05e5-11ec-afe4-02e31e77bdb1"
+  },
+  {
+   "no": 5,
+   "name": "Tapeta exterior v4:1/Body1",
+   "id": "3f04dd5c-05e5-11ec-acdd-02e31e77bdb1:3effada2-05e5-11ec-b0c0-02e31e77bdb1"
+  },
+  {
+   "no": 6,
+   "name": "_FlexLink MC6S 6X25 A4 (2):1/Body1",
+   "id": "3f068b0c-05e5-11ec-99f8-02e31e77bdb1:3ef4629e-05e5-11ec-8ea5-02e31e77bdb1"
+  },
+  {
+   "no": 7,
+   "name": "_FlexLink MC6S 6X25 A4 (3):1/Body1",
+   "id": "3f070042-05e5-11ec-a958-02e31e77bdb1:3efdff92-05e5-11ec-8bae-02e31e77bdb1"
+  },
+  {
+   "no": 8,
+   "name": "_FlexLink MC6S 6X25 A4 (1):1/Body1",
+   "id": "3f0615e2-05e5-11ec-9197-02e31e77bdb1:3ef4b0f0-05e5-11ec-bc24-02e31e77bdb1"
+  },
+  {
+   "no": 9,
+   "name": "_FlexLink MC6S 6X25 A4:1/Body1",
+   "id": "3f05c7c6-05e5-11ec-837d-02e31e77bdb1:3eda9910-05e5-11ec-b634-02e31e77bdb1"
+  },
+  {
+   "no": 10,
+   "name": "Cilindro tensor v10:1/Body1",
+   "id": "3f048f3e-05e5-11ec-8cb9-02e31e77bdb1:3eff110a-05e5-11ec-b814-02e31e77bdb1"
+  },
+  {
+   "no": 11,
+   "name": "91502A163:1/Body1",
+   "id": "3f077574-05e5-11ec-92dc-02e31e77bdb1:3ecd2b94-05e5-11ec-8bdd-02e31e77bdb1"
+  },
+  {
+   "no": 12,
+   "name": "_B6204Z (1):1/Body1",
+   "id": "3f044124-05e5-11ec-80c5-02e31e77bdb1:3efe4e12-05e5-11ec-8d10-02e31e77bdb1"
+  },
+  {
+   "no": 13,
+   "name": "_B6204Z:1/Body1",
+   "id": "3f03cbee-05e5-11ec-9922-02e31e77bdb1:3efe9c00-05e5-11ec-8928-02e31e77bdb1"
+  },
+  {
+   "no": 14,
+   "name": "_KM 4-MB 4:1/Body1",
+   "id": "3f037dd4-05e5-11ec-9d35-02e31e77bdb1:3efc51ec-05e5-11ec-b3a9-02e31e77bdb1"
+  },
+  {
+   "no": 15,
+   "name": "91828A318:1/Body1",
+   "id": "3f02936e-05e5-11ec-9017-02e31e77bdb1:3ef4ff40-05e5-11ec-ac0c-02e31e77bdb1"
+  },
+  {
+   "no": 16,
+   "name": "Plain washer  v1:1/Body1",
+   "id": "3f032fae-05e5-11ec-8801-02e31e77bdb1:3efeea1a-05e5-11ec-8884-02e31e77bdb1"
+  },
+  {
+   "no": 17,
+   "name": "Component1:1/Body1",
+   "id": "3f02454c-05e5-11ec-b29a-02e31e77bdb1:3efca052-05e5-11ec-942e-02e31e77bdb1"
+  },
+  {
+   "no": 18,
+   "name": "Anillo separador v3:1/Body1",
+   "id": "3f01f72c-05e5-11ec-8a5c-02e31e77bdb1:3efffbba-05e5-11ec-af9f-02e31e77bdb1"
+  },
+  {
+   "no": 19,
+   "name": "Eje v8:1/Body1",
+   "id": "3f01a912-05e5-11ec-8d7b-02e31e77bdb1:3ebe5e80-05e5-11ec-a987-02e31e77bdb1"
+  }
+ ],
+ "bases": [
+  [
+   5,
+   10
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   5,
+   10,
+   12
+  ],
+  [
+   12,
+   19
+  ],
+  [
+   17,
+   19
+  ],
+  [
+   15,
+   19
+  ],
+  [
+   1,
+   10,
+   13,
+   19
+  ],
+  [
+   12,
+   13,
+   18,
+   19
+  ],
+  [
+   15,
+   16,
+   17
+  ],
+  [
+   12,
+   14,
+   19
+  ],
+  [
+   5,
+   6,
+   10
+  ],
+  [
+   5,
+   7,
+   10
+  ],
+  [
+   5,
+   8,
+   10
+  ],
+  [
+   5,
+   9,
+   10
+  ],
+  [
+   1,
+   2,
+   10
+  ],
+  [
+   1,
+   3,
+   10
+  ],
+  [
+   1,
+   4,
+   10
+  ],
+  [
+   10,
+   11
+  ]
+ ]
+}

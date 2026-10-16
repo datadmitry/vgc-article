@@ -1,0 +1,160 @@
+{
+ "assembly": "24441_81a5987f",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "Component6:1/Body2",
+   "id": "85156dba-057c-11ec-af93-0a2b8709b52f:850a4a62-057c-11ec-af1b-0a2b8709b52f"
+  },
+  {
+   "no": 2,
+   "name": "Component11:1/Body1",
+   "id": "8515e2e6-057c-11ec-9809-0a2b8709b52f:850a713e-057c-11ec-b302-0a2b8709b52f"
+  },
+  {
+   "no": 3,
+   "name": "Component6:1/Body1",
+   "id": "85156dba-057c-11ec-af93-0a2b8709b52f:8509d57a-057c-11ec-ba63-0a2b8709b52f"
+  },
+  {
+   "no": 4,
+   "name": "Component12:1/Body1",
+   "id": "85163108-057c-11ec-9b9b-0a2b8709b52f:850b5ba6-057c-11ec-806b-0a2b8709b52f"
+  },
+  {
+   "no": 5,
+   "name": "Body30",
+   "id": "root:85114f0a-057c-11ec-b6f8-0a2b8709b52f"
+  },
+  {
+   "no": 6,
+   "name": "Body31",
+   "id": "root:8512d5b4-057c-11ec-9a22-0a2b8709b52f"
+  },
+  {
+   "no": 7,
+   "name": "Body29",
+   "id": "root:850e68f6-057c-11ec-8bfe-0a2b8709b52f"
+  },
+  {
+   "no": 8,
+   "name": "Body28",
+   "id": "root:850e1ad4-057c-11ec-8249-0a2b8709b52f"
+  },
+  {
+   "no": 9,
+   "name": "Body27",
+   "id": "root:850dccb0-057c-11ec-8a53-0a2b8709b52f"
+  },
+  {
+   "no": 10,
+   "name": "Body8",
+   "id": "root:850d306c-057c-11ec-94e7-0a2b8709b52f"
+  },
+  {
+   "no": 11,
+   "name": "Body7",
+   "id": "root:850d0964-057c-11ec-b03c-0a2b8709b52f"
+  },
+  {
+   "no": 12,
+   "name": "Body6",
+   "id": "root:850cbbb6-057c-11ec-8f71-0a2b8709b52f"
+  },
+  {
+   "no": 13,
+   "name": "Body5",
+   "id": "root:850c943e-057c-11ec-9156-0a2b8709b52f"
+  },
+  {
+   "no": 14,
+   "name": "Body4",
+   "id": "root:850c6d1c-057c-11ec-ab0f-0a2b8709b52f"
+  },
+  {
+   "no": 15,
+   "name": "Body3",
+   "id": "root:850c1f82-057c-11ec-aaf0-0a2b8709b52f"
+  },
+  {
+   "no": 16,
+   "name": "Body2",
+   "id": "root:850bf880-057c-11ec-9f0e-0a2b8709b52f"
+  },
+  {
+   "no": 17,
+   "name": "Body11",
+   "id": "root:850d7e9c-057c-11ec-9ac6-0a2b8709b52f"
+  },
+  {
+   "no": 18,
+   "name": "Body1",
+   "id": "root:850bd174-057c-11ec-88ca-0a2b8709b52f"
+  }
+ ],
+ "bases": [
+  [
+   5,
+   6
+  ],
+  [
+   1,
+   2,
+   7
+  ],
+  [
+   3,
+   4,
+   7
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   7,
+   12
+  ],
+  [
+   7,
+   13
+  ],
+  [
+   7,
+   14
+  ],
+  [
+   7,
+   15
+  ],
+  [
+   7,
+   16
+  ],
+  [
+   7,
+   18
+  ],
+  [
+   2,
+   8
+  ],
+  [
+   2,
+   9
+  ],
+  [
+   5,
+   11
+  ],
+  [
+   16,
+   17
+  ]
+ ]
+}

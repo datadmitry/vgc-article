@@ -1,0 +1,170 @@
+{
+ "assembly": "25281_29838187",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "FRONT:1/Body1",
+   "id": "8c851374-05fe-11ec-810f-0a0f9bde129b:8c2ba90c-05fe-11ec-a298-0a0f9bde129b"
+  },
+  {
+   "no": 2,
+   "name": "6-32 UNC x 5-16 Phillips Pan Head:3/Body1",
+   "id": "8c85fdda-05fe-11ec-bf46-0a0f9bde129b:8c4683e2-05fe-11ec-b5d1-0a0f9bde129b"
+  },
+  {
+   "no": 3,
+   "name": "6-32 UNC x 5-16 Phillips Pan Head:4/Body1",
+   "id": "8c867300-05fe-11ec-901e-0a0f9bde129b:8c4683e2-05fe-11ec-b5d1-0a0f9bde129b"
+  },
+  {
+   "no": 4,
+   "name": "6-32 UNC x 5-16 Phillips Pan Head:2/Body1",
+   "id": "8c856194-05fe-11ec-826f-0a0f9bde129b:8c4683e2-05fe-11ec-b5d1-0a0f9bde129b"
+  },
+  {
+   "no": 5,
+   "name": "4-40 UNC x 3-8 Phillips Pan Head:6/Body1",
+   "id": "8c89804a-05fe-11ec-95a3-0a0f9bde129b:8c2b0c66-05fe-11ec-884c-0a0f9bde129b"
+  },
+  {
+   "no": 6,
+   "name": "4-40 UNC x 3-8 Phillips Pan Head:5/Body1",
+   "id": "8c88bcf8-05fe-11ec-b89c-0a0f9bde129b:8c2b0c66-05fe-11ec-884c-0a0f9bde129b"
+  },
+  {
+   "no": 7,
+   "name": "BACK:1/Body1",
+   "id": "8c84c54c-05fe-11ec-90fe-0a0f9bde129b:8c46f924-05fe-11ec-9030-0a0f9bde129b"
+  },
+  {
+   "no": 8,
+   "name": "4-40 UNC x 3-8 Phillips Pan Head:4/Body1",
+   "id": "8c8820c8-05fe-11ec-a463-0a0f9bde129b:8c2b0c66-05fe-11ec-884c-0a0f9bde129b"
+  },
+  {
+   "no": 9,
+   "name": "6-32 UNC x 5-16 Phillips Pan Head:1/Body1",
+   "id": "8c83b3e2-05fe-11ec-8685-0a0f9bde129b:8c4683e2-05fe-11ec-b5d1-0a0f9bde129b"
+  },
+  {
+   "no": 10,
+   "name": "Part4:1/Body1",
+   "id": "8c8365ba-05fe-11ec-8eb9-0a0f9bde129b:8bf29764-05fe-11ec-8daf-0a0f9bde129b"
+  },
+  {
+   "no": 11,
+   "name": "dummy iec low power female:1/Body1",
+   "id": "8c822d40-05fe-11ec-874a-0a0f9bde129b:8bbe40a2-05fe-11ec-b23e-0a0f9bde129b"
+  },
+  {
+   "no": 12,
+   "name": "Audio Mojo SHelf PCB Power:1/Body1",
+   "id": "8c81df1c-05fe-11ec-8aed-0a0f9bde129b:8c460e8c-05fe-11ec-b67a-0a0f9bde129b"
+  },
+  {
+   "no": 13,
+   "name": "Audio Mojo Shelf Plate:1/Body1",
+   "id": "8c731206-05fe-11ec-880f-0a0f9bde129b:8c465cbe-05fe-11ec-9619-0a0f9bde129b"
+  },
+  {
+   "no": 14,
+   "name": "Audio Mojo Shelf Plate Sticker:1/Body1",
+   "id": "8c73d550-05fe-11ec-bdae-0a0f9bde129b:8bb196a6-05fe-11ec-972a-0a0f9bde129b"
+  },
+  {
+   "no": 15,
+   "name": "audio mojo PCB:1/Body1",
+   "id": "8c729cd4-05fe-11ec-9cde-0a0f9bde129b:8bb0fa26-05fe-11ec-83d6-0a0f9bde129b"
+  },
+  {
+   "no": 16,
+   "name": "4-40 UNC x 3-8 Phillips Pan Head:3/Body1",
+   "id": "8c87847a-05fe-11ec-abc4-0a0f9bde129b:8c2b0c66-05fe-11ec-884c-0a0f9bde129b"
+  },
+  {
+   "no": 17,
+   "name": "4-40 UNC x 3-8 Phillips Pan Head:2/Body1",
+   "id": "8c870f46-05fe-11ec-bf00-0a0f9bde129b:8c2b0c66-05fe-11ec-884c-0a0f9bde129b"
+  },
+  {
+   "no": 18,
+   "name": "4-40 UNC x 3-8 Phillips Pan Head:1/Body1",
+   "id": "8c845024-05fe-11ec-b4ff-0a0f9bde129b:8c2b0c66-05fe-11ec-884c-0a0f9bde129b"
+  },
+  {
+   "no": 19,
+   "name": "Audio Source 3 Woof:1/Body1",
+   "id": "8c61ace3-05fe-11ec-bbae-0a0f9bde129b:8c5fff5e-05fe-11ec-a1e2-0a0f9bde129b"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   1,
+   9,
+   19
+  ],
+  [
+   1,
+   2,
+   19
+  ],
+  [
+   1,
+   3,
+   19
+  ],
+  [
+   1,
+   4,
+   19
+  ],
+  [
+   7,
+   8,
+   15
+  ],
+  [
+   7,
+   11,
+   12
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   7,
+   13,
+   15
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   15,
+   18
+  ],
+  [
+   15,
+   16
+  ]
+ ]
+}

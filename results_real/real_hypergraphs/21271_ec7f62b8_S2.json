@@ -1,0 +1,57 @@
+{
+ "assembly": "21271_ec7f62b8",
+ "strategy": "S2",
+ "parts": [
+  {
+   "no": 1,
+   "name": "(BOTTOM)Brandon & Sihyeng",
+   "id": "root:34a0ee28-0574-11ec-9f59-064a63348d37"
+  },
+  {
+   "no": 2,
+   "name": "(Motor Case)Brandon & Sihyeng",
+   "id": "root:34b2a16c-0574-11ec-98c3-064a63348d37"
+  },
+  {
+   "no": 3,
+   "name": "Battery Cover Case)Brandon & Sihyeng",
+   "id": "root:3494e0d8-0574-11ec-b710-064a63348d37"
+  },
+  {
+   "no": 4,
+   "name": "3V DC Motor",
+   "id": "root:34949250-0574-11ec-9942-064a63348d37"
+  },
+  {
+   "no": 5,
+   "name": "Slide switch",
+   "id": "root:3494445c-0574-11ec-a48f-064a63348d37"
+  },
+  {
+   "no": 6,
+   "name": "AAx2 battery holder",
+   "id": "root:3493f670-0574-11ec-b71c-064a63348d37"
+  }
+ ],
+ "bases": [
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   4
+  ],
+  [
+   1,
+   2,
+   5
+  ],
+  [
+   1,
+   6
+  ]
+ ]
+}
