@@ -630,21 +630,21 @@ def fig6():
 
 
 # ============================================================================ рис. 7
-FIG7_W = 5.6       # ширина рис. 7, дюймы (≈ 14,2 см); в статью вставляется в натуральную величину
+FIG7_W = 6.3       # ширина рис. 7, дюймы (16 см); в статью вставляется в натуральную величину
 
 
 def fig7():
     """Схема алгоритма ВГЦ по ГОСТ 19.701 (данные, процессы, решение); справа — классы результата.
     Координаты — в дюймах, шрифт 8,5 пт, как на остальных рисунках."""
-    FS, h1, h2, gap = 8.5, 0.34, 0.5, 0.15
-    xm, wm = 0.03, 3.25                                  # основной столбец
-    xr, wr = 3.62, FIG7_W - 3.62 - 0.03                  # столбец результатов
+    FS, h1, h2, gap = 9.5, 0.38, 0.58, 0.15
+    xm, wm = 0.03, 3.75                                  # основной столбец
+    xr, wr = 4.12, FIG7_W - 4.12 - 0.03                  # столбец результатов
     blocks = [("io", h2, "Гиперграф связей $H$ = ($X$, $R$),\nбазовая деталь $x_0$ (необязательно)"),
               ("proc", h1, "1. Связность $H$: обход графа Кёнига, $O(N)$"),
               ("proc", h1, "2. Баланс δ = |$X$| − |$R$| − 1"),
               ("proc", h1, "3. Уровень 1: $\\mu_B$ и кратчайший цикл Бержа"),
               ("proc", h2, "4. Уровень 2: очистка, 2-ядро $C(H)$,\nдетали без баз ℓ; $O(N)$"),
-              ("dec", 0.62, "$C(H) = \\varnothing$ и δ = 0 ?"),
+              ("dec", 0.7, "$C(H) = \\varnothing$ и δ = 0 ?"),
               ("proc", h1, "5. Уровень 3: $\\mu_2$ (метод Гаусса над GF(2))"),
               ("proc", h2, "6. Проверка стягиваемости ядра\n(утверждение 4), локализация дефектов")]
     H_ = sum(b[1] for b in blocks) + gap * (len(blocks) - 1) + 0.06
@@ -678,7 +678,7 @@ def fig7():
     for kind, h, t in blocks:
         y -= h
         if kind == "dec":
-            box(xm + 0.45, y, wm - 0.9, h, t, "dec")
+            box(xm + 0.5, y, wm - 1.0, h, t, "dec")
         else:
             box(xm, y, wm, h, t, kind)
         pos.append((y, h))
@@ -689,13 +689,13 @@ def fig7():
     G = "0.92"
     res = [(1, h1, "D — модель несвязна", "$p$ > 1"),
            (2, h2, "U — δ > 0: недоопределённость\nR — δ < 0: перебазирование", "δ ≠ 0"),
-           (5, 0.62, "L — линейная сборка;\nобоснование —\nпоследовательность сборки", "да"),
+           (5, 0.7, "L — линейная сборка;\nобоснование —\nпоследовательность сборки", "да"),
            (7, h2, "N — сборка через подсборки\nX — скрытый дефект", None)]
     for i, h, t, lab in res:
         yb, hb = pos[i]
         yc = yb + hb / 2
         box(xr, yc - h / 2, wr, h, t, "res", fc=G)
-        x0 = xm + wm - (0.45 if i == 5 else 0)
+        x0 = xm + wm - (0.5 if i == 5 else 0)
         ar((x0, yc), (xr, yc), lab, dy=0.09)
     save(fig, "fig07_algorithm")
 
@@ -714,8 +714,8 @@ def fig8():
     th = [(float(a), float(b), float(c)) for a, b, c in (l for l in lines[4:] if len(l) == 3)]
     data = {int(fn.split("_n")[-1][:-4]): read_csv(fn) for fn in glob.glob(os.path.join(RES, "exp1_thresholds_n*.csv"))}
     nb, ns = max(data), min(data)
-    fig, axs = plt.subplots(1, 2, figsize=(W, 3.9), gridspec_kw={"width_ratios": [1.1, 1]})
-    plt.subplots_adjust(wspace=0.3)
+    fig, axs = plt.subplots(1, 2, figsize=(W, 2.45), gridspec_kw={"width_ratios": [1.15, 1]})
+    plt.subplots_adjust(wspace=0.28)
     fmt = lambda v: f"{v:.3f}".replace(".", ",")
 
     def thresholds(ax, items):
@@ -726,9 +726,9 @@ def fig8():
 
     # а) вероятность наличия гиперцикла каждого уровня
     ax = axs[0]
-    LV = [("P_berge", "-", "o", "black", "цикл Бержа (уровень 1)"),
-          ("P_core", (0, (5, 2)), "s", "black", "блокирующий гиперцикл (уровень 2)"),
-          ("P_even", (0, (5, 1.5, 1, 1.5)), "^", "black", "чётный гиперцикл (уровень 3)")]
+    LV = [("P_berge", "-", "o", "black", "цикл Бержа"),
+          ("P_core", (0, (5, 2)), "s", "black", "блокирующий гиперцикл"),
+          ("P_even", (0, (5, 1.5, 1, 1.5)), "^", "black", "чётный гиперцикл")]
     for key, ls, mk, col, lab in LV:
         d = data[ns]
         ax.plot([r["c"] for r in d], [r[key] for r in d], color=G2, ls=ls, lw=0.9, zorder=2)
@@ -745,9 +745,12 @@ def fig8():
     ax.set_ylim(-0.03, 1.03)
     hs = [Line2D([], [], color="black", ls=ls, lw=1.3, marker=mk, ms=4.2, mfc="white", mec="black")
           for _, ls, mk, _, _ in LV]
-    hs += [Line2D([], [], color="black", lw=1.3), Line2D([], [], color=G2, lw=0.9)]
-    ax.legend(hs, [l[4] for l in LV] + [f"чёрные линии: n = {nb} деталей", f"серые линии: n = {ns} деталей"],
-              loc="upper center", bbox_to_anchor=(0.5, -0.16), frameon=False, fontsize=7, handlelength=2.6)
+    for x_, y_, t_, ha_ in [(0.29, 0.82, "цикл Бержа", "left"), (0.74, 0.5, "блокирующий\nгиперцикл", "right"),
+                            (0.975, 0.62, "чётный\nгиперцикл", "left")]:     # подписи прямо у кривых
+        ax.text(x_, y_, t_, ha=ha_, va="center", fontsize=7, linespacing=1.1)
+    ax.legend([Line2D([], [], color="black", lw=1.3), Line2D([], [], color=G2, lw=0.9)],
+              [f"n = {nb}", f"n = {ns}"], loc="center", bbox_to_anchor=(0.43, 0.24), frameon=True,
+              framealpha=1, edgecolor="0.7", fontsize=6.8, handlelength=1.8, borderpad=0.4)
     sub(ax, "а)")
     # б) размер 2-ядра
     ax = axs[1]
@@ -762,13 +765,14 @@ def fig8():
     ax.set_xlabel("Плотность модели ρ = |R| / |X|")
     ax.set_ylabel("Размер 2-ядра, отнесённый к n")
     ax.set_xlim(0.6, 1.22)
-    ax.set_ylim(-0.03, 1.12)
+    ax.set_ylim(-0.03, 1.32)
     hs = [Line2D([], [], color="black", lw=1.2), Line2D([], [], ls="none", marker="o", ms=4, mfc="white", mec="black"),
           Line2D([], [], color="black", lw=1.2, ls=(0, (5, 2))),
           Line2D([], [], ls="none", marker="^", ms=4.2, mfc=G1, mec="black")]
-    ax.legend(hs, ["детали ядра |X$_C$|/n: расчёт по теории [9]", f"детали ядра: эксперимент, n = {nb}",
-                   "базы ядра |R$_C$|/n: расчёт по теории [9]", f"базы ядра: эксперимент, n = {nb}"],
-              loc="upper center", bbox_to_anchor=(0.5, -0.16), frameon=False, fontsize=7, handlelength=2.6)
+    ax.legend(hs, ["детали |X$_C$|/n — теория", "детали |X$_C$|/n — эксперимент",
+                   "базы |R$_C$|/n — теория", "базы |R$_C$|/n — эксперимент"],
+              loc="upper left", frameon=True, framealpha=1, edgecolor="0.7", fontsize=6.6, handlelength=2.3,
+              borderpad=0.4, labelspacing=0.35)
     sub(ax, "б)")
     for a in axs:
         a.xaxis.set_major_formatter(COMMA)
@@ -803,7 +807,7 @@ def fig9():
     ax.set_ylim(-0.55, len(S) - 0.45)
     ax.set_xlim(0, 1.17)
     ax.set_xticks([0, 0.2, 0.4, 0.6, 0.8, 1.0])
-    ax.set_xlabel("Значение показателя (доля моделей)")
+    ax.set_xlabel("Доля верных решений критерия")
     ax.set_ylabel("Критерий проверки модели")
     ax.legend(loc="lower center", bbox_to_anchor=(0.4, 1.02), ncol=1, frameon=False, fontsize=7,
               handlelength=1.6)
@@ -829,12 +833,13 @@ def fig9():
     ax.set_xticklabels(["линейные", "иерархические", "с дефектом", "случайные"], fontsize=7, rotation=30,
                        ha="right", rotation_mode="anchor")
     ax.set_ylim(0, 1.0)
-    ax.set_xlabel("Тип моделей (n = 16)")
+    ax.set_xlabel("Тип моделей")
     ax.set_ylabel("Доля моделей класса")
     ax.legend(loc="lower center", bbox_to_anchor=(0.45, 1.02), ncol=1, frameon=False, fontsize=7,
               handlelength=1.6)
     ax.yaxis.set_major_formatter(COMMA)
     sub(ax, "б)")
+    fig.align_xlabels(axs)                               # подписи осей x обеих частей — на одном уровне
     save(fig, "fig09_detection")
 
 
@@ -861,13 +866,13 @@ def fig10():
         with open(fn, encoding="utf-8") as f:
             rows += list(csv.DictReader(f))
     ns = sorted({int(r["n"]) for r in rows})
-    for g, gl, ls, mk in [("HIER", "И", "-", "o"), ("DEF", "Д", (0, (4, 2)), "s")]:
+    for g, gl, ls, mk in [("HIER", "иерархические модели", "-", "o"), ("DEF", "модели с дефектом", (0, (4, 2)), "s")]:
         ex = [np.mean([float(r["t_exact_ms"]) for r in rows if r["gen"] == g and int(r["n"]) == n]) for n in ns]
         vg = [np.mean([float(r["t_vgc_us"]) for r in rows if r["gen"] == g and int(r["n"]) == n]) / 1e3 for n in ns]
         ax.semilogy(ns, ex, color="black", ls=ls, marker=mk, ms=3.8, mfc="white", mew=0.8,
-                    label=f"полный перебор, модели {gl}")
+                    label=f"полный перебор, {gl}")
         ax.semilogy(ns, vg, color=G1, ls=ls, marker=mk, ms=3.8, mfc=G1, mec=G1, mew=0.8,
-                    label=f"ВГЦ, модели {gl}")
+                    label=f"ВГЦ, {gl}")
     ax.set_xlabel("Число деталей n")
     ax.set_ylabel("Среднее время проверки, мс")
     ax.set_ylim(4e-3, 1.2e4)
