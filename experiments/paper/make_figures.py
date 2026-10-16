@@ -16,7 +16,7 @@
   fig3()  -> figures/fig03_contraction       -> Рисунок 3  (нормальные стягивания)
   fig4()  -> figures/fig04_shaft_mount       -> Рисунок 4  (узел крепления вала H_c, граф Кёнига)
   fig5()  -> figures/fig05_hypercycles       -> Рисунок 5  (три уровня гиперциклов)
-  fig6()  -> figures/fig06_peeling           -> Рисунок 6  (очистка)
+  fig6()  -> figures/fig06_peeling           -> Рисунок 6  (последовательная разборка)
   fig7()  -> figures/fig07_algorithm         -> Рисунок 7  (схема алгоритма ВГЦ)
   fig8()  -> figures/fig08_thresholds        -> Рисунок 8  (данные: results/exp1_*.csv)
   fig9()  -> figures/fig09_detection         -> Рисунок 9  (данные: results/exp5_summary.csv, exp2_models_n16.csv)
@@ -662,7 +662,7 @@ def fig7():
               ("proc", h1, "1. Связность $H$: обход графа Кёнига, $O(N)$"),
               ("proc", h1, "2. Баланс δ = |$X$| − |$R$| − 1"),
               ("proc", h1, "3. Уровень 1: $\\mu_B$, кратчайший цикл Бержа"),
-              ("proc", h2, "4. Уровень 2: очистка, 2-ядро $C(H)$,\nдетали без баз ℓ; $O(N)$"),
+              ("proc", h2, "4. Уровень 2: последовательная разборка,\n2-ядро $C(H)$, детали без баз ℓ; $O(N)$"),
               ("dec", 0.56, "$C(H) = \\varnothing$ и δ = 0 ?"),
               ("proc", h1, "5. Уровень 3: $\\mu_2$ (метод Гаусса над GF(2))"),
               ("proc", h2, "6. Проверка стягиваемости ядра\n(утверждение 4), локализация дефектов")]
@@ -872,7 +872,7 @@ def fig10():
     plt.subplots_adjust(wspace=0.3)
     ax = axs[0]
     for key, mk, fc, lab in [("t_level1_ms", "o", "white", "уровень 1: $\\mu_B$"),
-                             ("t_peel_ms", "s", "black", "уровень 2: очистка"),
+                             ("t_peel_ms", "s", "black", "уровень 2: последовательная разборка"),
                              ("t_gf2_ms", "^", G2, "уровень 3: GF(2)")]:
         ax.loglog([r["N"] for r in sc], [r[key] for r in sc], ls="none", marker=mk, ms=3.8, mfc=fc, mec="black",
                   mew=0.7, label=lab)
@@ -880,6 +880,7 @@ def fig10():
     ax.loglog(x, 0.45e-3 * x, color="black", ls=(0, (1, 2)), lw=0.9, label="линейный рост ∝ N")
     ax.set_xlabel("Объём модели N = Σ|r|")
     ax.set_ylabel("Время проверки, мс")
+    ax.set_ylim(0.25, 1.2e4)                        # легенда над точками, не закрывает их
     ax.legend(loc="upper left", frameon=True, framealpha=1, edgecolor="0.6", fontsize=6.8, handlelength=1.8)
     sub(ax, "а)")
     ax = axs[1]
@@ -897,7 +898,7 @@ def fig10():
                     label=f"ВГЦ, {gl}")
     ax.set_xlabel("Число деталей n")
     ax.set_ylabel("Среднее время проверки, мс")
-    ax.set_ylim(4e-3, 1.2e4)
+    ax.set_ylim(4e-3, 6e4)
     ax.legend(loc="upper left", frameon=True, framealpha=1, edgecolor="0.6", fontsize=6.8, handlelength=2.2)
     ax.yaxis.set_major_formatter(COMMA)
     sub(ax, "б)")
