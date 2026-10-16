@@ -216,20 +216,38 @@ def save(fig, name):
             kw["pil_kwargs"] = {"compression": "tiff_lzw"}
         fig.savefig(os.path.join(FIG, f"{name}.{ext}"), **kw)
     plt.close(fig)
+    Image.MAX_IMAGE_PIXELS = None
+    P = int(pad * 600)
+
+    def vtrim(im):
+        """Срезает пустые белые поля сверху и снизу (оставляя поле pad), ширина не меняется."""
+        g = im.convert("L").point(lambda v: 255 if v < 245 else 0)
+        bb = g.getbbox()
+        return im if bb is None else im.crop((0, max(0, bb[1] - P), im.width, min(im.height, bb[3] + P)))
+
+    full = Image.open(os.path.join(FIG, f"{name}.png"))
+    full.load()
+    for ext in ("png", "jpg", "tif"):                    # растровые файлы для журнала — без пустых полос
+        fn = os.path.join(FIG, f"{name}.{ext}")
+        im = Image.open(fn)
+        im.load()
+        kw = {"dpi": (600, 600)}
+        if ext == "jpg":
+            kw["quality"] = 95
+        if ext == "tif":
+            kw["compression"] = "tiff_lzw"
+        t = vtrim(im)
+        (t.convert("RGB") if ext == "jpg" else t).save(fn, **kw)
     for old in glob.glob(os.path.join(FIG, f"{name}_r*.png")):
         os.remove(old)
     meta = {"rows": []}
-    if len(rows) > 1:
-        Image.MAX_IMAGE_PIXELS = None
-        im = Image.open(os.path.join(FIG, f"{name}.png"))
-        h = im.height
+    if rows:                                             # ряды для статьи: каждый без пустых полос сверху и снизу
+        h = full.height
         cuts = [0] + [int(h * (rows[i]["bottom"] + rows[i + 1]["top"]) / 2) for i in range(len(rows) - 1)] + [h]
         for i, r in enumerate(rows):
             fn = f"{name}_r{i + 1}.png"
-            im.crop((0, cuts[i], im.width, cuts[i + 1])).save(os.path.join(FIG, fn), dpi=(600, 600))
+            vtrim(full.crop((0, cuts[i], full.width, cuts[i + 1]))).save(os.path.join(FIG, fn), dpi=(600, 600))
             meta["rows"].append({"img": fn, "letters": r["letters"]})
-    elif rows:
-        meta["rows"].append({"img": f"{name}.png", "letters": rows[0]["letters"]})
     with open(os.path.join(FIG, f"{name}.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, ensure_ascii=False, indent=1)
 
@@ -346,7 +364,7 @@ def fig1():
 
 # ============================================================================ рис. 2
 def fig2():
-    fig, axs = plt.subplots(2, 3, figsize=(W, 3.8))
+    fig, axs = plt.subplots(2, 3, figsize=(0.86 * W, 0.86 * 3.8))   # в статье ×1,275 (~14 см): линии и шрифт как прежде
     plt.subplots_adjust(wspace=0.06, hspace=0.32)
     P = {1: (0, 1.2), 2: (1.2, 1.2), 3: (2.4, 1.2), 4: (0, 0), 5: (1.2, 0), 6: (2.4, 0)}
     E = [(1, 2), (2, 3), (1, 4), (2, 5), (3, 6), (4, 5), (5, 6), (2, 6)]
@@ -378,13 +396,13 @@ def fig2():
     ax = axs[0, 2]
     R = {1: (0, 0), 2: (1.2, 0), 3: (2.4, 0), 4: (0.6, 1.1), 5: (1.8, 1.1)}
     EE = [(1, 2), (2, 5), (5, 3), (3, 2), (2, 4), (4, 1)]
-    offs = [(0, -0.18), (0.17, 0.02), (0.2, 0.06), (0, -0.18), (-0.17, 0.02), (-0.2, 0.06)]
+    offs = [(0, -0.2), (0.22, 0.0), (0.22, 0.06), (0, -0.2), (-0.22, 0.0), (-0.22, 0.06)]
     for i, (a, b) in enumerate(EE):
         arrow(ax, R[a], R[b], lw=1.0, ms=8, rad=0.12 if i == 3 else 0)
         mx, my = (R[a][0] + R[b][0]) / 2, (R[a][1] + R[b][1]) / 2
         ax.text(mx + offs[i][0], my + offs[i][1], str(i + 1), fontsize=7, ha="center", va="center", color=G1)
     for v, p in R.items():
-        node(ax, *p, str(v), dy=0.27 if p[1] > 0.5 else -0.27)
+        node(ax, *p, str(v), dy=0.3 if p[1] > 0.5 else -0.3)
     _noop(1.2, -0.75, "все степени чётны", ha="center", fontsize=7.5)
     clean(ax, (-0.5, 2.9), (-1.0, 1.6))
     sub(ax, "в) эйлеров цикл", y=0.0)
@@ -396,7 +414,7 @@ def fig2():
     for i in range(6):
         seg(ax, S[i], S[(i + 1) % 6], lw=2.2)
     for i, p in S.items():
-        node(ax, *p, str(i + 1), dx=0.3 * math.cos(ang(i)), dy=0.3 * math.sin(ang(i)))
+        node(ax, *p, str(i + 1), dx=0.37 * math.cos(ang(i)), dy=0.37 * math.sin(ang(i)))
     _noop(0, -1.85, "δ = 3 ≥ n/2: условие Дирака", ha="center", fontsize=7.5)
     clean(ax, (-1.9, 1.9), (-1.95, 1.55))
     sub(ax, "г) гамильтонов цикл", y=0.0)
@@ -570,11 +588,11 @@ def mini(ax, pts, edges, names=None, lab=None, radii=None, deg=None):
 
 
 def fig5():
-    fig = plt.figure(figsize=(5.0, 1.6))                  # компактный: вставляется в натуральную величину (~13 см)
+    fig = plt.figure(figsize=(4.2, 1.34))                 # компактный: в статье ×1,275 (~13,5 см), линии как на рис. 1–4
     gs = fig.add_gridspec(1, 3, wspace=0.02, left=0, right=1, bottom=0, top=1)
     ax = fig.add_subplot(gs[0, 0])
     Pa = {4: (0, 0.95), 8: (-0.9, -0.35), 5: (0.9, -0.35)}
-    mini(ax, Pa, [(5, 8), (4, 5, 8)], lab={4: (0, 0.66), 8: (-0.58, 0), 5: (0.58, 0)},
+    mini(ax, Pa, [(5, 8), (4, 5, 8)], lab={4: (0, 0.5), 8: (-0.47, 0), 5: (0.47, 0)},
          radii=[0.12, 0.32])
     arrow(ax, (0.82, -0.22), (-0.82, -0.22), rad=0.5, lw=1.3, ms=9)
     arrow(ax, (-0.82, -0.48), (0.82, -0.48), rad=0.5, lw=1.3, ms=9)
@@ -582,13 +600,13 @@ def fig5():
     sub(ax, "а) цикл Бержа", y=0.0)
     ax = fig.add_subplot(gs[0, 1])
     mini(ax, {1: (0, 1.0), 2: (-1.0, 0.1), 3: (1.0, 0.1), 4: (0, -0.8)}, [(1, 2, 3), (1, 2, 4), (1, 3, 4)],
-         lab={1: (0, 0.6), 2: (-0.52, 0), 3: (0.52, 0), 4: (0.5, -0.22)}, radii=[0.14, 0.22, 0.22],
+         lab={1: (0, 0.4), 2: (-0.37, 0), 3: (0.37, 0), 4: (0.28, -0.28)}, radii=[0.14, 0.22, 0.22],
          deg={1: 3, 2: 2, 3: 2, 4: 2})
     clean(ax, (-1.45, 1.45), (-1.25, 1.55))
     sub(ax, "б) блокирующий гиперцикл", y=0.0)
     ax = fig.add_subplot(gs[0, 2])
     mini(ax, {1: (-0.8, 0.5), 2: (-0.8, -0.35), 3: (0.8, 0.5), 4: (0.8, -0.35)}, [(1, 2), (3, 4), (1, 2, 3, 4)],
-         names={1: "А", 2: "Б", 3: "В", 4: "Г"}, lab={1: (-0.5, 0), 2: (-0.5, 0), 3: (0.5, 0), 4: (0.5, 0)},
+         names={1: "А", 2: "Б", 3: "В", 4: "Г"}, lab={1: (-0.44, 0), 2: (-0.44, 0), 3: (0.44, 0), 4: (0.44, 0)},
          radii=[0.12, 0.12, 0.3], deg={1: 2, 2: 2, 3: 2, 4: 2})
     clean(ax, (-1.45, 1.45), (-1.25, 1.55))
     sub(ax, "в) чётный гиперцикл", y=0.0)
@@ -727,29 +745,30 @@ def fig8():
 
     # а) вероятность наличия гиперцикла каждого уровня
     ax = axs[0]
-    LV = [("P_berge", "-", "o", "black", "цикл Бержа"),
-          ("P_core", (0, (5, 2)), "s", "black", "блокирующий гиперцикл"),
-          ("P_even", (0, (5, 1.5, 1, 1.5)), "^", "black", "чётный гиперцикл")]
-    for key, ls, mk, col, lab in LV:
+    # стиль как на рис. 8, б: n = 4000 — тонкая чёрная линия с маркерами (уровень различается маркером),
+    # n = 250 — широкая серая линия под ней
+    LV = [("P_berge", "o", "none", 5.0, "цикл Бержа"),
+          ("P_core", "s", "none", 4.6, "блокирующий гиперцикл"),
+          ("P_even", "^", "black", 4.0, "чётный гиперцикл")]
+    for key, mk, mfc, ms, lab in LV:
         d = data[ns]
-        ax.plot([r["c"] for r in d], [r[key] for r in d], color=G2, ls=ls, lw=0.9, zorder=2)
+        ax.plot([r["c"] for r in d], [r[key] for r in d], color="0.62", ls="-", lw=3.2, zorder=1,
+                solid_capstyle="butt")
         d = data[nb]
         cs, ps = [r["c"] for r in d], [r[key] for r in d]
-        ax.plot(cs, ps, color=col, ls=ls, lw=1.3, zorder=3)
+        ax.plot(cs, ps, color="black", ls="-", lw=0.9, zorder=2)
         tr = [i for i, pv in enumerate(ps) if 0.02 < pv < 0.98]          # маркеры — только на участке перехода
-        ax.plot([cs[i] for i in tr], [ps[i] for i in tr], ls="none", marker=mk, ms=4.2, mfc="white", mec="black",
+        ax.plot([cs[i] for i in tr], [ps[i] for i in tr], ls="none", marker=mk, ms=ms, mfc=mfc, mec="black",
                 mew=0.9, zorder=4)
     thresholds(ax, [(c_b, "1/6", "center"), (c_core, fmt(c_core), "right"), (c_xor, fmt(c_xor), "left")])
     ax.set_xlabel("Плотность модели ρ = |R| / |X|")
     ax.set_ylabel("Вероятность наличия гиперцикла")
     ax.set_xlim(0, 1.22)
     ax.set_ylim(-0.03, 1.03)
-    hs = [Line2D([], [], color="black", ls=ls, lw=1.3, marker=mk, ms=4.2, mfc="white", mec="black")
-          for _, ls, mk, _, _ in LV]
     for x_, y_, t_, ha_ in [(0.215, 0.72, "цикл Бержа", "left"), (0.74, 0.5, "блокирующий\nгиперцикл", "right"),
                             (0.975, 0.62, "чётный\nгиперцикл", "left")]:     # подписи прямо у кривых
         ax.text(x_, y_, t_, ha=ha_, va="center", fontsize=7, linespacing=1.1)
-    ax.legend([Line2D([], [], color="black", lw=1.3), Line2D([], [], color=G2, lw=0.9)],
+    ax.legend([Line2D([], [], color="black", lw=0.9), Line2D([], [], color="0.62", lw=3.2, solid_capstyle="butt")],
               [f"n = {nb}", f"n = {ns}"], loc="center", bbox_to_anchor=(0.43, 0.24), frameon=True,
               framealpha=1, edgecolor="0.7", fontsize=6.8, handlelength=1.8, borderpad=0.4)
     sub(ax, "а)")
