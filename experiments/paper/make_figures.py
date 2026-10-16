@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Рисунки статьи (10 шт.). Требования журнала «Автоматизация в промышленности» и ГОСТ 2.105:
+Рисунки статьи (11 шт.). Требования журнала «Автоматизация в промышленности» и ГОСТ 2.105:
 только чёрно-белая гамма (чёрный и оттенки серого), белый фон, надписи шрифтом с метрикой Arial,
 обозначения частей рисунка «а)», «б)» … под каждой частью. Ширина 165 мм.
 Форматы: .tif (300 dpi, без сжатия), .jpg (300 dpi), .pdf (вектор), .png (600 dpi для вёрстки).
@@ -646,11 +646,103 @@ def fig10():
     save(fig, "fig10_runtime")
 
 
-ALL = [fig1, fig2, fig3, fig4, fig5, fig6, fig7, fig8, fig9, fig10]
+# ============================================================================ рис. 11
+SEL = os.path.join(HERE, "..", "..", "candidates_selected")
+# Реальные сборки (номера деталей — как в справка.txt) и ручная раскладка вершин гиперграфа S2
+REAL = [
+    ("3_стул_23127_38d73061",
+     {2: (1.5, 4.1), 1: (1.5, 3.0), 6: (1.5, 2.0), 7: (1.5, 1.0), 3: (1.5, 0.0), 4: (1.5, -1.1),
+      5: (0.0, 1.5), 8: (3.0, 1.5)}),
+    ("замена_паровая_машина_21816_3891a442",
+     {7: (1.2, 3.25), 1: (1.2, 3.95), 5: (0.2, 4.7), 6: (-0.1, 3.0), 10: (0.5, 1.2), 8: (1.55, 1.75),
+      9: (2.3, 1.05), 2: (3.0, 5.0), 3: (3.0, 3.6), 4: (3.0, 2.2), 14: (4.8, 3.25), 11: (4.8, 3.95),
+      12: (5.8, 4.7), 13: (6.1, 3.0), 15: (5.5, 1.2), 16: (3.0, 0.0), 17: (1.8, -0.9), 18: (2.6, -1.15),
+      19: (3.4, -1.15), 20: (4.2, -0.9)}),
+]
+
+
+def _hull_poly(pts, r):
+    t = np.linspace(0, 2 * np.pi, 72, endpoint=False)
+    P = np.vstack([np.c_[x + r * np.cos(t), y + r * np.sin(t)] for x, y in pts])
+    return P[ConvexHull(P).vertices]
+
+
+def _seg_dist(p, a, b):
+    p, a, b = map(np.asarray, (p, a, b))
+    d = b - a
+    t = 0.0 if not d.any() else float(np.clip(np.dot(p - a, d) / np.dot(d, d), 0, 1))
+    return float(np.linalg.norm(p - (a + t * d)))
+
+
+def _thumb(ax, fn):
+    """Миниатюра изделия: оттенки серого, белые поля обрезаны."""
+    im = plt.imread(fn)[..., :3].mean(axis=2)
+    ys, xs = np.where(im < 0.97)
+    pad = 8
+    im = im[max(ys.min() - pad, 0):ys.max() + pad, max(xs.min() - pad, 0):xs.max() + pad]
+    ax.imshow(im, cmap="gray", vmin=0, vmax=1, interpolation="lanczos")
+    ax.axis("off")
+
+
+def _real_hypergraph(ax, folder, pos, r=0.2, lab_r=0.36):
+    import json
+    from hypercycles import Hypergraph, peel
+    d = json.load(open(os.path.join(SEL, folder, "гиперграф_S2.json"), encoding="utf-8"))
+    bases = [tuple(b) for b in d["bases"]]
+    H = Hypergraph(len(d["parts"]), [[v - 1 for v in b] for b in bases])
+    core = {bases[j] for j in peel(H).core_edges}
+    lines = []                                   # геометрия для расстановки номеров
+    for b in sorted(bases, key=len, reverse=True):
+        pts = [pos[v] for v in b]
+        if len(b) == 2:
+            seg(ax, *pts, lw=2.6 if b in core else 1.0)
+            lines.append(tuple(pts))
+        else:
+            hull(ax, pts, r=r, ls="-" if b in core else (0, (4, 2)), lw=1.6 if b in core else 0.8,
+                 fc=G2 if b in core else "none", alpha=0.28)
+            P = _hull_poly(pts, r)
+            lines += [(P[i], P[i - 1]) for i in range(len(P))]
+    for v, p in pos.items():
+        node(ax, *p, None, s=26)
+    placed = []                                  # центры и полуразмеры уже поставленных номеров
+    for v in sorted(pos):                        # номер — там, где рамка дальше всего от линий и вершин
+        p = np.asarray(pos[v])
+        hw, hh = 0.075 * len(str(v)) + 0.03, 0.11
+        best = None
+        for rad in (lab_r, lab_r + 0.1, lab_r + 0.22):
+            for k in range(24):
+                a = np.pi / 2 - k * 2 * np.pi / 24
+                c = p + rad * np.array([np.cos(a), np.sin(a)])
+                box = [c + np.array([sx * hw, sy * hh]) for sx in (-1, 0, 1) for sy in (-1, 0, 1)]
+                dl = min([_seg_dist(q, a_, b_) for q in box for a_, b_ in lines] or [9])
+                dn = min(np.linalg.norm(q - np.asarray(w)) for q in box for w in pos.values()) - 0.06
+                dp = min([max(abs(c[0] - o[0]) - hw - o[2], abs(c[1] - o[1]) - hh - o[3])
+                          for o in placed] or [9])
+                do = min([np.linalg.norm(c - np.asarray(w)) for u, w in pos.items() if u != v] or [9])
+                amb = min(0.0, do - rad - 0.25)  # номер ближе к чужой вершине — штраф
+                score = min(dl, dn, dp + 0.02) + amb - 0.15 * (rad - lab_r) - 0.001 * k
+                if best is None or score > best[0]:
+                    best = (score, c)
+        placed.append((*best[1], hw, hh))
+        ax.text(*best[1], str(v), ha="center", va="center", fontsize=8.5, zorder=8)
+    xs, ys = zip(*pos.values())
+    clean(ax, (min(xs) - 0.7, max(xs) + 0.7), (min(ys) - 0.7, max(ys) + 0.7))
+
+
+def fig11():
+    fig = plt.figure(figsize=(W, 6.6))
+    gs = fig.add_gridspec(2, 2, width_ratios=[1, 1.45], height_ratios=[1, 1.15], wspace=0.04, hspace=0.06)
+    for i, (folder, pos) in enumerate(REAL):
+        _thumb(fig.add_subplot(gs[i, 0]), os.path.join(SEL, folder, "assembly.png"))
+        _real_hypergraph(fig.add_subplot(gs[i, 1]), folder, pos)
+    save(fig, "fig11_real")
+
+
+ALL = [fig1, fig2, fig3, fig4, fig5, fig6, fig7, fig8, fig9, fig10, fig11]
 
 if __name__ == "__main__":
     import sys
-    sel = [int(a) for a in sys.argv[1:]] or range(1, 11)
+    sel = [int(a) for a in sys.argv[1:]] or range(1, 12)
     for i in sel:
         ALL[i - 1]()
     print("Готово:", FIG)
