@@ -553,7 +553,7 @@ def fig4():
         autolabel(ax, *p, f"({order[v]})", fontsize=6.8, color=G1, radii=(9, 11, 13, 15, 18))
     sub(ax, "а)")
     ax = fig.add_subplot(gs[1])
-    yt, yb = HC_POS[3][1], 0.0                          # ряды деталей и баз — на уровне верхней и нижней вершин а)
+    yt, yb = HC_POS[3][1], 0.3        # ряд деталей — на уровне верхней вершины а), подписи баз — на уровне нижних вершин а)
     xs = {v: 0.3 + i * 1.0 for i, v in enumerate(range(1, 9))}
     ex = {j: 0.15 + j * 1.25 for j in range(H.m)}
     labels = [H.edge_label(j) for j in range(H.m)]
