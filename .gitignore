@@ -7,6 +7,7 @@ grafs/
 *.obj
 # Сборка
 article/node_modules/
+article/package-lock.json
 article/out/article_forpdf.*
 __pycache__/
 *.pyc
