@@ -384,6 +384,43 @@ def contractible(H: Hypergraph, linear: bool = False, max_states: int = 2_000_00
     return list(path) if dfs(0) else None
 
 
+def contractible_greedy(H: Hypergraph) -> Optional[List[int]]:
+    """Точная проверка стягиваемости за полиномиальное время (утверждение 5 статьи).
+    Пока есть нестянутые рёбра, стягивается любое ребро, касающееся ровно двух блоков. Если H — s-гиперграф,
+    любой такой выбор сохраняет стягиваемость (по субмодулярности функции n − число блоков), поэтому
+    остановка жадного процесса доказывает нестягиваемость. Ребро внутри одного блока («петля») не может
+    стать нормальным, и модель тогда тоже нестягиваема. Возвращает порядок рёбер или None; время O(m·N)."""
+    n, edges, m = H.n, H.edges, H.m
+    if n != m + 1:
+        return None
+    parent = list(range(n))
+
+    def find(x: int) -> int:
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    remaining = list(range(m))
+    order: List[int] = []
+    while remaining:
+        rest: List[int] = []
+        for j in remaining:
+            roots = {find(v) for v in edges[j]}
+            if len(roots) == 2:
+                a, b = roots
+                parent[a] = b
+                order.append(j)
+            else:
+                rest.append(j)
+        if len(rest) == len(remaining):
+            return None                      # ни одного нормального ребра: модель нестягиваема
+        if any(len({find(v) for v in edges[j]}) == 1 for j in rest):
+            return None                      # ребро целиком внутри блока — петля
+        remaining = rest
+    return order
+
+
 # ------------------------------------------------------- alpha-ацикличность (GYO)
 def gyo_alpha_acyclic(H: Hypergraph) -> bool:
     """Алгоритм Грэма–Ю–Озсойоглу: удалять вершины, входящие ровно в одно ребро, и рёбра,
@@ -456,8 +493,8 @@ def verify(H: Hypergraph, exact_contraction: bool = True, girth: bool = True,
     cont: Optional[bool] = None
     if seq is not None:
         cont = True
-    elif exact_contraction and delta == 0 and c == 1 and H.m <= 22:
-        cont = contractible(H) is not None
+    elif exact_contraction and delta == 0 and c == 1:
+        cont = contractible_greedy(H) is not None   # утверждение 5: жадно, за полиномиальное время
     # классификация
     if c > 1:
         verdict = "D: несвязная модель (нескоординированные фрагменты)"
