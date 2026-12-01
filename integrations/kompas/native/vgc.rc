@@ -1,6 +1,34 @@
-// KOMPAS library name resource.
+// KOMPAS uses the same resource ID for the library name and command menu.
 #pragma code_page(65001)
+LANGUAGE 0x19, 0x01
+
 STRINGTABLE
 BEGIN
     100 "Проверка собираемости (ВГЦ)"
+END
+
+100 MENU
+BEGIN
+    MENUITEM "Проверка собираемости (ВГЦ)", 1
+END
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x00040004L
+FILETYPE 0x00000002L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041904B0"
+        BEGIN
+            VALUE "FileDescription", "Проверка собираемости (ВГЦ)"
+            VALUE "OriginalFilename", "Vgc.rtw"
+            VALUE "FileVersion", "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0419, 1200
+    END
 END
