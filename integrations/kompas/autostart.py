@@ -1,5 +1,7 @@
 """Per-user fallback for opening the VGC panel when a KOMPAS assembly becomes active."""
 
+import ctypes
+import logging
 import os
 import subprocess
 import sys
@@ -31,12 +33,55 @@ def startup_command():
     return [str(pythonw if pythonw.is_file() else python), str(HERE / "autostart.py")]
 
 
+def restart_previous_monitor(command):
+    from pywintypes import com_error, error
+    from win32api import OpenProcess
+    from win32com.client import GetObject
+    from win32event import WaitForSingleObject
+
+    # Restart only our old watcher for this exact checkout and interpreter.
+    try:
+        wmi = GetObject(r"winmgmts:\\.\root\cimv2")
+        processes = wmi.ExecQuery("SELECT CommandLine, ExecutablePath, ProcessId FROM Win32_Process "
+                                  "WHERE Name='python.exe' OR Name='pythonw.exe'")
+        split = ctypes.windll.shell32.CommandLineToArgvW
+        split.argtypes = [ctypes.c_wchar_p, ctypes.POINTER(ctypes.c_int)]
+        split.restype = ctypes.POINTER(ctypes.c_wchar_p)
+        release = ctypes.windll.kernel32.LocalFree
+        release.argtypes = [ctypes.c_void_p]
+        release.restype = ctypes.c_void_p
+        expected = [os.path.normcase(os.path.normpath(arg)) for arg in command]
+        for process in processes:
+            raw = process.CommandLine
+            actual_exe = process.ExecutablePath
+            if not raw or not actual_exe or os.path.normcase(os.path.normpath(actual_exe)) != expected[0]:
+                continue
+            count = ctypes.c_int()
+            args = split(raw, ctypes.byref(count))
+            if not args:
+                continue
+            try:
+                actual = [os.path.normcase(os.path.normpath(args[i])) for i in range(count.value)]
+                if actual == expected:
+                    handle = OpenProcess(0x00100000, False, process.ProcessId)  # SYNCHRONIZE
+                    try:
+                        if process.Terminate() == 0:
+                            WaitForSingleObject(handle, 2000)
+                    finally:
+                        handle.Close()
+            finally:
+                release(args)
+    except (AttributeError, OSError, com_error, error):
+        pass
+
+
 def enable_monitor():
     import winreg
 
     command = startup_command()
     with winreg.CreateKey(winreg.HKEY_CURRENT_USER, RUN_KEY) as key:
         winreg.SetValueEx(key, RUN_NAME, 0, winreg.REG_SZ, subprocess.list2cmdline(command))
+    restart_previous_monitor(command)
     subprocess.Popen(command, creationflags=subprocess.CREATE_NO_WINDOW)
 
 
@@ -60,7 +105,9 @@ def publish_request(path, source):
 
 
 def assembly_source(document):
-    path = document.PathName or ""
+    from show_in_kompas import document_path
+
+    path = str(document_path(document) or "")
     if document.DocumentType in {5, 7} or Path(path).suffix.casefold() in {".a3d", ".step", ".stp"}:
         return path
     return None
@@ -77,6 +124,14 @@ def watch_kompas():
     connection = None
     current = None
     child = None
+    state = None
+
+    def report(message):
+        nonlocal state
+        if message != state:
+            logging.info(message)
+            state = message
+
     while True:
         try:
             if connection is None or not IsWindow(connection.owner):
@@ -85,12 +140,12 @@ def watch_kompas():
                 current = None
                 child = None
             if connection is not None:
-                connection.connect()
-                document = connection.app.ActiveDocument
+                document = connection.active_document()
                 source = assembly_source(document) if document is not None else None
                 _, pid = GetWindowThreadProcessId(connection.owner)
                 if source is None:
                     current = None
+                    report("Активной сборки нет" if document is None else f"Активен документ другого типа: {document.DocumentType}")
                 else:
                     # Use the document name for an unsaved assembly with no absolute path.
                     key = (pid, source or document.Name)
@@ -98,18 +153,67 @@ def watch_kompas():
                         path = request_path(pid)
                         publish_request(path, source)
                         if child is None or child.poll() is not None:
-                            child = subprocess.Popen(
-                                [sys.executable, str(HERE / "show_in_kompas.py"), "--native-request", str(path)],
-                                creationflags=subprocess.CREATE_NO_WINDOW,
-                            )
+                            console = Path(sys.executable).with_name("python.exe")
+                            launcher = str(console) if console.is_file() else sys.executable
+                            with monitor_log().open("ab") as output:
+                                child = subprocess.Popen(
+                                    [launcher, str(HERE / "show_in_kompas.py"), "--native-request", str(path)],
+                                    creationflags=subprocess.CREATE_NO_WINDOW,
+                                    stdout=output, stderr=output,
+                                )
                         current = key
-        except (AttributeError, OSError, RuntimeError, com_error):
+                        report(f"Запрос открытия окна для {source or document.Name}")
+                    elif child is not None and child.poll() not in {None, 0}:
+                        report(f"Окно завершилось с кодом {child.returncode}")
+            else:
+                report("Ожидание окна КОМПАС")
+        except (AttributeError, OSError, RuntimeError, TypeError, com_error) as exc:
+            report(f"{type(exc).__name__}: {exc}")
             if connection is not None:
                 connection.app = None
         time.sleep(1.5 if connection else 3)
 
 
+def monitor_log():
+    return Path(tempfile.gettempdir()) / "vgc-kompas-monitor.log"
+
+
+def diagnose():
+    from dock import find_kompas_window
+    from dataset import find_metadata
+    from show_in_kompas import KompasSelection
+
+    path = monitor_log()
+    print(f"Журнал автозапуска: {path}", flush=True)
+    if path.is_file():
+        for line in path.read_text(encoding="utf-8", errors="replace").splitlines()[-8:]:
+            print(line)
+    owner = find_kompas_window()
+    if not owner:
+        raise RuntimeError("Не найдено единственное главное окно КОМПАС.")
+    session = KompasSelection(owner)
+    document = session.active_document()
+    if document is None:
+        raise RuntimeError("КОМПАС не вернул активный документ.")
+    source = session.active_path()
+    metadata = find_metadata(source)
+    print(f"Тип документа: {document.DocumentType}", flush=True)
+    print(f"Путь документа: {source or 'КОМПАС не вернул путь'}", flush=True)
+    print(f"Найденный JSON: {metadata or 'не найден по пути документа'}", flush=True)
+    print("Открываю окно ВГЦ в диагностическом режиме.", flush=True)
+    return subprocess.call([sys.executable, str(HERE / "show_in_kompas.py")])
+
+
 if __name__ == "__main__" and sys.platform == "win32":
+    if "--diagnose" in sys.argv:
+        try:
+            sys.exit(diagnose())
+        except Exception as exc:
+            print(f"Диагностика ВГЦ: {exc}", file=sys.stderr)
+            sys.exit(1)
+    logging.basicConfig(filename=monitor_log(), encoding="utf-8",
+                        level=logging.INFO, format="%(asctime)s %(message)s")
     with singleton(RUN_NAME) as acquired:
         if acquired:
+            logging.info("Монитор ВГЦ запущен")
             watch_kompas()

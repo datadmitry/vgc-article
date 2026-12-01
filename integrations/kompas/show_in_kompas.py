@@ -80,6 +80,18 @@ def wrap_kompas_interface(module, target, obj):
     return interface(getattr(obj, "_oleobj_", obj))
 
 
+def document_path(document):
+    value = document.PathName
+    path = Path(value) if value else None
+    if path and path.is_absolute():
+        return path
+    folder = document.Path
+    name = document.Name or (path.name if path else "")
+    if folder and Path(folder).is_absolute() and name:
+        return Path(folder) / name
+    return path
+
+
 class KompasSelection:
     def __init__(self, owner):
         self.owner = owner
@@ -144,13 +156,14 @@ class KompasSelection:
             self.api5_app = wrap_kompas_interface(api5, "KompasObject", raw)
         return self.api5_app
 
-    def active_path(self):
+    def active_document(self):
         self.connect()
         document = self.app.ActiveDocument
-        if document is None:
-            return None
-        name = document.PathName
-        return Path(name) if name else None
+        return self.cast(document, "IKompasDocument") if document is not None else None
+
+    def active_path(self):
+        document = self.active_document()
+        return document_path(document) if document is not None else None
 
     def part_bodies(self, top):
         pending = [top]
@@ -402,29 +415,39 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
         except Exception as exc:
             return None, f"Данные открытой сборки: {exc}"
 
+    def dock_panel():
+        if owner:
+            try:
+                attach(root, owner, tree_width, toolbar_height)
+            except Exception:
+                # Docking is optional even when the owner changes during startup.
+                import logging
+                logging.exception("Не удалось закрепить окно ВГЦ")
+
     if request_file:
         last_payload = None
-        attached = False
+        shown = False
 
         def watch():
-            nonlocal last_payload, attached
+            nonlocal last_payload, shown
             try:
                 payload = request_file.read_text(encoding="utf-16")
             except (OSError, UnicodeError):
                 payload = None
-            if payload is not None and payload != last_payload:
-                last_payload = payload
-                _, _, document = payload.partition("\n")
-                if owner and not attached:
+            try:
+                if payload is not None and payload != last_payload:
+                    last_payload = payload
+                    _, _, document = payload.partition("\n")
+                    current, message = use_active(Path(document) if document else None)
+                    if current is not None or document or panel is None:
+                        replace_panel(current, message)
                     root.deiconify()
-                    attach(root, owner, tree_width, toolbar_height)
-                    attached = True
-                current, message = use_active(Path(document) if document else None)
-                if current is not None or document or panel is None:
-                    replace_panel(current, message)
-                root.deiconify()
-                root.lift()
-            root.after(300, watch)
+                    root.lift()
+                    if not shown:
+                        shown = True
+                        dock_panel()
+            finally:
+                root.after(300, watch)
 
         root.withdraw()
         root.after(350, watch)
@@ -433,8 +456,8 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
         replace_panel(current, message)
     else:
         replace_panel(dataset)
-    if owner and not request_file:
-        attach(root, owner, tree_width, toolbar_height)
+    if not request_file:
+        dock_panel()
     root.mainloop()
     return 0
 

@@ -24,7 +24,8 @@ def find_metadata(document):
     for candidate in (document.with_suffix(".json"), document.parent / "assembly.json"):
         if candidate.is_file():
             return candidate
-    return None
+    candidates = [path for path in document.parent.glob("*.json") if path.is_file()]
+    return candidates[0] if len(candidates) == 1 else None
 
 
 def load_dataset(path, strategy, *, step=None, body_names=None):
