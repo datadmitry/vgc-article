@@ -111,11 +111,16 @@ def publish_request(path, source):
 
 
 def assembly_source(document):
+    from dataset import find_metadata
     from show_in_kompas import document_path
 
-    path = str(document_path(document) or "")
-    if document.DocumentType in {5, 7} or Path(path).suffix.casefold() in {".a3d", ".step", ".stp"}:
-        return path
+    path = document_path(document)
+    suffix = path.suffix.casefold() if path else ""
+    if document.DocumentType in {5, 7} or suffix in {".a3d", ".step", ".stp"}:
+        return str(path or "")
+    # KOMPAS can save an imported Fusion assembly as a multi-body part.
+    if suffix == ".m3d" and find_metadata(path):
+        return str(path)
     return None
 
 
