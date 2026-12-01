@@ -9,6 +9,7 @@ import tempfile
 import time
 from contextlib import contextmanager
 from pathlib import Path
+from ctypes import wintypes
 
 HERE = Path(__file__).resolve().parent
 RUN_KEY = r"Software\Microsoft\Windows\CurrentVersion\Run"
@@ -35,7 +36,7 @@ def startup_command():
 
 def restart_previous_monitor(command):
     from pywintypes import com_error, error
-    from win32api import OpenProcess
+    from win32api import OpenProcess, TerminateProcess
     from win32com.client import GetObject
     from win32event import WaitForSingleObject
 
@@ -50,6 +51,9 @@ def restart_previous_monitor(command):
         release = ctypes.windll.kernel32.LocalFree
         release.argtypes = [ctypes.c_void_p]
         release.restype = ctypes.c_void_p
+        query_image = ctypes.WinDLL("kernel32", use_last_error=True).QueryFullProcessImageNameW
+        query_image.argtypes = [wintypes.HANDLE, wintypes.DWORD, wintypes.LPWSTR, ctypes.POINTER(wintypes.DWORD)]
+        query_image.restype = wintypes.BOOL
         expected = [os.path.normcase(os.path.normpath(arg)) for arg in command]
         for process in processes:
             raw = process.CommandLine
@@ -63,13 +67,19 @@ def restart_previous_monitor(command):
             try:
                 actual = [os.path.normcase(os.path.normpath(args[i])) for i in range(count.value)]
                 if actual == expected:
-                    handle = OpenProcess(0x00100000, False, process.ProcessId)  # SYNCHRONIZE
+                    pid = process.ProcessId
+                    # SYNCHRONIZE | PROCESS_QUERY_LIMITED_INFORMATION | PROCESS_TERMINATE
+                    handle = OpenProcess(0x00101001, False, pid)
                     try:
-                        result = process.ExecMethod_("Terminate")
-                        if result.ReturnValue != 0:
-                            return f"WMI вернул код {result.ReturnValue}"
+                        image = ctypes.create_unicode_buffer(32768)
+                        size = wintypes.DWORD(len(image))
+                        if not query_image(int(handle), 0, image, ctypes.byref(size)):
+                            return f"Не удалось подтвердить путь процесса монитора (PID {pid})"
+                        if os.path.normcase(os.path.normpath(image.value)) != expected[0]:
+                            return f"Путь процесса PID {pid} изменился, завершение отменено"
+                        TerminateProcess(handle, 0)
                         if WaitForSingleObject(handle, 5000) != 0:
-                            return f"Прежний монитор ВГЦ (PID {process.ProcessId}) ещё не завершился"
+                            return f"Прежний монитор ВГЦ (PID {pid}) ещё не завершился"
                     finally:
                         handle.Close()
             finally:
