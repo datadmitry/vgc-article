@@ -64,8 +64,17 @@ def load_kompas_typelib(guid, label):
 
 
 def wrap_kompas_interface(module, target, obj):
-    interface = getattr(module, target)
+    from win32com.client import gencache
+
+    interface = getattr(module, target, None)
+    if not callable(interface):
+        # A demand-generated cache exposes submodules under the interface names.
+        # Resolve by IID so pywin32 can import or generate the actual wrapper.
+        iid = module.NamesToIIDMap.get(target)
+        interface = gencache.GetClassForCLSID(iid) if iid else None
     interface = getattr(interface, "default_interface", interface)
+    if not callable(interface):
+        raise RuntimeError(f"В библиотеке типов КОМПАС не найден класс интерфейса {target}.")
     # makepy accepts an existing IDispatch when a KOMPAS proxy declines the
     # specific interface IID. Calling QueryInterface first bypasses that fallback.
     return interface(getattr(obj, "_oleobj_", obj))
