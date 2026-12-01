@@ -9,6 +9,9 @@ from pathlib import Path
 
 from show_in_kompas import HERE, KompasSelection, install_pywin32
 
+RIBBON_SET = "Vgc_DiagnosticsSet"
+OPEN_COMMAND = 1
+
 
 def verify_native_menu(path):
     import ctypes
@@ -30,7 +33,7 @@ def verify_native_menu(path):
         if not menu:
             raise OSError(f"ресурс меню {menu_id} недоступен, Win32 {ctypes.get_last_error()}")
         try:
-            if user.GetMenuItemID(menu, 0) != 1:
+            if user.GetMenuItemID(menu, 0) != OPEN_COMMAND:
                 raise RuntimeError(f"в ресурсе меню {menu_id} не найдена команда ВГЦ")
         finally:
             user.DestroyMenu(menu)
@@ -45,26 +48,45 @@ def find_registered_library(session, libraries, path):
         by_path = libraries.Item(str(path))
     except com_error:
         by_path = None
-    if by_path is not None:
-        return by_path
-
-    try:
-        count = libraries.Count
-    except (AttributeError, com_error):
-        return None
     target = ntpath.normcase(ntpath.normpath(str(path)))
-    for index in range(count):
-        try:
-            raw = libraries.Item(index)
-            if raw is None:
-                continue
+
+    def matching_library(raw):
+        if raw is not None:
             item = session.cast(raw, "IProceduresLibrary")
             name = item.PathName
             if name and ntpath.normcase(ntpath.normpath(name)) == target:
                 return item
+        return None
+
+    try:
+        match = matching_library(by_path)
+        if match is not None:
+            return match
+        count = libraries.Count
+    except (AttributeError, RuntimeError, TypeError, com_error):
+        return None
+    for index in range(count):
+        try:
+            match = matching_library(libraries.Item(index))
+            if match is not None:
+                return match
         except (AttributeError, RuntimeError, TypeError, com_error):
             continue
     return None
+
+
+def connect_library(session, raw):
+    library = session.cast(raw, "IProceduresLibrary")
+    if not library.Attach:
+        library.Attach = True
+    if not library.Attach:
+        return "registered", ["КОМПАС не подключил библиотеку (Attach=False)."]
+    if not library.AddIns:
+        return "registered", ["КОМПАС подключил библиотеку без расширения ленты (AddIns=False)."]
+    procedures = session.cast(library.Procedures, "IProcedures")
+    if procedures.ItemByID(OPEN_COMMAND) is None:
+        return "registered", [f"КОМПАС не нашёл команду ВГЦ (ID {OPEN_COMMAND})."]
+    return "ribbon", []
 
 
 def register_library(session, path):
@@ -72,37 +94,49 @@ def register_library(session, path):
 
     manager = session.cast(session.app.LibraryManager, "ILibraryManager")
     libraries = session.cast(manager.ProceduresLibraries, "IProceduresLibraries")
-    if find_registered_library(session, libraries, path) is not None:
-        return "registered", []
-
-    folders = [""]
-    try:
-        active_folder = manager.ActiveFolder
-    except (AttributeError, com_error):
-        active_folder = ""
-    if active_folder:
-        folders.append(active_folder)
-
     failures = []
-    for folder in folders:
-        try:
-            added = libraries.Add(str(path), folder)
-            if added is not None or find_registered_library(session, libraries, path) is not None:
-                return "registered", []
+    library = None
+    try:
+        library = find_registered_library(session, libraries, path)
+        if library is None:
+            library = libraries.Add(str(path), "")
+            if library is None:
+                library = find_registered_library(session, libraries, path)
+        if library is None:
             error = session.app.KompasError
             code, description = (error.Code, error.Description) if error is not None else (None, "")
-            failures.append(f"{folder or 'корень'}: КОМПАС {code or 'без кода'} {description or ''}".rstrip())
-        except (AttributeError, com_error) as exc:
-            failures.append(f"{folder or 'корень'}: {exc}")
+            failures.append(f"Конфигуратор: {code or 'без кода'} {description or ''}".rstrip())
+    except (AttributeError, RuntimeError, TypeError, com_error) as exc:
+        failures.append(f"Конфигуратор: {exc}")
+    if library is not None:
+        try:
+            return connect_library(session, library)
+        except (AttributeError, RuntimeError, TypeError, com_error) as exc:
+            return "registered", [f"Подключение расширения ленты: {exc}"]
 
     try:
         library_id = session.legacy_application().ksAttachKompasLibrary(str(path))
         if library_id:
-            return "attached", []
+            return "attached", failures
         failures.append("API 5: подключение вернуло 0")
     except (AttributeError, TypeError, RuntimeError, com_error) as exc:
         failures.append(f"API 5: {exc}")
     return "manual", failures
+
+
+def activate_ribbon(session, document):
+    from pywintypes import com_error
+
+    try:
+        ribbon = session.cast(document, "IKompasDocument1")
+        if ribbon.ActivateToolbarSet(RIBBON_SET):
+            print("КОМПАС активировал набор ленты «ВГЦ».", flush=True)
+            return True
+        reason = "КОМПАС отклонил активацию набора"
+    except (AttributeError, RuntimeError, TypeError, com_error) as exc:
+        reason = str(exc)
+    print(f"Лента ВГЦ: {reason} ({RIBBON_SET}).", flush=True)
+    return False
 
 
 def trace_offset(log):
@@ -158,23 +192,27 @@ def main(restart_required=True, *, session=None):
                 print(f"Перезапуск прежнего монитора: {restart_warning}")
             print("Резервное открытие панели для сборок включено.", flush=True)
         status, details = register_library(session, path)
+        if status == "ribbon" and restart_required:
+            document = session.active_document()
+            if document is not None and document.DocumentType in {4, 5, 7}:
+                activate_ribbon(session, document)
     except Exception as exc:
         print(f"Регистрация ВГЦ: {exc}", file=sys.stderr)
         return 1
-    if status == "registered":
+    if status == "ribbon":
+        print("КОМПАС распознал расширение ленты и команду «Проверка собираемости (ВГЦ)».")
         if restart_required:
-            print("ВГЦ зарегистрирован. Перезапустите КОМПАС‑3D и откройте сборку.")
+            print("После перезапуска КОМПАС откройте 3D-модель и выберите на ленте набор «ВГЦ».")
         else:
-            print("ВГЦ зарегистрирован. Откройте сборку в запущенном окне.")
+            print("Откройте сборку в запущенном окне.")
         return 0
-    if status == "attached":
-        print("ВГЦ подключён к текущему сеансу КОМПАС. Проверьте команду «Проверка собираемости (ВГЦ)».")
-        print("Если после перезапуска команда исчезнет, добавьте библиотеку через Конфигуратор приложений.")
+    if status == "registered":
+        print("Библиотека сохранена в конфигураторе. Загрузка команды на ленту не подтверждена.")
+    elif status == "attached":
+        print("Библиотека подключена на текущий сеанс через API 5. Загрузка команды на ленту не подтверждена.")
+    else:
+        print("КОМПАС не подтвердил подключение библиотеки. Файл для Конфигуратора приложений:")
         print(path)
-        return 0
-    print("Windows загрузила библиотеку и меню. КОМПАС не подтвердил автоматическое подключение.")
-    print("Откройте Конфигуратор приложений КОМПАС и добавьте файл:")
-    print(path)
     for detail in details:
         print(f"  {detail}")
     trace = read_trace(trace_log, trace_start)

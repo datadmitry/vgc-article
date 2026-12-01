@@ -449,7 +449,7 @@ def load_active_dataset(document, strategy, active_body_names=None):
 
 
 def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=None, request_file=None,
-                *, session=None):
+                *, session=None, on_3d_document=None):
     import tkinter as tk
     from tkinter import filedialog, messagebox
 
@@ -544,12 +544,24 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
     if request_file or session:
         last_payload = None
         last_active = None
+        last_document = None
+        activated_types = set()
         shown = False
+        root.protocol("WM_DELETE_WINDOW", root.withdraw)
 
         def current_assembly():
+            nonlocal last_document
             from autostart import assembly_source
 
             document = session.active_document()
+            if on_3d_document and document is not None:
+                kind = document.DocumentType
+                if kind in {4, 5, 7} and kind not in activated_types:
+                    key = (kind, document_path(document) or document.Name)
+                    if key != last_document:
+                        last_document = key
+                        if on_3d_document(session, document):
+                            activated_types.add(kind)
             source = assembly_source(document) if document is not None else None
             if source is None:
                 return None, None
@@ -565,11 +577,14 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
                 if payload is not None and payload != last_payload:
                     last_payload = payload
                     _, _, document = payload.partition("\n")
-                    current, message = use_active(Path(document) if document else None)
+                    path = Path(document) if document else None
+                    if session:
+                        last_active, active_path = current_assembly()
+                        if last_active is not None:
+                            path = active_path
+                    current, message = use_active(path)
                     if current is not None or document or panel is None:
                         replace_panel(current, message)
-                    if session:
-                        last_active, _ = current_assembly()
                     root.deiconify()
                     root.lift()
                     if not shown:
@@ -582,6 +597,7 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
                         if key is not None:
                             current, message = use_active(path)
                             replace_panel(current, message)
+                            root.deiconify()
                         else:
                             replace_panel(None, "Откройте сборку Fusion 360 Gallery в КОМПАС.")
             except Exception:
