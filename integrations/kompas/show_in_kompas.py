@@ -50,40 +50,80 @@ def load_demo():
     return report, expected, names
 
 
-def highlight(body_names, expected):
-    from pywintypes import com_error
-    from win32com.client import CastTo, GetActiveObject, gencache
+class KompasSelection:
+    def __init__(self, owner):
+        self.owner = owner
+        self.app = None
 
-    stage = "подключение к открытому КОМПАС‑3D"
-    try:
+    def connect(self):
+        from pywintypes import com_error
+        from win32com.client import GetActiveObject, gencache
+
+        if self.app is not None:
+            return
         try:
-            active_app = GetActiveObject("Kompas.Application.7")
-        except com_error:
-            legacy_app = gencache.EnsureDispatch(GetActiveObject("Kompas.Application.5"))
-            active_app = legacy_app.ksGetApplication7()
-        app = gencache.EnsureDispatch(active_app)
+            try:
+                active = GetActiveObject("Kompas.Application.7")
+            except com_error as exc:
+                if exc.hresult != -2147221021:  # MK_E_UNAVAILABLE
+                    raise
+                try:
+                    legacy = GetActiveObject("Kompas.Application.5")
+                except com_error as legacy_error:
+                    if legacy_error.hresult != -2147221021 or not self.owner:
+                        raise
+                    from win32gui import IsWindow
+                    if not IsWindow(self.owner):
+                        raise
+                    # The running KOMPAS window is present, but neither class is in the ROT.
+                    legacy = gencache.EnsureDispatch("Kompas.Application.5")
+                active = gencache.EnsureDispatch(legacy).ksGetApplication7()
+            self.app = gencache.EnsureDispatch(active)
+        except com_error as exc:
+            if exc.hresult == -2147221021:
+                raise RuntimeError(
+                    "КОМПАС не предоставил COM-подключение. Запустите панель и КОМПАС "
+                    "от одного пользователя с одинаковыми правами."
+                ) from exc
+            raise RuntimeError(f"Подключение к КОМПАС: {exc}") from exc
+        except Exception as exc:
+            raise RuntimeError(f"Подключение к КОМПАС: {exc}") from exc
+
+    def highlight(self, body_names, expected):
+        from pywintypes import com_error
+        from win32com.client import CastTo
+
+        self.connect()
         stage = "получение открытого 3D-документа"
-        document = CastTo(app.ActiveDocument, "IKompasDocument3D")
-        stage = "чтение результирующих тел документа"
-        feature = CastTo(document.TopPart, "IFeature7")
-        bodies = [CastTo(body, "IBody7") for body in (feature.ResultBodies or ())]
-        indexed = {body.Name: body for body in bodies}
-        if Counter(body.Name for body in bodies) != Counter(expected):
-            raise ValueError("Активный документ КОМПАС не совпадает с выбранным STEP по именам тел.")
-        selected = [indexed[name] for name in body_names]
-        stage = "выделение тел через SelectionManager"
-        selection = document.SelectionManager
-        selection.UnselectAll()
-        for body in selected:
-            if selection.Select(body) is False:
-                raise RuntimeError(f"КОМПАС отклонил выделение {body.Name}.")
-    except ValueError:
-        raise
-    except Exception as exc:
-        raise RuntimeError(f"{stage}: {exc}") from exc
+        try:
+            active = self.app.ActiveDocument
+            if active is None:
+                raise ValueError("Откройте нужный STEP в подключённом окне КОМПАС.")
+            document = CastTo(active, "IKompasDocument3D")
+            stage = "чтение результирующих тел документа"
+            feature = CastTo(document.TopPart, "IFeature7")
+            bodies = [CastTo(body, "IBody7") for body in (feature.ResultBodies or ())]
+            indexed = {body.Name: body for body in bodies}
+            if Counter(body.Name for body in bodies) != Counter(expected):
+                raise ValueError("Активный документ КОМПАС не совпадает с выбранным STEP по именам тел.")
+            selected = [indexed[name] for name in body_names]
+            stage = "выделение тел через SelectionManager"
+            selection = document.SelectionManager
+            selection.UnselectAll()
+            for body in selected:
+                if selection.Select(body) is False:
+                    raise RuntimeError(f"КОМПАС отклонил выделение {body.Name}.")
+        except ValueError:
+            raise
+        except com_error as exc:
+            if exc.hresult in {-2147417848, -2147023174}:  # RPC_E_DISCONNECTED, RPC server unavailable
+                self.app = None
+            raise RuntimeError(f"{stage}: {exc}") from exc
+        except Exception as exc:
+            raise RuntimeError(f"{stage}: {exc}") from exc
 
 
-def make_panel(root, dataset, preview, choose_dataset):
+def make_panel(root, dataset, connection, choose_dataset):
     import tkinter as tk
     from tkinter import ttk
 
@@ -91,12 +131,12 @@ def make_panel(root, dataset, preview, choose_dataset):
 
     report, expected, cad_names = dataset
     names = {part["no"]: cad_names.get(part["no"], part["name"]) for part in report["parts"]}
-    frame = ttk.Frame(root, padding=10)
+    frame = ttk.Frame(root, padding=8)
     frame.grid(row=0, column=0, sticky="nsew")
     frame.columnconfigure(0, weight=1)
     frame.rowconfigure(4, weight=1)
     title = f"{report['class'] or 'Требуется проверка'}  {report['title']}"
-    ttk.Label(frame, text=title, font=("", 12, "bold"), wraplength=420).grid(sticky="w")
+    ttk.Label(frame, text=title, font=("", 12, "bold"), wraplength=350).grid(sticky="w")
     ttk.Label(frame, text=f"Сборка {report['assembly']}    Модель {report['strategy']}").grid(
         sticky="w", pady=(3, 5)
     )
@@ -108,12 +148,12 @@ def make_panel(root, dataset, preview, choose_dataset):
         graph.choose(parts, bases)
         selected_scope.set(label)
         detail.set(", ".join(names[i] for i in parts))
-        if preview:
+        if connection is None:
             status.set("Предварительный просмотр")
             return
         missing = [names[i] for i in parts if i not in cad_names]
         try:
-            highlight([cad_names[i] for i in parts if i in cad_names], expected)
+            connection.highlight([cad_names[i] for i in parts if i in cad_names], expected)
         except (ImportError, ValueError, RuntimeError) as exc:
             status.set(f"Выделение в КОМПАС: {exc}")
         else:
@@ -130,7 +170,7 @@ def make_panel(root, dataset, preview, choose_dataset):
         else:
             bases = [i for i, base in enumerate(report["bases"], 1) if index in base]
             suffix = ", ".join(f"Б{i}" for i in bases)
-            label = f"{names[index]} · базы {suffix}" if bases else names[index]
+            label = f"{names[index]}  {suffix}" if bases else names[index]
             select([index], bases, label)
 
     def select_core():
@@ -158,25 +198,36 @@ def make_panel(root, dataset, preview, choose_dataset):
                            ("Вписать", graph.reset)):
         ttk.Button(controls, text=label, width=8, command=command).pack(side="left")
     graph.grid(row=4, sticky="nsew", pady=6)
-    ttk.Label(frame, textvariable=selected_scope, font=("", 10, "bold"), wraplength=420).grid(sticky="w")
-    ttk.Label(frame, textvariable=detail, wraplength=420).grid(sticky="w")
-    ttk.Label(frame, textvariable=status, wraplength=420).grid(sticky="w", pady=(3, 0))
+    ttk.Label(frame, textvariable=selected_scope, font=("", 10, "bold"), wraplength=350).grid(sticky="w")
+    ttk.Label(frame, textvariable=detail, wraplength=350).grid(sticky="w")
+    ttk.Label(frame, textvariable=status, wraplength=350).grid(sticky="w", pady=(3, 0))
     action = report["action"]
     if report["linear_order"]:
         action = "Порядок сборки: " + " → ".join(names[i] for i in report["linear_order"])
-    ttk.Label(frame, text=action, wraplength=420).grid(sticky="w", pady=(5, 0))
+    ttk.Label(frame, text=action, wraplength=350).grid(sticky="w", pady=(5, 0))
     select_core()
     return frame
 
 
-def show_report(dataset, preview, strategy, tree_width):
+def show_report(dataset, preview, strategy, tree_width, toolbar_height):
     import tkinter as tk
     from tkinter import filedialog, messagebox
 
+    owner = None
+    connection = None
+    if not preview:
+        from dock import attach, find_kompas_window
+        owner = find_kompas_window()
+        connection = KompasSelection(owner)
+        try:
+            connection.connect()
+        except (ImportError, RuntimeError):
+            pass  # The panel reports the error and retries on selection.
+
     root = tk.Tk()
     root.title("Проверка собираемости")
-    root.geometry("480x675")
-    root.minsize(410, 410)
+    root.geometry("405x580")
+    root.minsize(375, 370)
     root.rowconfigure(0, weight=1)
     root.columnconfigure(0, weight=1)
     icon = tk.PhotoImage(width=16, height=16)
@@ -194,12 +245,11 @@ def show_report(dataset, preview, strategy, tree_width):
             return
         nonlocal panel
         panel.destroy()
-        panel = make_panel(root, selected_dataset, preview, choose_dataset)
+        panel = make_panel(root, selected_dataset, connection, choose_dataset)
 
-    panel = make_panel(root, dataset, preview, choose_dataset)
-    if not preview:
-        from dock import attach
-        attach(root, tree_width)
+    panel = make_panel(root, dataset, connection, choose_dataset)
+    if owner:
+        attach(root, owner, tree_width, toolbar_height)
     root.mainloop()
 
 
@@ -209,6 +259,7 @@ def main():
     parser.add_argument("--assembly", type=Path, help="Путь к assembly.json рядом с assembly.step.")
     parser.add_argument("--strategy", choices=["S1", "S2", "S3"], default="S2")
     parser.add_argument("--tree-width", type=int, help="Ширина дерева КОМПАС в пикселях.")
+    parser.add_argument("--toolbar-height", type=int, help="Высота верхней панели КОМПАС в пикселях.")
     args = parser.parse_args()
     if not args.preview and sys.platform != "win32":
         parser.error("Для выделения нужен КОМПАС‑3D на Windows. Для просмотра окна используйте --preview.")
@@ -226,7 +277,7 @@ def main():
         dataset = load_dataset(args.assembly, args.strategy) if args.assembly else load_demo()
     except (OSError, ValueError, TypeError, KeyError) as exc:
         parser.error(str(exc))
-    show_report(dataset, args.preview, args.strategy, args.tree_width)
+    show_report(dataset, args.preview, args.strategy, args.tree_width, args.toolbar_height)
     return 0
 
 
