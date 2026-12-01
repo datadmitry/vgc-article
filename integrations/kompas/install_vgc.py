@@ -1,6 +1,7 @@
 """Register the native VGC application in the current KOMPAS profile."""
 
 import importlib.util
+import ntpath
 import subprocess
 import sys
 from pathlib import Path
@@ -36,17 +37,42 @@ def verify_native_menu(path):
         raise RuntimeError(f"Проверка {path.name}: {exc}") from exc
 
 
+def find_registered_library(session, libraries, path):
+    from pywintypes import com_error
+
+    try:
+        by_path = libraries.Item(str(path))
+    except com_error:
+        by_path = None
+    if by_path is not None:
+        return by_path
+
+    try:
+        count = libraries.Count
+    except (AttributeError, com_error):
+        return None
+    target = ntpath.normcase(ntpath.normpath(str(path)))
+    for index in range(count):
+        try:
+            raw = libraries.Item(index)
+            if raw is None:
+                continue
+            item = session.cast(raw, "IProceduresLibrary")
+            name = item.PathName
+            if name and ntpath.normcase(ntpath.normpath(name)) == target:
+                return item
+        except (AttributeError, RuntimeError, TypeError, com_error):
+            continue
+    return None
+
+
 def register_library(session, path):
     from pywintypes import com_error
 
     manager = session.cast(session.app.LibraryManager, "ILibraryManager")
     libraries = session.cast(manager.ProceduresLibraries, "IProceduresLibraries")
-    try:
-        registered = libraries.Item(str(path))
-    except com_error:
-        registered = None
-    if registered is not None:
-        return
+    if find_registered_library(session, libraries, path) is not None:
+        return "registered", []
 
     folders = [""]
     try:
@@ -59,15 +85,23 @@ def register_library(session, path):
     failures = []
     for folder in folders:
         try:
-            if libraries.Add(str(path), folder) is not None:
-                return
+            added = libraries.Add(str(path), folder)
+            if added is not None or find_registered_library(session, libraries, path) is not None:
+                return "registered", []
             error = session.app.KompasError
             code, description = (error.Code, error.Description) if error is not None else (None, "")
             failures.append(f"{folder or 'корень'}: КОМПАС {code or 'без кода'} {description or ''}".rstrip())
         except (AttributeError, com_error) as exc:
             failures.append(f"{folder or 'корень'}: {exc}")
-    raise RuntimeError(f"Windows загрузила библиотеку и меню, но КОМПАС отклонил регистрацию {path}. "
-                       + " | ".join(failures))
+
+    try:
+        library_id = session.legacy_application().ksAttachKompasLibrary(str(path))
+        if library_id:
+            return "attached", []
+        failures.append("API 5: подключение вернуло 0")
+    except (AttributeError, TypeError, RuntimeError, com_error) as exc:
+        failures.append(f"API 5: {exc}")
+    return "manual", failures
 
 
 def main():
@@ -92,14 +126,26 @@ def main():
         session.connect()
         path = native / "Vgc.rtw"
         verify_native_menu(path)
-        register_library(session, path)
         with winreg.CreateKey(winreg.HKEY_CURRENT_USER, r"Software\VgcAssemblyCheck") as key:
             winreg.SetValueEx(key, "Python", 0, winreg.REG_SZ, str(Path(sys.executable).absolute()))
+        status, details = register_library(session, path)
     except Exception as exc:
         print(f"Регистрация ВГЦ: {exc}", file=sys.stderr)
         return 1
-    print("ВГЦ зарегистрирован. Перезапустите КОМПАС‑3D и откройте сборку.")
-    return 0
+    if status == "registered":
+        print("ВГЦ зарегистрирован. Перезапустите КОМПАС‑3D и откройте сборку.")
+        return 0
+    if status == "attached":
+        print("ВГЦ подключён к текущему сеансу КОМПАС. Проверьте команду «Проверка собираемости (ВГЦ)».")
+        print("Если после перезапуска команда исчезнет, добавьте библиотеку через Конфигуратор приложений.")
+        print(path)
+        return 0
+    print("Windows загрузила библиотеку и меню. КОМПАС не подтвердил автоматическое подключение.")
+    print("Откройте Конфигуратор приложений КОМПАС и добавьте файл:")
+    print(path)
+    for detail in details:
+        print(f"  {detail}")
+    return 1
 
 
 if __name__ == "__main__":

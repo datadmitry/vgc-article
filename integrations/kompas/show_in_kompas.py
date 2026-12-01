@@ -85,6 +85,7 @@ class KompasSelection:
         self.owner = owner
         self.app = None
         self.api7 = None
+        self.api5_app = None
 
     def cast(self, obj, interface):
         return wrap_kompas_interface(self.api7, interface, obj)
@@ -111,8 +112,8 @@ class KompasSelection:
                         stage = "получение API 7 из API 5"
                         if api5 is None:
                             api5 = load_kompas_typelib(API5_TYPELIB, "API 5")
-                        legacy = wrap_kompas_interface(api5, "KompasObject", raw)
-                        raw = legacy.ksGetApplication7()
+                        self.api5_app = wrap_kompas_interface(api5, "KompasObject", raw)
+                        raw = self.api5_app.ksGetApplication7()
                         if raw is None:
                             raise RuntimeError("ksGetApplication7 не вернула объект")
                     stage = "проверка IApplication.Documents"
@@ -126,6 +127,22 @@ class KompasSelection:
                     detail = f"0x{code & 0xFFFFFFFF:08X}" if code is not None else str(exc)
                     failures.append(f"API {version}, {method}, {stage}: {detail}")
         raise RuntimeError("Не удалось подключиться к КОМПАС.\n" + "\n".join(failures))
+
+    def legacy_application(self):
+        from pywintypes import com_error
+        from win32com.client import Dispatch, GetActiveObject
+        from win32gui import IsWindow
+
+        if self.api5_app is None:
+            api5 = load_kompas_typelib(API5_TYPELIB, "API 5")
+            try:
+                raw = GetActiveObject("Kompas.Application.5")
+            except com_error:
+                if not self.owner or not IsWindow(self.owner):
+                    raise
+                raw = Dispatch("Kompas.Application.5")
+            self.api5_app = wrap_kompas_interface(api5, "KompasObject", raw)
+        return self.api5_app
 
     def active_path(self):
         self.connect()
