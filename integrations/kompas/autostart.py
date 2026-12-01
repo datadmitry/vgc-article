@@ -136,7 +136,7 @@ def assembly_source(document):
 
 def watch_kompas():
     from pywintypes import com_error
-    from win32gui import IsWindow
+    from win32gui import IsWindowVisible
     from win32process import GetWindowThreadProcessId
 
     from dock import find_kompas_window
@@ -155,7 +155,7 @@ def watch_kompas():
 
     while True:
         try:
-            if connection is None or not IsWindow(connection.owner):
+            if connection is None or not IsWindowVisible(connection.owner):
                 owner = find_kompas_window()
                 connection = KompasSelection(owner) if owner else None
                 current = None

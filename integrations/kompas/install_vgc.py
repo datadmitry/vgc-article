@@ -121,7 +121,7 @@ def read_trace(log, offset):
         return ""
 
 
-def main():
+def main(restart_required=True):
     if sys.platform != "win32":
         print("Установку ВГЦ нужно запустить на компьютере с КОМПАС‑3D для Windows.", file=sys.stderr)
         return 1
@@ -160,7 +160,10 @@ def main():
         print(f"Регистрация ВГЦ: {exc}", file=sys.stderr)
         return 1
     if status == "registered":
-        print("ВГЦ зарегистрирован. Перезапустите КОМПАС‑3D и откройте сборку.")
+        if restart_required:
+            print("ВГЦ зарегистрирован. Перезапустите КОМПАС‑3D и откройте сборку.")
+        else:
+            print("ВГЦ зарегистрирован. Откройте сборку в запущенном окне.")
         return 0
     if status == "attached":
         print("ВГЦ подключён к текущему сеансу КОМПАС. Проверьте команду «Проверка собираемости (ВГЦ)».")

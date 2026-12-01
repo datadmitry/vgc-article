@@ -92,6 +92,28 @@ def document_path(document):
     return path
 
 
+def managed_moniker(owner):
+    import pythoncom
+    from win32process import GetWindowThreadProcessId
+
+    _, pid = GetWindowThreadProcessId(owner)
+    return pythoncom.CreateItemMoniker("!", f"Vgc.Kompas.{pid}")
+
+
+def managed_legacy(owner):
+    if not owner:
+        return None
+    import pythoncom
+    from pywintypes import com_error
+
+    try:
+        table = pythoncom.GetRunningObjectTable()
+        raw = table.GetObject(managed_moniker(owner))
+        return raw.QueryInterface(pythoncom.IID_IDispatch)
+    except com_error:
+        return None
+
+
 class KompasSelection:
     def __init__(self, owner):
         self.owner = owner
@@ -124,10 +146,12 @@ class KompasSelection:
 
         self.api7 = load_kompas_typelib(API7_TYPELIB, "API 7")
         failures = []
-        for version in (5, 7):
-            stage = "получение активного объекта"
+        managed = managed_legacy(self.owner)
+        sources = [(5, managed), (5, None), (7, None)] if managed is not None else [(5, None), (7, None)]
+        for version, known in sources:
+            stage = "получение объекта сеанса ВГЦ" if known is not None else "получение активного объекта"
             try:
-                raw = GetActiveObject(f"Kompas.Application.{version}")
+                raw = known if known is not None else GetActiveObject(f"Kompas.Application.{version}")
                 if version == 5:
                     api5 = load_kompas_typelib(API5_TYPELIB, "API 5")
                     legacy = wrap_kompas_interface(api5, "KompasObject", raw)
@@ -160,7 +184,9 @@ class KompasSelection:
 
         if self.api5_app is None:
             api5 = load_kompas_typelib(API5_TYPELIB, "API 5")
-            raw = GetActiveObject("Kompas.Application.5")
+            raw = managed_legacy(self.owner)
+            if raw is None:
+                raw = GetActiveObject("Kompas.Application.5")
             candidate = wrap_kompas_interface(api5, "KompasObject", raw)
             self.verify_legacy_window(candidate)
             self.api5_app = candidate
