@@ -1,0 +1,14 @@
+{
+  "assembly": "28908_ecdb7553",
+  "strategy": "S2",
+  "step": "assembly-body11-check.step",
+  "class": "К6",
+  "core_bases": [1, 2, 4, 5],
+  "selection": [
+    {"part": 1, "body": "Body11_STEP_131", "step_entity": 131, "match": "inferred_from_geometry"},
+    {"part": 2, "body": "Body13", "step_entity": 134, "match": "unique_name"},
+    {"part": 3, "body": "Body12", "step_entity": 133, "match": "unique_name"},
+    {"part": 4, "body": "Body10", "step_entity": 130, "match": "unique_name"},
+    {"part": 5, "body": "Body9", "step_entity": 129, "match": "unique_name"}
+  ]
+}
