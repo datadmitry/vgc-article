@@ -19,7 +19,14 @@ def describe_layout(path):
             continue
         identifier = node.get("id", "")
         title = node.get("title", "")
-        if identifier.casefold() not in TRAY_IDS and not DIAGNOSTICS.search(f"{identifier} {title}"):
+        parent = parents.get(node)
+        tray_binding = (
+            tag == "toolbarset" and parent is not None
+            and parent.tag.rsplit("}", 1)[-1].casefold() == "toolbartray"
+            and parent.get("id", "").casefold() in TRAY_IDS
+        )
+        diagnostics = DIAGNOSTICS.search(f"{identifier} {title}")
+        if not (tray_binding or identifier.casefold() in TRAY_IDS or diagnostics):
             continue
         chain = []
         ancestor = node
@@ -32,14 +39,47 @@ def describe_layout(path):
         yield f"{location} — {title}" if title else location
 
 
+def registered_manifests(session):
+    from pywintypes import com_error
+
+    manager = session.cast(session.app.LibraryManager, "ILibraryManager")
+    libraries = session.cast(manager.ProceduresLibraries, "IProceduresLibraries")
+    for index in range(libraries.Count):
+        try:
+            raw = libraries.Item(index)
+            if raw is not None:
+                library = session.cast(raw, "IProceduresLibrary")
+                if library.PathName:
+                    yield Path(library.PathName).with_suffix(".xml")
+        except (AttributeError, RuntimeError, TypeError, com_error):
+            continue
+
+
 def inspect_ribbon(session):
     from pywintypes import com_error
 
     legacy = session.legacy_application()
     scanned = set()
     hits = 0
-    # ksSystemFiles and ksConfigurations from ksSystemPathTypeEnum.
-    for kind, label in ((0, "Системные файлы"), (3, "Конфигурация")):
+    def report(path, name):
+        nonlocal hits
+        if path in scanned or not path.is_file():
+            return
+        scanned.add(path)
+        try:
+            if path.stat().st_size > 8 * 1024 * 1024:
+                return
+            matches = list(describe_layout(path))
+        except (OSError, ElementTree.ParseError):
+            return
+        if matches:
+            print(name, flush=True)
+            for match in matches:
+                print(f"  {match}", flush=True)
+            hits += len(matches)
+
+    # ksSystemFiles, ksApplications and ksConfigurations from ksSystemPathTypeEnum.
+    for kind, label in ((0, "Системные файлы"), (1, "Приложения"), (3, "Конфигурация")):
         try:
             result = legacy.ksGetFullPathFromSystemPath(".", kind)
         except com_error as exc:
@@ -53,18 +93,13 @@ def inspect_ribbon(session):
         print(f"{label}: {directory.name}", flush=True)
         for path in sorted(directory.rglob("*.xml")):
             path = path.resolve()
-            if path in scanned or not path.is_relative_to(directory):
-                continue
-            scanned.add(path)
-            try:
-                if path.stat().st_size > 8 * 1024 * 1024:
-                    continue
-                matches = list(describe_layout(path))
-            except (OSError, ElementTree.ParseError):
-                continue
-            if matches:
-                print(path.relative_to(directory), flush=True)
-                for match in matches:
-                    print(f"  {match}", flush=True)
-                hits += len(matches)
+            if path.is_relative_to(directory):
+                report(path, path.relative_to(directory))
+    print("Манифесты зарегистрированных приложений:", flush=True)
+    try:
+        for path in registered_manifests(session):
+            if path.is_absolute():
+                report(path.resolve(), path.name)
+    except (AttributeError, RuntimeError, TypeError, com_error) as exc:
+        print(f"  КОМПАС не вернул список приложений: {exc}", flush=True)
     print(f"Лента КОМПАС: найдено объявлений {hits} в {len(scanned)} файлах XML.", flush=True)

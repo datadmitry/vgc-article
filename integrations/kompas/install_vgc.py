@@ -80,12 +80,10 @@ def connect_library(session, raw):
         library.Attach = True
     if not library.Attach:
         return "registered", ["КОМПАС не подключил библиотеку (Attach=False)."]
-    if not library.AddIns:
-        return "registered", ["КОМПАС подключил библиотеку без расширения ленты (AddIns=False)."]
     procedures = session.cast(library.Procedures, "IProcedures")
     if procedures.ItemByID(OPEN_COMMAND) is None:
         return "registered", [f"КОМПАС не нашёл команду ВГЦ (ID {OPEN_COMMAND})."]
-    return "ribbon", []
+    return "command", [f"Свойство IProceduresLibrary.AddIns = {bool(library.AddIns)}."]
 
 
 def register_library(session, path):
@@ -179,8 +177,10 @@ def main(restart_required=True, *, session=None):
     except Exception as exc:
         print(f"Регистрация ВГЦ: {exc}", file=sys.stderr)
         return 1
-    if status == "ribbon":
-        print("КОМПАС распознал расширение ленты и команду «Проверка собираемости (ВГЦ)».")
+    if status == "command":
+        print("КОМПАС подключил библиотеку и вернул команду «Проверка собираемости (ВГЦ)».")
+        for detail in details:
+            print(f"  {detail}")
         if restart_required:
             print("Перезапустите КОМПАС и откройте 3D-модель.")
         else:
