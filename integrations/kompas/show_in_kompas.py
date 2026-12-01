@@ -52,8 +52,6 @@ def load_demo():
 
 API7_TYPELIB = "{69AC2981-37C0-4379-84FD-5DD2F3C0A520}"
 API5_TYPELIB = "{0422828C-F174-495E-AC5D-D31014DBBE87}"
-COM_NOT_RUNNING = -2147221021  # MK_E_UNAVAILABLE
-COM_NO_INTERFACE = -2147467262  # E_NOINTERFACE
 
 
 def load_kompas_typelib(guid, label):
@@ -66,12 +64,11 @@ def load_kompas_typelib(guid, label):
 
 
 def wrap_kompas_interface(module, target, obj):
-    import pythoncom
-
     interface = getattr(module, target)
     interface = getattr(interface, "default_interface", interface)
-    dispatch = getattr(obj, "_oleobj_", obj)
-    return interface(dispatch.QueryInterface(interface.CLSID, pythoncom.IID_IDispatch))
+    # makepy accepts an existing IDispatch when a KOMPAS proxy declines the
+    # specific interface IID. Calling QueryInterface first bypasses that fallback.
+    return interface(getattr(obj, "_oleobj_", obj))
 
 
 class KompasSelection:
@@ -86,40 +83,40 @@ class KompasSelection:
     def connect(self):
         from pywintypes import com_error
         from win32com.client import Dispatch, GetActiveObject
+        from win32gui import IsWindow
 
         if self.app is not None:
             return
         self.api7 = load_kompas_typelib(API7_TYPELIB, "API 7")
-        try:
-            try:
-                self.app = self.cast(GetActiveObject("Kompas.Application.7"), "IApplication")
-                return
-            except com_error as exc:
-                if exc.hresult not in {COM_NOT_RUNNING, COM_NO_INTERFACE}:
-                    raise
-            api5 = load_kompas_typelib(API5_TYPELIB, "API 5")
-            try:
-                legacy = GetActiveObject("Kompas.Application.5")
-            except com_error as exc:
-                if exc.hresult != COM_NOT_RUNNING or not self.owner:
-                    raise
-                from win32gui import IsWindow
-                if not IsWindow(self.owner):
-                    raise
-                legacy = Dispatch("Kompas.Application.5")
-            legacy = wrap_kompas_interface(api5, "KompasObject", legacy)
-            self.app = self.cast(legacy.ksGetApplication7(), "IApplication")
-        except com_error as exc:
-            if exc.hresult == COM_NOT_RUNNING:
-                raise RuntimeError(
-                    "КОМПАС не предоставил COM-подключение. Запустите панель и КОМПАС "
-                    "от одного пользователя с одинаковыми правами."
-                ) from exc
-            raise RuntimeError(f"Подключение к КОМПАС: {exc}") from exc
-        except RuntimeError:
-            raise
-        except Exception as exc:
-            raise RuntimeError(f"Подключение к КОМПАС: {exc}") from exc
+        failures = []
+        methods = [("активный объект", GetActiveObject)]
+        if self.owner and IsWindow(self.owner):
+            methods.append(("локальный COM-сервер", Dispatch))
+        api5 = None
+        for method, lookup in methods:
+            for version in (7, 5):
+                stage = "получение IDispatch"
+                try:
+                    raw = lookup(f"Kompas.Application.{version}")
+                    if version == 5:
+                        stage = "получение API 7 из API 5"
+                        if api5 is None:
+                            api5 = load_kompas_typelib(API5_TYPELIB, "API 5")
+                        legacy = wrap_kompas_interface(api5, "KompasObject", raw)
+                        raw = legacy.ksGetApplication7()
+                        if raw is None:
+                            raise RuntimeError("ksGetApplication7 не вернула объект")
+                    stage = "проверка IApplication.Documents"
+                    candidate = self.cast(raw, "IApplication")
+                    if candidate.Documents is None:
+                        raise RuntimeError("коллекция документов недоступна")
+                    self.app = candidate
+                    return
+                except (com_error, AttributeError, TypeError, RuntimeError) as exc:
+                    code = getattr(exc, "hresult", None)
+                    detail = f"0x{code & 0xFFFFFFFF:08X}" if code is not None else str(exc)
+                    failures.append(f"API {version}, {method}, {stage}: {detail}")
+        raise RuntimeError("Не удалось подключиться к КОМПАС.\n" + "\n".join(failures))
 
     def active_path(self):
         self.connect()
