@@ -1,0 +1,6 @@
+// KOMPAS library name resource.
+#pragma code_page(65001)
+STRINGTABLE
+BEGIN
+    100 "Проверка собираемости (ВГЦ)"
+END

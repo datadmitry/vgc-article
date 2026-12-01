@@ -11,7 +11,7 @@ import sysconfig
 from collections import Counter
 from pathlib import Path
 
-from dataset import load_dataset, step_names
+from dataset import find_metadata, load_dataset, paired_step, step_names
 
 HERE = Path(__file__).resolve().parent
 SAMPLE = "28908_ecdb7553"
@@ -89,6 +89,30 @@ class KompasSelection:
         except Exception as exc:
             raise RuntimeError(f"Подключение к КОМПАС: {exc}") from exc
 
+    def active_path(self):
+        self.connect()
+        document = self.app.ActiveDocument
+        if document is None:
+            return None
+        name = document.PathName
+        return Path(name) if name else None
+
+    def document_bodies(self):
+        from win32com.client import CastTo
+
+        self.connect()
+        active = self.app.ActiveDocument
+        if active is None:
+            raise ValueError("Откройте нужную сборку в подключённом окне КОМПАС.")
+        document = CastTo(active, "IKompasDocument3D")
+        feature = CastTo(document.TopPart, "IFeature7")
+        bodies = [CastTo(body, "IBody7") for body in (feature.ResultBodies or ())]
+        return document, bodies
+
+    def active_body_names(self):
+        _, bodies = self.document_bodies()
+        return [body.Name for body in bodies]
+
     def open_step(self, path):
         self.connect()
         try:
@@ -100,18 +124,9 @@ class KompasSelection:
 
     def highlight(self, body_names, expected):
         from pywintypes import com_error
-        from win32com.client import CastTo
-
-        self.connect()
-        stage = "получение открытого 3D-документа"
+        stage = "чтение открытого 3D-документа"
         try:
-            active = self.app.ActiveDocument
-            if active is None:
-                raise ValueError("Откройте нужный STEP в подключённом окне КОМПАС.")
-            document = CastTo(active, "IKompasDocument3D")
-            stage = "чтение результирующих тел документа"
-            feature = CastTo(document.TopPart, "IFeature7")
-            bodies = [CastTo(body, "IBody7") for body in (feature.ResultBodies or ())]
+            document, bodies = self.document_bodies()
             indexed = {body.Name: body for body in bodies}
             if Counter(body.Name for body in bodies) != Counter(expected):
                 raise ValueError("Активный документ КОМПАС не совпадает с выбранным STEP по именам тел.")
@@ -224,7 +239,26 @@ def make_panel(root, dataset, connection, choose_dataset):
     return frame
 
 
-def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=None):
+def load_active_dataset(document, strategy, active_body_names=None):
+    if document and document.name.casefold() == "assembly-body11-check.step":
+        return load_demo()
+    source = find_metadata(document)
+    if source:
+        step = None
+        if document.suffix.casefold() in {".step", ".stp"} and document.is_file():
+            step = document
+        names = None
+        if not (step or paired_step(source)) and active_body_names:
+            names = active_body_names()
+        return load_dataset(source, strategy, step=step, body_names=names)
+    if (document is None or not document.is_absolute()) and active_body_names:
+        demo = load_demo()
+        if Counter(active_body_names()) == Counter(demo[1]):
+            return demo
+    return None
+
+
+def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=None, request_file=None):
     import tkinter as tk
     from tkinter import filedialog, messagebox
 
@@ -242,7 +276,7 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
     root = tk.Tk()
     if source and connection is not None:
         try:
-            connection.open_step(source.with_suffix(".step"))
+            connection.open_step(paired_step(source))
         except (ImportError, RuntimeError) as exc:
             messagebox.showerror("Открытие сборки", str(exc), parent=root)
             root.destroy()
@@ -264,16 +298,72 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
             source_file = Path(filename)
             selected_dataset = load_dataset(source_file, strategy)
             if connection is not None:
-                connection.open_step(source_file.with_suffix(".step"))
+                connection.open_step(paired_step(source_file))
         except (OSError, ValueError, TypeError, KeyError, ImportError, RuntimeError) as exc:
             messagebox.showerror("Данные сборки", str(exc), parent=root)
             return
-        nonlocal panel
-        panel.destroy()
-        panel = make_panel(root, selected_dataset, connection, choose_dataset)
+        replace_panel(selected_dataset)
 
-    panel = make_panel(root, dataset, connection, choose_dataset)
-    if owner:
+    panel = None
+
+    def replace_panel(current, message=None):
+        nonlocal panel
+        if panel is not None:
+            panel.destroy()
+        if current is None:
+            from tkinter import ttk
+            panel = ttk.Frame(root, padding=14)
+            panel.grid(row=0, column=0, sticky="nsew")
+            ttk.Label(
+                panel,
+                text=message or "Рядом с открытой сборкой не найден JSON Fusion 360 Gallery.",
+                wraplength=340,
+            ).grid(sticky="w", pady=(0, 10))
+            ttk.Button(panel, text="Сборка…", command=choose_dataset).grid(sticky="w")
+        else:
+            panel = make_panel(root, current, connection, choose_dataset)
+
+    def use_active(path):
+        try:
+            if path is None and connection is not None:
+                path = connection.active_path()
+            names = connection.active_body_names if connection is not None else None
+            return load_active_dataset(path, strategy, names), None
+        except Exception as exc:
+            return None, f"Данные открытой сборки: {exc}"
+
+    if request_file:
+        last_payload = None
+        attached = False
+
+        def watch():
+            nonlocal last_payload, attached
+            try:
+                payload = request_file.read_text(encoding="utf-16")
+            except (OSError, UnicodeError):
+                payload = None
+            if payload is not None and payload != last_payload:
+                last_payload = payload
+                _, _, document = payload.partition("\n")
+                if owner and not attached:
+                    root.deiconify()
+                    attach(root, owner, tree_width, toolbar_height)
+                    attached = True
+                current, message = use_active(Path(document) if document else None)
+                if current is not None or document or panel is None:
+                    replace_panel(current, message)
+                root.deiconify()
+                root.lift()
+            root.after(300, watch)
+
+        root.withdraw()
+        root.after(350, watch)
+    elif dataset is None:
+        current, message = use_active(None)
+        replace_panel(current, message)
+    else:
+        replace_panel(dataset)
+    if owner and not request_file:
         attach(root, owner, tree_width, toolbar_height)
     root.mainloop()
     return 0
@@ -286,6 +376,7 @@ def main():
     parser.add_argument("--strategy", choices=["S1", "S2", "S3"], default="S2")
     parser.add_argument("--tree-width", type=int, help="Ширина дерева КОМПАС в пикселях.")
     parser.add_argument("--toolbar-height", type=int, help="Высота верхней панели КОМПАС в пикселях.")
+    parser.add_argument("--native-request", type=Path, help=argparse.SUPPRESS)
     args = parser.parse_args()
     if not args.preview and sys.platform != "win32":
         parser.error("Для выделения нужен КОМПАС‑3D на Windows. Для просмотра окна используйте --preview.")
@@ -297,13 +388,16 @@ def main():
             return 1
         return subprocess.call([sys.executable, str(Path(__file__).resolve()), *sys.argv[1:]])
 
-    if args.strategy != "S2" and not args.assembly:
+    if args.strategy != "S2" and not (args.assembly or args.native_request):
         parser.error("Для S1 и S3 укажите --assembly.")
     try:
-        dataset = load_dataset(args.assembly, args.strategy) if args.assembly else load_demo()
+        dataset = load_dataset(args.assembly, args.strategy) if args.assembly else None
+        if args.preview and not args.native_request and dataset is None:
+            dataset = load_demo()
     except (OSError, ValueError, TypeError, KeyError) as exc:
         parser.error(str(exc))
-    return show_report(dataset, args.preview, args.strategy, args.tree_width, args.toolbar_height, args.assembly)
+    return show_report(dataset, args.preview, args.strategy, args.tree_width, args.toolbar_height,
+                       args.assembly, args.native_request)
 
 
 if __name__ == "__main__":

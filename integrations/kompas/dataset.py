@@ -10,13 +10,32 @@ def step_names(path):
     return [name.replace("''", "'") for _, name in STEP_SOLID.findall(path.read_text(encoding="utf-8-sig"))]
 
 
-def load_dataset(path, strategy):
-    step = path.with_suffix(".step")
-    if not step.is_file():
-        raise ValueError(f"Рядом с {path.name} отсутствует {step.name}.")
-    expected = step_names(step)
+def paired_step(source):
+    for suffix in (".step", ".stp"):
+        candidate = source.with_suffix(suffix)
+        if candidate.is_file():
+            return candidate
+    return None
+
+
+def find_metadata(document):
+    if document is None or not document.is_absolute():
+        return None
+    for candidate in (document.with_suffix(".json"), document.parent / "assembly.json"):
+        if candidate.is_file():
+            return candidate
+    return None
+
+
+def load_dataset(path, strategy, *, step=None, body_names=None):
+    if body_names is None:
+        step = step or paired_step(path)
+        if step is None:
+            raise ValueError(f"Рядом с {path.name} отсутствует STEP с таким же именем.")
+        body_names = step_names(step)
+    expected = body_names
     if not expected:
-        raise ValueError("В STEP нет именованных тел B-Rep.")
+        raise ValueError("Не удалось получить имена тел из модели.")
     assembly = load_fusion_assembly(path, resolve_occurrence_bodies=True)
     graph = None
     requested = strategy

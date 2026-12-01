@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<application id="APP_VgcAssemblyCheck" title="Проверка собираемости (ВГЦ)"
+             appIcon="E001" autostart="true" showInMenu="true"
+             iconFont="#VGC Graph" iconAccentFont="#VGC Graph"
+             iconColor1Font="#VGC Graph" iconColor2Font="#VGC Graph" iconColor3Font="#VGC Graph">
+  <toolBarSet id="Vgc_DiagnosticsSet" title="ВГЦ" appIcon="E001">
+    <toolBar id="Vgc_Diagnostics" title="Диагностика ВГЦ" columnsCount="1">
+      <appCommand id="1" title="Проверка собираемости (ВГЦ)" appIcon="E001"/>
+    </toolBar>
+  </toolBarSet>
+  <toolBarTray id="a3d_main">
+    <toolBarSet id="Vgc_DiagnosticsSet"/>
+  </toolBarTray>
+  <toolBarTray id="m3d_main">
+    <toolBarSet id="Vgc_DiagnosticsSet"/>
+  </toolBarTray>
+</application>
