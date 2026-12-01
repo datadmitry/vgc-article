@@ -103,10 +103,13 @@ def show_report(mapping, report, image_path, status):
 
     graph = tk.PhotoImage(file=str(image_path)).subsample(2)
     ttk.Label(frame, image=graph).grid(pady=8, sticky="w")
-    bases = "\n".join(f"Б{i}: " + ", ".join(map(str, report["bases"][i - 1]))
-                      for i in mapping["core_bases"])
-    body_names = ", ".join(entry["body"] for entry in mapping["selection"])
-    text = f"Базы 2-ядра (номера деталей):\n{bases}\n\nТела: {body_names}\n\n{report['action']}"
+    body_names = {part["no"]: part["name"] for part in report["parts"]}
+    body_names.update({entry["part"]: entry["body"] for entry in mapping["selection"]})
+    bases = "\n".join(
+        f"Б{i}: " + ", ".join(body_names[part] for part in report["bases"][i - 1])
+        for i in report["core_bases"]
+    )
+    text = f"Базы 2-ядра:\n{bases}\n\n{report['action']}"
     ttk.Label(frame, text=text, wraplength=480, justify="left").grid(sticky="w")
     ttk.Button(frame, text="Закрыть", command=root.destroy).grid(sticky="e", pady=(12, 0))
     root.mainloop()

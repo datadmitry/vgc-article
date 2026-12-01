@@ -7,6 +7,7 @@ import re
 import sys
 from collections import defaultdict
 from pathlib import Path
+from textwrap import fill
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "experiments" / "local"))
@@ -124,7 +125,7 @@ def audit_step(path, report):
     }
 
 
-def render(report, target):
+def render(report, target, body_names=None):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -147,12 +148,18 @@ def render(report, target):
             ax.plot([x, px], [y, py], color=color, lw=1.8 if index in core_bases else 0.8, zorder=1)
         ax.text(x, y, f"Б{index}", ha="center", va="center", color=color, zorder=2,
                 fontsize=8, bbox={"facecolor": "white", "edgecolor": color, "pad": 2})
+    body_names = body_names or {}
     for part in report["parts"]:
         n = part["no"]
+        name = body_names.get(n, part["name"])
         x, y = positions[n]
+        alignment = "center"
+        if len(name) > 23 and abs(x) > 0.1:
+            alignment = "left" if x > 0 else "right"
+        name = fill(name, width=23, break_long_words=False)
         color = "#b42318" if n in review else "#344054"
-        ax.text(x, y, str(n), ha="center", va="center", color="white", zorder=3,
-                bbox={"boxstyle": "circle", "facecolor": color, "edgecolor": color, "pad": 0.35})
+        ax.text(x, y, name, ha=alignment, va="center", color="white", zorder=3, fontsize=9,
+                bbox={"boxstyle": "round,pad=0.35", "facecolor": color, "edgecolor": color})
     ax.set(xlim=(-1.2, 1.2), ylim=(-1.2, 1.2), aspect="equal")
     ax.axis("off")
     label = report["class"] or "Требуется проверка"
@@ -165,13 +172,22 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("model", type=Path)
     parser.add_argument("--step", type=Path, help="Сверить имена тел из STEP этой сборки.")
+    parser.add_argument("--selection-map", type=Path, help="Использовать имена тел из карты выделения.")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     report = analyze(json.loads(args.model.read_text(encoding="utf-8")))
     if args.step:
         report["step_audit"] = audit_step(args.step, report)
+    body_names = {}
+    if args.selection_map:
+        mapping = json.loads(args.selection_map.read_text(encoding="utf-8"))
+        if any(mapping[key] != report[key] for key in ("assembly", "strategy")):
+            parser.error("Карта выделения относится к другой сборке или стратегии.")
+        body_names = {entry["part"]: entry["body"] for entry in mapping["selection"]}
+        if not body_names.keys() <= {part["no"] for part in report["parts"]}:
+            parser.error("В карте выделения есть неизвестная вершина.")
     args.out.mkdir(parents=True, exist_ok=True)
-    render(report, args.out / "hypergraph.png")
+    render(report, args.out / "hypergraph.png", body_names)
     (args.out / "diagnostic.json").write_text(
         json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )

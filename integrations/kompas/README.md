@@ -9,12 +9,16 @@
 
 ```bash
 MPLCONFIGDIR=/tmp/vgc-kompas-mpl .venv/bin/python integrations/kompas/analyze.py \
-  results_real/real_hypergraphs/28908_ecdb7553_S2.json --out /tmp/kompas-vgc-x
+  results_real/real_hypergraphs/28908_ecdb7553_S2.json \
+  --selection-map integrations/kompas/fixtures/28908_ecdb7553/selection.json \
+  --out /tmp/kompas-vgc-x
 ```
 
 Команда сохраняет `diagnostic.json` для информационного окна и
 `hypergraph.png` для левой панели. Прямоугольники Б1, Б2 и так далее
-обозначают базы гиперграфа. Круги обозначают детали. Красным отмечены базы
+обозначают базы гиперграфа. Вершины подписаны именами деталей. Параметр
+`--selection-map` подставляет имена тел из КОМПАС‑3D для проверочного STEP.
+Красным отмечены базы
 ядра и детали, предложенные для проверки. База S2 может объединять
 несколько деталей по контактам. Для подсветки сопряжения понадобится
 отдельно подтвердить, что в документе КОМПАС есть соответствующий объект.
