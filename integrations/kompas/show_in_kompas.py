@@ -50,42 +50,74 @@ def load_demo():
     return report, expected, names
 
 
+API7_TYPELIB = "{69AC2981-37C0-4379-84FD-5DD2F3C0A520}"
+API5_TYPELIB = "{0422828C-F174-495E-AC5D-D31014DBBE87}"
+COM_NOT_RUNNING = -2147221021  # MK_E_UNAVAILABLE
+COM_NO_INTERFACE = -2147467262  # E_NOINTERFACE
+
+
+def load_kompas_typelib(guid, label):
+    from win32com.client import gencache
+
+    try:
+        return gencache.EnsureModule(guid, 0, 1, 0, bForDemand=False)
+    except Exception as exc:
+        raise RuntimeError(f"Не удалось загрузить библиотеку типов КОМПАС {label}: {exc}") from exc
+
+
+def wrap_kompas_interface(module, target, obj):
+    import pythoncom
+
+    interface = getattr(module, target)
+    interface = getattr(interface, "default_interface", interface)
+    dispatch = getattr(obj, "_oleobj_", obj)
+    return interface(dispatch.QueryInterface(interface.CLSID, pythoncom.IID_IDispatch))
+
+
 class KompasSelection:
     def __init__(self, owner):
         self.owner = owner
         self.app = None
+        self.api7 = None
+
+    def cast(self, obj, interface):
+        return wrap_kompas_interface(self.api7, interface, obj)
 
     def connect(self):
         from pywintypes import com_error
-        from win32com.client import GetActiveObject, gencache
+        from win32com.client import Dispatch, GetActiveObject
 
         if self.app is not None:
             return
+        self.api7 = load_kompas_typelib(API7_TYPELIB, "API 7")
         try:
             try:
-                active = GetActiveObject("Kompas.Application.7")
+                self.app = self.cast(GetActiveObject("Kompas.Application.7"), "IApplication")
+                return
             except com_error as exc:
-                if exc.hresult != -2147221021:  # MK_E_UNAVAILABLE
+                if exc.hresult not in {COM_NOT_RUNNING, COM_NO_INTERFACE}:
                     raise
-                try:
-                    legacy = GetActiveObject("Kompas.Application.5")
-                except com_error as legacy_error:
-                    if legacy_error.hresult != -2147221021 or not self.owner:
-                        raise
-                    from win32gui import IsWindow
-                    if not IsWindow(self.owner):
-                        raise
-                    # The running KOMPAS window is present, but neither class is in the ROT.
-                    legacy = gencache.EnsureDispatch("Kompas.Application.5")
-                active = gencache.EnsureDispatch(legacy).ksGetApplication7()
-            self.app = gencache.EnsureDispatch(active)
+            api5 = load_kompas_typelib(API5_TYPELIB, "API 5")
+            try:
+                legacy = GetActiveObject("Kompas.Application.5")
+            except com_error as exc:
+                if exc.hresult != COM_NOT_RUNNING or not self.owner:
+                    raise
+                from win32gui import IsWindow
+                if not IsWindow(self.owner):
+                    raise
+                legacy = Dispatch("Kompas.Application.5")
+            legacy = wrap_kompas_interface(api5, "KompasObject", legacy)
+            self.app = self.cast(legacy.ksGetApplication7(), "IApplication")
         except com_error as exc:
-            if exc.hresult == -2147221021:
+            if exc.hresult == COM_NOT_RUNNING:
                 raise RuntimeError(
                     "КОМПАС не предоставил COM-подключение. Запустите панель и КОМПАС "
                     "от одного пользователя с одинаковыми правами."
                 ) from exc
             raise RuntimeError(f"Подключение к КОМПАС: {exc}") from exc
+        except RuntimeError:
+            raise
         except Exception as exc:
             raise RuntimeError(f"Подключение к КОМПАС: {exc}") from exc
 
@@ -98,15 +130,13 @@ class KompasSelection:
         return Path(name) if name else None
 
     def document_bodies(self):
-        from win32com.client import CastTo
-
         self.connect()
         active = self.app.ActiveDocument
         if active is None:
             raise ValueError("Откройте нужную сборку в подключённом окне КОМПАС.")
-        document = CastTo(active, "IKompasDocument3D")
-        feature = CastTo(document.TopPart, "IFeature7")
-        bodies = [CastTo(body, "IBody7") for body in (feature.ResultBodies or ())]
+        document = self.cast(active, "IKompasDocument3D")
+        feature = self.cast(document.TopPart, "IFeature7")
+        bodies = [self.cast(body, "IBody7") for body in (feature.ResultBodies or ())]
         return document, bodies
 
     def active_body_names(self):

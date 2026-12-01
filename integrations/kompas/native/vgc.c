@@ -162,14 +162,8 @@ static IDispatchVtbl sink_vtable = {
 };
 static IDispatch sink = { &sink_vtable };
 
-static BOOL lookup_event_iid(IDispatch *application) {
+static BOOL event_iid_from_library(ITypeLib *library) {
     ITypeInfo *type = NULL;
-    ITypeLib *library = NULL;
-    UINT index;
-    if (FAILED(IDispatch_GetTypeInfo(application, 0, 0, &type))) return FALSE;
-    HRESULT status = ITypeInfo_GetContainingTypeLib(type, &library, &index);
-    ITypeInfo_Release(type);
-    if (FAILED(status)) return FALSE;
     BOOL found = FALSE;
     for (UINT i = 0; i < ITypeLib_GetTypeInfoCount(library) && !found; ++i) {
         BSTR name = NULL;
@@ -187,8 +181,33 @@ static BOOL lookup_event_iid(IDispatch *application) {
             SysFreeString(name);
         }
     }
-    ITypeLib_Release(library);
     return found;
+}
+
+static BOOL lookup_event_iid(IDispatch *application) {
+    static const GUID api5 = {0x0422828c, 0xf174, 0x495e, {0xac, 0x5d, 0xd3, 0x10, 0x14, 0xdb, 0xbe, 0x87}};
+    static const GUID api7 = {0x69ac2981, 0x37c0, 0x4379, {0x84, 0xfd, 0x5d, 0xd2, 0xf3, 0xc0, 0xa5, 0x20}};
+    ITypeInfo *type = NULL;
+    ITypeLib *library = NULL;
+    UINT index;
+    if (SUCCEEDED(IDispatch_GetTypeInfo(application, 0, 0, &type))) {
+        HRESULT status = ITypeInfo_GetContainingTypeLib(type, &library, &index);
+        ITypeInfo_Release(type);
+        if (SUCCEEDED(status)) {
+            BOOL found = event_iid_from_library(library);
+            ITypeLib_Release(library);
+            if (found) return TRUE;
+        }
+    }
+    const GUID *libraries[] = {&api5, &api7};
+    for (UINT i = 0; i < ARRAYSIZE(libraries); ++i) {
+        if (SUCCEEDED(LoadRegTypeLib(libraries[i], 1, 0, 0, &library))) {
+            BOOL found = event_iid_from_library(library);
+            ITypeLib_Release(library);
+            if (found) return TRUE;
+        }
+    }
+    return FALSE;
 }
 
 unsigned int WINAPI LIBRARYID(void) { return LIBRARY_RESOURCE; }

@@ -19,7 +19,6 @@ def main():
         import winreg
 
         from pywintypes import com_error
-        from win32com.client import CastTo
 
         from dock import find_kompas_window
         owner = find_kompas_window()
@@ -31,8 +30,8 @@ def main():
                 raise RuntimeError(f"В папке native отсутствует {name}. Обновите копию репозитория.")
         session = KompasSelection(owner)
         session.connect()
-        manager = CastTo(session.app.LibraryManager, "ILibraryManager")
-        libraries = CastTo(manager.ProceduresLibraries, "IProceduresLibraries")
+        manager = session.cast(session.app.LibraryManager, "ILibraryManager")
+        libraries = session.cast(manager.ProceduresLibraries, "IProceduresLibraries")
         path = str(native / "Vgc.rtw")
         try:
             registered = libraries.Item(path)
