@@ -449,7 +449,7 @@ def load_active_dataset(document, strategy, active_body_names=None):
 
 
 def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=None, request_file=None,
-                *, session=None, on_3d_document=None):
+                *, session=None):
     import tkinter as tk
     from tkinter import filedialog, messagebox
 
@@ -544,24 +544,13 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
     if request_file or session:
         last_payload = None
         last_active = None
-        last_document = None
-        activated_types = set()
         shown = False
         root.protocol("WM_DELETE_WINDOW", root.withdraw)
 
         def current_assembly():
-            nonlocal last_document
             from autostart import assembly_source
 
             document = session.active_document()
-            if on_3d_document and document is not None:
-                kind = document.DocumentType
-                if kind in {4, 5, 7} and kind not in activated_types:
-                    key = (kind, document_path(document) or document.Name)
-                    if key != last_document:
-                        last_document = key
-                        if on_3d_document(session, document):
-                            activated_types.add(kind)
             source = assembly_source(document) if document is not None else None
             if source is None:
                 return None, None

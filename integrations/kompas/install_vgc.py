@@ -9,7 +9,6 @@ from pathlib import Path
 
 from show_in_kompas import HERE, KompasSelection, install_pywin32
 
-RIBBON_SET = "Vgc_DiagnosticsSet"
 OPEN_COMMAND = 1
 
 
@@ -124,21 +123,6 @@ def register_library(session, path):
     return "manual", failures
 
 
-def activate_ribbon(session, document):
-    from pywintypes import com_error
-
-    try:
-        ribbon = session.cast(document, "IKompasDocument1")
-        if ribbon.ActivateToolbarSet(RIBBON_SET):
-            print("КОМПАС активировал набор ленты «ВГЦ».", flush=True)
-            return True
-        reason = "КОМПАС отклонил активацию набора"
-    except (AttributeError, RuntimeError, TypeError, com_error) as exc:
-        reason = str(exc)
-    print(f"Лента ВГЦ: {reason} ({RIBBON_SET}).", flush=True)
-    return False
-
-
 def trace_offset(log):
     try:
         return log.stat().st_size
@@ -192,17 +176,13 @@ def main(restart_required=True, *, session=None):
                 print(f"Перезапуск прежнего монитора: {restart_warning}")
             print("Резервное открытие панели для сборок включено.", flush=True)
         status, details = register_library(session, path)
-        if status == "ribbon" and restart_required:
-            document = session.active_document()
-            if document is not None and document.DocumentType in {4, 5, 7}:
-                activate_ribbon(session, document)
     except Exception as exc:
         print(f"Регистрация ВГЦ: {exc}", file=sys.stderr)
         return 1
     if status == "ribbon":
         print("КОМПАС распознал расширение ленты и команду «Проверка собираемости (ВГЦ)».")
         if restart_required:
-            print("После перезапуска КОМПАС откройте 3D-модель и выберите на ленте набор «ВГЦ».")
+            print("Перезапустите КОМПАС и откройте 3D-модель.")
         else:
             print("Откройте сборку в запущенном окне.")
         return 0

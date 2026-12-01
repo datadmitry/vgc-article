@@ -30,7 +30,7 @@ def run_visible_session():
     from win32process import GetWindowThreadProcessId
 
     from autostart import request_path, restart_previous_monitor, singleton, startup_command
-    from install_vgc import activate_ribbon, main as install
+    from install_vgc import main as install
 
     if not no_running_kompas():
         raise RuntimeError(
@@ -77,8 +77,7 @@ def run_visible_session():
             if status:
                 print("Регистрация команды на ленте не подтверждена. Открываю панель для текущего сеанса.",
                       flush=True)
-            return show_report(None, False, "S2", None, None, request_file=mailbox,
-                               session=session, on_3d_document=activate_ribbon)
+            return show_report(None, False, "S2", None, None, request_file=mailbox, session=session)
         finally:
             if cookie is not None:
                 table.Revoke(cookie)
