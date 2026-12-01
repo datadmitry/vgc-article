@@ -1,0 +1,43 @@
+"""Load Fusion metadata and map graph vertices to names in the matching STEP."""
+
+from collections import Counter
+
+from analyze import STEP_SOLID, analyze
+from run_all_experiments import build_strategies, load_fusion_assembly
+
+
+def step_names(path):
+    return [name.replace("''", "'") for _, name in STEP_SOLID.findall(path.read_text(encoding="utf-8-sig"))]
+
+
+def load_dataset(path, strategy):
+    step = path.with_suffix(".step")
+    if not step.is_file():
+        raise ValueError(f"Рядом с {path.name} отсутствует {step.name}.")
+    expected = step_names(step)
+    if not expected:
+        raise ValueError("В STEP нет именованных тел B-Rep.")
+    assembly = load_fusion_assembly(path)
+    if not assembly["parts"]:
+        raise ValueError("В assembly.json не найдены связи с идентифицируемыми телами.")
+    strategies, nodes = build_strategies(assembly, "volume", all_components=True)
+    graph = strategies[strategy]
+    if graph is None:
+        raise ValueError(f"В assembly.json недостаточно связей для модели {strategy}.")
+    parts = [{"no": i, "id": pid, "name": assembly["parts"][pid]["name"]}
+             for i, pid in enumerate(nodes, 1)]
+    report = analyze({"assembly": path.parent.name, "strategy": strategy, "parts": parts,
+                      "bases": [[part + 1 for part in base] for base in graph.edges]})
+    return report, expected, match_names(parts, expected)
+
+
+def match_names(parts, expected):
+    by_name = Counter(expected)
+    # A full occurrence/body name takes precedence over a simple body name.
+    candidates = {}
+    for part in parts:
+        name = part["name"]
+        candidate = name if name in by_name else name.rsplit("/", 1)[-1]
+        candidates[part["no"]] = candidate
+    claims = Counter(candidates.values())
+    return {i: name for i, name in candidates.items() if by_name[name] == claims[name] == 1}

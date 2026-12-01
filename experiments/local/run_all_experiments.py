@@ -530,13 +530,15 @@ def max_cliques(adj):
     return out
 
 
-def build_strategies(asm, order_mode):
+def build_strategies(asm, order_mode, *, all_components=False):
     """Три способа получить гиперграф связей из контактов и сопряжений.
     S1 — каждое сопряжение даёт базу из двух деталей;
     S2 — максимальные клики графа контактов (2–4 детали) — аналог метода Божко без подтверждения инженером;
     S3 — «опорные контакты»: база детали = она сама + контактирующие с ней детали, поставленные раньше."""
     parts = asm["parts"]
-    nodes = largest_component(list(parts), asm["contacts"] | asm["joints"])
+    nodes = list(parts)
+    if not all_components:
+        nodes = largest_component(nodes, asm["contacts"] | asm["joints"])
     idx = {p: i for i, p in enumerate(nodes)}
     n = len(nodes)
     C = [(idx[a], idx[b]) for a, b in asm["contacts"] if a in idx and b in idx]

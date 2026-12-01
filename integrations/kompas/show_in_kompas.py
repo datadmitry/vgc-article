@@ -1,15 +1,17 @@
-"""Run the S2 demo against the tagged STEP already open in KOMPAS-3D."""
+"""Inspect a Fusion 360 Gallery assembly in KOMPAS-3D."""
 
 import argparse
 import hashlib
 import importlib.util
 import json
-import re
+import math
 import subprocess
 import sys
 import sysconfig
 from collections import Counter
 from pathlib import Path
+
+from dataset import load_dataset, step_names
 
 HERE = Path(__file__).resolve().parent
 SAMPLE = "28908_ecdb7553"
@@ -42,24 +44,13 @@ def load_demo():
         raise ValueError("Карта выделения и отчёт относятся к разным результатам.")
     if [entry["part"] for entry in mapping["selection"]] != report["core_parts"]:
         raise ValueError("Карта выделения не совпадает с деталями ядра.")
-    return mapping, report, example / "hypergraph.png"
+    expected = step_names(fixture / mapping["step"])
+    names = {part["no"]: part["name"] for part in report["parts"]}
+    names.update({entry["part"]: entry["body"] for entry in mapping["selection"]})
+    return report, expected, names
 
 
-def import_body_names():
-    # The tagged fixture gives a stronger check than the document caption,
-    # which the STEP importer can set to Untitled.
-    fixture = HERE / "fixtures" / SAMPLE / "assembly-body11-check.step"
-    return re.findall(r"MANIFOLD_SOLID_BREP\('([^']+)'", fixture.read_text(encoding="ascii"))
-
-
-def match_bodies(bodies, mapping, expected_names):
-    indexed = {body.Name: body for body in bodies}
-    if Counter(body.Name for body in bodies) != Counter(expected_names):
-        raise ValueError("Откройте проверочный STEP с 15 телами и метками Body11_STEP_131/132.")
-    return [indexed[entry["body"]] for entry in mapping["selection"]]
-
-
-def highlight(mapping):
+def highlight(body_names, expected):
     from pywintypes import com_error
     from win32com.client import CastTo, GetActiveObject, gencache
 
@@ -76,7 +67,10 @@ def highlight(mapping):
         stage = "чтение результирующих тел документа"
         feature = CastTo(document.TopPart, "IFeature7")
         bodies = [CastTo(body, "IBody7") for body in (feature.ResultBodies or ())]
-        selected = match_bodies(bodies, mapping, import_body_names())
+        indexed = {body.Name: body for body in bodies}
+        if Counter(body.Name for body in bodies) != Counter(expected):
+            raise ValueError("Активный документ КОМПАС не совпадает с выбранным STEP по именам тел.")
+        selected = [indexed[name] for name in body_names]
         stage = "выделение тел через SelectionManager"
         selection = document.SelectionManager
         selection.UnselectAll()
@@ -89,67 +83,150 @@ def highlight(mapping):
         raise RuntimeError(f"{stage}: {exc}") from exc
 
 
-def show_report(mapping, report, image_path, status=None):
+def make_panel(root, dataset, preview, choose_dataset):
     import tkinter as tk
     from tkinter import ttk
 
+    from graph_view import GraphView
+
+    report, expected, cad_names = dataset
+    names = {part["no"]: cad_names.get(part["no"], part["name"]) for part in report["parts"]}
+    frame = ttk.Frame(root, padding=10)
+    frame.grid(row=0, column=0, sticky="nsew")
+    frame.columnconfigure(0, weight=1)
+    frame.rowconfigure(4, weight=1)
+    title = f"{report['class'] or 'Требуется проверка'}  {report['title']}"
+    ttk.Label(frame, text=title, font=("", 12, "bold"), wraplength=420).grid(sticky="w")
+    ttk.Label(frame, text=f"Сборка {report['assembly']}    Модель {report['strategy']}").grid(
+        sticky="w", pady=(3, 5)
+    )
+    status = tk.StringVar()
+    detail = tk.StringVar()
+    selected_scope = tk.StringVar()
+
+    def select(parts, bases, label):
+        graph.choose(parts, bases)
+        selected_scope.set(label)
+        detail.set(", ".join(names[i] for i in parts))
+        if preview:
+            status.set("Предварительный просмотр")
+            return
+        missing = [names[i] for i in parts if i not in cad_names]
+        try:
+            highlight([cad_names[i] for i in parts if i in cad_names], expected)
+        except (ImportError, ValueError, RuntimeError) as exc:
+            status.set(f"Выделение в КОМПАС: {exc}")
+        else:
+            status.set("Нет однозначного соответствия: " + ", ".join(missing) if missing else "")
+
+    def select_base_group(bases, label):
+        parts = sorted({part for i in bases for part in report["bases"][i - 1]})
+        select(parts, bases, label)
+
+    def select_node(node):
+        index = int(node[1:])
+        if node.startswith("b"):
+            select_base_group([index], f"База Б{index}")
+        else:
+            bases = [i for i, base in enumerate(report["bases"], 1) if index in base]
+            suffix = ", ".join(f"Б{i}" for i in bases)
+            label = f"{names[index]} · базы {suffix}" if bases else names[index]
+            select([index], bases, label)
+
+    def select_core():
+        if report["core_bases"]:
+            select_base_group(report["core_bases"], "Базы 2-ядра")
+        else:
+            select(report["review_parts"], [], "Детали для проверки")
+
+    toolbar = ttk.Frame(frame)
+    toolbar.grid(row=2, sticky="ew", pady=(0, 4))
+    ttk.Button(toolbar, text="Сборка…", command=choose_dataset).pack(side="left")
+    ttk.Button(toolbar, text="2-ядро", command=select_core).pack(side="left")
+    cycle = ttk.Button(toolbar, text="Гиперцикл", command=lambda: select_base_group(
+        report["even_cover_bases"], "Чётный гиперцикл"
+    ))
+    cycle.pack(side="left")
+    if not report["even_cover_bases"]:
+        cycle.state(["disabled"])
+    ttk.Button(toolbar, text="Снять", command=lambda: select([], [], "")).pack(side="left")
+    controls = ttk.Frame(frame)
+    controls.grid(row=3, sticky="ew")
+    graph = GraphView(frame, report, names, select_node)
+    for label, command in (("↶", lambda: graph.rotate(-math.pi / 12)),
+                           ("↷", lambda: graph.rotate(math.pi / 12)),
+                           ("Вписать", graph.reset)):
+        ttk.Button(controls, text=label, width=8, command=command).pack(side="left")
+    graph.grid(row=4, sticky="nsew", pady=6)
+    ttk.Label(frame, textvariable=selected_scope, font=("", 10, "bold"), wraplength=420).grid(sticky="w")
+    ttk.Label(frame, textvariable=detail, wraplength=420).grid(sticky="w")
+    ttk.Label(frame, textvariable=status, wraplength=420).grid(sticky="w", pady=(3, 0))
+    action = report["action"]
+    if report["linear_order"]:
+        action = "Порядок сборки: " + " → ".join(names[i] for i in report["linear_order"])
+    ttk.Label(frame, text=action, wraplength=420).grid(sticky="w", pady=(5, 0))
+    select_core()
+    return frame
+
+
+def show_report(dataset, preview, strategy, tree_width):
+    import tkinter as tk
+    from tkinter import filedialog, messagebox
+
     root = tk.Tk()
     root.title("Проверка собираемости")
+    root.geometry("480x675")
+    root.minsize(410, 410)
+    root.rowconfigure(0, weight=1)
+    root.columnconfigure(0, weight=1)
     icon = tk.PhotoImage(width=16, height=16)
     root.iconphoto(False, icon)
-    frame = ttk.Frame(root, padding=16)
-    frame.grid()
-    ttk.Label(frame, text=f"{report['class']}  {report['title']}", font=("", 13, "bold"),
-              wraplength=480).grid(sticky="w")
-    ttk.Label(frame, text=f"Сборка {report['assembly']}    Модель {report['strategy']}").grid(
-        sticky="w", pady=(4, 0)
-    )
-    if status:
-        ttk.Label(frame, text=status, wraplength=480).grid(sticky="w", pady=(6, 0))
 
-    graph = tk.PhotoImage(file=str(image_path)).subsample(2)
-    ttk.Label(frame, image=graph).grid(pady=8, sticky="w")
-    body_names = {part["no"]: part["name"] for part in report["parts"]}
-    body_names.update({entry["part"]: entry["body"] for entry in mapping["selection"]})
-    ttk.Label(frame, text="Базы 2-ядра", font=("", 10, "bold")).grid(sticky="w", pady=(0, 4))
-    bases = "\n".join(
-        f"Б{i}    " + ", ".join(body_names[part] for part in report["bases"][i - 1])
-        for i in report["core_bases"]
-    )
-    ttk.Label(frame, text=bases, wraplength=480, justify="left").grid(sticky="w")
-    ttk.Label(frame, text=report["action"], wraplength=480, justify="left").grid(
-        sticky="w", pady=(10, 0)
-    )
-    ttk.Button(frame, text="Закрыть", command=root.destroy).grid(sticky="e", pady=(12, 0))
+    def choose_dataset():
+        filename = filedialog.askopenfilename(parent=root, title="Данные активной сборки Fusion",
+                                              filetypes=[("Данные Fusion", "*.json")])
+        if not filename:
+            return
+        try:
+            selected_dataset = load_dataset(Path(filename), strategy)
+        except (OSError, ValueError, TypeError, KeyError) as exc:
+            messagebox.showerror("Данные сборки", str(exc), parent=root)
+            return
+        nonlocal panel
+        panel.destroy()
+        panel = make_panel(root, selected_dataset, preview, choose_dataset)
+
+    panel = make_panel(root, dataset, preview, choose_dataset)
+    if not preview:
+        from dock import attach
+        attach(root, tree_width)
     root.mainloop()
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--preview", action="store_true", help="Показать окно без подключения к КОМПАС.")
+    parser.add_argument("--assembly", type=Path, help="Путь к assembly.json рядом с assembly.step.")
+    parser.add_argument("--strategy", choices=["S1", "S2", "S3"], default="S2")
+    parser.add_argument("--tree-width", type=int, help="Ширина дерева КОМПАС в пикселях.")
     args = parser.parse_args()
-    mapping, report, image_path = load_demo()
-    if args.preview:
-        show_report(mapping, report, image_path, "Предварительный просмотр")
-        return 0
-    if sys.platform != "win32":
+    if not args.preview and sys.platform != "win32":
         parser.error("Для выделения нужен КОМПАС‑3D на Windows. Для просмотра окна используйте --preview.")
-    if importlib.util.find_spec("win32com") is None:
+    if not args.preview and importlib.util.find_spec("win32com") is None:
         try:
             install_pywin32()
         except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:
             print(f"Установка pywin32 не выполнена: {exc}", file=sys.stderr)
             return 1
-        # A fresh interpreter processes the wheel's .pth file.
         return subprocess.call([sys.executable, str(Path(__file__).resolve()), *sys.argv[1:]])
 
+    if args.strategy != "S2" and not args.assembly:
+        parser.error("Для S1 и S3 укажите --assembly.")
     try:
-        highlight(mapping)
-    except (ImportError, ValueError, RuntimeError) as exc:
-        print(f"Выделение не выполнено: {exc}", file=sys.stderr)
-        show_report(mapping, report, image_path, f"Выделение не выполнено: {exc}")
-        return 1
-    show_report(mapping, report, image_path)
+        dataset = load_dataset(args.assembly, args.strategy) if args.assembly else load_demo()
+    except (OSError, ValueError, TypeError, KeyError) as exc:
+        parser.error(str(exc))
+    show_report(dataset, args.preview, args.strategy, args.tree_width)
     return 0
 
 
