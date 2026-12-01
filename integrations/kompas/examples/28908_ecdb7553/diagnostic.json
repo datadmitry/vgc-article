@@ -1,0 +1,151 @@
+{
+  "assembly": "28908_ecdb7553",
+  "strategy": "S2",
+  "class": "К6",
+  "experiment_code": "X",
+  "assemblable": false,
+  "title": "В модели обнаружен скрытый дефект",
+  "action": "Проверьте, какие базы ядра замыкают контур. Рассмотрите изменение базирования или порядка установки узлов и повторите проверку модели.",
+  "balance": 0,
+  "components": 1,
+  "parts": [
+    {
+      "no": 1,
+      "name": "Body11",
+      "id": "root:0315eba8-0602-11ec-be36-0ab656c65e69"
+    },
+    {
+      "no": 2,
+      "name": "Body13",
+      "id": "root:0319202e-0602-11ec-aa79-0ab656c65e69"
+    },
+    {
+      "no": 3,
+      "name": "Body12",
+      "id": "root:0316399e-0602-11ec-a127-0ab656c65e69"
+    },
+    {
+      "no": 4,
+      "name": "Body10",
+      "id": "root:03159d5a-0602-11ec-ab3a-0ab656c65e69"
+    },
+    {
+      "no": 5,
+      "name": "Body9",
+      "id": "root:03143e22-0602-11ec-8620-0ab656c65e69"
+    },
+    {
+      "no": 6,
+      "name": "Body8",
+      "id": "root:03141728-0602-11ec-8f11-0ab656c65e69"
+    }
+  ],
+  "bases": [
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      3,
+      4
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      5
+    ]
+  ],
+  "core_parts": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "core_bases": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "outside_core_without_base": [],
+  "review_parts": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "linear_order": null,
+  "core_contraction_order": null,
+  "even_cover_bases": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "step_audit": {
+    "file": "assembly.step",
+    "solid_count": 15,
+    "parts": [
+      {
+        "no": 1,
+        "name": "Body11",
+        "step_candidates": [
+          "#131",
+          "#132"
+        ],
+        "name_match": "ambiguous"
+      },
+      {
+        "no": 2,
+        "name": "Body13",
+        "step_candidates": [
+          "#134"
+        ],
+        "name_match": "unique"
+      },
+      {
+        "no": 3,
+        "name": "Body12",
+        "step_candidates": [
+          "#133"
+        ],
+        "name_match": "unique"
+      },
+      {
+        "no": 4,
+        "name": "Body10",
+        "step_candidates": [
+          "#130"
+        ],
+        "name_match": "unique"
+      },
+      {
+        "no": 5,
+        "name": "Body9",
+        "step_candidates": [
+          "#129"
+        ],
+        "name_match": "unique"
+      },
+      {
+        "no": 6,
+        "name": "Body8",
+        "step_candidates": [
+          "#128"
+        ],
+        "name_match": "unique"
+      }
+    ]
+  }
+}
