@@ -5,10 +5,11 @@ import hashlib
 import importlib.util
 import json
 import math
+import re
 import subprocess
 import sys
 import sysconfig
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from dataset import component_catalog, find_metadata, load_dataset, paired_step, step_names
@@ -90,6 +91,43 @@ def document_path(document):
     if folder and Path(folder).is_absolute() and name:
         return Path(folder) / name
     return path
+
+
+def document_key(document):
+    if document is None:
+        return None
+    path = document_path(document)
+    if path and path.is_absolute():
+        return str(path).casefold()
+    reference = getattr(document, "Reference", None)
+    return (document.Name, reference) if reference else None
+
+
+def dispatch_items(raw):
+    if raw is None:
+        return ()
+    return raw if isinstance(raw, (tuple, list)) else (raw,)
+
+
+def unnumbered_occurrence(path):
+    return tuple(re.sub(r":\d+$", "", part) for part in path)
+
+
+def find_assembly_body(name, catalogue, occurrence_counts):
+    path = tuple(name.split("/"))
+    candidates = catalogue.get(path)
+    if candidates is None and len(path) > 1:
+        owner, body = path[:-1], path[-1]
+        # Fusion sometimes stores only the occurrence name, without its ancestors.
+        candidates = [candidate for key, items in catalogue.items()
+                      if len(key) > 1 and key[-len(path):] == path for candidate in items]
+        if not candidates:
+            owner = unnumbered_occurrence(owner)
+            if occurrence_counts[owner] == 1:
+                candidates = [candidate for key, items in catalogue.items()
+                              if len(key) > 1 and key[-len(path):] == (*owner, body)
+                              for candidate in items]
+    return candidates[0] if candidates and len(candidates) == 1 else None
 
 
 def managed_moniker(owner):
@@ -231,60 +269,83 @@ class KompasSelection:
             return documents[0]
         return None
 
-    def active_path(self):
-        document = self.active_document()
-        return document_path(document) if document is not None else None
-
     def part_bodies(self, top):
         pending = [top]
         result = []
         while pending:
             part = pending.pop()
             feature = self.cast(part, "IFeature7")
-            raw = feature.ResultBodies
-            if raw is not None:
-                # The API returns a single IDispatch for one body and a SAFEARRAY for several.
-                bodies = raw if isinstance(raw, (tuple, list)) else (raw,)
+            bodies = dispatch_items(feature.ResultBodies)
+            if bodies:
                 result.extend(self.cast(body, "IBody7") for body in bodies)
-                if bodies:
-                    continue  # ResultBodies already includes this part's tree.
+                continue  # ResultBodies may already include this part's tree.
             component = self.cast(part, "IPart7")
             if component.Parts is not None:
                 children = self.cast(component.Parts, "IParts7")
                 pending.extend(children.Part(i) for i in reversed(range(children.Count)))
         return result
 
-    def document_bodies(self):
-        active = self.active_document()
+    def document_3d(self, active=None):
+        if active is None:
+            active = self.active_document()
         if active is None:
             raise ValueError("Откройте нужную сборку в подключённом окне КОМПАС.")
-        document = self.cast(active, "IKompasDocument3D")
+        return self.cast(active, "IKompasDocument3D")
+
+    def document_bodies(self):
+        document = self.document_3d()
         return document, self.part_bodies(document.TopPart)
 
     def active_body_names(self):
         _, bodies = self.document_bodies()
         return [body.Name for body in bodies]
 
-    def document_components(self):
-        active = self.active_document()
-        if active is None:
-            raise ValueError("Откройте нужную сборку в подключённом окне КОМПАС.")
-        document = self.cast(active, "IKompasDocument3D")
+    def assembly_bodies(self, document):
+        from pywintypes import com_error
 
-        def children(part):
-            collection = self.cast(part, "IPart7").Parts
-            if collection is None:
-                return []
-            collection = self.cast(collection, "IParts7")
-            return [self.cast(collection.Part(i), "IPart7") for i in range(collection.Count)]
+        catalogue = defaultdict(list)
+        owners = defaultdict(set)
+        pending = [((), self.cast(document.TopPart, "IPart7"), False)]
+        while pending:
+            path, part, expanded = pending.pop()
+            if not expanded:
+                pending.append((path, part, True))
+                try:
+                    # ksAllParts includes repeated insertions and copies.
+                    children = dispatch_items(part.PartsEx(0))
+                except (AttributeError, TypeError, com_error):
+                    children = self.child_parts(part)
+                for child in reversed(children):
+                    child = self.cast(child, "IPart7")
+                    pending.append(((*path, child.Name), child, False))
+                continue
+            for raw in dispatch_items(self.cast(part, "IFeature7").ResultBodies):
+                body = self.cast(raw, "IBody7")
+                reference = getattr(body, "Reference", None)
+                if reference:
+                    if any(owner[:len(path)] == path and len(owner) > len(path)
+                           for owner in owners[reference]):
+                        continue  # An ancestor can also return its components' bodies.
+                    owners[reference].add(path)
+                catalogue[(*path, body.Name)].append((body, part if path else None))
+        return catalogue
 
-        pending = [("", item) for item in reversed(children(document.TopPart))]
+    def child_parts(self, part):
+        collection = self.cast(part, "IPart7").Parts
+        if collection is None:
+            return []
+        collection = self.cast(collection, "IParts7")
+        return [self.cast(collection.Part(i), "IPart7") for i in range(collection.Count)]
+
+    def document_components(self, active=None):
+        document = self.document_3d(active)
+        pending = [("", item) for item in reversed(self.child_parts(document.TopPart))]
         leaves = []
         while pending:
             parent, part = pending.pop()
             name = part.Name
             path = f"{parent}/{name}" if parent else name
-            descendants = children(part)
+            descendants = self.child_parts(part)
             if descendants:
                 pending.extend((path, item) for item in reversed(descendants))
             else:
@@ -303,28 +364,59 @@ class KompasSelection:
             document = self.app.Documents.Open(str(path.resolve()), True, False)
             if document is None:
                 raise RuntimeError("КОМПАС не вернул открытый документ. Проверьте результат импорта STEP.")
+            return self.cast(document, "IKompasDocument")
         except Exception as exc:
             raise RuntimeError(f"Импорт {path.name} в КОМПАС: {exc}") from exc
 
-    def highlight(self, body_names, expected, *, components=False):
+    def highlight(self, parts, expected, occurrence_counts, *, components=False, bound_document=None):
         from pywintypes import com_error
         stage = "чтение открытого 3D-документа"
         try:
+            active = self.active_document()
+            if bound_document is not None and document_key(active) != bound_document:
+                raise ValueError("Откройте документ КОМПАС, для которого построен этот граф.")
             if components:
-                document, items = self.document_components()
+                document, items = self.document_components(active)
             else:
-                document, bodies = self.document_bodies()
+                document = self.document_3d(active)
+                bodies = self.part_bodies(document.TopPart)
                 items = [(body.Name, body) for body in bodies]
-            if Counter(name for name, _ in items) != Counter(expected):
+            counts = Counter(name for name, _ in items)
+            flat_match = counts == Counter(expected)
+            if not flat_match and bound_document is None:
                 raise ValueError("Активный документ КОМПАС не совпадает с графом по именам объектов.")
-            indexed = dict(items)
-            selected = [indexed[name] for name in body_names]
-            stage = "выделение тел через SelectionManager"
+            indexed = {name: obj for name, obj in items if counts[name] == 1}
+            hierarchy = None
+            selected = []
+            missing = []
+            for graph_name, alias in parts:
+                target = indexed.get(alias) if flat_match else None
+                owner = None
+                if target is None and bound_document is not None:
+                    if components:
+                        target = indexed.get(graph_name)
+                    else:
+                        if hierarchy is None:
+                            hierarchy = self.assembly_bodies(document)
+                        match = find_assembly_body(graph_name, hierarchy, occurrence_counts)
+                        if match is not None:
+                            target, owner = match
+                if target is None:
+                    missing.append(graph_name)
+                else:
+                    selected.append((graph_name, target, owner))
+            stage = "выделение объектов через SelectionManager"
             selection = document.SelectionManager
             selection.UnselectAll()
-            for body in selected:
-                if selection.Select(body) is False:
-                    raise RuntimeError(f"КОМПАС отклонил выделение {body.Name}.")
+            refused = []
+            selected_components = set()
+            for name, target, owner in selected:
+                if selection.Select(target) is False:
+                    if owner is not None and selection.Select(owner) is not False:
+                        selected_components.add(owner.Name)
+                    else:
+                        refused.append(name)
+            return missing, refused, sorted(selected_components)
         except ValueError:
             raise
         except com_error as exc:
@@ -336,13 +428,16 @@ class KompasSelection:
             raise RuntimeError(f"{stage}: {exc}") from exc
 
 
-def make_panel(root, dataset, connection, choose_dataset):
+def make_panel(root, dataset, connection, choose_dataset, bound_document=None):
     import tkinter as tk
     from tkinter import ttk
 
     from graph_view import GraphView
 
     report, expected, cad_names = dataset
+    source_names = {part["no"]: part["name"] for part in report["parts"]}
+    source_owners = {tuple(name.split("/")[:-1]) for name in source_names.values() if "/" in name}
+    occurrence_counts = Counter(map(unnumbered_occurrence, source_owners))
     names = {part["no"]: cad_names.get(part["no"], part["name"]) for part in report["parts"]}
     frame = ttk.Frame(root, padding=8)
     frame.grid(row=0, column=0, sticky="nsew")
@@ -364,14 +459,22 @@ def make_panel(root, dataset, connection, choose_dataset):
         if connection is None:
             status.set("Предварительный просмотр")
             return
-        missing = [names[i] for i in parts if i not in cad_names]
         try:
-            connection.highlight([cad_names[i] for i in parts if i in cad_names], expected,
-                                 components=report.get("selection_scope") == "components")
+            missing, refused, selected_components = connection.highlight(
+                [(source_names[i], cad_names.get(i)) for i in parts], expected, occurrence_counts,
+                components=report.get("selection_scope") == "components", bound_document=bound_document,
+            )
         except (ImportError, ValueError, RuntimeError) as exc:
             status.set(f"Выделение в КОМПАС: {exc}")
         else:
-            status.set("Нет однозначного соответствия: " + ", ".join(missing) if missing else "")
+            messages = []
+            if missing:
+                messages.append("Нет однозначного соответствия: " + ", ".join(missing))
+            if refused:
+                messages.append("КОМПАС отклонил выделение: " + ", ".join(refused))
+            if selected_components:
+                messages.append("Выделены компоненты: " + ", ".join(selected_components))
+            status.set("\n".join(messages))
 
     def select_base_group(bases, label):
         parts = sorted({part for i in bases for part in report["bases"][i - 1]})
@@ -465,9 +568,10 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
             pass  # The panel reports the error and retries on selection.
 
     root = tk.Tk()
+    initial_document = None
     if source and connection is not None:
         try:
-            connection.open_step(paired_step(source))
+            initial_document = document_key(connection.open_step(paired_step(source)))
         except (ImportError, RuntimeError) as exc:
             messagebox.showerror("Открытие сборки", str(exc), parent=root)
             root.destroy()
@@ -497,16 +601,17 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
         try:
             source_file = Path(filename)
             selected_dataset = load_dataset(source_file, strategy)
+            bound_document = None
             if connection is not None:
-                connection.open_step(paired_step(source_file))
+                bound_document = document_key(connection.open_step(paired_step(source_file)))
         except (OSError, ValueError, TypeError, KeyError, ImportError, RuntimeError) as exc:
             messagebox.showerror("Данные сборки", str(exc), parent=root)
             return
-        replace_panel(enrich_catalog(selected_dataset))
+        replace_panel(enrich_catalog(selected_dataset), bound_document=bound_document)
 
     panel = None
 
-    def replace_panel(current, message=None):
+    def replace_panel(current, message=None, bound_document=None):
         nonlocal panel
         if panel is not None:
             panel.destroy()
@@ -521,16 +626,28 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
             ).grid(sticky="w", pady=(0, 10))
             ttk.Button(panel, text="Сборка…", command=choose_dataset).grid(sticky="w")
         else:
-            panel = make_panel(root, current, connection, choose_dataset)
+            panel = make_panel(root, current, connection, choose_dataset, bound_document)
 
     def use_active(path):
         try:
-            if path is None and connection is not None:
-                path = connection.active_path()
+            bound_document = None
+            if connection is not None:
+                try:
+                    active = connection.active_document()
+                except (ImportError, RuntimeError):
+                    active = None
+                if active is not None:
+                    active_path = document_path(active)
+                    active_source = find_metadata(active_path) if path is not None else None
+                    if path is None or path == active_path or (
+                        active_source is not None and active_source == find_metadata(path)
+                    ):
+                        path = active_path
+                        bound_document = document_key(active)
             names = connection.active_body_names if connection is not None else None
-            return enrich_catalog(load_active_dataset(path, strategy, names)), None
+            return enrich_catalog(load_active_dataset(path, strategy, names)), None, bound_document
         except Exception as exc:
-            return None, f"Данные открытой сборки: {exc}"
+            return None, f"Данные открытой сборки: {exc}", None
 
     def dock_panel():
         if owner:
@@ -571,9 +688,9 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
                         last_active, active_path = current_assembly()
                         if last_active is not None:
                             path = active_path
-                    current, message = use_active(path)
+                    current, message, bound_document = use_active(path)
                     if current is not None or document or panel is None:
-                        replace_panel(current, message)
+                        replace_panel(current, message, bound_document)
                     root.deiconify()
                     root.lift()
                     if not shown:
@@ -584,8 +701,7 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
                     if key != last_active:
                         last_active = key
                         if key is not None:
-                            current, message = use_active(path)
-                            replace_panel(current, message)
+                            replace_panel(*use_active(path))
                             root.deiconify()
                         else:
                             replace_panel(None, "Откройте сборку Fusion 360 Gallery в КОМПАС.")
@@ -603,10 +719,9 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
             root.withdraw()
         root.after(350, watch)
     elif dataset is None:
-        current, message = use_active(None)
-        replace_panel(current, message)
+        replace_panel(*use_active(None))
     else:
-        replace_panel(enrich_catalog(dataset))
+        replace_panel(enrich_catalog(dataset), bound_document=initial_document)
     if not request_file and not session:
         dock_panel()
     root.mainloop()
