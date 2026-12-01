@@ -66,10 +66,10 @@ def restart_previous_monitor(command):
                     handle = OpenProcess(0x00100000, False, process.ProcessId)  # SYNCHRONIZE
                     try:
                         result = process.ExecMethod_("Terminate")
-                        if result.ReturnValue == 0:
-                            WaitForSingleObject(handle, 2000)
-                        else:
+                        if result.ReturnValue != 0:
                             return f"WMI вернул код {result.ReturnValue}"
+                        if WaitForSingleObject(handle, 5000) != 0:
+                            return f"Прежний монитор ВГЦ (PID {process.ProcessId}) ещё не завершился"
                     finally:
                         handle.Close()
             finally:
