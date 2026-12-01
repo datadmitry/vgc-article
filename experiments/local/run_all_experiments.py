@@ -423,11 +423,13 @@ def two_entities(item):
     return (one[0] if one else None), (two[0] if two else None)
 
 
-def load_fusion_assembly(path):
+def load_fusion_assembly(path, *, resolve_occurrence_bodies=False):
     """Читает assembly.json набора Fusion 360 Gallery Assembly Dataset.
     Возвращает dict: parts (id -> {name, volume, order}), contacts (множество пар), joints (множество пар)."""
     with open(path, encoding="utf-8") as f:
         A = json.load(f)
+    if not isinstance(A, dict):
+        raise ValueError("assembly.json должен содержать объект Fusion 360 Gallery.")
     bodies = A.get("bodies", {}) if isinstance(A.get("bodies"), dict) else {}
     contacts, joints = set(), set()
     parts = {}
@@ -451,6 +453,25 @@ def load_fusion_assembly(path):
                 oname = cinfo.get("name") if isinstance(cinfo, dict) else None
             bname = info.get("name", body[:8])
             parts[pid] = dict(name=f"{oname}/{bname}" if oname else bname, volume=vol, order=len(parts))
+
+    def sole_body(occ):
+        if not isinstance(occ, str):
+            return None
+        occurrences = A.get("occurrences")
+        instance = occurrences.get(occ, {}) if isinstance(occurrences, dict) else {}
+        if occ == "root":
+            instance = A.get("root", {})
+        if not isinstance(instance, dict):
+            return None
+        body_ids = instance.get("bodies")
+        if not body_ids:
+            components = A.get("components")
+            component = components.get(instance.get("component"), {}) if isinstance(components, dict) else {}
+            body_ids = component.get("bodies", []) if isinstance(component, dict) else []
+        if not isinstance(body_ids, (list, dict)):
+            return None
+        known = [body for body in body_ids if body in bodies]
+        return f"{occ}:{known[0]}" if len(body_ids) == len(known) == 1 else None
 
     # порядок деталей по дереву сборки (если есть) — как «хронология»
     occ_order = {}
@@ -481,7 +502,23 @@ def load_fusion_assembly(path):
                 p = entity_part(v)
                 if p and p not in ents:
                     ents.append(p)
-        if len(ents) < 2:
+        if resolve_occurrence_bodies:
+            # Joint origins may identify just an occurrence, even without any contacts.
+            # Resolve the two sides independently and avoid guessing for multi-body occurrences.
+            ents = []
+            for side in ("one", "two"):
+                geometry = next((value for key, value in item.items()
+                                 if side in key.lower() and isinstance(value, dict)), None)
+                part = entity_part(geometry)
+                occurrence, _, body = part.partition(":") if part else ("", "", "")
+                occ = item.get(f"occurrence_{side}") or occurrence
+                if body and body != "*":
+                    ents.append(f"{occ}:{body}")
+                else:
+                    resolved = sole_body(occ)
+                    if resolved:
+                        ents.append(resolved)
+        elif len(ents) < 2:
             o1, o2 = item.get("occurrence_one"), item.get("occurrence_two")
             if isinstance(o1, str) and isinstance(o2, str):
                 cand1 = [p for p in parts if p.startswith(o1 + ":")]

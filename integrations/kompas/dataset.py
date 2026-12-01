@@ -17,17 +17,35 @@ def load_dataset(path, strategy):
     expected = step_names(step)
     if not expected:
         raise ValueError("В STEP нет именованных тел B-Rep.")
-    assembly = load_fusion_assembly(path)
-    if not assembly["parts"]:
-        raise ValueError("В assembly.json не найдены связи с идентифицируемыми телами.")
-    strategies, nodes = build_strategies(assembly, "volume", all_components=True)
-    graph = strategies[strategy]
+    assembly = load_fusion_assembly(path, resolve_occurrence_bodies=True)
+    graph = None
+    requested = strategy
+    if assembly["parts"]:
+        strategies, nodes = build_strategies(assembly, "volume", all_components=True)
+        graph = strategies[strategy]
+        if graph is None and strategy == "S2" and strategies["S1"] is not None:
+            strategy, graph = "S1", strategies["S1"]
     if graph is None:
-        raise ValueError(f"В assembly.json недостаточно связей для модели {strategy}.")
-    parts = [{"no": i, "id": pid, "name": assembly["parts"][pid]["name"]}
-             for i, pid in enumerate(nodes, 1)]
-    report = analyze({"assembly": path.parent.name, "strategy": strategy, "parts": parts,
-                      "bases": [[part + 1 for part in base] for base in graph.edges]})
+        parts = [{"no": i, "name": name or f"Тело {i}"}
+                 for i, name in enumerate(expected, 1)]
+        report = {
+            "assembly": path.parent.name, "strategy": strategy, "class": None,
+            "title": f"Недостаточно данных для модели {strategy}",
+            "action": (
+                f"Распознано контактов: {len(assembly['contacts'])}, "
+                f"сопряжений: {len(assembly['joints'])}. "
+                "Доступен просмотр тел STEP. Для расчёта ВГЦ нужны связи между телами."
+            ),
+            "parts": parts, "bases": [], "core_parts": [], "core_bases": [],
+            "review_parts": [], "linear_order": None, "even_cover_bases": [],
+        }
+    else:
+        parts = [{"no": i, "id": pid, "name": assembly["parts"][pid]["name"]}
+                 for i, pid in enumerate(nodes, 1)]
+        report = analyze({"assembly": path.parent.name, "strategy": strategy, "parts": parts,
+                          "bases": [[part + 1 for part in base] for base in graph.edges]})
+        if strategy != requested:
+            report["action"] = "Контакты для S2 отсутствуют. Показана модель S1 по сопряжениям. " + report["action"]
     return report, expected, match_names(parts, expected)
 
 

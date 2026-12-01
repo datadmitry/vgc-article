@@ -89,6 +89,15 @@ class KompasSelection:
         except Exception as exc:
             raise RuntimeError(f"Подключение к КОМПАС: {exc}") from exc
 
+    def open_step(self, path):
+        self.connect()
+        try:
+            document = self.app.Documents.Open(str(path.resolve()), True, False)
+            if document is None:
+                raise RuntimeError("КОМПАС не вернул открытый документ. Проверьте результат импорта STEP.")
+        except Exception as exc:
+            raise RuntimeError(f"Импорт {path.name} в КОМПАС: {exc}") from exc
+
     def highlight(self, body_names, expected):
         from pywintypes import com_error
         from win32com.client import CastTo
@@ -135,7 +144,7 @@ def make_panel(root, dataset, connection, choose_dataset):
     frame.grid(row=0, column=0, sticky="nsew")
     frame.columnconfigure(0, weight=1)
     frame.rowconfigure(4, weight=1)
-    title = f"{report['class'] or 'Требуется проверка'}  {report['title']}"
+    title = f"{report['class']}  {report['title']}" if report["class"] else report["title"]
     ttk.Label(frame, text=title, font=("", 12, "bold"), wraplength=350).grid(sticky="w")
     ttk.Label(frame, text=f"Сборка {report['assembly']}    Модель {report['strategy']}").grid(
         sticky="w", pady=(3, 5)
@@ -182,7 +191,10 @@ def make_panel(root, dataset, connection, choose_dataset):
     toolbar = ttk.Frame(frame)
     toolbar.grid(row=2, sticky="ew", pady=(0, 4))
     ttk.Button(toolbar, text="Сборка…", command=choose_dataset).pack(side="left")
-    ttk.Button(toolbar, text="2-ядро", command=select_core).pack(side="left")
+    core = ttk.Button(toolbar, text="2-ядро", command=select_core)
+    core.pack(side="left")
+    if not (report["core_bases"] or report["review_parts"]):
+        core.state(["disabled"])
     cycle = ttk.Button(toolbar, text="Гиперцикл", command=lambda: select_base_group(
         report["even_cover_bases"], "Чётный гиперцикл"
     ))
@@ -203,13 +215,16 @@ def make_panel(root, dataset, connection, choose_dataset):
     ttk.Label(frame, textvariable=status, wraplength=350).grid(sticky="w", pady=(3, 0))
     action = report["action"]
     if report["linear_order"]:
-        action = "Порядок сборки: " + " → ".join(names[i] for i in report["linear_order"])
+        action += "\nПорядок сборки: " + " → ".join(names[i] for i in report["linear_order"])
     ttk.Label(frame, text=action, wraplength=350).grid(sticky="w", pady=(5, 0))
-    select_core()
+    if report["core_bases"] or report["review_parts"]:
+        select_core()
+    elif preview:
+        status.set("Предварительный просмотр")
     return frame
 
 
-def show_report(dataset, preview, strategy, tree_width, toolbar_height):
+def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=None):
     import tkinter as tk
     from tkinter import filedialog, messagebox
 
@@ -225,6 +240,13 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height):
             pass  # The panel reports the error and retries on selection.
 
     root = tk.Tk()
+    if source and connection is not None:
+        try:
+            connection.open_step(source.with_suffix(".step"))
+        except (ImportError, RuntimeError) as exc:
+            messagebox.showerror("Открытие сборки", str(exc), parent=root)
+            root.destroy()
+            return 1
     root.title("Проверка собираемости")
     root.geometry("405x580")
     root.minsize(375, 370)
@@ -234,13 +256,16 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height):
     root.iconphoto(False, icon)
 
     def choose_dataset():
-        filename = filedialog.askopenfilename(parent=root, title="Данные активной сборки Fusion",
+        filename = filedialog.askopenfilename(parent=root, title="Открыть сборку Fusion 360 Gallery",
                                               filetypes=[("Данные Fusion", "*.json")])
         if not filename:
             return
         try:
-            selected_dataset = load_dataset(Path(filename), strategy)
-        except (OSError, ValueError, TypeError, KeyError) as exc:
+            source_file = Path(filename)
+            selected_dataset = load_dataset(source_file, strategy)
+            if connection is not None:
+                connection.open_step(source_file.with_suffix(".step"))
+        except (OSError, ValueError, TypeError, KeyError, ImportError, RuntimeError) as exc:
             messagebox.showerror("Данные сборки", str(exc), parent=root)
             return
         nonlocal panel
@@ -251,6 +276,7 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height):
     if owner:
         attach(root, owner, tree_width, toolbar_height)
     root.mainloop()
+    return 0
 
 
 def main():
@@ -277,8 +303,7 @@ def main():
         dataset = load_dataset(args.assembly, args.strategy) if args.assembly else load_demo()
     except (OSError, ValueError, TypeError, KeyError) as exc:
         parser.error(str(exc))
-    show_report(dataset, args.preview, args.strategy, args.tree_width, args.toolbar_height)
-    return 0
+    return show_report(dataset, args.preview, args.strategy, args.tree_width, args.toolbar_height, args.assembly)
 
 
 if __name__ == "__main__":
