@@ -62,8 +62,8 @@ static BOOL paths_ready(void) {
     wchar_t temp[PATH_CAP];
     length = GetTempPathW(PATH_CAP, temp);
     if (!length || length >= PATH_CAP) return FALSE;
-    return swprintf(request_path, PATH_CAP, L"%lsvgc-kompas-%lu-%llu.txt",
-                    temp, GetCurrentProcessId(), (unsigned long long)GetTickCount64()) > 0;
+    return swprintf(request_path, PATH_CAP, L"%lsvgc-kompas-%lu.txt",
+                    temp, GetCurrentProcessId()) > 0;
 }
 
 static BOOL write_request(const wchar_t *source) {

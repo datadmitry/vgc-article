@@ -152,15 +152,32 @@ class KompasSelection:
         name = document.PathName
         return Path(name) if name else None
 
+    def part_bodies(self, top):
+        pending = [top]
+        result = []
+        while pending:
+            part = pending.pop()
+            feature = self.cast(part, "IFeature7")
+            raw = feature.ResultBodies
+            if raw is not None:
+                # The API returns a single IDispatch for one body and a SAFEARRAY for several.
+                bodies = raw if isinstance(raw, (tuple, list)) else (raw,)
+                result.extend(self.cast(body, "IBody7") for body in bodies)
+                if bodies:
+                    continue  # ResultBodies already includes this part's tree.
+            component = self.cast(part, "IPart7")
+            if component.Parts is not None:
+                children = self.cast(component.Parts, "IParts7")
+                pending.extend(children.Part(i) for i in reversed(range(children.Count)))
+        return result
+
     def document_bodies(self):
         self.connect()
         active = self.app.ActiveDocument
         if active is None:
             raise ValueError("Откройте нужную сборку в подключённом окне КОМПАС.")
         document = self.cast(active, "IKompasDocument3D")
-        feature = self.cast(document.TopPart, "IFeature7")
-        bodies = [self.cast(body, "IBody7") for body in (feature.ResultBodies or ())]
-        return document, bodies
+        return document, self.part_bodies(document.TopPart)
 
     def active_body_names(self):
         _, bodies = self.document_bodies()
@@ -449,6 +466,14 @@ def main():
             dataset = load_demo()
     except (OSError, ValueError, TypeError, KeyError) as exc:
         parser.error(str(exc))
+    if args.native_request and not args.preview:
+        from autostart import singleton
+
+        with singleton(f"VgcPanel-{args.native_request.stem}") as acquired:
+            if not acquired:
+                return 0
+            return show_report(dataset, False, args.strategy, args.tree_width, args.toolbar_height,
+                               args.assembly, args.native_request)
     return show_report(dataset, args.preview, args.strategy, args.tree_width, args.toolbar_height,
                        args.assembly, args.native_request)
 

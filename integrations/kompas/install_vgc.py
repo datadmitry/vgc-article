@@ -149,6 +149,9 @@ def main():
         _, process_id = GetWindowThreadProcessId(owner)
         trace_log = Path(tempfile.gettempdir()) / f"vgc-rtw-{process_id}.log"
         trace_start = trace_offset(trace_log)
+        from autostart import enable_monitor
+        enable_monitor()
+        print("Резервное открытие панели для сборок включено.")
         status, details = register_library(session, path)
     except Exception as exc:
         print(f"Регистрация ВГЦ: {exc}", file=sys.stderr)
