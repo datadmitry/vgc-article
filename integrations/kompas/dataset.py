@@ -52,9 +52,10 @@ def load_dataset(path, strategy, *, step=None, body_names=None):
             "assembly": path.parent.name, "strategy": strategy, "class": None,
             "title": f"Недостаточно данных для модели {strategy}",
             "action": (
-                f"Распознано контактов: {len(assembly['contacts'])}, "
-                f"сопряжений: {len(assembly['joints'])}. "
-                "Доступен просмотр тел STEP. Для расчёта ВГЦ нужны связи между телами."
+                f"Контакты в JSON: {assembly['raw_counts']['contacts']}. "
+                f"Сопряжения в JSON: {assembly['raw_counts']['joints'] + assembly['raw_counts']['as_built_joints']}. "
+                f"Распознано контактов: {len(assembly['contacts'])}, сопряжений: {len(assembly['joints'])}."
+                "\nДля расчёта ВГЦ нужны связи между телами."
             ),
             "parts": parts, "bases": [], "core_parts": [], "core_bases": [],
             "review_parts": [], "linear_order": None, "even_cover_bases": [],
@@ -67,6 +68,14 @@ def load_dataset(path, strategy, *, step=None, body_names=None):
         if strategy != requested:
             report["action"] = "Контакты для S2 отсутствуют. Показана модель S1 по сопряжениям. " + report["action"]
     return report, expected, match_names(parts, expected)
+
+
+def component_catalog(dataset, component_names):
+    report, _, _ = dataset
+    parts = [{"no": i, "name": name} for i, name in enumerate(component_names, 1)]
+    report = dict(report, parts=parts, selection_scope="components",
+                  action=report["action"] + "\nНа графе показаны компоненты из дерева КОМПАС.")
+    return report, component_names, match_names(parts, component_names)
 
 
 def match_names(parts, expected):

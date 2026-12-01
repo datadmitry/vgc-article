@@ -531,7 +531,9 @@ def load_fusion_assembly(path, *, resolve_occurrence_bodies=False):
     for pid, p in parts.items():
         occ = pid.split(":", 1)[0]
         p["tree_order"] = occ_order.get(occ, 10 ** 6 + p["order"])
-    return dict(parts=parts, contacts=contacts, joints=joints, raw_keys=list(A.keys()))
+    raw_counts = {key: len(A[key]) if isinstance(A.get(key), (list, dict)) else 0
+                  for key in ("contacts", "joints", "as_built_joints")}
+    return dict(parts=parts, contacts=contacts, joints=joints, raw_keys=list(A.keys()), raw_counts=raw_counts)
 
 
 def largest_component(nodes, pairs):

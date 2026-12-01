@@ -11,7 +11,7 @@ import sysconfig
 from collections import Counter
 from pathlib import Path
 
-from dataset import find_metadata, load_dataset, paired_step, step_names
+from dataset import component_catalog, find_metadata, load_dataset, paired_step, step_names
 
 HERE = Path(__file__).resolve().parent
 SAMPLE = "28908_ecdb7553"
@@ -265,6 +265,38 @@ class KompasSelection:
         _, bodies = self.document_bodies()
         return [body.Name for body in bodies]
 
+    def document_components(self):
+        active = self.active_document()
+        if active is None:
+            raise ValueError("Откройте нужную сборку в подключённом окне КОМПАС.")
+        document = self.cast(active, "IKompasDocument3D")
+
+        def children(part):
+            collection = self.cast(part, "IPart7").Parts
+            if collection is None:
+                return []
+            collection = self.cast(collection, "IParts7")
+            return [self.cast(collection.Part(i), "IPart7") for i in range(collection.Count)]
+
+        pending = [("", item) for item in reversed(children(document.TopPart))]
+        leaves = []
+        while pending:
+            parent, part = pending.pop()
+            name = part.Name
+            path = f"{parent}/{name}" if parent else name
+            descendants = children(part)
+            if descendants:
+                pending.extend((path, item) for item in reversed(descendants))
+            else:
+                leaves.append((path, name, part))
+        counts = Counter(name for _, name, _ in leaves)
+        items = [(name if counts[name] == 1 else path, part) for path, name, part in leaves]
+        return document, items
+
+    def active_component_names(self):
+        _, items = self.document_components()
+        return [name for name, _ in items]
+
     def open_step(self, path):
         self.connect()
         try:
@@ -274,14 +306,18 @@ class KompasSelection:
         except Exception as exc:
             raise RuntimeError(f"Импорт {path.name} в КОМПАС: {exc}") from exc
 
-    def highlight(self, body_names, expected):
+    def highlight(self, body_names, expected, *, components=False):
         from pywintypes import com_error
         stage = "чтение открытого 3D-документа"
         try:
-            document, bodies = self.document_bodies()
-            indexed = {body.Name: body for body in bodies}
-            if Counter(body.Name for body in bodies) != Counter(expected):
-                raise ValueError("Активный документ КОМПАС не совпадает с выбранным STEP по именам тел.")
+            if components:
+                document, items = self.document_components()
+            else:
+                document, bodies = self.document_bodies()
+                items = [(body.Name, body) for body in bodies]
+            if Counter(name for name, _ in items) != Counter(expected):
+                raise ValueError("Активный документ КОМПАС не совпадает с графом по именам объектов.")
+            indexed = dict(items)
             selected = [indexed[name] for name in body_names]
             stage = "выделение тел через SelectionManager"
             selection = document.SelectionManager
@@ -330,7 +366,8 @@ def make_panel(root, dataset, connection, choose_dataset):
             return
         missing = [names[i] for i in parts if i not in cad_names]
         try:
-            connection.highlight([cad_names[i] for i in parts if i in cad_names], expected)
+            connection.highlight([cad_names[i] for i in parts if i in cad_names], expected,
+                                 components=report.get("selection_scope") == "components")
         except (ImportError, ValueError, RuntimeError) as exc:
             status.set(f"Выделение в КОМПАС: {exc}")
         else:
@@ -443,6 +480,15 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
     icon = tk.PhotoImage(width=16, height=16)
     root.iconphoto(False, icon)
 
+    def enrich_catalog(current):
+        if current is None or connection is None or current[0]["class"] is not None or current[0]["bases"]:
+            return current
+        try:
+            components = connection.active_component_names()
+        except Exception:
+            return current
+        return component_catalog(current, components) if components else current
+
     def choose_dataset():
         filename = filedialog.askopenfilename(parent=root, title="Открыть сборку Fusion 360 Gallery",
                                               filetypes=[("Данные Fusion", "*.json")])
@@ -456,7 +502,7 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
         except (OSError, ValueError, TypeError, KeyError, ImportError, RuntimeError) as exc:
             messagebox.showerror("Данные сборки", str(exc), parent=root)
             return
-        replace_panel(selected_dataset)
+        replace_panel(enrich_catalog(selected_dataset))
 
     panel = None
 
@@ -482,7 +528,7 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
             if path is None and connection is not None:
                 path = connection.active_path()
             names = connection.active_body_names if connection is not None else None
-            return load_active_dataset(path, strategy, names), None
+            return enrich_catalog(load_active_dataset(path, strategy, names)), None
         except Exception as exc:
             return None, f"Данные открытой сборки: {exc}"
 
@@ -555,7 +601,7 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
         current, message = use_active(None)
         replace_panel(current, message)
     else:
-        replace_panel(dataset)
+        replace_panel(enrich_catalog(dataset))
     if not request_file and not session:
         dock_panel()
     root.mainloop()
