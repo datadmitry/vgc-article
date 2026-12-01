@@ -65,14 +65,19 @@ def restart_previous_monitor(command):
                 if actual == expected:
                     handle = OpenProcess(0x00100000, False, process.ProcessId)  # SYNCHRONIZE
                     try:
-                        if process.Terminate() == 0:
+                        result = process.ExecMethod_("Terminate")
+                        if result.ReturnValue == 0:
                             WaitForSingleObject(handle, 2000)
+                        else:
+                            return f"WMI вернул код {result.ReturnValue}"
                     finally:
                         handle.Close()
             finally:
                 release(args)
-    except (AttributeError, OSError, com_error, error):
-        pass
+    except (AttributeError, OSError, TypeError, com_error, error) as exc:
+        return str(exc)
+    return None
+
 
 
 def enable_monitor():
@@ -81,8 +86,9 @@ def enable_monitor():
     command = startup_command()
     with winreg.CreateKey(winreg.HKEY_CURRENT_USER, RUN_KEY) as key:
         winreg.SetValueEx(key, RUN_NAME, 0, winreg.REG_SZ, subprocess.list2cmdline(command))
-    restart_previous_monitor(command)
+    restart_warning = restart_previous_monitor(command)
     subprocess.Popen(command, creationflags=subprocess.CREATE_NO_WINDOW)
+    return restart_warning
 
 
 def request_path(pid):
