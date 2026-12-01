@@ -64,10 +64,10 @@ def load_kompas_typelib(guid, label):
 
 
 def wrap_kompas_interface(module, target, obj):
-    from win32com.client import gencache
-
     interface = getattr(module, target, None)
     if not callable(interface):
+        from win32com.client import gencache
+
         # A demand-generated cache exposes submodules under the interface names.
         # Resolve by IID so pywin32 can import or generate the actual wrapper.
         iid = module.NamesToIIDMap.get(target)
@@ -102,13 +102,25 @@ class KompasSelection:
     def cast(self, obj, interface):
         return wrap_kompas_interface(self.api7, interface, obj)
 
+    def verify_legacy_window(self, legacy):
+        from win32gui import IsWindow
+        from win32process import GetWindowThreadProcessId
+
+        if not self.owner:
+            return
+        window = legacy.ksGetHWindow() & 0xFFFFFFFF
+        if not window or not IsWindow(window):
+            raise RuntimeError("API 5 не вернул дескриптор видимого окна КОМПАС")
+        if GetWindowThreadProcessId(window)[1] != GetWindowThreadProcessId(self.owner)[1]:
+            raise RuntimeError("API 5 подключился к другому процессу КОМПАС")
+
     def connect(self):
+        if self.app is not None:
+            return
         from pywintypes import com_error
         from win32com.client import Dispatch, GetActiveObject
         from win32gui import IsWindow
 
-        if self.app is not None:
-            return
         self.api7 = load_kompas_typelib(API7_TYPELIB, "API 7")
         failures = []
         methods = [("активный объект", GetActiveObject)]
@@ -116,7 +128,7 @@ class KompasSelection:
             methods.append(("локальный COM-сервер", Dispatch))
         api5 = None
         for method, lookup in methods:
-            for version in (7, 5):
+            for version in (5, 7):
                 stage = "получение IDispatch"
                 try:
                     raw = lookup(f"Kompas.Application.{version}")
@@ -124,14 +136,23 @@ class KompasSelection:
                         stage = "получение API 7 из API 5"
                         if api5 is None:
                             api5 = load_kompas_typelib(API5_TYPELIB, "API 5")
-                        self.api5_app = wrap_kompas_interface(api5, "KompasObject", raw)
-                        raw = self.api5_app.ksGetApplication7()
+                        legacy = wrap_kompas_interface(api5, "KompasObject", raw)
+                        stage = "проверка окна API 5"
+                        self.verify_legacy_window(legacy)
+                        stage = "получение API 7 из API 5"
+                        raw = legacy.ksGetApplication7()
                         if raw is None:
                             raise RuntimeError("ksGetApplication7 не вернула объект")
                     stage = "проверка IApplication.Documents"
                     candidate = self.cast(raw, "IApplication")
                     if candidate.Documents is None:
                         raise RuntimeError("коллекция документов недоступна")
+                    if version == 7 and self.owner:
+                        stage = "проверка видимого экземпляра API 7"
+                        if not candidate.Visible:
+                            raise RuntimeError("API 7 вернул фоновый экземпляр КОМПАС")
+                    if version == 5:
+                        self.api5_app = legacy
                     self.app = candidate
                     return
                 except (com_error, AttributeError, TypeError, RuntimeError) as exc:
@@ -153,13 +174,49 @@ class KompasSelection:
                 if not self.owner or not IsWindow(self.owner):
                     raise
                 raw = Dispatch("Kompas.Application.5")
-            self.api5_app = wrap_kompas_interface(api5, "KompasObject", raw)
+            candidate = wrap_kompas_interface(api5, "KompasObject", raw)
+            self.verify_legacy_window(candidate)
+            self.api5_app = candidate
         return self.api5_app
 
+    def open_documents(self):
+        self.connect()
+        collection = self.cast(self.app.Documents, "IDocuments")
+        documents = []
+        for i in range(collection.Count):
+            raw = collection.Item(i)
+            if raw is not None:
+                documents.append(self.cast(raw, "IKompasDocument"))
+        return documents
+
     def active_document(self):
+        from pywintypes import com_error
+
         self.connect()
         document = self.app.ActiveDocument
-        return self.cast(document, "IKompasDocument") if document is not None else None
+        if document is not None:
+            return self.cast(document, "IKompasDocument")
+        documents = self.open_documents()
+        for candidate in documents:
+            if candidate.Active:
+                return candidate
+        try:
+            import pythoncom
+
+            legacy = self.legacy_application()
+            model = legacy.ActiveDocument3D()
+            if model is not None:
+                # ksAPI7Dual, with automatic selection of the document interface.
+                transferred = legacy.TransferInterface(model, 2, 0)
+                if transferred is not None:
+                    unknown = getattr(transferred, "_oleobj_", transferred)
+                    dispatch = unknown.QueryInterface(pythoncom.IID_IDispatch)
+                    return self.cast(dispatch, "IKompasDocument")
+        except (AttributeError, RuntimeError, TypeError, com_error):
+            pass
+        if len(documents) == 1 and documents[0].DocumentType in {4, 5, 7}:
+            return documents[0]
+        return None
 
     def active_path(self):
         document = self.active_document()
@@ -185,8 +242,7 @@ class KompasSelection:
         return result
 
     def document_bodies(self):
-        self.connect()
-        active = self.app.ActiveDocument
+        active = self.active_document()
         if active is None:
             raise ValueError("Откройте нужную сборку в подключённом окне КОМПАС.")
         document = self.cast(active, "IKompasDocument3D")
@@ -225,6 +281,7 @@ class KompasSelection:
         except com_error as exc:
             if exc.hresult in {-2147417848, -2147023174}:  # RPC_E_DISCONNECTED, RPC server unavailable
                 self.app = None
+                self.api5_app = None
             raise RuntimeError(f"{stage}: {exc}") from exc
         except Exception as exc:
             raise RuntimeError(f"{stage}: {exc}") from exc

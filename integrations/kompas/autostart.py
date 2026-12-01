@@ -177,6 +177,7 @@ def watch_kompas():
             report(f"{type(exc).__name__}: {exc}")
             if connection is not None:
                 connection.app = None
+                connection.api5_app = None
         time.sleep(1.5 if connection else 3)
 
 
@@ -200,8 +201,14 @@ def diagnose():
     session = KompasSelection(owner)
     document = session.active_document()
     if document is None:
-        raise RuntimeError("КОМПАС не вернул активный документ.")
-    source = session.active_path()
+        documents = session.open_documents()
+        print(f"Открытых документов в подключённом КОМПАС: {len(documents)}", flush=True)
+        for item in documents[:10]:
+            print(f"  {item.Name}  тип {item.DocumentType}")
+        raise RuntimeError("КОМПАС не указал активный документ.")
+    from show_in_kompas import document_path
+
+    source = document_path(document)
     metadata = find_metadata(source)
     print(f"Тип документа: {document.DocumentType}", flush=True)
     print(f"Путь документа: {source or 'КОМПАС не вернул путь'}", flush=True)
