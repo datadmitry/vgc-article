@@ -22,7 +22,7 @@ def no_running_kompas():
     return not any(True for _ in processes)
 
 
-def run_visible_session():
+def run_visible_session(inspect_layout=False):
     import pythoncom
     from win32com.client import Dispatch
     from pywintypes import com_error
@@ -59,6 +59,10 @@ def run_visible_session():
 
     session = KompasSelection(owner)
     session.api7, session.api5_app, session.app = api7, legacy, app
+    if inspect_layout:
+        from ribbon_layout import inspect_ribbon
+
+        inspect_ribbon(session)
     _, pid = GetWindowThreadProcessId(owner)
     mailbox = request_path(pid)
     with singleton(f"VgcPanel-{mailbox.stem}") as acquired:
@@ -90,13 +94,13 @@ def main():
     try:
         if importlib.util.find_spec("win32com") is None:
             install_pywin32()
-            return subprocess.call([sys.executable, str(Path(__file__).resolve())])
+            return subprocess.call([sys.executable, str(Path(__file__).resolve()), *sys.argv[1:]])
         from autostart import singleton
 
         with singleton("VgcKompasLauncher") as acquired:
             if not acquired:
                 raise RuntimeError("Сеанс КОМПАС через ВГЦ уже запускается или открыт.")
-            return run_visible_session()
+            return run_visible_session(inspect_layout="--inspect-ribbon" in sys.argv[1:])
     except Exception as exc:
         print(f"Запуск КОМПАС через ВГЦ: {exc}", file=sys.stderr)
         return 1
