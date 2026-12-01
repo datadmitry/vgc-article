@@ -387,7 +387,7 @@ def make_panel(root, dataset, connection, choose_dataset):
     ttk.Label(frame, text=action, wraplength=350).grid(sticky="w", pady=(5, 0))
     if report["core_bases"] or report["review_parts"]:
         select_core()
-    elif preview:
+    elif connection is None:
         status.set("Предварительный просмотр")
     return frame
 
@@ -411,16 +411,17 @@ def load_active_dataset(document, strategy, active_body_names=None):
     return None
 
 
-def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=None, request_file=None):
+def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=None, request_file=None,
+                *, session=None):
     import tkinter as tk
     from tkinter import filedialog, messagebox
 
     owner = None
-    connection = None
+    connection = session
     if not preview:
         from dock import attach, find_kompas_window
-        owner = find_kompas_window()
-        connection = KompasSelection(owner)
+        owner = session.owner if session else find_kompas_window()
+        connection = session or KompasSelection(owner)
         try:
             connection.connect()
         except (ImportError, RuntimeError):
@@ -494,14 +495,24 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
                 import logging
                 logging.exception("Не удалось закрепить окно ВГЦ")
 
-    if request_file:
+    if request_file or session:
         last_payload = None
+        last_active = None
         shown = False
 
+        def current_assembly():
+            from autostart import assembly_source
+
+            document = session.active_document()
+            source = assembly_source(document) if document is not None else None
+            if source is None:
+                return None, None
+            return source or document.Name, Path(source) if source else None
+
         def watch():
-            nonlocal last_payload, shown
+            nonlocal last_payload, last_active, shown
             try:
-                payload = request_file.read_text(encoding="utf-16")
+                payload = request_file.read_text(encoding="utf-16") if request_file else None
             except (OSError, UnicodeError):
                 payload = None
             try:
@@ -511,22 +522,41 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
                     current, message = use_active(Path(document) if document else None)
                     if current is not None or document or panel is None:
                         replace_panel(current, message)
+                    if session:
+                        last_active, _ = current_assembly()
                     root.deiconify()
                     root.lift()
                     if not shown:
                         shown = True
                         dock_panel()
+                elif session:
+                    key, path = current_assembly()
+                    if key != last_active:
+                        last_active = key
+                        if key is not None:
+                            current, message = use_active(path)
+                            replace_panel(current, message)
+                        else:
+                            replace_panel(None, "Откройте сборку Fusion 360 Gallery в КОМПАС.")
+            except Exception:
+                import logging
+                logging.exception("Не удалось обновить панель ВГЦ")
             finally:
-                root.after(300, watch)
+                root.after(1000 if session else 300, watch)
 
-        root.withdraw()
+        if session:
+            replace_panel(None, "Откройте сборку Fusion 360 Gallery в КОМПАС.")
+            dock_panel()
+            shown = True
+        else:
+            root.withdraw()
         root.after(350, watch)
     elif dataset is None:
         current, message = use_active(None)
         replace_panel(current, message)
     else:
         replace_panel(dataset)
-    if not request_file:
+    if not request_file and not session:
         dock_panel()
     root.mainloop()
     return 0

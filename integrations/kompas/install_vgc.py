@@ -121,7 +121,7 @@ def read_trace(log, offset):
         return ""
 
 
-def main(restart_required=True):
+def main(restart_required=True, *, session=None):
     if sys.platform != "win32":
         print("Установку ВГЦ нужно запустить на компьютере с КОМПАС‑3D для Windows.", file=sys.stderr)
         return 1
@@ -133,14 +133,15 @@ def main(restart_required=True):
         from win32process import GetWindowThreadProcessId
 
         from dock import find_kompas_window
-        owner = find_kompas_window()
+        owner = session.owner if session else find_kompas_window()
         if not owner:
             raise RuntimeError("Откройте один экземпляр КОМПАС‑3D перед регистрацией приложения.")
         native = HERE / "native"
         for name in ("Vgc.rtw", "Vgc.xml", "Vgc-Base.otf"):
             if not (native / name).is_file():
                 raise RuntimeError(f"В папке native отсутствует {name}. Обновите копию репозитория.")
-        session = KompasSelection(owner)
+        direct_session = session is not None
+        session = session or KompasSelection(owner)
         session.connect()
         path = native / "Vgc.rtw"
         verify_native_menu(path)
@@ -149,12 +150,13 @@ def main(restart_required=True):
         _, process_id = GetWindowThreadProcessId(owner)
         trace_log = Path(tempfile.gettempdir()) / f"vgc-rtw-{process_id}.log"
         trace_start = trace_offset(trace_log)
-        from autostart import enable_monitor
-        print("Запускаю резервный монитор ВГЦ…", flush=True)
-        restart_warning = enable_monitor()
-        if restart_warning:
-            print(f"Перезапуск прежнего монитора: {restart_warning}")
-        print("Резервное открытие панели для сборок включено.", flush=True)
+        if not direct_session:
+            from autostart import enable_monitor
+            print("Запускаю резервный монитор ВГЦ…", flush=True)
+            restart_warning = enable_monitor()
+            if restart_warning:
+                print(f"Перезапуск прежнего монитора: {restart_warning}")
+            print("Резервное открытие панели для сборок включено.", flush=True)
         status, details = register_library(session, path)
     except Exception as exc:
         print(f"Регистрация ВГЦ: {exc}", file=sys.stderr)

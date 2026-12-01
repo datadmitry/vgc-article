@@ -7,7 +7,8 @@ import time
 from pathlib import Path
 
 from show_in_kompas import (
-    API5_TYPELIB, API7_TYPELIB, load_kompas_typelib, install_pywin32, managed_moniker, wrap_kompas_interface,
+    API5_TYPELIB, API7_TYPELIB, KompasSelection, load_kompas_typelib, install_pywin32,
+    managed_moniker, show_report, wrap_kompas_interface,
 )
 
 
@@ -24,8 +25,11 @@ def no_running_kompas():
 def run_visible_session():
     import pythoncom
     from win32com.client import Dispatch
+    from pywintypes import com_error
     from win32gui import IsWindow, IsWindowVisible
+    from win32process import GetWindowThreadProcessId
 
+    from autostart import request_path, restart_previous_monitor, singleton, startup_command
     from install_vgc import main as install
 
     if not no_running_kompas():
@@ -33,6 +37,9 @@ def run_visible_session():
             "КОМПАС уже запущен. Сохраните документы, полностью закройте КОМПАС и повторите запуск ВГЦ."
         )
 
+    warning = restart_previous_monitor(startup_command())
+    if warning:
+        print(f"Прежний монитор ВГЦ: {warning}", flush=True)
     api5 = load_kompas_typelib(API5_TYPELIB, "API 5")
     api7 = load_kompas_typelib(API7_TYPELIB, "API 7")
     print("Открываю видимый сеанс КОМПАС‑3D…", flush=True)
@@ -50,21 +57,30 @@ def run_visible_session():
     else:
         raise RuntimeError("Запущенный через COM КОМПАС не показал главное окно.")
 
-    table = pythoncom.GetRunningObjectTable()
-    # Keep the actual visible application available to processes in this Windows session.
-    cookie = table.Register(1, getattr(raw, "_oleobj_", raw), managed_moniker(owner))
-    try:
-        print("Видимый сеанс передан ВГЦ. Держите это окно запуска открытым.", flush=True)
-        status = install(restart_required=False)
-        if status:
-            print("Подключение команды на ленте не подтверждено. "
-                  "Резервная панель доступна, если монитор запустился.", flush=True)
-        while IsWindow(owner) and IsWindowVisible(owner):
-            pythoncom.PumpWaitingMessages()
-            time.sleep(0.25)
-        return status
-    finally:
-        table.Revoke(cookie)
+    session = KompasSelection(owner)
+    session.api7, session.api5_app, session.app = api7, legacy, app
+    _, pid = GetWindowThreadProcessId(owner)
+    mailbox = request_path(pid)
+    with singleton(f"VgcPanel-{mailbox.stem}") as acquired:
+        if not acquired:
+            raise RuntimeError("Панель ВГЦ для этого окна уже запущена.")
+        table = pythoncom.GetRunningObjectTable()
+        cookie = None
+        try:
+            # This publication is optional for external tools. The panel and installer have the object.
+            try:
+                cookie = table.Register(1, getattr(raw, "_oleobj_", raw), managed_moniker(owner))
+            except com_error as exc:
+                print(f"Внешняя публикация COM недоступна: {exc}", flush=True)
+            print(f"Подключён видимый КОМПАС PID {pid}. Открываю панель ВГЦ.", flush=True)
+            status = install(restart_required=False, session=session)
+            if status:
+                print("Регистрация команды на ленте не подтверждена. Открываю панель для текущего сеанса.",
+                      flush=True)
+            return show_report(None, False, "S2", None, None, request_file=mailbox, session=session)
+        finally:
+            if cookie is not None:
+                table.Revoke(cookie)
 
 
 def main():
