@@ -162,9 +162,8 @@ def render(report, target, body_names=None):
                 bbox={"boxstyle": "round,pad=0.35", "facecolor": color, "edgecolor": color})
     ax.set(xlim=(-1.2, 1.2), ylim=(-1.2, 1.2), aspect="equal")
     ax.axis("off")
-    label = report["class"] or "Требуется проверка"
-    ax.set_title(f'{report["assembly"]} · {report["strategy"]}\n{label} · {report["title"]}')
-    fig.savefig(target, dpi=180, bbox_inches="tight", facecolor="white")
+    fig.savefig(target, dpi=180, bbox_inches="tight", facecolor="white",
+                metadata={"Software": None})
     plt.close(fig)
 
 

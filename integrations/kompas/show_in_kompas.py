@@ -89,28 +89,37 @@ def highlight(mapping):
         raise RuntimeError(f"{stage}: {exc}") from exc
 
 
-def show_report(mapping, report, image_path, status):
+def show_report(mapping, report, image_path, status=None):
     import tkinter as tk
     from tkinter import ttk
 
     root = tk.Tk()
-    root.title(f"ВГЦ · {report['assembly']} · {report['strategy']}")
+    root.title("Проверка собираемости")
+    icon = tk.PhotoImage(width=16, height=16)
+    root.iconphoto(False, icon)
     frame = ttk.Frame(root, padding=16)
     frame.grid()
-    ttk.Label(frame, text=f"{report['class']} · {report['title']}", font=("", 13, "bold"),
+    ttk.Label(frame, text=f"{report['class']}  {report['title']}", font=("", 13, "bold"),
               wraplength=480).grid(sticky="w")
-    ttk.Label(frame, text=status, wraplength=480).grid(sticky="w", pady=(6, 0))
+    ttk.Label(frame, text=f"Сборка {report['assembly']}    Модель {report['strategy']}").grid(
+        sticky="w", pady=(4, 0)
+    )
+    if status:
+        ttk.Label(frame, text=status, wraplength=480).grid(sticky="w", pady=(6, 0))
 
     graph = tk.PhotoImage(file=str(image_path)).subsample(2)
     ttk.Label(frame, image=graph).grid(pady=8, sticky="w")
     body_names = {part["no"]: part["name"] for part in report["parts"]}
     body_names.update({entry["part"]: entry["body"] for entry in mapping["selection"]})
+    ttk.Label(frame, text="Базы 2-ядра", font=("", 10, "bold")).grid(sticky="w", pady=(0, 4))
     bases = "\n".join(
-        f"Б{i}: " + ", ".join(body_names[part] for part in report["bases"][i - 1])
+        f"Б{i}    " + ", ".join(body_names[part] for part in report["bases"][i - 1])
         for i in report["core_bases"]
     )
-    text = f"Базы 2-ядра:\n{bases}\n\n{report['action']}"
-    ttk.Label(frame, text=text, wraplength=480, justify="left").grid(sticky="w")
+    ttk.Label(frame, text=bases, wraplength=480, justify="left").grid(sticky="w")
+    ttk.Label(frame, text=report["action"], wraplength=480, justify="left").grid(
+        sticky="w", pady=(10, 0)
+    )
     ttk.Button(frame, text="Закрыть", command=root.destroy).grid(sticky="e", pady=(12, 0))
     root.mainloop()
 
@@ -121,7 +130,7 @@ def main():
     args = parser.parse_args()
     mapping, report, image_path = load_demo()
     if args.preview:
-        show_report(mapping, report, image_path, "Просмотр диагноза. Выделение выполняется в КОМПАС.")
+        show_report(mapping, report, image_path, "Предварительный просмотр")
         return 0
     if sys.platform != "win32":
         parser.error("Для выделения нужен КОМПАС‑3D на Windows. Для просмотра окна используйте --preview.")
@@ -140,7 +149,7 @@ def main():
         print(f"Выделение не выполнено: {exc}", file=sys.stderr)
         show_report(mapping, report, image_path, f"Выделение не выполнено: {exc}")
         return 1
-    show_report(mapping, report, image_path, "Тела ядра выделены в открытом документе.")
+    show_report(mapping, report, image_path)
     return 0
 
 
