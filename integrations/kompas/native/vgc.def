@@ -3,3 +3,4 @@ EXPORTS
     LIBRARYID @1
     LIBRARYENTRY @2
     LibInterfaceNotifyEntry @3
+    LIBRARYNAME @4

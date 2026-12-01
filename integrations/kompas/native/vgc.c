@@ -3,6 +3,7 @@
 #include <windows.h>
 #include <ocidl.h>
 #include <oleauto.h>
+#include <stdio.h>
 #include <wchar.h>
 
 #define PATH_CAP 32768
@@ -23,6 +24,23 @@ static wchar_t panel_script[PATH_CAP];
 static wchar_t pending[PATH_CAP];
 static wchar_t last_open[PATH_CAP];
 static DWORD sequence;
+
+static void trace(const char *event, HRESULT status) {
+    wchar_t file[MAX_PATH];
+    DWORD length = GetTempPathW(MAX_PATH, file);
+    if (!length || length >= MAX_PATH ||
+        swprintf(file + length, MAX_PATH - length, L"vgc-rtw-%lu.log", GetCurrentProcessId()) <= 0) return;
+    HANDLE log = CreateFileW(file, FILE_APPEND_DATA, FILE_SHARE_READ | FILE_SHARE_WRITE | FILE_SHARE_DELETE,
+                             NULL, OPEN_ALWAYS, FILE_ATTRIBUTE_TEMPORARY, NULL);
+    if (log == INVALID_HANDLE_VALUE) return;
+    char line[160];
+    int chars = snprintf(line, sizeof(line), "%s 0x%08lX\r\n", event, (unsigned long)status);
+    if (chars > 0 && (size_t)chars < sizeof(line)) {
+        DWORD written;
+        WriteFile(log, line, (DWORD)chars, &written, NULL);
+    }
+    CloseHandle(log);
+}
 
 static BOOL path_has_suffix(const wchar_t *path, const wchar_t *suffix) {
     size_t length = wcslen(path), tail = wcslen(suffix);
@@ -210,9 +228,19 @@ static BOOL lookup_event_iid(IDispatch *application) {
     return FALSE;
 }
 
-unsigned int WINAPI LIBRARYID(void) { return LIBRARY_RESOURCE; }
+unsigned int WINAPI LIBRARYID(void) {
+    trace("LIBRARYID", S_OK);
+    return LIBRARY_RESOURCE;
+}
+
+char *WINAPI LIBRARYNAME(void) {
+    static char name[] = "VGC";
+    trace("LIBRARYNAME", S_OK);
+    return name;
+}
 
 void WINAPI LIBRARYENTRY(unsigned int command) {
+    trace("LIBRARYENTRY", (HRESULT)command);
     if (command == OPEN_COMMAND && !open_panel(L"")) {
         MessageBoxW(NULL, L"Не удалось запустить ВГЦ. Проверьте Python 3.14 x64 и расположение библиотеки.",
                     L"Проверка собираемости (ВГЦ)", MB_OK | MB_ICONERROR);
@@ -220,14 +248,24 @@ void WINAPI LIBRARYENTRY(unsigned int command) {
 }
 
 BOOL WINAPI LibInterfaceNotifyEntry(IDispatch *application) {
-    if (connection || !application || !lookup_event_iid(application)) return FALSE;
+    trace("LibInterfaceNotifyEntry", application ? S_OK : E_POINTER);
+    if (connection || !application) return FALSE;
+    if (!lookup_event_iid(application)) {
+        trace("event IID lookup", TYPE_E_ELEMENTNOTFOUND);
+        return FALSE;
+    }
     IConnectionPointContainer *container = NULL;
-    if (FAILED(IDispatch_QueryInterface(application, &IID_IConnectionPointContainer,
-                                       (void **)&container))) return FALSE;
-    HRESULT status = IConnectionPointContainer_FindConnectionPoint(container, &event_iid, &connection);
+    HRESULT status = IDispatch_QueryInterface(application, &IID_IConnectionPointContainer,
+                                               (void **)&container);
+    trace("IConnectionPointContainer", status);
+    if (FAILED(status)) return FALSE;
+    status = IConnectionPointContainer_FindConnectionPoint(container, &event_iid, &connection);
+    trace("FindConnectionPoint", status);
     IConnectionPointContainer_Release(container);
     if (SUCCEEDED(status)) {
-        if (FAILED(IConnectionPoint_Advise(connection, (IUnknown *)&sink, &cookie))) {
+        status = IConnectionPoint_Advise(connection, (IUnknown *)&sink, &cookie);
+        trace("Advise", status);
+        if (FAILED(status)) {
             IConnectionPoint_Release(connection);
             connection = NULL;
         } else {

@@ -4,6 +4,7 @@ import importlib.util
 import ntpath
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 from show_in_kompas import HERE, KompasSelection, install_pywin32
@@ -104,6 +105,22 @@ def register_library(session, path):
     return "manual", failures
 
 
+def trace_offset(log):
+    try:
+        return log.stat().st_size
+    except OSError:
+        return 0
+
+
+def read_trace(log, offset):
+    try:
+        with log.open("rb") as stream:
+            stream.seek(min(offset, log.stat().st_size))
+            return stream.read(4096).decode("ascii", errors="replace").strip()
+    except OSError:
+        return ""
+
+
 def main():
     if sys.platform != "win32":
         print("Установку ВГЦ нужно запустить на компьютере с КОМПАС‑3D для Windows.", file=sys.stderr)
@@ -113,6 +130,7 @@ def main():
             install_pywin32()
             return subprocess.call([sys.executable, str(Path(__file__).resolve())])
         import winreg
+        from win32process import GetWindowThreadProcessId
 
         from dock import find_kompas_window
         owner = find_kompas_window()
@@ -128,6 +146,9 @@ def main():
         verify_native_menu(path)
         with winreg.CreateKey(winreg.HKEY_CURRENT_USER, r"Software\VgcAssemblyCheck") as key:
             winreg.SetValueEx(key, "Python", 0, winreg.REG_SZ, str(Path(sys.executable).absolute()))
+        _, process_id = GetWindowThreadProcessId(owner)
+        trace_log = Path(tempfile.gettempdir()) / f"vgc-rtw-{process_id}.log"
+        trace_start = trace_offset(trace_log)
         status, details = register_library(session, path)
     except Exception as exc:
         print(f"Регистрация ВГЦ: {exc}", file=sys.stderr)
@@ -145,6 +166,9 @@ def main():
     print(path)
     for detail in details:
         print(f"  {detail}")
+    trace = read_trace(trace_log, trace_start)
+    print(f"Журнал Vgc.rtw, процесс КОМПАС {process_id}:")
+    print(trace or "Записей о вызовах Vgc.rtw в процессе КОМПАС за эту попытку нет.")
     return 1
 
 
