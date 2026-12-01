@@ -1,10 +1,11 @@
-"""Generate the original graph glyph used in the KOMPAS application manifest."""
+"""Generate matching icons for the KOMPAS command and VGC window."""
 
 from math import cos, sin, tau, hypot
 from pathlib import Path
 
 from fontTools.fontBuilder import FontBuilder
 from fontTools.pens.t2CharStringPen import T2CharStringPen
+from PIL import Image, ImageDraw, ImageFont
 
 
 def polygon(pen, points):
@@ -41,4 +42,18 @@ builder.setupCFF("VGCGraph", {"FullName": "VGC Graph", "FamilyName": "VGC Graph"
                   "graph": pen.getCharString()}, {})
 builder.font.recalcTimestamp = False
 builder.font["head"].created = builder.font["head"].modified = 3860000000
-builder.save(Path(__file__).with_name("Vgc-Base.otf"))
+font_path = Path(__file__).with_name("Vgc-Base.otf")
+builder.save(font_path)
+
+for size in (16, 32):
+    canvas = size * 4
+    font = ImageFont.truetype(str(font_path), canvas)
+    glyph = "\ue001"
+    left, top, right, bottom = font.getbbox(glyph)
+    # Crop the actual ink so the font's advance and baseline don't offset the icon.
+    mask = Image.new("L", (right - left, bottom - top))
+    ImageDraw.Draw(mask).text((-left, -top), glyph, font=font, fill=255)
+    mask = mask.crop(mask.getbbox())
+    image = Image.new("RGBA", (canvas, canvas))
+    image.paste("#236da5", ((canvas - mask.width) // 2, (canvas - mask.height) // 2), mask)
+    image.resize((size, size), Image.Resampling.LANCZOS).save(font_path.with_name(f"Vgc-{size}.png"))

@@ -477,8 +477,8 @@ def show_report(dataset, preview, strategy, tree_width, toolbar_height, source=N
     root.minsize(375, 370)
     root.rowconfigure(0, weight=1)
     root.columnconfigure(0, weight=1)
-    icon = tk.PhotoImage(width=16, height=16)
-    root.iconphoto(False, icon)
+    icons = [tk.PhotoImage(master=root, file=str(HERE / "native" / f"Vgc-{size}.png")) for size in (16, 32)]
+    root.iconphoto(False, *icons)
 
     def enrich_catalog(current):
         if current is None or connection is None or current[0]["class"] is not None or current[0]["bases"]:
