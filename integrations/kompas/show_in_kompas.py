@@ -111,69 +111,56 @@ class KompasSelection:
         window = legacy.ksGetHWindow() & 0xFFFFFFFF
         if not window or not IsWindow(window):
             raise RuntimeError("API 5 не вернул дескриптор видимого окна КОМПАС")
-        if GetWindowThreadProcessId(window)[1] != GetWindowThreadProcessId(self.owner)[1]:
-            raise RuntimeError("API 5 подключился к другому процессу КОМПАС")
+        actual = GetWindowThreadProcessId(window)[1]
+        expected = GetWindowThreadProcessId(self.owner)[1]
+        if actual != expected:
+            raise RuntimeError(f"API 5 вернул процесс {actual}, видимое окно принадлежит процессу {expected}")
 
     def connect(self):
         if self.app is not None:
             return
         from pywintypes import com_error
-        from win32com.client import Dispatch, GetActiveObject
-        from win32gui import IsWindow
+        from win32com.client import GetActiveObject
 
         self.api7 = load_kompas_typelib(API7_TYPELIB, "API 7")
         failures = []
-        methods = [("активный объект", GetActiveObject)]
-        if self.owner and IsWindow(self.owner):
-            methods.append(("локальный COM-сервер", Dispatch))
-        api5 = None
-        for method, lookup in methods:
-            for version in (5, 7):
-                stage = "получение IDispatch"
-                try:
-                    raw = lookup(f"Kompas.Application.{version}")
-                    if version == 5:
-                        stage = "получение API 7 из API 5"
-                        if api5 is None:
-                            api5 = load_kompas_typelib(API5_TYPELIB, "API 5")
-                        legacy = wrap_kompas_interface(api5, "KompasObject", raw)
-                        stage = "проверка окна API 5"
-                        self.verify_legacy_window(legacy)
-                        stage = "получение API 7 из API 5"
-                        raw = legacy.ksGetApplication7()
-                        if raw is None:
-                            raise RuntimeError("ksGetApplication7 не вернула объект")
-                    stage = "проверка IApplication.Documents"
-                    candidate = self.cast(raw, "IApplication")
-                    if candidate.Documents is None:
-                        raise RuntimeError("коллекция документов недоступна")
-                    if version == 7 and self.owner:
-                        stage = "проверка видимого экземпляра API 7"
-                        if not candidate.Visible:
-                            raise RuntimeError("API 7 вернул фоновый экземпляр КОМПАС")
-                    if version == 5:
-                        self.api5_app = legacy
-                    self.app = candidate
-                    return
-                except (com_error, AttributeError, TypeError, RuntimeError) as exc:
-                    code = getattr(exc, "hresult", None)
-                    detail = f"0x{code & 0xFFFFFFFF:08X}" if code is not None else str(exc)
-                    failures.append(f"API {version}, {method}, {stage}: {detail}")
-        raise RuntimeError("Не удалось подключиться к КОМПАС.\n" + "\n".join(failures))
+        for version in (5, 7):
+            stage = "получение активного объекта"
+            try:
+                raw = GetActiveObject(f"Kompas.Application.{version}")
+                if version == 5:
+                    api5 = load_kompas_typelib(API5_TYPELIB, "API 5")
+                    legacy = wrap_kompas_interface(api5, "KompasObject", raw)
+                    stage = "проверка окна API 5"
+                    self.verify_legacy_window(legacy)
+                    stage = "получение API 7 из API 5"
+                    raw = legacy.ksGetApplication7()
+                    if raw is None:
+                        raise RuntimeError("ksGetApplication7 не вернула объект")
+                stage = "проверка IApplication.Documents"
+                candidate = self.cast(raw, "IApplication")
+                if candidate.Documents is None:
+                    raise RuntimeError("коллекция документов недоступна")
+                if version == 7 and self.owner:
+                    stage = "проверка видимого экземпляра API 7"
+                    if not candidate.Visible:
+                        raise RuntimeError("API 7 вернул фоновый экземпляр КОМПАС")
+                if version == 5:
+                    self.api5_app = legacy
+                self.app = candidate
+                return
+            except (com_error, AttributeError, TypeError, RuntimeError) as exc:
+                code = getattr(exc, "hresult", None)
+                detail = f"0x{code & 0xFFFFFFFF:08X}" if code is not None else str(exc)
+                failures.append(f"API {version}, {stage}: {detail}")
+        raise RuntimeError("Не удалось подключиться к открытому КОМПАС.\n" + "\n".join(failures))
 
     def legacy_application(self):
-        from pywintypes import com_error
-        from win32com.client import Dispatch, GetActiveObject
-        from win32gui import IsWindow
+        from win32com.client import GetActiveObject
 
         if self.api5_app is None:
             api5 = load_kompas_typelib(API5_TYPELIB, "API 5")
-            try:
-                raw = GetActiveObject("Kompas.Application.5")
-            except com_error:
-                if not self.owner or not IsWindow(self.owner):
-                    raise
-                raw = Dispatch("Kompas.Application.5")
+            raw = GetActiveObject("Kompas.Application.5")
             candidate = wrap_kompas_interface(api5, "KompasObject", raw)
             self.verify_legacy_window(candidate)
             self.api5_app = candidate
